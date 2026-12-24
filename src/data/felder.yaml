@@ -1,0 +1,347 @@
+# Feste Sätze für das Feldermodell (SatzKarten felder, variante fest). feld: 0 Vorfeld … 4 Nachfeld.
+# art nachfeld: Vorfeld, Mittelfeld, Nachfeld; art neben: Nebensatz allein; art gemischt: letzte Runde.
+- id: n-schneller
+  art: nachfeld
+  teile:
+    - { text: "Lina", feld: 0 }
+    - { text: "ist", feld: 1, verb: true, finit: true }
+    - { text: "heute", feld: 2 }
+    - { text: "schneller", feld: 2 }
+    - { text: "gelaufen", feld: 3, verb: true }
+    - { text: "als ihr Bruder", feld: 4 }
+- id: n-mehr
+  art: nachfeld
+  teile:
+    - { text: "Ben", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "gestern", feld: 2 }
+    - { text: "mehr", feld: 2 }
+    - { text: "gegessen", feld: 3, verb: true }
+    - { text: "als ich", feld: 4 }
+- id: n-spaeter
+  art: nachfeld
+  teile:
+    - { text: "Heute", feld: 0 }
+    - { text: "ist", feld: 1, verb: true, finit: true }
+    - { text: "der Zug", feld: 2 }
+    - { text: "später", feld: 2 }
+    - { text: "angekommen", feld: 3, verb: true }
+    - { text: "als gestern", feld: 4 }
+- id: n-laut
+  art: nachfeld
+  teile:
+    - { text: "Mia", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "so laut", feld: 2 }
+    - { text: "gesungen", feld: 3, verb: true }
+    - { text: "wie noch nie", feld: 4 }
+- id: n-weiter
+  art: nachfeld
+  teile:
+    - { text: "Am Sonntag", feld: 0 }
+    - { text: "will", feld: 1, verb: true, finit: true }
+    - { text: "Jonas", feld: 2 }
+    - { text: "weiter", feld: 2 }
+    - { text: "werfen", feld: 3, verb: true }
+    - { text: "als sein Freund", feld: 4 }
+- id: n-frueh
+  art: nachfeld
+  teile:
+    - { text: "Paul", feld: 0 }
+    - { text: "steht", feld: 1, verb: true, finit: true }
+    - { text: "heute", feld: 2 }
+    - { text: "früher", feld: 2 }
+    - { text: "auf", feld: 3, verb: true }
+    - { text: "als sonst", feld: 4 }
+- id: n-hoch
+  art: nachfeld
+  teile:
+    - { text: "Die Katze", feld: 0 }
+    - { text: "ist", feld: 1, verb: true, finit: true }
+    - { text: "höher", feld: 2 }
+    - { text: "geklettert", feld: 3, verb: true }
+    - { text: "als der Hund", feld: 4 }
+- id: n-schoen
+  art: nachfeld
+  teile:
+    - { text: "Sofia", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "das Bild", feld: 2 }
+    - { text: "so schön", feld: 2 }
+    - { text: "gemalt", feld: 3, verb: true }
+    - { text: "wie ihre Schwester", feld: 4 }
+- id: n-erster
+  art: nachfeld
+  teile:
+    - { text: "Ben", feld: 0 }
+    - { text: "ist", feld: 1, verb: true, finit: true }
+    - { text: "als Erster", feld: 2 }
+    - { text: "angekommen", feld: 3, verb: true }
+- id: n-wie
+  art: nachfeld
+  teile:
+    - { text: "Gestern", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "Emma", feld: 2 }
+    - { text: "wie ein Profi", feld: 2 }
+    - { text: "gespielt", feld: 3, verb: true }
+- id: n-kapitaen
+  art: nachfeld
+  teile:
+    - { text: "Als Torwart", feld: 0 }
+    - { text: "will", feld: 1, verb: true, finit: true }
+    - { text: "Ali", feld: 2 }
+    - { text: "heute", feld: 2 }
+    - { text: "spielen", feld: 3, verb: true }
+- id: n-vergleich
+  art: nachfeld
+  teile:
+    - { text: "Heute", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "Noah", feld: 2 }
+    - { text: "besser als gestern", feld: 2 }
+    - { text: "geschlafen", feld: 3, verb: true }
+- id: n-besser
+  art: nachfeld
+  teile:
+    - { text: "Oma", feld: 0 }
+    - { text: "kann", feld: 1, verb: true, finit: true }
+    - { text: "viel besser", feld: 2 }
+    - { text: "kochen", feld: 3, verb: true }
+    - { text: "als ich", feld: 4 }
+- id: neben-anrufen
+  art: neben
+  teile:
+    - { text: "weil", feld: 1 }
+    - { text: "Lina", feld: 2 }
+    - { text: "ihren Opa", feld: 2 }
+    - { text: "anruft", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, freut er sich.“"
+- id: neben-kommen
+  art: neben
+  teile:
+    - { text: "obwohl", feld: 1 }
+    - { text: "Tom", feld: 2 }
+    - { text: "nicht", feld: 2 }
+    - { text: "kommen", feld: 3, verb: true }
+    - { text: "wollte", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, ist er jetzt da.“"
+- id: neben-gebacken
+  art: neben
+  teile:
+    - { text: "weil", feld: 1 }
+    - { text: "Oma", feld: 2 }
+    - { text: "einen Kuchen", feld: 2 }
+    - { text: "gebacken", feld: 3, verb: true }
+    - { text: "hat", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, duftet es im Haus.“"
+- id: neben-raeumen
+  art: neben
+  teile:
+    - { text: "wenn", feld: 1 }
+    - { text: "du", feld: 2 }
+    - { text: "dein Zimmer", feld: 2 }
+    - { text: "aufgeräumt", feld: 3, verb: true }
+    - { text: "hast", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, darfst du raus.“"
+- id: neben-bus
+  art: neben
+  teile:
+    - { text: "bevor", feld: 1 }
+    - { text: "der Bus", feld: 2 }
+    - { text: "am Markt", feld: 2 }
+    - { text: "abfährt", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, kauft Mia noch Brot.“"
+- id: neben-schwimmen
+  art: neben
+  teile:
+    - { text: "weil", feld: 1 }
+    - { text: "Paul", feld: 2 }
+    - { text: "noch nicht", feld: 2 }
+    - { text: "schwimmen", feld: 3, verb: true }
+    - { text: "kann", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, trägt er eine Weste.“"
+- id: neben-gegangen
+  art: neben
+  teile:
+    - { text: "nachdem", feld: 1 }
+    - { text: "Emma", feld: 2 }
+    - { text: "nach Hause", feld: 2 }
+    - { text: "gegangen", feld: 3, verb: true }
+    - { text: "ist", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, räumt Jonas auf.“"
+- id: neben-muede
+  art: neben
+  teile:
+    - { text: "obwohl", feld: 1 }
+    - { text: "das Baby", feld: 2 }
+    - { text: "sehr", feld: 2 }
+    - { text: "müde", feld: 2 }
+    - { text: "ist", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, schläft es nicht.“"
+- id: neben-mitkommen
+  art: neben
+  teile:
+    - { text: "wenn", feld: 1 }
+    - { text: "ihr", feld: 2 }
+    - { text: "morgen", feld: 2 }
+    - { text: "mitkommen", feld: 3, verb: true }
+    - { text: "wollt", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, sagt bitte Bescheid.“"
+- id: neben-film
+  art: neben
+  teile:
+    - { text: "bevor", feld: 1 }
+    - { text: "der Film", feld: 2 }
+    - { text: "angefangen", feld: 3, verb: true }
+    - { text: "hat", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, holt Ben Popcorn.“"
+- id: neben-zug
+  art: neben
+  teile:
+    - { text: "weil", feld: 1 }
+    - { text: "der Zug", feld: 2 }
+    - { text: "heute", feld: 2 }
+    - { text: "später", feld: 2 }
+    - { text: "ankommt", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, warten wir noch.“"
+- id: neben-singen
+  art: neben
+  teile:
+    - { text: "obwohl", feld: 1 }
+    - { text: "Nora", feld: 2 }
+    - { text: "gern", feld: 2 }
+    - { text: "singen", feld: 3, verb: true }
+    - { text: "würde", feld: 3, verb: true, finit: true }
+  ende: ","
+  auftrag: "Leg den Nebensatz ins Feldermodell. Danach geht der Satz so weiter: „…, bleibt sie heute still.“"
+- id: g-fieber
+  art: gemischt
+  teile:
+    - { text: "Tom", feld: 0 }
+    - { text: "bleibt", feld: 1, verb: true, finit: true }
+    - { text: "heute", feld: 2 }
+    - { text: "zu Hause,", feld: 2 }
+    - { text: "weil er Fieber hat", feld: 4 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-regen
+  art: gemischt
+  teile:
+    - { text: "Weil es regnet,", feld: 0 }
+    - { text: "will", feld: 1, verb: true, finit: true }
+    - { text: "Jonas", feld: 2 }
+    - { text: "drinnen", feld: 2 }
+    - { text: "bleiben", feld: 3, verb: true }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-kino
+  art: gemischt
+  teile:
+    - { text: "Kommst", feld: 1, verb: true, finit: true }
+    - { text: "du", feld: 2 }
+    - { text: "mit,", feld: 3, verb: true }
+    - { text: "wenn wir ins Kino gehen", feld: 4 }
+  ende: "?"
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-frage
+  art: gemischt
+  teile:
+    - { text: "Hat", feld: 1, verb: true, finit: true }
+    - { text: "Lina", feld: 2 }
+    - { text: "heute", feld: 2 }
+    - { text: "ihren Opa", feld: 2 }
+    - { text: "angerufen", feld: 3, verb: true }
+  ende: "?"
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-befehl
+  art: gemischt
+  teile:
+    - { text: "Räum", feld: 1, verb: true, finit: true }
+    - { text: "bitte", feld: 2 }
+    - { text: "dein Zimmer", feld: 2 }
+    - { text: "auf", feld: 3, verb: true }
+  ende: "!"
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-sobald
+  art: gemischt
+  teile:
+    - { text: "Mia", feld: 0 }
+    - { text: "ruft", feld: 1, verb: true, finit: true }
+    - { text: "uns", feld: 2 }
+    - { text: "an,", feld: 3, verb: true }
+    - { text: "sobald sie angekommen ist", feld: 4 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-bevor
+  art: gemischt
+  teile:
+    - { text: "Bevor der Bus kommt,", feld: 0 }
+    - { text: "kauft", feld: 1, verb: true, finit: true }
+    - { text: "Ben", feld: 2 }
+    - { text: "schnell", feld: 2 }
+    - { text: "ein Brot", feld: 2 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-schneller
+  art: gemischt
+  teile:
+    - { text: "Heute", feld: 0 }
+    - { text: "ist", feld: 1, verb: true, finit: true }
+    - { text: "Nora", feld: 2 }
+    - { text: "schneller", feld: 2 }
+    - { text: "geschwommen", feld: 3, verb: true }
+    - { text: "als gestern", feld: 4 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-obwohl
+  art: gemischt
+  teile:
+    - { text: "Am Abend", feld: 0 }
+    - { text: "liest", feld: 1, verb: true, finit: true }
+    - { text: "Emma", feld: 2 }
+    - { text: "noch,", feld: 2 }
+    - { text: "obwohl sie müde ist", feld: 4 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-wennfrage
+  art: gemischt
+  teile:
+    - { text: "Darfst", feld: 1, verb: true, finit: true }
+    - { text: "du", feld: 2 }
+    - { text: "mitkommen,", feld: 3, verb: true }
+    - { text: "wenn du fertig bist", feld: 4 }
+  ende: "?"
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-waehrend
+  art: gemischt
+  teile:
+    - { text: "Wenn die Sonne scheint,", feld: 0 }
+    - { text: "gießt", feld: 1, verb: true, finit: true }
+    - { text: "Ali", feld: 2 }
+    - { text: "die Blumen", feld: 2 }
+    - { text: "nicht", feld: 2 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-weil-nf
+  art: gemischt
+  teile:
+    - { text: "Sofia", feld: 0 }
+    - { text: "hat", feld: 1, verb: true, finit: true }
+    - { text: "den Bus", feld: 2 }
+    - { text: "verpasst,", feld: 3, verb: true }
+    - { text: "weil sie getrödelt hat", feld: 4 }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."
+- id: g-nachdem
+  art: gemischt
+  teile:
+    - { text: "Nachdem er gegessen hat,", feld: 0 }
+    - { text: "geht", feld: 1, verb: true, finit: true }
+    - { text: "Paul", feld: 2 }
+    - { text: "mit dem Hund", feld: 2 }
+    - { text: "raus", feld: 3, verb: true }
+  auftrag: "Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte."

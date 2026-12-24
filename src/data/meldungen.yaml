@@ -648,7 +648,7 @@
   }
 - {
     id: sk.felder.r.neben-klammer,
-    text: "Im Nebensatz mit Konjunktion steht die Konjunktion links, und alle Verbteile stehen rechts, auch das gebeugte Verb.",
+    text: "Im Nebensatz mit Konjunktion bleibt das Vorfeld leer. Die Konjunktion steht in der linken Klammer, alle Verbteile stehen in der rechten, auch das gebeugte Verb. Alle anderen Wörter gehören ins Mittelfeld.",
   }
 - {
     id: sk.felder.r.vorfeld-zuviel,

@@ -1,0 +1,158 @@
+# Umbau, Einstieg Vorfeld: ein falsch gebauter Satz (zwei Karten vor dem gebeugten Verb) wird repariert.
+# `auch`: jede Karte darf ins Vorfeld, die übrigen in jeder Reihenfolge ins Mittelfeld.
+- id: sofia
+  ausgang: "Heute Sofia tanzt im Garten."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Sofia", "tanzt", "heute", "im Garten"]
+  ablenker: []
+  auch:
+    - ["Sofia", "tanzt", "im Garten", "heute"]
+    - ["heute", "tanzt", "Sofia", "im Garten"]
+    - ["heute", "tanzt", "im Garten", "Sofia"]
+    - ["im Garten", "tanzt", "Sofia", "heute"]
+    - ["im Garten", "tanzt", "heute", "Sofia"]
+  klammer: ["tanzt"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: ben
+  ausgang: "Am Morgen Ben joggt im Park."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Ben", "joggt", "am Morgen", "im Park"]
+  ablenker: []
+  auch:
+    - ["Ben", "joggt", "im Park", "am Morgen"]
+    - ["am Morgen", "joggt", "Ben", "im Park"]
+    - ["am Morgen", "joggt", "im Park", "Ben"]
+    - ["im Park", "joggt", "Ben", "am Morgen"]
+    - ["im Park", "joggt", "am Morgen", "Ben"]
+  klammer: ["joggt"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: oma
+  ausgang: "Auf dem Sofa Oma schläft am Abend."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Oma", "schläft", "am Abend", "auf dem Sofa"]
+  ablenker: []
+  auch:
+    - ["Oma", "schläft", "auf dem Sofa", "am Abend"]
+    - ["am Abend", "schläft", "Oma", "auf dem Sofa"]
+    - ["am Abend", "schläft", "auf dem Sofa", "Oma"]
+    - ["auf dem Sofa", "schläft", "Oma", "am Abend"]
+    - ["auf dem Sofa", "schläft", "am Abend", "Oma"]
+  klammer: ["schläft"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: mia
+  ausgang: "Am Montag in der Halle turnt Mia."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Mia", "turnt", "am Montag", "in der Halle"]
+  ablenker: []
+  auch:
+    - ["Mia", "turnt", "in der Halle", "am Montag"]
+    - ["am Montag", "turnt", "Mia", "in der Halle"]
+    - ["am Montag", "turnt", "in der Halle", "Mia"]
+    - ["in der Halle", "turnt", "Mia", "am Montag"]
+    - ["in der Halle", "turnt", "am Montag", "Mia"]
+  klammer: ["turnt"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: paul
+  ausgang: "Im Flur Paul übt jeden Tag."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Paul", "übt", "jeden Tag", "im Flur"]
+  ablenker: []
+  auch:
+    - ["Paul", "übt", "im Flur", "jeden Tag"]
+    - ["jeden Tag", "übt", "Paul", "im Flur"]
+    - ["jeden Tag", "übt", "im Flur", "Paul"]
+    - ["im Flur", "übt", "Paul", "jeden Tag"]
+    - ["im Flur", "übt", "jeden Tag", "Paul"]
+  klammer: ["übt"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: zug
+  ausgang: "Heute der Zug hält am Bahnhof."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["der Zug", "hält", "heute", "am Bahnhof"]
+  ablenker: []
+  auch:
+    - ["der Zug", "hält", "am Bahnhof", "heute"]
+    - ["heute", "hält", "der Zug", "am Bahnhof"]
+    - ["heute", "hält", "am Bahnhof", "der Zug"]
+    - ["am Bahnhof", "hält", "der Zug", "heute"]
+    - ["am Bahnhof", "hält", "heute", "der Zug"]
+  klammer: ["hält"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: suppe
+  ausgang: "Am Abend Jonas will eine Suppe kochen."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Jonas", "will", "am Abend", "eine Suppe", "kochen"]
+  ablenker: []
+  auch:
+    - ["Jonas", "will", "eine Suppe", "am Abend", "kochen"]
+    - ["am Abend", "will", "Jonas", "eine Suppe", "kochen"]
+    - ["am Abend", "will", "eine Suppe", "Jonas", "kochen"]
+    - ["eine Suppe", "will", "Jonas", "am Abend", "kochen"]
+    - ["eine Suppe", "will", "am Abend", "Jonas", "kochen"]
+  klammer: ["will", "kochen"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: opa
+  ausgang: "Nach der Schule Lina ruft ihren Opa an."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Lina", "ruft", "nach der Schule", "ihren Opa", "an"]
+  ablenker: []
+  auch:
+    - ["Lina", "ruft", "ihren Opa", "nach der Schule", "an"]
+    - ["nach der Schule", "ruft", "Lina", "ihren Opa", "an"]
+    - ["nach der Schule", "ruft", "ihren Opa", "Lina", "an"]
+    - ["ihren Opa", "ruft", "Lina", "nach der Schule", "an"]
+    - ["ihren Opa", "ruft", "nach der Schule", "Lina", "an"]
+  klammer: ["ruft", "an"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: buch
+  ausgang: "Im Bett Emma hat ein Buch gelesen."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Emma", "hat", "im Bett", "ein Buch", "gelesen"]
+  ablenker: []
+  auch:
+    - ["Emma", "hat", "ein Buch", "im Bett", "gelesen"]
+    - ["im Bett", "hat", "Emma", "ein Buch", "gelesen"]
+    - ["im Bett", "hat", "ein Buch", "Emma", "gelesen"]
+    - ["ein Buch", "hat", "Emma", "im Bett", "gelesen"]
+    - ["ein Buch", "hat", "im Bett", "Emma", "gelesen"]
+  klammer: ["hat", "gelesen"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: zimmer
+  ausgang: "Am Samstag Tom muss sein Zimmer aufräumen."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Tom", "muss", "am Samstag", "sein Zimmer", "aufräumen"]
+  ablenker: []
+  auch:
+    - ["Tom", "muss", "sein Zimmer", "am Samstag", "aufräumen"]
+    - ["am Samstag", "muss", "Tom", "sein Zimmer", "aufräumen"]
+    - ["am Samstag", "muss", "sein Zimmer", "Tom", "aufräumen"]
+    - ["sein Zimmer", "muss", "Tom", "am Samstag", "aufräumen"]
+    - ["sein Zimmer", "muss", "am Samstag", "Tom", "aufräumen"]
+  klammer: ["muss", "aufräumen"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: rad
+  ausgang: "Am Nachmittag Noah hat sein Rad geputzt."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Noah", "hat", "am Nachmittag", "sein Rad", "geputzt"]
+  ablenker: []
+  auch:
+    - ["Noah", "hat", "sein Rad", "am Nachmittag", "geputzt"]
+    - ["am Nachmittag", "hat", "Noah", "sein Rad", "geputzt"]
+    - ["am Nachmittag", "hat", "sein Rad", "Noah", "geputzt"]
+    - ["sein Rad", "hat", "Noah", "am Nachmittag", "geputzt"]
+    - ["sein Rad", "hat", "am Nachmittag", "Noah", "geputzt"]
+  klammer: ["hat", "geputzt"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
+- id: apfel
+  ausgang: "In der Pause Ali isst einen Apfel."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  ziel: ["Ali", "isst", "in der Pause", "einen Apfel"]
+  ablenker: []
+  auch:
+    - ["Ali", "isst", "einen Apfel", "in der Pause"]
+    - ["in der Pause", "isst", "Ali", "einen Apfel"]
+    - ["in der Pause", "isst", "einen Apfel", "Ali"]
+    - ["einen Apfel", "isst", "Ali", "in der Pause"]
+    - ["einen Apfel", "isst", "in der Pause", "Ali"]
+  klammer: ["isst"]
+  hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
