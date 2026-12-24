@@ -224,8 +224,8 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt. – „weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben.
-  - ✗ Sie erfährt, dass Mia erst nach dem Üben Schmerzen hat. – Ein Zeitpunkt wird mit „weil“ nicht genannt.
-  - ✗ Sie erfährt, dass Mia nur übt, falls der Arm weh tut. – Eine Bedingung wäre „wenn“ oder „falls“.
+  - ✗ Sie erfährt, dass der Arm erst vom Üben weh tut und Mia danach aufhören will. – Ein Zeitpunkt wird mit „weil“ nicht genannt.
+  - ✗ Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm weh tut. – Eine Bedingung wäre „wenn“ oder „falls“.
 - Lösung: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
 - Erklärung: Die Konjunktion sagt, wie der Umstand zum Üben steht.
 - Link: [../?via=tutor#adv-wirkung](../?via=tutor#adv-wirkung)

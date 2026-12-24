@@ -186,8 +186,8 @@ Nr. | Text | Angebote | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Gewinnen wird überraschend, weil man es nicht erwartet. – „trotzdem“ stellt das Gewinnen gegen die Erwartung.
-  - ✗ Das Üben wird zum Grund für das Gewinnen. – Einen Grund nennt „trotzdem“ nicht.
-  - ✗ Das Gewinnen passiert erst viel später. – „trotzdem“ sagt nichts über die Zeit.
+  - ✗ Das wenige Üben wird jetzt zum Grund dafür, dass er gewinnt. – Einen Grund nennt „trotzdem“ nicht.
+  - ✗ Das Gewinnen passiert jetzt zeitlich erst nach dem Üben. – „trotzdem“ sagt nichts über die Zeit.
 - Lösung: Das Gewinnen wird überraschend, weil man es nicht erwartet.
 - Erklärung: „trotzdem“ zeigt einen Gegensatz zur Erwartung.
 - Link: [../?via=tutor#trotzdem-oder-deshalb](../?via=tutor#trotzdem-oder-deshalb)

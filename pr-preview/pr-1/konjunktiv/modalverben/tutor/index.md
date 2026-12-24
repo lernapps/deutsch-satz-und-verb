@@ -280,8 +280,8 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde. – So verspricht sie nichts, was sie nicht sicher weiß.
-  - ✗ Mit „soll“ befiehlt die Zeitung dem Spielplatz, zu öffnen. – Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat.
-  - ✗ Mit „soll“ sagt die Zeitung, dass das Öffnen ganz sicher ist. – Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“.
+  - ✗ Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss. – Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat.
+  - ✗ Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist. – Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“.
 - Lösung: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
 - Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht.
 - Link: [../?via=tutor#soll-wirkung](../?via=tutor#soll-wirkung)

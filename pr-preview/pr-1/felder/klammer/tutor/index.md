@@ -239,8 +239,8 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird. – Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn.
-  - ✗ Das Subjekt fehlt noch. Erst es sagt, wer etwas tut. – Das Subjekt ist schon da: „Die Trainerin“.
-  - ✗ Die Zeitangabe fehlt noch. Erst sie sagt, wann es geschieht. – „am Montag nach dem Training“ sagt schon, wann.
+  - ✗ Das Subjekt fehlt noch. Erst es sagt, wer die neue Spielerin dem Team zeigt. – Das Subjekt ist schon da: „Die Trainerin“.
+  - ✗ Die Zeitangabe fehlt noch. Erst sie sagt, ob es schon passiert ist oder erst kommt. – „am Montag nach dem Training“ sagt schon, wann.
 - Lösung: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
 - Erklärung: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
 - Link: [../?via=tutor#warten-aufs-ende](../?via=tutor#warten-aufs-ende)

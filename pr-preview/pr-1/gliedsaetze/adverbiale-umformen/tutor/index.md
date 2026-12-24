@@ -449,9 +449,9 @@ Nr. | Auftrag | Satz | Gliedsatz | Angebote | Lösung | F15
 - Aufgabe: Eine Zeitung schreibt: „Wegen eines Stromausfalls fiel die Vorstellung aus.“ Jemand erzählt: „Weil der Strom ausgefallen ist, ist die Vorstellung ausgefallen.“ Was ist bei der Zeitung anders?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie nennt eine Bedingung statt eines Grundes. – „wegen“ nennt wie „weil“ einen Grund.
+  - ✗ Sie nennt statt eines Grundes eine Bedingung, unter der die Vorstellung ausfällt. – „wegen“ nennt wie „weil“ einen Grund.
   - ✓ Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb. – Ein Satzglied braucht kein eigenes gebeugtes Verb, der Satz wird kürzer.
-  - ✗ Sie sagt, dass die Vorstellung nur vielleicht ausfiel. – Beide Sätze sagen, dass sie ausgefallen ist.
+  - ✗ Sie lässt offen, ob die Vorstellung wirklich ausfiel oder nur vielleicht. – Beide Sätze sagen, dass sie ausgefallen ist.
 - Lösung: Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb.
 - Erklärung: Satzglieder klingen knapp und sachlich, Gliedsätze oft wie erzählt.
 - Link: [../?via=tutor#umform-wirkung](../?via=tutor#umform-wirkung)

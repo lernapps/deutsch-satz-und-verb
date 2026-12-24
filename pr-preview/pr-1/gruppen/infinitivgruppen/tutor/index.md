@@ -205,8 +205,8 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden. – Gemeint sind wohl die Kinder. Dafür braucht man einen Nebensatz mit eigenem Subjekt.
-  - ✗ Nach „um“ muss ein gebeugtes Verb stehen, hier steht aber ein Infinitiv. – „um … zu“ steht gerade mit dem Infinitiv.
-  - ✗ „sicherer zu werden“ ist ein Nebensatz, der vor dem Hauptsatz stehen muss. – Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
+  - ✗ Nach „um“ muss ein gebeugtes Verb stehen. Weil hier nur ein Infinitiv steht, weiß man nicht, wann geübt wird. – „um … zu“ steht gerade mit dem Infinitiv.
+  - ✗ Die Gruppe ist ein Nebensatz. Er muss vor dem Hauptsatz stehen, damit klar ist, dass die Kinder gemeint sind. – Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
 - Lösung: Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden.
 - Erklärung: Besser: „…, damit die Kinder sicherer werden.“
 - Link: [../?via=tutor#komisch](../?via=tutor#komisch)
@@ -257,8 +257,8 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut. – Die Gruppe im Vorfeld stellt das Ziel an den Anfang und macht neugierig.
-  - ✗ Im ersten Satz rennt der Zug, im zweiten Jana. – In beiden Sätzen ist Jana das Subjekt. Die Gruppe hat kein eigenes.
-  - ✗ Nur im zweiten Satz erwischt Jana den Zug wirklich. – Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
+  - ✗ Im ersten Satz rennt Jana, weil sie den Zug schon sicher erwischt hat. – In beiden Sätzen ist Jana das Subjekt. Die Gruppe hat kein eigenes.
+  - ✗ Im zweiten Satz ist das Erwischen der Grund, im ersten nur eine Vermutung. – Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
 - Lösung: Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut.
 - Erklärung: Die Stellung ändert nicht den Inhalt, sondern was zuerst kommt.
 - Link: [../?via=tutor#gruppe-wirkung](../?via=tutor#gruppe-wirkung)

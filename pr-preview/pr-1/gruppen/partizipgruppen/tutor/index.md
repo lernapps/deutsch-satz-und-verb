@@ -318,8 +318,8 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich. – Das Partizip I packt beides in einen Satz und stellt die Stimmung voran.
-  - ✗ Du erfährst, dass Ida erst strahlt und lange danach erzählt. – Das Partizip I zeigt, was gleichzeitig passiert.
-  - ✗ Du erfährst, unter welcher Bedingung Ida erzählen darf. – Eine Bedingung würde man mit „wenn“ sagen.
+  - ✗ Du erfährst, dass Ida zuerst strahlt und erst lange danach von ihrem Sieg erzählt. – Das Partizip I zeigt, was gleichzeitig passiert.
+  - ✗ Du erfährst, unter welcher Bedingung Ida überhaupt von ihrem Sieg erzählen darf. – Eine Bedingung würde man mit „wenn“ sagen.
 - Lösung: Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich.
 - Erklärung: Die Gruppe macht den Satz knapp und zeigt das Bild gleich am Anfang.
 - Link: [../?via=tutor#strahlend](../?via=tutor#strahlend)

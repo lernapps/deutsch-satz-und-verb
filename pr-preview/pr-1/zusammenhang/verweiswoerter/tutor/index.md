@@ -92,7 +92,7 @@ Ersatzprobe.
 
 - Aufgabe `bezug-verweis` (unten)
 
-- Aufgabe `text-ordnen` (unten)
+- Aufgabe `satzfolge` (unten)
 
 - Aufgabe `warum-dort` (unten)
 
@@ -190,13 +190,13 @@ Nr. | Wort | Text | Lösung | F1
 7 | Dort | Am Rand der Stadt liegt ein See. Dort kann man im Sommer baden. Im Winter laufen die Kinder auf dem Eis Schlittschuh. | See | Stadt
 ```
 
-### Aufgabe text-ordnen
+### Aufgabe satzfolge
 
 - Aufgabe: Bring die Sätze in die richtige Reihenfolge. Die Verweiswörter zeigen dir den Weg.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Nina findet im Keller eine Kiste., 2. Sie ist voller alter Fotos., 3. Auf einem davon steht ihr Opa als kleiner Junge., 4. Er lacht und hält stolz einen Fisch in die Kamera., 5. Den hat er damals selbst gefangen.
 - Erklärung: Jedes Verweiswort braucht sein Bezugswort davor: „Sie“ die Kiste, „davon“ die Fotos, „Er“ den Opa, „Den“ den Fisch.
-- Link: [../?via=tutor#text-ordnen](../?via=tutor#text-ordnen)
+- Link: [../?via=tutor#satzfolge](../?via=tutor#satzfolge)
 
 ### Aufgabe warum-dort
 
@@ -204,8 +204,8 @@ Nr. | Wort | Text | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen. – Die Leserin merkt: Es geht weiter um denselben Ort.
-  - ✗ „Dort“ macht den zweiten Satz zu einem Nebensatz. – „baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz.
-  - ✗ „Dort“ nennt einen neuen Ort, der noch nicht vorkam. – Ein Verweiswort zeigt auf etwas, das schon genannt wurde.
+  - ✗ „Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt. – „baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz.
+  - ✗ „Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt. – Ein Verweiswort zeigt auf etwas, das schon genannt wurde.
 - Lösung: „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen.
 - Erklärung: Verweiswörter vermeiden Wiederholungen und halten den Text zusammen.
 - Link: [../?via=tutor#warum-dort](../?via=tutor#warum-dort)

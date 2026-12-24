@@ -302,8 +302,8 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Den Rasen und was mit ihm geschieht. – Der Rasen ist das Subjekt. Wer mäht, fehlt.
-  - ✗ Herrn Sommer und was er tut. – Herr Sommer kommt auf dem Schild gar nicht vor.
-  - ✗ Dass das Mähen schon vorbei ist. – „wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder.
+  - ✗ Herrn Sommer und was er täglich tut. – Herr Sommer kommt auf dem Schild gar nicht vor.
+  - ✗ Dass das Mähen schon länger vorbei ist. – „wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder.
 - Lösung: Den Rasen und was mit ihm geschieht.
 - Erklärung: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.
 - Link: [../?via=tutor#schild-rasen](../?via=tutor#schild-rasen)
