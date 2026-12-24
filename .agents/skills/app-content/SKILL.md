@@ -13,33 +13,46 @@ Lehrpläne selbst sind nicht am Original geprüft. Auftrag: Issue lernapps/apps#
 
 ## Competencies
 
-Die Sätze „Ich kann …“ sind eigene Formulierungen; die Namen kommen von der Karte.
+Die Sätze „Ich kann …“ sind eigene Formulierungen; die Namen kommen von der Karte. In Klammern: der Wert für
+`competencies` in den Seiten.
 
-- Feldermodell (`felder`): Ich kann Sätze in Vorfeld, Klammern, Mittelfeld und Nachfeld einteilen.
-  Seiten `klammer`, `vorfeld-mittelfeld`, `nebensatz`.
-- Adverbialsätze (`gliedsaetze`): Ich kann Bedeutung und Frage eines Adverbialsatzes bestimmen und ihn umformen.
-  Seiten `adverbialsaetze`, `adverbiale-umformen`.
-- Subjekt- und Objektsatz (`gliedsaetze`): Ich kann erkennen, welches Satzglied ein Nebensatz ersetzt.
-  Seiten `subjekt-objektsatz`, `satzglied-umformen`.
-- Infinitiv- und Partizipgruppen (`gruppen`): Ich kann Gruppen erkennen und in Nebensätze umbauen und zurück.
-  Seiten `infinitivgruppen`, `partizipgruppen`.
-- Textzusammenhang (`zusammenhang`): Ich kann Bezüge finden, Sätze passend verknüpfen und unklare Bezüge verbessern.
-  Seiten `verweiswoerter`, `verknuepfen`, `klarer-bezug`.
-- Aktiv und Passiv (`passiv`): Ich kann Sätze umbauen, Zeitformen erkennen und sagen, was das Passiv verschweigt.
-  Seiten `umbauen`, `zeitformen`, `gebrauch`.
-- Modalverben (`konjunktiv/modalverben`): Ich kann Bedeutung und Sicherheit von Modalverben unterscheiden.
-- Konjunktiv II (`konjunktiv-bilden`, `wunsch-bedingung-bitte`): Ich kann Formen bilden und Wunsch, Bedingung, Bitte
-  ausdrücken.
-- Indirekte Rede (`indirekte-rede`, `rede-anpassen`): Ich kann wiedergeben, was jemand gesagt hat.
+- Feldermodell (`feldermodell`): Ich kann Sätze in Vorfeld, Klammern, Mittelfeld und Nachfeld einteilen.
+  Seiten `felder/klammer`, `vorfeld-mittelfeld`, `nebensatz`.
+- Adverbialsätze (`adverbialsaetze`): Ich kann Bedeutung und Frage eines Adverbialsatzes bestimmen und ihn umformen.
+  Sechs Bedeutungen: Zeit, Grund, Bedingung, Einräumung, Zweck, Gegensatz (adversativ, „während“).
+  Seiten `gliedsaetze/adverbialsaetze`, `adverbiale-umformen`.
+- Subjekt- und Objektsatz (`subjektsatz-und-objektsatz`): Ich kann erkennen, welches Satzglied ein Nebensatz ersetzt.
+  Seiten `gliedsaetze/subjekt-objektsatz`, `satzglied-umformen`.
+- Infinitiv- und Partizipgruppen (`infinitiv-und-partizipgruppen`): Ich kann Gruppen erkennen und in Nebensätze
+  umbauen und zurück. Seiten `gruppen/infinitivgruppen`, `partizipgruppen`.
+- Textzusammenhang (`textzusammenhang`): Ich kann Bezüge finden, Sätze passend verknüpfen und unklare Bezüge
+  verbessern. Seiten `zusammenhang/verweiswoerter`, `verknuepfen`, `klarer-bezug`.
+- Aktiv und Passiv (`aktiv-und-passiv`): Ich kann Sätze umbauen, Zeitformen erkennen und sagen, was das Passiv
+  verschweigt. Seiten `passiv/umbauen`, `zeitformen`, `gebrauch`.
+- Modalverben (`modalverben`): Ich kann Bedeutung und Sicherheit von Modalverben unterscheiden.
+  Seite `konjunktiv/modalverben`.
+- Konjunktiv II (`konjunktiv-zwei`): Ich kann Formen bilden und Wunsch, Bedingung, Bitte ausdrücken.
+  Seiten `konjunktiv/konjunktiv-bilden`, `wunsch-bedingung-bitte`.
+- Indirekte Rede (`indirekte-rede`): Ich kann wiedergeben, was jemand gesagt hat.
+  Seiten `konjunktiv/indirekte-rede`, `rede-anpassen`.
 
 Die Übungen je Seite stehen mit ihren ids in den Seitendateien `src/<kapitel>/<seite>.yaml`.
 
 ## Content structure
 
-- Kapitelordner: `felder`, `gliedsaetze`, `gruppen`, `zusammenhang`, `passiv`, `konjunktiv` (`src/app.yaml`).
-- Jedes Kapitel: `wiederholung` (recap, ein bis zwei Fragen), dann die Seiten, `selfAssessment` in `chapter.yaml`.
-- Jede Seite: `scope`, Abschnitte `einstieg` (Aufgabe am Werkzeug vor der Erklärung), `erklaerung`, `merke`, `uebung`.
-- Kapitelende: letzte Kartenrunde mischt alles, dann eine `open-task` mit Checkliste und Musterlösung und `rueckblick`.
+- Kapitelordner: `felder`, `gliedsaetze`, `gruppen`, `zusammenhang`, `passiv`, `konjunktiv` (`src/app.yaml`, `chapters`).
+- Jedes Kapitel: `chapter.yaml` mit `pages` (zuerst `wiederholung`) und `selfAssessment`.
+- `wiederholung`: `recap` (Baustein der Karte), kurzer Text, ein bis drei Auswahlfragen.
+- Jede Seite: `title`, `description`, `competencies`, `scope`, Abschnitte `einstieg` (Aufgabe am Werkzeug vor der
+  Erklärung), `erklaerung` (Regel, Beispiel, Gegenbeispiel), `merke` (typischer Fehler), `uebung`.
+- Steigerung in `uebung`: erkennen (Auswahl, Finden, Einordnen), dann bauen oder selbst schreiben, dann gemischt. Jedes
+  Kapitel hat eigene Steigerung bis zu einer Runde, die mischt: `felder/nebensatz#alles-gemischt`,
+  `gliedsaetze/satzglied-umformen#ersatzprobe-gemischt`, `gruppen/partizipgruppen#alles-umbauen`,
+  `zusammenhang/klarer-bezug#misch-text`, `passiv/gebrauch#alles-gemischt`, `konjunktiv/rede-anpassen#alles-gemischt-k6`.
+- Kapitelende (letzte Seite): Mischrunde, eine `open-task` mit Checkliste und Musterlösung, Abschnitt `rueckblick`.
+- Die Einstiegsaufgabe hat eigene Datensätze (`art` `einstieg` oder mit `-einstieg`, `einstieg-` oder `-start`; in `felder-umbau.yaml` die ganze
+  Datei), damit die Übung danach keine schon gesehenen Sätze zeigt. Ausnahmen: die Einstiege in `felder/klammer` und
+  `felder/nebensatz` ziehen aus `saetze.yaml`.
 
 ## Terminology
 
@@ -49,20 +62,49 @@ Klammer, Mittelfeld, rechte Klammer, Nachfeld. Rechtschreibung nach dem Amtliche
 
 ## Exercise patterns
 
-- Karten in Felder legen: `SatzKarten` `modus: felder`, `variante` klammer, alle, leer, nebensatz, gefuege, gemischt.
-  Daten `src/data/saetze.yaml`. Beispiel: `felder/klammer`, `klammer-ueben`.
-- Ersatzprobe: `SatzKarten` `modus: gliedsatz`. Daten `src/data/gliedsaetze-ersatz.yaml`.
-- Einordnen (markierte Stelle, feste Kategorien): `Einordnen`; Daten `*-einordnen.yaml`, `passiv.yaml`.
-- Umbau (Karten in eine Zeile legen, Ablenker bleiben übrig): `Umbau`; Daten `*-umbau.yaml`; alle richtigen
-  Reihenfolgen stehen in `auch`. `klammer` nennt die Verbkarten (Meldung zur Satzklammer), `fehler` eigene Meldungen
-  zu Ablenkern.
-- Teile antippen: `Finden` (`teile`, `gesucht`, Knopf „Nichts davon“ mit `keine: true`).
-- Eigene Sätze in Felder legen: `SatzKarten` `modus: felder`, `variante: fest`, Prop `feste`.
-- Textzusammenhang: `Textfaden` (`modus` bezug, wahl, luecken mit 3–4 Lücken); Daten `zusammenhang.yaml`.
-- Konjunktivprobe: `WortProbe` `probe: konjunktiv`; Daten `konjunktiv-formen.yaml`.
+Komponenten in `src/components/` (`type: vue-component`). Daten in `src/data/`, im Block als `{ data: <dateiname> }`.
+`art` wählt die Datensätze eines Blocks, `runde` gibt ihm eine eigene Folge (bei Feldersätzen `fest` wirkt nur `art`:
+je Block eine eigene `art`). Jeder Block hat `examples` (`accepted`, `rejected`).
+
+| Komponente und Props | Kind | Daten (Feld `art`) | `texte` |
+|---|---|---|---|
+| `SatzKarten` `modus: felder`, `variante` klammer, alle, leer, nebensatz, gefuege, gemischt | Karten in Felder legen, Sätze zusammengesetzt | Prop `saetze`: `saetze.yaml` | `meldungen` |
+| `SatzKarten` `modus: felder`, `variante: fest`, `art`, Prop `feste` | dasselbe mit fest geschriebenen Sätzen | `felder.yaml` (nachfeld, neben, gemischt), `<kapitel>-felder.yaml` | `meldungen` |
+| `SatzKarten` `modus: umstellen`, `plaene: [proben]` | Umstellprobe | Wortlisten und `bauplaene.yaml` | `meldungen` |
+| `SatzKarten` `modus: gliedsatz`, Prop `proben` | Ersatzprobe | `gliedsaetze-ersatz.yaml` (adverbial, subjekt, objekt, schwer) | `gliedsaetze-texte` |
+| `Einordnen` `frage`, `kategorien` | markierte Stelle einer Kategorie zuordnen | `*-einordnen.yaml`, `passiv.yaml` | `meldungen` |
+| `Umbau` | Satz nach Auftrag aus Karten bauen | `*-umbau.yaml` | `meldungen` |
+| `Finden`, `keine: true` für „Nichts davon“ | alle gesuchten Teile antippen | `*-finden.yaml` | `meldungen` |
+| `Textfaden` `modus` bezug, wahl, luecken, Prop `aufgaben` | Bezugswort antippen, Lücke oder 3–4 Lücken füllen | `zusammenhang.yaml` | `zusammenhang-meldungen` |
+| `WortProbe` `probe: konjunktiv`, Prop `formen`, `eingabe: true` zum Selberschreiben | Form bilden, Schluss ziehen, Ersatzform wählen | `konjunktiv-formen.yaml` (k1, k2, k1-start, k2-start) | `konjunktiv-texte` |
+
+Felder eines Datensatzes (vorhandene Einträge als Vorlage nehmen):
+
+- Feldersatz (`fest`): `id`, `art`, `teile` in Satzreihenfolge je `{ text, feld, verb?, finit? }` (feld 0 Vorfeld … 4
+  Nachfeld, genau ein `finit`), `ende?`, `auftrag?`. Ein ganzer Gliedsatz oder eine Gruppe ist eine Karte.
+- `Einordnen`: `id`, `art`, `satz`, `stelle` (wörtlich aus `satz`), `loesung` (wörtlich eine Kategorie), `hinweis`.
+  Jede Kategorie wird gleich oft gezogen.
+- Adverbialsatz-Kategorien: „Zeit (temporal)“, „Grund (kausal)“, „Bedingung (konditional)“, „Einräumung (konzessiv)“,
+  „Zweck (final)“; „Gegensatz (adversativ)“ als sechste nur in `bedeutung-schwer`.
+- `Umbau`: `id`, `art`, `ausgang`, `auftrag`, `ziel` (Karten), `ablenker`, `auch` (alle weiteren richtigen
+  Reihenfolgen), `ende?`, `hinweis`, `klammer` (Verbkarten des Ziels, für die Meldung zur Satzklammer), `fehler`
+  (`{ karte, meldung }` je Ablenker, der eine eigene Meldung braucht). Ein Komma hängt an der Karte davor und wird
+  als eigene Karte gelegt. Ohne Prop `art` zieht der Block aus der ganzen Datei.
+- `Finden`: `id`, `art?`, `teile` (meist ein Wort je Teil), `gesucht` (Nummern ab 0, leer nur mit `keine`), `auftrag`,
+  `hinweis`, `fehler?` (`{ teil, meldung }`).
+- `Textfaden`: `id`, `art`, `text` (mindestens 3 Sätze), `hinweis`. bezug: `[Wort]` markiert, `{Wort}` richtiges
+  Bezugswort. wahl: ein `___`, 4 `angebote`, `loesung`. luecken: 3–4 `___`, `luecken` je `{ angebote, loesung,
+  hinweis? }`. Eigene Meldung je falschem Wort: `tf.w.<wort>` in `zusammenhang-meldungen.yaml`.
+- Ersatzprobe: `id`, `art`, `satz`, `stelle`, `muster` (mit `{x}`), `loesung`, drei `falsch`, je ein `grund` (frage,
+  fall, sinn).
+- Konjunktivform: `id`, `art`, `satz`, `stelle`, `inf`, `person`, `vergleich` (Indikativ), `konj`, `gilt` (alle
+  richtigen Schreibungen), `ablenker`, `ersatz` (zählt nur, wenn `konj` gleich `vergleich`), `kii`, `praesens`.
+
+Sonst Standardübungen der Vorlage (single-choice, multiple-choice, matching, ordering, number, open-task).
+
 - Fragen: jede mit `info` je Option und `explanation`; jede Seite hat eine Frage nach der Wirkung (Deuten).
 - Regeln: Ohne die Seite nicht lösbar; gleich viele Optionen; Ablenker sind echte Fehler aus demselben Satz; keine
-  Rückmeldung und keine Karte verrät die Lösung.
+  Rückmeldung, kein `hinweis` und keine Karte verrät die Lösung.
 
 ## Figures
 
@@ -76,12 +118,25 @@ Konjunktivformen, Amtliches Regelwerk für Kommas (nur teilweise nachgeschlagen)
 
 ## Adding a chapter or round
 
+Runde auf einer vorhandenen Seite:
+
+1. Komponente und Datei nach „Exercise patterns“ wählen; Datensätze mit neuer oder passender `art` ergänzen (bei den
+   vorhandenen Arten meist 12 oder mehr), jeden selbst prüfen.
+2. Block in die Seite setzen (eigene `id`, eigene `runde`, `texte`, `examples`), an die Stelle, die zur Steigerung
+   passt. Vorhandene `scope`-Texte ergänzen, wenn etwas Neues erklärt wird.
+3. Neue Datensätze ändern, was `seed: 1` zieht: die `examples` aller Blöcke mit dieser Datei und `art` nachführen.
+
+Neues Kapitel:
+
 1. Baustein auf der Karte suchen, „Ich kann …“ oben ergänzen.
-2. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten nach „Content structure“; in `src/app.yaml` eintragen,
-   `scope` dort und je Seite.
-3. Sätze als Datensätze in `src/data/<kapitel>-….yaml`, jeden selbst prüfen; Übungen nach „Exercise patterns“.
-4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
-5. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, dann committen.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml`, `wiederholung.yaml` und Seiten nach „Content structure“; in
+   `src/app.yaml` unter `chapters` eintragen, `scope` dort und je Seite.
+3. Daten als `src/data/<kapitel>-einordnen|finden|felder|umbau.yaml`; Einstieg mit eigener `art`.
+4. 1 bis 3 Übungen je Kapitel in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+
+Danach: `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, dann committen. Die Unit-Tests lesen von
+den Inhalten nur `saetze.yaml`, die Wortlisten, `zusammenhang.yaml`, `gliedsaetze-ersatz.yaml`, `konjunktiv-formen.yaml` und die
+Textdateien; Datensätze für `Einordnen`, `Umbau`, `Finden` und `fest` sorgfältig von Hand prüfen.
 
 ## Rules learned from mistakes
 
@@ -89,3 +144,6 @@ Konjunktivformen, Amtliches Regelwerk für Kommas (nur teilweise nachgeschlagen)
 - Bei Eigennamen als Akkusativ eindeutige Formen nehmen („ihren Opa“, nicht „ihre Oma“).
 - Befehlssätze brauchen eigene Karten („dein Zimmer“ statt „sein Zimmer“).
 - `examples` mit `seed: 1`: eine nicht erreichbare Aufgabennummer lässt den Browsertest scheitern.
+- Einstieg und Übung brauchen getrennte Datensätze, und die Vorräte groß genug, damit sich Sätze nicht schnell
+  wiederholen.
+- Kommas, die nach dem Amtlichen Regelwerk freigestellt sind, muss `Umbau` in beiden Fassungen annehmen (`auch`).
