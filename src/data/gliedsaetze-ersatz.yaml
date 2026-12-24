@@ -65,11 +65,11 @@
   grund: ["sinn", "frage", "frage"]
 - id: "subjekt-1"
   art: "subjekt"
-  satz: "Dass Mia hilft, freut den Trainer."
-  stelle: "Dass Mia hilft"
+  satz: "Dass Jonas hilft, freut den Trainer."
+  stelle: "Dass Jonas hilft"
   muster: "{x} freut den Trainer."
-  loesung: "der Einsatz von Mia"
-  falsch: ["den Einsatz von Mia", "mit dem Einsatz von Mia", "der Urlaub von Mia"]
+  loesung: "der Einsatz von Jonas"
+  falsch: ["den Einsatz von Jonas", "mit dem Einsatz von Jonas", "der Urlaub von Jonas"]
   grund: ["fall", "frage", "sinn"]
 - id: "subjekt-2"
   art: "subjekt"
@@ -120,7 +120,7 @@
   falsch: ["den Schnee", "im Schnee", "der Regen"]
   grund: ["fall", "frage", "sinn"]
 - id: "subjekt-8"
-  art: "subjekt"
+  art: "schwer"
   satz: "Es ärgert Jonas, dass er verliert."
   stelle: "dass er verliert"
   muster: "{x} ärgert Jonas."
@@ -168,7 +168,7 @@
   falsch: ["der Abfahrtszeit des Zuges", "zur Abfahrtszeit des Zuges", "die Farbe des Zuges"]
   grund: ["fall", "frage", "sinn"]
 - id: "objekt-6"
-  art: "objekt"
+  art: "schwer"
   satz: "Die Direktorin gratuliert, wem ein Preis verliehen wird."
   stelle: "wem ein Preis verliehen wird"
   muster: "Die Direktorin gratuliert {x}."
@@ -190,4 +190,124 @@
   muster: "Der Koch prüft {x}."
   loesung: "den Salzgehalt der Suppe"
   falsch: ["der Salzgehalt der Suppe", "mit dem Salz in der Suppe", "die Farbe der Suppe"]
+  grund: ["fall", "frage", "sinn"]
+- id: "adverbial-9"
+  art: "adverbial"
+  satz: "Weil es glatt ist, fahren alle langsam."
+  stelle: "Weil es glatt ist"
+  muster: "{x} fahren alle langsam."
+  loesung: "wegen der Glätte"
+  falsch: ["trotz der Glätte", "vor der Glätte", "wegen der Hitze"]
+  grund: ["frage", "frage", "sinn"]
+- id: "adverbial-10"
+  art: "adverbial"
+  satz: "Obwohl es in Strömen gießt, läuft Tom nach Hause."
+  stelle: "Obwohl es in Strömen gießt"
+  muster: "{x} läuft Tom nach Hause."
+  loesung: "trotz des Wolkenbruchs"
+  falsch: ["wegen des Wolkenbruchs", "vor dem Wolkenbruch", "trotz des Sonnenscheins"]
+  grund: ["frage", "frage", "sinn"]
+- id: "adverbial-11"
+  art: "adverbial"
+  satz: "Seit wir hier wohnen, kennen wir alle Nachbarn."
+  stelle: "Seit wir hier wohnen"
+  muster: "{x} kennen wir alle Nachbarn."
+  loesung: "seit unserem Einzug"
+  falsch: ["bis zu unserem Einzug", "trotz unseres Einzugs", "wegen unseres Einzugs"]
+  grund: ["sinn", "frage", "frage"]
+- id: "adverbial-12"
+  art: "adverbial"
+  satz: "Bis die Gäste kommen, räumen wir auf."
+  stelle: "Bis die Gäste kommen"
+  muster: "{x} räumen wir auf."
+  loesung: "bis zur Ankunft der Gäste"
+  falsch: ["trotz der Ankunft der Gäste", "seit der Ankunft der Gäste", "wegen der Ankunft der Gäste"]
+  grund: ["frage", "sinn", "frage"]
+- id: "subjekt-9"
+  art: "subjekt"
+  satz: "Dass Ben lacht, steckt alle an."
+  stelle: "Dass Ben lacht"
+  muster: "{x} steckt alle an."
+  loesung: "das Lachen von Ben"
+  falsch: ["dem Lachen von Ben", "beim Lachen von Ben", "das Weinen von Ben"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-10"
+  art: "subjekt"
+  satz: "Dass Lina gut rechnet, hilft der Gruppe."
+  stelle: "Dass Lina gut rechnet"
+  muster: "{x} hilft der Gruppe."
+  loesung: "das Rechentalent von Lina"
+  falsch: ["dem Rechentalent von Lina", "mit dem Rechentalent von Lina", "das Lesetalent von Lina"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-11"
+  art: "subjekt"
+  satz: "Wer mitmacht, bekommt eine Urkunde."
+  stelle: "Wer mitmacht"
+  muster: "{x} bekommt eine Urkunde."
+  loesung: "jeder Teilnehmer"
+  falsch: ["jedem Teilnehmer", "für jeden Teilnehmer", "jeder Zuschauer"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-12"
+  art: "subjekt"
+  satz: "Ob der Ausflug stattfindet, steht noch nicht fest."
+  stelle: "Ob der Ausflug stattfindet"
+  muster: "{x} steht noch nicht fest."
+  loesung: "die Durchführung des Ausflugs"
+  falsch: ["der Durchführung des Ausflugs", "bei der Durchführung des Ausflugs", "die Dauer des Ausflugs"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-13"
+  art: "subjekt"
+  satz: "Dass Tom so früh aufsteht, wundert die Eltern."
+  stelle: "Dass Tom so früh aufsteht"
+  muster: "{x} wundert die Eltern."
+  loesung: "das frühe Aufstehen von Tom"
+  falsch: ["dem frühen Aufstehen von Tom", "nach dem frühen Aufstehen von Tom", "das späte Aufstehen von Tom"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-9"
+  art: "objekt"
+  satz: "Wir planen, dass wir nach Hamburg fahren."
+  stelle: "dass wir nach Hamburg fahren"
+  muster: "Wir planen {x}."
+  loesung: "unsere Fahrt nach Hamburg"
+  falsch: ["unserer Fahrt nach Hamburg", "während unserer Fahrt nach Hamburg", "unsere Fahrt nach Köln"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-10"
+  art: "objekt"
+  satz: "Die Ärztin untersucht, wie stark der Husten ist."
+  stelle: "wie stark der Husten ist"
+  muster: "Die Ärztin untersucht {x}."
+  loesung: "die Stärke des Hustens"
+  falsch: ["der Stärke des Hustens", "mit dem starken Husten", "die Farbe des Hustensafts"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-11"
+  art: "objekt"
+  satz: "Jonas erklärt, warum er zu spät kommt."
+  stelle: "warum er zu spät kommt"
+  muster: "Jonas erklärt {x}."
+  loesung: "den Grund seiner Verspätung"
+  falsch: ["der Grund seiner Verspätung", "wegen seiner Verspätung", "den Grund seiner Freude"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-12"
+  art: "objekt"
+  satz: "Emma bemerkt, dass ein Fehler passiert ist."
+  stelle: "dass ein Fehler passiert ist"
+  muster: "Emma bemerkt {x}."
+  loesung: "den Fehler"
+  falsch: ["dem Fehler", "nach dem Fehler", "den Erfolg"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-13"
+  art: "objekt"
+  satz: "Papa glaubt, dass wir pünktlich sind."
+  stelle: "dass wir pünktlich sind"
+  muster: "Papa glaubt {x}."
+  loesung: "unsere Pünktlichkeit"
+  falsch: ["unserer Pünktlichkeit", "zu unserer Pünktlichkeit", "unsere Verspätung"]
+  grund: ["fall", "frage", "sinn"]
+- id: "schwer-1"
+  art: "schwer"
+  satz: "Die Trainerin hilft, wem der Start schwerfällt."
+  stelle: "wem der Start schwerfällt"
+  muster: "Die Trainerin hilft {x}."
+  loesung: "den Anfängern"
+  falsch: ["die Anfänger", "mit den Anfängern", "den Siegern"]
   grund: ["fall", "frage", "sinn"]

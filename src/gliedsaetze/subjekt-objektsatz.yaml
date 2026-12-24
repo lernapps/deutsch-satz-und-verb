@@ -22,7 +22,7 @@ blocks:
         component: Einordnen
         props:
           runde: 1
-          art: rolle
+          art: rolle-einstieg
           saetze: { data: gliedsaetze-einordnen }
           frage: Was ist der markierte Nebensatz?
           kategorien: [Subjektsatz, Objektsatz, Adverbialsatz]
@@ -48,8 +48,16 @@ blocks:
         rows:
           - ["Dass Mia hilft, freut alle.", "**Mias Hilfe** freut alle.", Wer oder was?]
           - ["Ich höre, **dass Tom pfeift**.", "Ich höre **Toms Pfeifen**.", Wen oder was?]
+          - ["Ich danke, **wem ich das verdanke**.", "Ich danke **meiner Tante**.", Wem?]
       - type: text
         text: |
+          Ein Gliedsatz kann mit verschiedenen **Einleitungswörtern** beginnen. „**dass**“ nennt etwas als Tatsache oder
+          Inhalt, „**ob**“ lässt Ja oder Nein offen. „**wer**“ meint eine Person, die handelt („**Wer** ruft, wird
+          gehört.“), „**wem**“ die Person, der etwas gilt („Ich helfe, **wem** ich kann.“). „**was**“ meint eine Sache
+          („**Was** du malst, gefällt mir.“), „**wie**“ die Art oder das Maß („Ich sehe, **wie** du malst.“). Das
+          Einleitungswort allein verrät die Rolle nicht: „Was du malst, **gefällt mir**“ ist ein Subjektsatz, „Was du
+          malst, **sehe ich**“ ein Objektsatz.
+
           Oft steht der Subjektsatz **hinten**, und vorn steht der Platzhalter „**es**“: „**Es** ärgert Emma, **dass ihr
           Rad fehlt**.“ Frag: „Wer oder was ärgert Emma?“ – „Dass ihr Rad fehlt.“ Beim Ersatz fällt „es“ weg: „Das
           Fehlen ihres Rades ärgert Emma.“
@@ -71,6 +79,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: gliedsatz-finden
+        component: Finden
+        props:
+          runde: 2
+          art: rolle
+          keine: true
+          saetze: { data: gliedsaetze-finden }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 2, 3], seed: 1 }
       - type: single-choice
         id: dass-rolle
         text: "In welchem Satz ist der dass-Satz das Subjekt?"
@@ -128,14 +150,53 @@ blocks:
             - { answer: "Objektsatz", seed: 1 }
           rejected:
             - { answer: "Subjektsatz", seed: 1 }
-      - type: matching
-        id: frage-zuordnen
-        text: "Mit welcher Frage fragst du nach dem Gliedsatz?"
-        pairs:
-          - { left: "Dass es hagelt, überrascht alle.", right: "Wer oder was überrascht alle?" }
-          - { left: "Mia ahnt, dass es hagelt.", right: "Wen oder was ahnt Mia?" }
-          - { left: "Die Trainerin gratuliert, wem ein Tor gelungen ist.", right: "Wem gratuliert die Trainerin?" }
-        explanation: "Die Frage enthält den Hauptsatz und zeigt die Rolle des Gliedsatzes."
+      - type: multiple-choice
+        id: objektsaetze-finden
+        text: "In welchen Sätzen ist der Gliedsatz ein Objektsatz?"
+        options:
+          - text: Was du kochst, riecht gut.
+            correct: false
+            info: "Frag „Wer oder was riecht gut?“."
+          - text: Was du kochst, probiere ich.
+            correct: true
+            info: "„ich“ ist Subjekt. Frag „Wen oder was probiere ich?“."
+          - text: Wer mitkommt, weiß Lina schon.
+            correct: true
+            info: "„Lina“ ist Subjekt. Frag „Wen oder was weiß Lina?“."
+          - text: Dass niemand mitkommt, enttäuscht Lina.
+            correct: false
+            info: "Frag „Wer oder was enttäuscht Lina?“."
+        explanation: "Steht schon ein Subjekt im Hauptsatz, kann der Gliedsatz das Objekt sein."
+      - type: vue-component
+        id: gliedsatz-felder
+        component: SatzKarten
+        props:
+          runde: 2
+          modus: felder
+          variante: fest
+          art: rolle
+          feste: { data: gliedsaetze-felder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 2], seed: 1 }
+      - type: vue-component
+        id: rolle-schwer
+        component: Einordnen
+        props:
+          runde: 5
+          art: rolle-schwer
+          saetze: { data: gliedsaetze-einordnen }
+          frage: Was ist der markierte Nebensatz?
+          kategorien: [Subjektsatz, Objektsatz, Adverbialsatz]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Objektsatz", seed: 1 }
+          rejected:
+            - { answer: "Subjektsatz", seed: 1 }
       - type: single-choice
         id: es-wirkung
         text: "„Es ist großartig, dass ihr alle gekommen seid.“ Warum wählt jemand „es“ vorn statt „Dass ihr alle gekommen seid, ist großartig.“?"

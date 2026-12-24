@@ -3,9 +3,9 @@ title: Satzglied und Gliedsatz tauschen
 description: "Eine adverbiale Bestimmung in einen Gliedsatz umbauen und zurück."
 competencies: [adverbialsaetze]
 scope: >-
-  Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen des Regens“ und „weil es
-  regnet“, „trotz“ und „obwohl“, „nach dem Essen“ und „nachdem wir gegessen haben“, „bei Regen“ und „wenn es regnet“,
-  „zum Lesen“ und „damit sie lesen kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz.
+  Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen der Hitze“ und „weil es heiß
+  ist“, „trotz“ und „obwohl“, „nach der Probe“ und „nachdem wir geprobt haben“, „bei Gewitter“ und „wenn es
+  gewittert“, „zum Schreiben“ und „damit er schreiben kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz.
   Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den
   Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
 blocks:
@@ -15,14 +15,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Wegen des Regens“ und „weil es regnet“ sagen fast dasselbe. Probier aus, wie man das eine in das andere
+          „Wegen der Hitze“ und „weil es heiß ist“ sagen fast dasselbe. Probier aus, wie man das eine in das andere
           umbaut.
       - type: vue-component
         id: umform-einstieg
         component: Umbau
         props:
           runde: 1
-          art: adv-satz
+          art: adv-einstieg
           saetze: { data: gliedsaetze-umbau }
           texte: { data: meldungen }
         examples:
@@ -43,18 +43,18 @@ blocks:
         caption: Satzglied und Gliedsatz
         header: [Satzglied, Gliedsatz, Frage]
         rows:
-          - [wegen des Regens, weil es regnet, Warum?]
-          - [trotz des Regens, obwohl es regnet, Trotz welcher Umstände?]
-          - [bei Regen, wenn es regnet, Unter welcher Bedingung?]
-          - [nach dem Essen, nachdem wir gegessen haben, Wann?]
-          - [zum Lesen, damit sie lesen kann, Wozu?]
+          - [wegen der Hitze, weil es heiß ist, Warum?]
+          - [trotz des Lärms, obwohl es laut ist, Trotz welcher Umstände?]
+          - [bei Gewitter, wenn es gewittert, Unter welcher Bedingung?]
+          - [nach der Probe, nachdem wir geprobt haben, Wann?]
+          - [zum Schreiben, damit er schreiben kann, Wozu?]
       - type: text
         text: |
           Beispiel: „**Trotz seiner Angst** klettert Ben.“ → „**Obwohl er Angst hat**, klettert Ben.“
 
           Gegenbeispiel: „**Wegen** seiner Angst klettert Ben.“ Das nennt einen Grund und sagt etwas anderes.
 
-          Nach „wegen“ und „trotz“ steht in der Standardsprache der **Genitiv** (Wessen-Fall): „wegen de**s** Regen**s**“.
+          Nach „wegen“ und „trotz“ steht in der Standardsprache der **Genitiv** (Wessen-Fall): „wegen de**s** Lärm**s**“.
           Zwischen Gliedsatz und Hauptsatz steht ein **Komma**.
   - type: section
     id: merke
@@ -66,7 +66,7 @@ blocks:
           - type: text
             text: |
               Im Gliedsatz steht das gebeugte Verb **am Ende**. Steht der Gliedsatz vorn, folgt gleich das gebeugte Verb
-              des Hauptsatzes: „Weil es regnet, **bleiben** wir drin.“
+              des Hauptsatzes: „Weil es heiß ist, **bleiben** wir im Schatten.“
   - type: section
     id: uebung
     title: Übung

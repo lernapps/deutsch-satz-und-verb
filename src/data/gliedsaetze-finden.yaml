@@ -1,0 +1,170 @@
+# Gliedsätze antippen (Finden). gesucht: Nummern der Wörter ab 0; leer: nichts davon.
+- id: "adv-1"
+  art: "adv"
+  teile: ["Weil", "der", "Boden", "glatt", "ist,", "gehen", "wir", "langsam."]
+  gesucht: [0, 1, 2, 3, 4]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-2"
+  art: "adv"
+  teile: ["Ben", "bleibt", "im", "Bett,", "weil", "er", "Fieber", "hat."]
+  gesucht: [4, 5, 6, 7]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-3"
+  art: "adv"
+  teile: ["Nach", "dem", "Essen", "spült", "Mia", "das", "Geschirr."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+  fehler:
+    [{ "teil": 0, "meldung": "Hat diese Wortgruppe ein eigenes gebeugtes Verb? Ohne Verb ist sie kein Gliedsatz." }]
+- id: "adv-4"
+  art: "adv"
+  teile: ["Lina", "ist", "müde,", "denn", "sie", "hat", "wenig", "geschlafen."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+  fehler: [{ "teil": 3, "meldung": "Wo steht in diesem Teilsatz das gebeugte Verb: am Ende oder an zweiter Stelle?" }]
+- id: "adv-5"
+  art: "adv"
+  teile: ["Obwohl", "es", "regnet,", "spielt", "Tom", "draußen."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-6"
+  art: "adv"
+  teile: ["Wir", "warten,", "bis", "der", "Bus", "kommt."]
+  gesucht: [2, 3, 4, 5]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-7"
+  art: "adv"
+  teile: ["Trotz", "der", "Kälte", "badet", "Oma", "im", "See."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+  fehler:
+    [{ "teil": 0, "meldung": "Hat diese Wortgruppe ein eigenes gebeugtes Verb? Ohne Verb ist sie kein Gliedsatz." }]
+- id: "adv-8"
+  art: "adv"
+  teile: ["Bevor", "du", "gehst,", "mach", "das", "Licht", "aus."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-9"
+  art: "adv"
+  teile: ["Jonas", "spart,", "damit", "er", "ein", "Rad", "kaufen", "kann."]
+  gesucht: [2, 3, 4, 5, 6, 7, 8]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-10"
+  art: "adv"
+  teile: ["Sofia", "lacht", "laut,", "und", "alle", "lachen", "mit."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+  fehler: [{ "teil": 3, "meldung": "Wo steht in diesem Teilsatz das gebeugte Verb: am Ende oder an zweiter Stelle?" }]
+- id: "adv-11"
+  art: "adv"
+  teile: ["Falls", "der", "Hund", "bellt,", "wird", "das", "Baby", "wach."]
+  gesucht: [0, 1, 2, 3]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-12"
+  art: "adv"
+  teile: ["Der", "Ausflug", "fällt", "aus,", "wenn", "es", "stürmt."]
+  gesucht: [4, 5, 6]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "adv-13"
+  art: "adv"
+  teile: ["Emma", "liest,", "während", "Papa", "kocht."]
+  gesucht: [2, 3, 4]
+  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
+  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: "rolle-1"
+  art: "rolle"
+  teile: ["Dass", "Mia", "mitkommt,", "freut", "alle."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+- id: "rolle-2"
+  art: "rolle"
+  teile: ["Ben", "weiß,", "dass", "der", "Laden", "zu", "ist."]
+  gesucht: [2, 3, 4, 5, 6]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-3"
+  art: "rolle"
+  teile: ["Wer", "viel", "übt,", "lernt", "schnell."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+- id: "rolle-4"
+  art: "rolle"
+  teile: ["Was", "Oma", "kocht,", "probiert", "Tom", "zuerst."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-5"
+  art: "rolle"
+  teile: ["Es", "ärgert", "Jonas,", "dass", "sein", "Rad", "kaputt", "ist."]
+  gesucht: [3, 4, 5, 6, 7]
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+  fehler: [{ "teil": 0, "meldung": "„Es“ hält nur den Platz frei. Tippe nur Wörter aus dem Gliedsatz an." }]
+- id: "rolle-6"
+  art: "rolle"
+  teile: ["Lina", "fragt,", "ob", "wir", "heute", "kommen."]
+  gesucht: [2, 3, 4, 5]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-7"
+  art: "rolle"
+  teile: ["Ob", "das", "Spiel", "stattfindet,", "ist", "noch", "offen."]
+  gesucht: [0, 1, 2, 3]
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+- id: "rolle-8"
+  art: "rolle"
+  teile: ["Weil", "es", "schneit,", "bleibt", "Emma", "zu", "Hause."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+- id: "rolle-9"
+  art: "rolle"
+  teile: ["Wir", "helfen,", "wem", "wir", "helfen", "können."]
+  gesucht: [2, 3, 4, 5]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-10"
+  art: "rolle"
+  teile: ["Mich", "wundert,", "dass", "er", "schon", "schläft."]
+  gesucht: [2, 3, 4, 5]
+  auftrag: "Tippe alle Wörter des Subjektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wer oder was? Die Antwort ist der Subjektsatz, falls es einen gibt."
+- id: "rolle-11"
+  art: "rolle"
+  teile: ["Die", "Trainerin", "lobt,", "wie", "gut", "Mia", "spielt."]
+  gesucht: [3, 4, 5, 6]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-12"
+  art: "rolle"
+  teile: ["Der", "Hund", "bellt,", "wenn", "es", "klingelt."]
+  gesucht: []
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-13"
+  art: "rolle"
+  teile: ["Wen", "wir", "einladen,", "entscheidet", "Tom."]
+  gesucht: [0, 1, 2]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."
+- id: "rolle-14"
+  art: "rolle"
+  teile: ["Dass", "er", "gelogen", "hat,", "merkt", "niemand."]
+  gesucht: [0, 1, 2, 3]
+  auftrag: "Tippe alle Wörter des Objektsatzes an."
+  hinweis: "Frag mit dem Hauptsatz: Wen oder was? Oder: Wem? Die Antwort ist der Objektsatz, falls es einen gibt."

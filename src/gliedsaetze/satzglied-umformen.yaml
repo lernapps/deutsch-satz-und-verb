@@ -5,7 +5,7 @@ competencies: [subjektsatz-und-objektsatz]
 scope: >-
   Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia
   gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht
-  den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+  den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
 blocks:
   - type: section
     id: einstieg
@@ -19,14 +19,14 @@ blocks:
         component: Umbau
         props:
           runde: 1
-          art: so-satz
+          art: so-einstieg
           saetze: { data: gliedsaetze-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 0, 5, 3, 7, 6], seed: 1 }
+            - { answer: [0, 1, 7, 3, 6, 2], seed: 1 }
           rejected:
-            - { answer: [6, 1, 0, 5, 3, 7], seed: 1 }
+            - { answer: [2, 0, 1, 7, 3, 6], seed: 1 }
   - type: section
     id: erklaerung
     title: Beide Richtungen
@@ -37,8 +37,9 @@ blocks:
           „Dass Jonas **ankommt**, freut uns.“ → „**Jonas’ Ankunft** freut uns.“ Die Rolle bleibt: Subjekt.
 
           **Vom Satzglied zum Gliedsatz:** Aus dem Nomen wird wieder ein gebeugtes Verb, das am Ende steht. Du
-          brauchst ein **Einleitungswort**: „dass“, „ob“ (ja oder nein ist offen), „wer“ (eine Person) oder „wann“
-          (ein Zeitpunkt).
+          brauchst ein **Einleitungswort**: „dass“, „ob“ (ja oder nein ist offen), „wer“ (eine Person, die handelt),
+          „wem“ (eine Person, der etwas gilt), „was“ (eine Sache), „wann“ (ein Zeitpunkt) oder „wie“ (Art oder Maß:
+          „wie groß“, „wie schnell“).
 
           Beispiel: „Ich sehe **den Fehler**.“ → „Ich sehe, **was falsch ist**.“
 
@@ -82,37 +83,37 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 5, 3, 4, 6], seed: 1 }
+            - { answer: [1, 6, 0, 5, 2, 7], seed: 1 }
           rejected:
-            - { answer: [6, 0, 5, 3, 4], seed: 1 }
+            - { answer: [7, 1, 6, 0, 5, 2], seed: 1 }
       - type: single-choice
-        id: wann-ob
-        text: "Welcher Gliedsatz passt für „Ich frage nach Lenas Ankunftszeit.“, wenn du wissen willst, um wie viel Uhr sie ankommt?"
+        id: wie-was
+        text: "Welcher Satz sagt dasselbe wie „Die Tiefe des Sees erstaunt Ben.“?"
         options:
-          - text: Ich frage, ob Lena ankommt.
+          - text: Was im See tief ist, erstaunt Ben.
             correct: false
-            info: "„ob“ fragt nach Ja oder Nein, nicht nach der Uhrzeit."
-          - text: Ich frage, dass Lena ankommt.
-            correct: false
-            info: "Mit „dass“ fragt man nicht nach etwas Unbekanntem."
-          - text: Ich frage, wann Lena ankommt.
+            info: "„was“ fragt nach einer Sache. Geht es um eine Sache im See?"
+          - text: Wie tief der See ist, erstaunt Ben.
             correct: true
-            info: "„wann“ fragt nach dem Zeitpunkt."
-        explanation: Das Einleitungswort zeigt, was du wissen willst.
+            info: "„wie“ fragt nach dem Maß."
+          - text: Ob der See tief ist, erstaunt Ben.
+            correct: false
+            info: "„ob“ lässt Ja oder Nein offen. Ist hier offen, ob der See tief ist?"
+        explanation: Das Einleitungswort muss zu dem passen, was das Nomen nennt.
       - type: single-choice
         id: fall-pruefen
-        text: "„Die Jury bewundert, wie mutig Sofia ist.“ Welcher Satz mit Satzglied ist richtig?"
+        text: "„Wir danken, wem wir das Fest verdanken.“ Welcher Satz mit Satzglied ist richtig?"
         options:
-          - text: Die Jury bewundert Sofias Mut.
+          - text: Wir danken den Veranstalter des Festes.
+            correct: false
+            info: "Sprich die Frage zu „danken“ und achte auf den Artikel."
+          - text: Wir danken der Veranstalter des Festes.
+            correct: false
+            info: "Sieh dir den Artikel an: Wer handelt in diesem Satz schon?"
+          - text: Wir danken dem Veranstalter des Festes.
             correct: true
-            info: "„Wen oder was bewundert die Jury?“ Sofias Mut."
-          - text: Die Jury bewundert Sofia ist mutig.
-            correct: false
-            info: "Hier steht noch ein gebeugtes Verb, es ist kein Satzglied."
-          - text: Die Jury bewundert von Sofias Mut.
-            correct: false
-            info: "„bewundern“ verlangt ein Akkusativobjekt ohne „von“."
-        explanation: Das Satzglied übernimmt die Rolle des Gliedsatzes.
+            info: "„danken“ verlangt den Dativ: Wem danken wir?"
+        explanation: Das Satzglied braucht den Fall, den das Verb verlangt.
       - type: single-choice
         id: umform-wirkung-so
         text: "In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat die Miete.“?"
