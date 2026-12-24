@@ -1,0 +1,290 @@
+# Kapitel Modalverben und Konjunktiv: Sätze zum Einordnen. art je Block: bedeutung, sicher, gebrauch.
+# Die Sätze sind so gewählt, dass nur eine Kategorie passt.
+- {
+    id: m0,
+    art: bedeutung,
+    satz: "Mira kann schon zwei Kilometer am Stück schwimmen.",
+    stelle: "kann",
+    loesung: "Fähigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m1,
+    art: bedeutung,
+    satz: "Mein kleiner Bruder kann seine Schuhe allein binden.",
+    stelle: "kann",
+    loesung: "Fähigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m2,
+    art: bedeutung,
+    satz: "Opa kann ohne Brille nicht lesen.",
+    stelle: "kann",
+    loesung: "Fähigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m3,
+    art: bedeutung,
+    satz: "Ihr dürft heute bis neun Uhr draußen bleiben, hat Mama erlaubt.",
+    stelle: "dürft",
+    loesung: "Erlaubnis",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m4,
+    art: bedeutung,
+    satz: "Wer fertig ist, darf leise ein Buch lesen.",
+    stelle: "darf",
+    loesung: "Erlaubnis",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m5,
+    art: bedeutung,
+    satz: "Mit dieser Karte dürfen Kinder kostenlos ins Schwimmbad.",
+    stelle: "dürfen",
+    loesung: "Erlaubnis",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m6,
+    art: bedeutung,
+    satz: "Ohne Schlüssel kommt niemand hinein, also muss ich klingeln.",
+    stelle: "muss",
+    loesung: "Zwang oder Notwendigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m7,
+    art: bedeutung,
+    satz: "Der Akku ist leer, deshalb muss Tom das Handy laden.",
+    stelle: "muss",
+    loesung: "Zwang oder Notwendigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m8,
+    art: bedeutung,
+    satz: "Pflanzen müssen Wasser bekommen, sonst vertrocknen sie.",
+    stelle: "müssen",
+    loesung: "Zwang oder Notwendigkeit",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m9,
+    art: bedeutung,
+    satz: "Die Lehrerin hat gesagt, wir sollen die Hefte abgeben.",
+    stelle: "sollen",
+    loesung: "Auftrag von jemand anderem",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m10,
+    art: bedeutung,
+    satz: "Papa hat angerufen: Du sollst den Tisch decken.",
+    stelle: "sollst",
+    loesung: "Auftrag von jemand anderem",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m11,
+    art: bedeutung,
+    satz: "Der Arzt meint, Lina soll mehr trinken.",
+    stelle: "soll",
+    loesung: "Auftrag von jemand anderem",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m12,
+    art: bedeutung,
+    satz: "In den Ferien will Jonas einen Roman lesen.",
+    stelle: "will",
+    loesung: "Wunsch oder Absicht",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m13,
+    art: bedeutung,
+    satz: "Sofia möchte später Tierärztin werden.",
+    stelle: "möchte",
+    loesung: "Wunsch oder Absicht",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: m14,
+    art: bedeutung,
+    satz: "Wir wollen am Samstag ein Baumhaus bauen.",
+    stelle: "wollen",
+    loesung: "Wunsch oder Absicht",
+    hinweis: "Frag nach dem Grund: Kann jemand das, darf er es, zwingt ihn etwas, will jemand anderes es, oder will er es selbst?",
+  }
+- {
+    id: s0,
+    art: sicher,
+    satz: "Das Licht brennt, und die Tasche steht da: Ben muss zu Hause sein.",
+    stelle: "muss",
+    loesung: "Ich bin fast sicher",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s1,
+    art: sicher,
+    satz: "Der Boden ist ganz nass, es muss geregnet haben.",
+    stelle: "muss",
+    loesung: "Ich bin fast sicher",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s2,
+    art: sicher,
+    satz: "Du hast den ganzen Tag nichts gegessen, du musst Hunger haben.",
+    stelle: "musst",
+    loesung: "Ich bin fast sicher",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s3,
+    art: sicher,
+    satz: "Ich habe nichts gehört, aber Tom kann schon zu Hause sein.",
+    stelle: "kann",
+    loesung: "Ich halte es für möglich",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s4,
+    art: sicher,
+    satz: "Vielleicht irre ich mich: Der Bus kann heute Verspätung haben.",
+    stelle: "kann",
+    loesung: "Ich halte es für möglich",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s5,
+    art: sicher,
+    satz: "Nimm eine Jacke mit, es könnte später kühl werden.",
+    stelle: "könnte",
+    loesung: "Ich halte es für möglich",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s6,
+    art: sicher,
+    satz: "Ich kenne den Film nicht, aber er soll sehr spannend sein.",
+    stelle: "soll",
+    loesung: "Ich habe es nur gehört",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s7,
+    art: sicher,
+    satz: "In der Zeitung steht: Der neue Park soll im Mai öffnen.",
+    stelle: "soll",
+    loesung: "Ich habe es nur gehört",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: s8,
+    art: sicher,
+    satz: "Die Nachbarn erzählen, die alte Bäckerei soll schließen.",
+    stelle: "soll",
+    loesung: "Ich habe es nur gehört",
+    hinweis: "Wie fest ist die Behauptung? Hat der Sprecher gute Gründe, hält er es nur für möglich, oder gibt er weiter, was er gehört hat?",
+  }
+- {
+    id: g0,
+    art: gebrauch,
+    satz: "Hätte ich doch einen Hund!",
+    stelle: "Hätte",
+    loesung: "Wunsch",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g1,
+    art: gebrauch,
+    satz: "Wäre doch schon Freitag!",
+    stelle: "Wäre",
+    loesung: "Wunsch",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g2,
+    art: gebrauch,
+    satz: "Wenn ich nur besser zeichnen könnte!",
+    stelle: "könnte",
+    loesung: "Wunsch",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g3,
+    art: gebrauch,
+    satz: "Ach, käme der Schnee doch endlich!",
+    stelle: "käme",
+    loesung: "Wunsch",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g4,
+    art: gebrauch,
+    satz: "Wenn ich Flügel hätte, flöge ich zu dir.",
+    stelle: "hätte",
+    loesung: "Bedingung (nur gedacht)",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g5,
+    art: gebrauch,
+    satz: "Wenn es wärmer wäre, würden wir schwimmen gehen.",
+    stelle: "wäre",
+    loesung: "Bedingung (nur gedacht)",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g6,
+    art: gebrauch,
+    satz: "Ich hätte mehr Zeit, wenn der Bus früher käme.",
+    stelle: "käme",
+    loesung: "Bedingung (nur gedacht)",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g7,
+    art: gebrauch,
+    satz: "Wenn du mitkämst, würde die Fahrt lustiger.",
+    stelle: "mitkämst",
+    loesung: "Bedingung (nur gedacht)",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g8,
+    art: gebrauch,
+    satz: "Könntest du mir bitte das Salz geben?",
+    stelle: "Könntest",
+    loesung: "höfliche Bitte",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g9,
+    art: gebrauch,
+    satz: "Würden Sie uns den Weg zum Bahnhof zeigen?",
+    stelle: "Würden",
+    loesung: "höfliche Bitte",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g10,
+    art: gebrauch,
+    satz: "Dürfte ich kurz dein Lineal benutzen?",
+    stelle: "Dürfte",
+    loesung: "höfliche Bitte",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }
+- {
+    id: g11,
+    art: gebrauch,
+    satz: "Hätten Sie vielleicht ein Glas Wasser für mich?",
+    stelle: "Hätten",
+    loesung: "höfliche Bitte",
+    hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
+  }

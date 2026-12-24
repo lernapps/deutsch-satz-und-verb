@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Konjunktiv II bilden
+description: "Aus dem Präteritum den Konjunktiv II bilden und entscheiden, wann „würde“ hilft."
+competencies: [konjunktiv-zwei]
+scope: >-
+  Die Seite zeigt den Weg zum Konjunktiv II: Man nimmt das Präteritum, hängt ein „e“ an, wenn die Form noch keines
+  hat, und bei a, o, u starker Verben sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der
+  Umlaut dazu: ich kam – ich käme, ich hatte – ich hätte. sollen und wollen bekommen keinen Umlaut. Ist die Form
+  gleich dem Präteritum (ich spielte), nimmt man „würde“ und den Infinitiv. haben, sein und die Modalverben stehen
+  meist in der eigenen Form. Typischer Fehler: „spielte“ als Konjunktiv verwenden, wenn es wie die Vergangenheit klingt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Aus dem Präteritum wird etwas Gedachtes
+    blocks:
+      - type: text
+        text: |
+          Mit dem **Konjunktiv II** sprichst du über etwas, das nur gedacht ist: „Ich **hätte** gern Ferien.“ Du
+          baust ihn aus dem Präteritum. Probier zuerst: Wie heißt die Form, und ist sie vom Präteritum zu
+          unterscheiden?
+      - type: vue-component
+        id: k2-einstieg
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k2
+          runde: 1
+          formen: { data: konjunktiv-formen }
+          texte: { data: konjunktiv-texte }
+        examples:
+          accepted:
+            - { answer: { "ergebnis": "ich wäre", "schluss": "eindeutig" }, seed: 1 }
+          rejected:
+            - { answer: { "ergebnis": "ich wäre", "schluss": "gleich" }, seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Der Weg zur Form
+    blocks:
+      - type: definition
+        term: Konjunktiv II
+        explanation: Eine Verbform für Gedachtes, Gewünschtes und höflich Gefragtes. Man bildet sie aus dem Präteritum.
+      - type: text
+        text: |
+          **Drei Schritte:** Nimm das Präteritum. Häng ein **e** an, wenn die Form noch keines hat. Setz einen
+          **Umlaut**, wenn ein starkes Verb a, o oder u hat. Auch bei **haben, sein, werden, wissen, können, dürfen,
+          müssen, mögen, bringen, denken** kommt er dazu. „sollen“ und „wollen“ bekommen keinen.
+      - type: table
+        caption: Vom Präteritum zum Konjunktiv II
+        header: [Infinitiv, Präteritum, Konjunktiv II]
+        rows:
+          - [kommen, er kam, er käme]
+          - [geben, er gab, er gäbe]
+          - [haben, er hatte, er hätte]
+          - [sein, er war, er wäre]
+          - [gehen, er ging, er ginge]
+          - [spielen, er spielte, er spielte]
+      - type: text
+        text: |
+          Die letzte Zeile ist das Problem: „er spielte“ sieht genauso aus wie die Vergangenheit. Dann nimmt man die
+          **Ersatzform** „würde“ mit dem Infinitiv: „er **würde spielen**“. Dasselbe gilt für „wir gingen“:
+          „wir **würden gehen**“. Bei haben, sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“,
+          „könnte“, auch „sollte“).
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Sieht die Form aus wie das Präteritum, merkt niemand, dass etwas nur gedacht ist. Dann hilft „würde“ und
+              der Infinitiv.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: k2-probe
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k2
+          runde: 2
+          formen: { data: konjunktiv-formen }
+          texte: { data: konjunktiv-texte }
+        examples:
+          accepted:
+            - { answer: { "ergebnis": "sie kauften", "schluss": "gleich" }, seed: 2 }
+          rejected:
+            - { answer: { "ergebnis": "sie kauften", "schluss": "eindeutig" }, seed: 2 }
+      - type: single-choice
+        id: welche-wuerde
+        text: "Welcher Satz braucht „würde“, damit man den Gedanken erkennt?"
+        options:
+          - text: "Wenn ich Zeit hätte, … ich zu dir. (kommen)"
+            correct: false
+            info: "„käme“ sieht anders aus als „kam“. Hier braucht es keinen Ersatz."
+          - text: "Wenn wir Zeit hätten, … wir draußen. (spielen)"
+            correct: true
+            info: "„spielten“ ist gleich dem Präteritum: „wir würden spielen“."
+          - text: "Wenn ich frei hätte, … ich lange. (schlafen)"
+            correct: false
+            info: "Bilde die Form aus „ich schlief“ mit Umlaut und e: Sieht sie wie die Vergangenheit aus?"
+        explanation: "Ersatz ist nötig, wenn die Form wie das Präteritum aussieht."
+      - type: single-choice
+        id: wuerde-wirkung
+        text: "Jemand sagt: „Wenn ich Geld hätte, kaufte ich ein Rad.“ Warum ist „würde ich ein Rad kaufen“ hier klarer?"
+        options:
+          - text: "„kaufte“ kann auch Vergangenheit sein. „würde kaufen“ zeigt sofort, dass es nur gedacht ist."
+            correct: true
+            info: "So muss niemand überlegen, ob der Kauf schon passiert ist."
+          - text: "„würde kaufen“ macht den Kauf sicher."
+            correct: false
+            info: "Beide Sätze sagen: Es ist nur gedacht. Sicher ist nichts."
+          - text: "„kaufte“ ist falsch gebildet."
+            correct: false
+            info: "Die Form ist richtig gebildet, sie sieht nur wie die Vergangenheit aus."
+        explanation: "Die Ersatzform macht für die Leserin sichtbar, dass etwas nicht wirklich ist."

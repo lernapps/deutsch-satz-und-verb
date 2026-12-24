@@ -45,13 +45,13 @@ blocks:
           „**Warum** bleibt Ben zu Hause?“ – „**Weil er Husten hat.**“
       - type: table
         caption: Fünf Bedeutungen
-        header: [Frage, Bedeutung, Konjunktionen]
+        header: [Bedeutung und Frage, Konjunktionen]
         rows:
-          - [Wann? Seit wann? Bis wann?, Zeit (temporal), "als, nachdem, bevor, bis, seit, wenn"]
-          - [Warum?, Grund (kausal), "weil, da"]
-          - [Unter welcher Bedingung?, Bedingung (konditional), "wenn, falls, sofern"]
-          - [Trotz welcher Umstände?, Einräumung (konzessiv), "obwohl, obgleich, auch wenn"]
-          - [Wozu? Mit welchem Ziel?, Zweck (final), damit]
+          - ["Zeit (temporal): Wann? Seit wann? Bis wann?", "als, nachdem, bevor, bis, seit, wenn"]
+          - ["Grund (kausal): Warum?", "weil, da"]
+          - ["Bedingung (konditional): Unter welcher Bedingung?", "wenn, falls, sofern"]
+          - ["Einräumung (konzessiv): Trotz welcher Umstände?", "obwohl, obgleich, auch wenn"]
+          - ["Zweck (final): Wozu? Mit welchem Ziel?", damit]
       - type: text
         text: |
           **Vorsicht bei „wenn“.** Es kann eine Bedingung oder einen Zeitpunkt nennen.
