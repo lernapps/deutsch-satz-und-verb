@@ -38,3 +38,13 @@
 - { id: tf.w.sobald, text: "„sobald“ sagt: Gleich wenn das eine eintritt, passiert das andere." }
 - { id: tf.w.sodass, text: "„sodass“ nennt eine Folge." }
 - { id: tf.w.seit, text: "„seit“ nennt den Beginn einer Zeit, die bis jetzt dauert." }
+- { id: tf.w.dessen, text: "„dessen“ zeigt auf eine zuletzt genannte männliche oder sächliche Person oder Sache." }
+- { id: tf.w.deren, text: "„deren“ zeigt auf eine zuletzt genannte weibliche Person oder auf mehrere." }
+- { id: tf.w.sein, text: "„sein“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.seine, text: "„seine“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.seinen, text: "„seinen“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.seinem, text: "„seinem“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.ihr, text: "„ihr“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.ihre, text: "„ihre“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.ihren, text: "„ihren“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
+- { id: tf.w.ihrem, text: "„ihrem“ kann auf beide Personen zeigen oder passt nicht zum Genus." }
