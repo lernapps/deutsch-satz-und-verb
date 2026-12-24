@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -97,9 +97,10 @@ Umfang: die 9 Bausteine. Nicht: Kommaregeln bei Infinitiv- und Partizipgruppen (
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: kein Zeitstrahl; Textfaden als eigene Komponente (TextMarker aus deutsch-lesestrategien ansehen; Steigerung Bezugswort, Verknüpfungswort, falschen Bezug verbessern); eigener Modus gliedsatz; Weglassprobe an der Klammer mit 3-4 Fragen zusätzlich; nebenordnende Konjunktionen unter 'Nicht hier'. Weiter mit Plan.
 
 ### Answers
 
@@ -125,15 +126,15 @@ Umfang: die 9 Bausteine. Nicht: Kommaregeln bei Infinitiv- und Partizipgruppen (
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -142,8 +143,33 @@ Umfang: die 9 Bausteine. Nicht: Kommaregeln bei Infinitiv- und Partizipgruppen (
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+Explainer, Format 2, `strand: deutsch/sprache`, 6 Kapitel. Jede Seite: `einstieg` (Aufgabe vor der Erklärung), `erklaerung` (Regel, Beispiel, Gegenbeispiel), `merke` (typischer Fehler), `uebung` (leicht → schwer, generiert + Pflichtfrage). Jedes Kapitel: erst `wiederholung` (recap), am Ende eine offene Aufgabe mit Checkliste und Musterlösung, `selfAssessment` je Kapitel. Keine Geschichte.
+
+| Kap. (Ordner) | Seiten → Baustein | Werkzeuge |
+|---|---|---|
+| 1 `felder` | klammer, vorfeld-mittelfeld, nebensatz → feldermodell (recap hauptsatz-und-nebensatz) | SatzKarten `felder`, `umstellen` |
+| 2 `gliedsaetze` | adverbialsaetze, adverbiale-umformen → adverbialsaetze; subjekt-objektsatz, satzglied-umformen → subjektsatz-und-objektsatz (recap adverbiale, objekte, satzreihe-und-satzgefuege) | Einordnen, SatzKarten `gliedsatz`, Umbau |
+| 3 `gruppen` | infinitivgruppen, partizipgruppen → infinitiv-und-partizipgruppen (recap satzreihe-und-satzgefuege) | Einordnen, Umbau, SatzKarten `felder` |
+| 4 `zusammenhang` | verweiswoerter, verknuepfen, klarer-bezug → textzusammenhang (recap pronomen, konjunktionen) | Textfaden, Umbau |
+| 5 `passiv` | umbauen, zeitformen, gebrauch → aktiv-und-passiv (recap subjekt-und-praedikat, tempus-perfekt-plusquamperfekt) | Umbau, Einordnen, SatzKarten `felder` |
+| 6 `konjunktiv` | modalverben → modalverben; konjunktiv-bilden, wunsch-bedingung-bitte → konjunktiv-zwei; indirekte-rede, rede-anpassen → indirekte-rede (recap verb-konjugieren, tempus-praesens-praeteritum) | Einordnen, WortProbe, Umbau |
+
+Muster je Kompetenz: Karten in Felder legen (feldermodell); nach der Frage einordnen, ersetzen, umbauen (Gliedsätze); finden (gebeugtes Verb zählen) und umbauen (Gruppen); Bezugswort antippen, Verknüpfungswort wählen, Satz verbessern (Zusammenhang); umbauen und Zeitform/Gebrauch einordnen (Passiv); Bedeutung einordnen, Form bilden, Gebrauch (Modus); umbauen in die indirekte Rede.
+
+Komponenten:
+
+- `SatzKarten` (K-04, Kopie aus `deutsch-saetze-bauen`, Branch work): Kern, `umstellen`; neu `felder` (nach K-04, zuerst gebaut hier) und `gliedsatz` (Ersatzprobe: welches Satzglied kann an die Stelle des Gliedsatzes; zuerst hier). `check` im Mittelfeld nur Zugehörigkeit.
+- `WortProbe` (K-03, Kopie): Konjugationsprobe für Konjunktiv I und II; Ergänzung: Schluss „eindeutig / gleich dem Indikativ, also Ersatzform“.
+- `Umbau` (eigene, Issue): Karten legen; `check` nimmt alle Fassungen des Bauplans; `reason` zeigt beide Sätze im Feldermodell.
+- `Textfaden` (eigene): Bezugswort antippen; Verknüpfungs- und Verweiswort wählen; Satz mit unklarem Bezug verbessern.
+- `Einordnen` (eigene): Satz mit markierter Stelle, Kategorie wählen (Bedeutung, Rolle, Aktiv/Passiv, Zeitform, Modalbedeutung, Gebrauch). Kein Block kann generierte Sätze abfragen (`generated` lädt keine TS-Module).
+- Kann nicht: freie eigene Sätze prüfen (deshalb `open-task` zur Selbstkontrolle).
+
+Satzbaukasten (K-15, Kopie aus saetze-bauen samt Zeitformen): neue Module `SatzbaukastenFelder`, `SatzbaukastenPassiv`, `SatzbaukastenModus` (Konjunktiv, indirekte Rede). Sinnvolle Paare (Grund, Zweck, Gegensatz …) stehen kuratiert in `src/data/gliedsaetze.yaml`, `texte.yaml`, `rede.yaml`, `modal.yaml`: freie Verbwahl ergäbe unsinnige Beziehungen. Verben bekommen `konj1`, `konj2`, jede Form am Wörterbuch geprüft.
+
+Engagement je Seite: Einstieg = eine Aufgabe am Werkzeug vor der Erklärung; Wechsel = tun, lesen, tun; Belohnung = „das kannst du jetzt“, Rückblick am Kapitelende; Geschichte = keine. Einstiege: felder (Verbteile in die Klammer), Gliedsätze (Frage zum Gliedsatz), Gruppen (gebeugtes Verb suchen), Zusammenhang („Wer lachte?“), Passiv (Satz umbauen), Modus (zwei Sätze nach Sicherheit ordnen).
+
+Neues Kapitel: Kompetenz von der Karte, Daten ergänzen, Seiten nach der Seitenstruktur, Test über viele Seeds, `lernapps check`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -166,12 +192,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite felder/klammer: Satzbaukasten-Kopien, SatzbaukastenFelder, SatzKarten mit Modus felder, Daten, Seite mit Übungen und Tests
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
+- [ ] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
+- [ ] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
+- [ ] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)
+- [ ] Kapitel 3 Infinitiv- und Partizipgruppen
+- [ ] Komponente Textfaden und Kapitel 4 Textzusammenhang
+- [ ] Kapitel 5 Aktiv und Passiv
+- [ ] Kapitel 6 Modalverben und Konjunktiv: SatzbaukastenModus, WortProbe, Verbformen am Wörterbuch geprüft
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
