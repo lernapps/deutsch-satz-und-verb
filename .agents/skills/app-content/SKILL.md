@@ -90,6 +90,12 @@ Felder eines Datensatzes (vorhandene Einträge als Vorlage nehmen):
   Reihenfolgen), `ende?`, `hinweis`, `klammer` (Verbkarten des Ziels, für die Meldung zur Satzklammer), `fehler`
   (`{ karte, meldung }` je Ablenker, der eine eigene Meldung braucht). Ein Komma hängt an der Karte davor und wird
   als eigene Karte gelegt. Ohne Prop `art` zieht der Block aus der ganzen Datei.
+- Generierte Runden (`Bausteine.ts`, nur `Umbau`): Ein Datensatz mit `bausteine` ist ein Bauplan. Je Eintrag
+  `{ felder: [p.n, p.pro], werte: [[Ben, er], …] }`; die Platzhalter `{p.n}` dürfen in allen Texten stehen. Was
+  zueinander passen muss (Fall, Form, Begleiter), gehört in denselben Baustein; verschiedene Bausteine müssen in jeder
+  Kombination richtig und sinnvoll sein (`Bausteine.test.ts` erzeugt alle, mindestens 40 je Bauplan; danach lesen).
+  Eigene `art` mit `neu-`. Vorhanden: `umform-neu`, `zur-gruppe-neu`, `verbinden-neu`, `passiv-neu`, `rede-neu`; jede
+  Runde steht hinter der geschriebenen Runde desselben Formats. Jedes Kapitel ab 2 hat mindestens eine.
 - `Finden`: `id`, `art?`, `teile` (meist ein Wort je Teil), `gesucht` (Nummern ab 0, leer nur mit `keine`), `auftrag`,
   `hinweis`, `fehler?` (`{ teil, meldung }`).
 - `Textfaden`: `id`, `art`, `text` (mindestens 3 Sätze), `hinweis`. bezug: `[Wort]` markiert, `{Wort}` richtiges

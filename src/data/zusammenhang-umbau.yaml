@@ -747,3 +747,75 @@
     klammer: ["hilft"],
     hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
   }
+
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-deshalb
+  art: neu-verbinden
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [w.satz]
+      werte:
+        - [Es regnet stark.]
+        - [Es schneit heftig.]
+        - [Draußen stürmt es.]
+        - [Es schüttet wie aus Eimern.]
+    - felder: [h.v, h.rest]
+      werte:
+        - [bleibt, im Haus]
+        - [liest, drinnen ein Buch]
+        - [fährt, mit dem Bus]
+        - [zieht, eine dicke Jacke an]
+        - [spielt, heute im Zimmer]
+  ausgang: "{w.satz} {p.n} {h.v} {h.rest}."
+  auftrag: "Bau den zweiten Satz neu: Ein Verbindungswort soll zeigen, wie er zum ersten passt."
+  ziel: ["deshalb", "{h.v}", "{p.n}", "{h.rest}"]
+  auch: [["{p.n}", "{h.v}", "deshalb", "{h.rest}"]]
+  ablenker: ["trotzdem", "weil"]
+  hinweis: "Folgt der zweite Satz aus dem ersten, oder hätte man etwas anderes erwartet?"
+  klammer: ["{h.v}"]
+  fehler:
+    - { karte: "weil", meldung: "„weil“ leitet einen Nebensatz ein. Hier bleiben es zwei Hauptsätze." }
+- id: neu-trotzdem
+  art: neu-verbinden
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [w.satz]
+      werte:
+        - [Es regnet stark.]
+        - [Es schneit heftig.]
+        - [Draußen stürmt es.]
+        - [Es schüttet wie aus Eimern.]
+    - felder: [h.v, h.rest]
+      werte:
+        - [spielt, draußen Fußball]
+        - [fährt, mit dem Rad]
+        - [geht, in den Park]
+        - [sitzt, im Garten]
+        - [läuft, ohne Jacke los]
+  ausgang: "{w.satz} {p.n} {h.v} {h.rest}."
+  auftrag: "Bau den zweiten Satz neu: Ein Verbindungswort soll zeigen, wie er zum ersten passt."
+  ziel: ["trotzdem", "{h.v}", "{p.n}", "{h.rest}"]
+  auch: [["{p.n}", "{h.v}", "trotzdem", "{h.rest}"]]
+  ablenker: ["deshalb", "weil"]
+  hinweis: "Folgt der zweite Satz aus dem ersten, oder hätte man etwas anderes erwartet?"
+  klammer: ["{h.v}"]
+  fehler:
+    - { karte: "weil", meldung: "„weil“ leitet einen Nebensatz ein. Hier bleiben es zwei Hauptsätze." }

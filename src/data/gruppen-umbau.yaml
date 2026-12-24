@@ -867,3 +867,37 @@
         },
       ],
   }
+
+# Bauplan (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-um-zu
+  art: neu-inf
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [z.tut, z.obj, z.fin, z.inf]
+      werte:
+        - [spart fleißig, ein Rad, kauft, kaufen]
+        - [übt jeden Tag, das Turnier, gewinnt, gewinnen]
+        - [lernt Vokabeln, den Test, besteht, bestehen]
+        - [läuft schnell, den Bus, erreicht, erreichen]
+        - [geht in die Bücherei, ein Buch, holt, holen]
+        - [meldet sich, die Aufgabe, versteht, verstehen]
+        - [kauft Mehl, einen Kuchen, backt, backen]
+        - [schreibt eine Liste, nichts, vergisst, vergessen]
+  ausgang: "{p.n} {z.tut}, damit {p.pro} {z.obj} {z.fin}."
+  auftrag: "Bau den Satz mit „um … zu“. Beginne mit dem Namen."
+  ziel: ["{p.n}", "{z.tut},", "um", "{z.obj}", "zu", "{z.inf}"]
+  ablenker: ["damit", "{z.fin}"]
+  hinweis: "Was fällt weg, und wo steht „zu“?"
+  klammer: ["zu", "{z.inf}"]
+  fehler:
+    - { karte: "damit", meldung: "Mit „um … zu“ brauchst du „damit“ nicht mehr." }
+    - { karte: "{z.fin}", meldung: "In der Infinitivgruppe steht kein gebeugtes Verb." }

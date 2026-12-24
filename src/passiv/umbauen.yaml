@@ -94,20 +94,16 @@ blocks:
             - { answer: [1, 3], seed: 1 }
           rejected:
             - { answer: [0, 1, 3], seed: 1 }
-      - type: single-choice
+      - type: matching
         id: wird-subjekt
-        text: "Welche Wörter werden im Passiv zum Subjekt? „Am Morgen bringt der Bote den Nachbarn ein Paket.“"
-        options:
-          - text: ein Paket
-            correct: true
-            info: "Es ist das Akkusativobjekt. Im Passiv: „Ein Paket wird den Nachbarn gebracht.“"
-          - text: den Nachbarn
-            correct: false
-            info: "Frag „Wem?“. Das ist das Dativobjekt, es bleibt im Dativ."
-          - text: der Bote
-            correct: false
-            info: "Das ist das Subjekt im Aktiv. Im Passiv kommt es höchstens mit „von“ vor."
-        explanation: Zum neuen Subjekt wird das Akkusativobjekt (Wen oder was?).
+        text: "„Am Morgen bringt der Bote den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu."
+        pairs:
+          - { left: ein Paket, right: wird zum Subjekt }
+          - { left: den Nachbarn, right: bleibt Objekt im Dativ }
+          - { left: der Bote, right: "fällt weg oder kommt mit „von“ dazu" }
+          - { left: bringt, right: "wird zu „wird … gebracht“" }
+          - { left: Am Morgen, right: bleibt eine Zeitangabe }
+        explanation: "Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Am Morgen wird den Nachbarn ein Paket gebracht.“"
       - type: vue-component
         id: passiv-bauen
         component: Umbau

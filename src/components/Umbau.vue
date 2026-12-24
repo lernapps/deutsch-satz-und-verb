@@ -9,6 +9,7 @@ const props = defineProps<{
   saetze: {
     id: string;
     art?: string;
+    bausteine?: { felder: string[]; werte: string[][] }[];
     ausgang: string;
     auftrag: string;
     ziel: string[];

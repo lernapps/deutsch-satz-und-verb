@@ -122,20 +122,23 @@ blocks:
             - { answer: [1, 2, 2, 2, 3], seed: 5 }
           rejected:
             - { answer: [1, 0, 2, 2, 3], seed: 5 }
-      - type: single-choice
+      - type: multiple-choice
         id: wirklich-oder-nicht
-        text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was stimmt?"
+        text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz?"
         options:
-          - text: Lina hat viel geschlafen und ist jetzt wach.
-            correct: false
-            info: "Der Konjunktiv II dreht die Wirklichkeit um: Überleg, was in Wahrheit passiert ist."
           - text: Lina hat nicht genug geschlafen.
             correct: true
             info: "„hätte … geschlafen“ zeigt: Es war nicht so."
-          - text: Jemand erzählt, dass Lina geschlafen hat.
+          - text: Lina hat lange geschlafen.
+            correct: false
+            info: "Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?"
+          - text: Lina ist jetzt nicht so wach, wie sie sein könnte.
+            correct: true
+            info: "Auch „wäre … wacher“ ist nur gedacht."
+          - text: Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat.
             correct: false
             info: "Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung."
-        explanation: "Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war."
+        explanation: "Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist."
       - type: single-choice
         id: bitte-wirkung
         text: "„Würden Sie das Fenster schließen?“ Was ändert sich für die angesprochene Person, verglichen mit „Schließen Sie das Fenster!“?"

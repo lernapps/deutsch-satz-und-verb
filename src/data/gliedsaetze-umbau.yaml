@@ -752,3 +752,74 @@
   auch: []
   klammer: ["weiß", "schläft"]
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
+
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-weil
+  art: neu-adv
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [w.gen, w.verb]
+      werte:
+        - [des Regens, regnet]
+        - [des Schneefalls, schneit]
+        - [des Sturms, stürmt]
+        - [des Gewitters, gewittert]
+        - [des Hagels, hagelt]
+    - felder: [o.ort]
+      werte:
+        - [zu Hause]
+        - [im Haus]
+        - [in der Küche]
+        - [im Zimmer]
+  ausgang: "Wegen {w.gen} bleibt {p.n} {o.ort}."
+  auftrag: "Mach aus der Angabe mit „wegen“ einen Nebensatz. Beginne mit dem Subjekt des Hauptsatzes."
+  ziel: ["{p.n}", "bleibt", "{o.ort},", "weil", "es", "{w.verb}"]
+  ablenker: ["denn", "wegen"]
+  hinweis: "Wo steht im Nebensatz das gebeugte Verb?"
+  klammer: ["weil", "{w.verb}"]
+  fehler:
+    - { karte: "denn", meldung: "Nach „denn“ kommt ein Hauptsatz. Gesucht ist ein Nebensatz." }
+    - { karte: "wegen", meldung: "„wegen“ steht vor einer Angabe, nicht vor einem Nebensatz." }
+- id: neu-obwohl
+  art: neu-adv
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [w.gen, w.verb]
+      werte:
+        - [des Regens, regnet]
+        - [des Schneefalls, schneit]
+        - [des Nieselregens, nieselt]
+        - [des Sturms, stürmt]
+    - felder: [o.ort]
+      werte:
+        - [im Garten]
+        - [im Hof]
+        - [auf der Wiese]
+        - [vor dem Haus]
+  ausgang: "Trotz {w.gen} spielt {p.n} {o.ort}."
+  auftrag: "Mach aus der Angabe mit „trotz“ einen Nebensatz. Beginne mit dem Subjekt des Hauptsatzes."
+  ziel: ["{p.n}", "spielt", "{o.ort},", "obwohl", "es", "{w.verb}"]
+  ablenker: ["trotzdem", "trotz"]
+  hinweis: "Wo steht im Nebensatz das gebeugte Verb?"
+  klammer: ["obwohl", "{w.verb}"]
+  fehler:
+    - { karte: "trotzdem", meldung: "„trotzdem“ leitet keinen Nebensatz ein." }
+    - { karte: "trotz", meldung: "„trotz“ steht vor einer Angabe, nicht vor einem Nebensatz." }

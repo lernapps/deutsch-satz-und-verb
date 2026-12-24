@@ -169,17 +169,15 @@ blocks:
             - { answer: [0, 1, 2, 2, 3], seed: 2 }
           rejected:
             - { answer: [0, 1, 0, 2, 3], seed: 2 }
-      - type: single-choice
+      - type: matching
         id: soll-wirkung
-        text: "In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?"
-        options:
-          - text: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
-            correct: true
-            info: "So verspricht sie nichts, was sie nicht sicher weiß."
-          - text: Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss.
-            correct: false
-            info: "Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat."
-          - text: Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist.
-            correct: false
-            info: "Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“."
-        explanation: "Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht."
+        text: "Vier Sätze über einen Spielplatz. Wie sicher ist sich, wer das schreibt? Ordne zu."
+        pairs:
+          - { left: Er soll im Mai öffnen., right: "Das habe ich nur gehört." }
+          - {
+              left: "Er muss schon offen sein, ich höre Kinder.",
+              right: "Ich schließe es aus einem Anzeichen und bin fast sicher.",
+            }
+          - { left: Er kann schon offen sein., right: "Möglich ist es, mehr weiß ich nicht." }
+          - { left: Er ist seit gestern offen., right: "Ich stelle es als Tatsache hin." }
+        explanation: "Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz wie eine Tatsache."

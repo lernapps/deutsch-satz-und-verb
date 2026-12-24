@@ -1,12 +1,15 @@
 // Umbau (neu in lernapps/deutsch-satz-und-verb, lernapps/apps#1492): einen Satz nach Auftrag neu aus Karten bauen.
 // Aufgaben als Datensätze in src/data/: Zielkarten in richtiger Reihenfolge, Ablenker, die übrig bleiben, und weitere
 // richtige Reihenfolgen. `check` nimmt jede davon; die Meldung nennt den Fehlertyp, nie das Ziel.
+import { type Bausteine, fuellen } from "./Bausteine.ts";
 import { zufall } from "./Satzbaukasten.ts";
 import { t } from "./SatzKartenKern.ts";
 
 export interface Umbauten {
   id: string;
   art?: string | undefined;
+  /** Macht den Datensatz zum Bauplan, siehe Bausteine.ts. */
+  bausteine?: Bausteine | undefined;
   ausgang: string;
   auftrag: string;
   /** Die Karten des Zielsatzes in Reihenfolge; das erste Wort klein, wenn es kein Nomen ist. */
@@ -57,7 +60,7 @@ export const alsSatz = (karten: string[], ende: string) => gross(karten.join(" "
 export function generate(seed: number, d: Props): Aufgabe {
   const z = zufall(seed * 4447 + (d.runde ?? 0) * 613 + 5);
   const pool = d.saetze.filter((s) => d.art === undefined || s.art === d.art);
-  const s = z.wahl(pool);
+  const s = fuellen(z.wahl(pool), z);
   const ziel = teile(s.ziel);
   const karten = [...ziel, ...teile(s.ablenker)];
   // Braucht eine weitere richtige Reihenfolge mehr Kommas, liegen auch die Karten dafür da.

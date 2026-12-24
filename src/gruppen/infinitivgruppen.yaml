@@ -149,19 +149,22 @@ blocks:
             - { answer: [4, 5, 6, 7], seed: 1 }
           rejected:
             - { answer: [0, 4, 5, 6, 7], seed: 1 }
-      - type: single-choice
+      - type: multiple-choice
         id: wer-giesst
-        text: In welchem Satz soll jemand anderes als Mia aufräumen?
+        text: In welchen Sätzen ist Mia die Person, die aufräumt?
         options:
           - text: Mia verspricht Papa, das Zimmer aufzuräumen.
-            correct: false
-            info: "Wer gibt hier das Versprechen? Und wer muss es halten?"
-          - text: Mia bittet Papa, das Zimmer aufzuräumen.
             correct: true
-            info: Nach „bitten“ tut die angesprochene Person, was in der Gruppe steht.
-          - text: Papa bittet Mia, das Zimmer aufzuräumen.
+            info: "Wer etwas verspricht, tut es selbst."
+          - text: Mia bittet Papa, das Zimmer aufzuräumen.
             correct: false
-            info: "Schau, wen Papa anspricht."
+            info: "Wen bittet Mia, etwas zu tun?"
+          - text: Papa bittet Mia, das Zimmer aufzuräumen.
+            correct: true
+            info: "Nach „bitten“ tut die angesprochene Person, was in der Gruppe steht."
+          - text: Papa verspricht Mia, das Zimmer aufzuräumen.
+            correct: false
+            info: "Wer gibt hier das Versprechen?"
         explanation: "Nach „bitten“ und „raten“ meint die Gruppe das Objekt, nach „versprechen“ das Subjekt."
       - type: single-choice
         id: komisch
@@ -248,6 +251,18 @@ blocks:
             - { answer: [1, 0, 5, 8, 7, 6], seed: 1 }
           rejected:
             - { answer: [6, 1, 0, 5, 8, 7], seed: 1 }
+      - type: vue-component
+        id: zur-gruppe-neu
+        component: Umbau
+        props:
+          art: neu-inf
+          saetze: { data: gruppen-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 3, 2, 1, 0, 8], seed: 1 }
+          rejected:
+            - { answer: [8, 4, 5, 3, 2, 1, 0], seed: 1 }
       - type: vue-component
         id: zum-nebensatz
         component: Umbau

@@ -103,6 +103,18 @@ blocks:
           rejected:
             - { answer: [5, 4, 7, 2, 0, 3], seed: 3 }
       - type: vue-component
+        id: rede-neu
+        component: Umbau
+        props:
+          art: neu-rede
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 4, 1, 0, 2, 7], seed: 1 }
+          rejected:
+            - { answer: [7, 3, 4, 1, 0, 2], seed: 1 }
+      - type: vue-component
         id: k1-eigen
         component: WortProbe
         props:

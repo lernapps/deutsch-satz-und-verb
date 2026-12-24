@@ -747,3 +747,39 @@
   ablenker: ["wir", "kommen", "morgen"]
   klammer: ["sagten", "kämen", "wieder"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+
+# Bauplan (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-rede
+  art: neu-rede
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [v.ich, v.k1, v.ind, v.rest]
+      werte:
+        - [habe, habe, hat, heute Zeit]
+        - [bin, sei, ist, krank]
+        - [komme, komme, kommt, später]
+        - [gehe, gehe, geht, ins Kino]
+        - [weiß, wisse, weiß, die Antwort]
+        - [kann, könne, kann, gut schwimmen]
+        - [muss, müsse, muss, noch lernen]
+        - [fahre, fahre, fährt, mit dem Rad]
+        - [sehe, sehe, sieht, den Turm]
+        - [nehme, nehme, nimmt, den Bus]
+  ausgang: "{p.n} sagt: „Ich {v.ich} {v.rest}.“"
+  auftrag: "Gib in indirekter Rede wieder, was {p.n} sagt. Beginne mit dem Namen."
+  ziel: ["{p.n}", "sagt,", "{p.pro}", "{v.k1}", "{v.rest}"]
+  ablenker: ["ich", "{v.ind}"]
+  hinweis: "Wer ist „ich“? Welche Verbform zeigt, dass du nur weitergibst?"
+  klammer: ["{v.k1}"]
+  fehler:
+    - { karte: "ich", meldung: "„ich“ wärst jetzt du. Gemeint ist die Person, die spricht." }
+    - { karte: "{v.ind}", meldung: "Das ist der Indikativ. Gesucht ist der Konjunktiv." }

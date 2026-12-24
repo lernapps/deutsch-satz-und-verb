@@ -186,6 +186,18 @@ blocks:
           rejected:
             - { answer: "gerade der Opa schläft", seed: 1 }
       - type: vue-component
+        id: verbinden-neu
+        component: Umbau
+        props:
+          art: neu-verbinden
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 3, 0, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 2, 3, 0], seed: 1 }
+      - type: vue-component
         id: saetze-verbinden
         component: Umbau
         props:
