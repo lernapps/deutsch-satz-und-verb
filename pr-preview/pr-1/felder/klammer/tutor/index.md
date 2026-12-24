@@ -61,16 +61,16 @@ auch aus mehreren Wörtern bestehen kann. Die Stelle des gebeugten Verbs ist die
 
 Die Klammer in vier Sätzen:
 - Satz | linke Klammer | rechte Klammer
-- Die Ente **hat** im Bett ein Buch **gelesen**. | hat | gelesen
+- Emma **hat** im Bett ein Buch **gelesen**. | hat | gelesen
 - Lina **ruft** nach der Schule ihren Opa **an**. | ruft | an
-- Der Pinguin **will** am Abend eine Suppe **kochen**. | will | kochen
-- Der Igel **tanzt** heute auf dem Dach. | tanzt | (bleibt leer)
+- Jonas **will** am Abend eine Suppe **kochen**. | will | kochen
+- Sofia **tanzt** heute im Garten. | tanzt | (bleibt leer)
 
 - **Satzklammer**: Im Hauptsatz sind das die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
 
-**Weglassprobe:** Streich alles außer den Verbteilen. Aus „Die Ente hat im Bett ein Buch gelesen“ bleibt
+**Weglassprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
 „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
-Verb an den Anfang, in die linke Klammer: „**Hat** die Ente im Bett ein Buch **gelesen**?“
+Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
 
 ### Worauf du achten musst
 
@@ -88,6 +88,8 @@ Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte 
 - Aufgabe `weg-besetzt` (unten)
 
 - Aufgabe `weg-leer` (unten)
+
+- Aufgabe `warten-aufs-ende` (unten)
 
 - Aufgabe `klammer-ueben` (unten)
 
@@ -120,7 +122,7 @@ Nr. | Auftrag | Satz | Lösung | F12
 1 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Soll der Nachbar am Morgen die Blumen gießen? | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
 2 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Morgen soll der Nachbar die Blumen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
 3 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Tom am Samstag sein Zimmer aufgeräumt? | hat: linke Klammer; aufgeräumt: rechte Klammer | hat: rechte Klammer; aufgeräumt: linke Klammer
-4 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Kocht der Pinguin am Abend in der Küche eine Suppe? | kocht: linke Klammer | kocht: rechte Klammer
+4 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Kocht Jonas am Abend in der Küche eine Suppe? | kocht: linke Klammer | kocht: rechte Klammer
 5 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Mia am Mittag ihren Bruder von der Kita abholen? | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
 6 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Nachbar gießt am Morgen die Blumen. | gießt: linke Klammer | gießt: rechte Klammer
 7 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Sonntag backt meine Schwester einen Kuchen. | backt: linke Klammer | backt: rechte Klammer
@@ -128,62 +130,62 @@ Nr. | Auftrag | Satz | Lösung | F12
 9 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa hat Lina nach der Schule angerufen. | hat: linke Klammer; angerufen: rechte Klammer | hat: rechte Klammer; angerufen: linke Klammer
 10 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Herr Yilmaz am Freitag im Dorfladen Brot einkaufen? | muss: linke Klammer; einkaufen: rechte Klammer | muss: rechte Klammer; einkaufen: linke Klammer
 11 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa möchte Lina nach der Schule anrufen. | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
-12 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche will der Pinguin am Abend eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-13 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will der Igel heute auf dem Dach tanzen? | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
+12 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche will Jonas am Abend eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
+13 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Sofia heute im Garten tanzen? | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
 14 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Brot hat Herr Yilmaz am Freitag im Dorfladen eingekauft. | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
 15 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Tom am Samstag sein Zimmer aufräumen? | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-16 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch darf die Ente im Bett lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
-17 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will der Igel auf dem Dach tanzen. | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
+16 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch darf Emma im Bett lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
+17 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will Sofia im Garten tanzen. | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
 18 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kühlschrank hat am Abend im Chor gesungen. | hat: linke Klammer; gesungen: rechte Klammer | hat: rechte Klammer; gesungen: linke Klammer
 19 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Fährt Emil am Nachmittag mit dem Rad zum Schwimmbad? | fährt: linke Klammer | fährt: rechte Klammer
 20 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ist das Baby nach dem Essen sofort eingeschlafen? | ist: linke Klammer; eingeschlafen: rechte Klammer | ist: rechte Klammer; eingeschlafen: linke Klammer
-21 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Igel hat heute auf dem Dach getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
+21 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofia hat heute im Garten getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
 22 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Mia hat am Mittag ihren Bruder von der Kita abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
 23 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein Bild malt der Kaktus in der Pause. | malt: linke Klammer | malt: rechte Klammer
 24 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Blumen gießt der Nachbar am Morgen. | gießt: linke Klammer | gießt: rechte Klammer
 25 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Möchte Lina nach der Schule ihren Opa anrufen? | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
 26 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Freitag muss Herr Yilmaz im Dorfladen Brot einkaufen. | muss: linke Klammer; einkaufen: rechte Klammer | muss: rechte Klammer; einkaufen: linke Klammer
-27 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch liest die Ente im Bett. | liest: linke Klammer | liest: rechte Klammer
-28 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Trompete hat die Katze jeden Tag im Garten geübt. | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
+27 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch liest Emma im Bett. | liest: linke Klammer | liest: rechte Klammer
+28 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Trompete hat Noah jeden Tag im Garten geübt. | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
 29 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom räumt am Samstag sein Zimmer auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
 30 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Nach dem Essen will das Baby sofort einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
 31 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby schläft nach dem Essen sofort ein. | schläft: linke Klammer; ein: rechte Klammer | schläft: rechte Klammer; ein: linke Klammer
 32 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag holt Mia ihren Bruder von der Kita ab. | holt: linke Klammer; ab: rechte Klammer | holt: rechte Klammer; ab: linke Klammer
 33 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Samstag räumt Tom sein Zimmer auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
 34 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ist Emil am Nachmittag mit dem Rad zum Schwimmbad gefahren? | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-35 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend kocht der Pinguin in der Küche eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
+35 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend kocht Jonas in der Küche eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
 36 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Meine Schwester hat am Sonntag einen Kuchen gebacken. | hat: linke Klammer; gebacken: rechte Klammer | hat: rechte Klammer; gebacken: linke Klammer
-37 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will der Pinguin am Abend in der Küche eine Suppe kochen? | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-38 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad ist Emil am Nachmittag mit dem Rad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
+37 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Jonas am Abend in der Küche eine Suppe kochen? | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
+38 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Chor hat der Kühlschrank am Abend gesungen. | hat: linke Klammer; gesungen: rechte Klammer | hat: rechte Klammer; gesungen: linke Klammer
 39 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein Bild möchte der Kaktus in der Pause malen. | möchte: linke Klammer; malen: rechte Klammer | möchte: rechte Klammer; malen: linke Klammer
 40 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Holt Mia am Mittag ihren Bruder von der Kita ab? | holt: linke Klammer; ab: rechte Klammer | holt: rechte Klammer; ab: linke Klammer
-41 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Trompete übt die Katze jeden Tag im Garten. | übt: linke Klammer | übt: rechte Klammer
+41 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Trompete übt Noah jeden Tag im Garten. | übt: linke Klammer | übt: rechte Klammer
 42 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute bügelt die Giraffe im Keller eine Wolke. | bügelt: linke Klammer | bügelt: rechte Klammer
 43 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Einen Kuchen backt meine Schwester am Sonntag. | backt: linke Klammer | backt: rechte Klammer
 44 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Einen Kuchen will meine Schwester am Sonntag backen. | will: linke Klammer; backen: rechte Klammer | will: rechte Klammer; backen: linke Klammer
-45 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat die Katze jeden Tag im Garten Trompete geübt? | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
-46 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Dorfladen hat Herr Yilmaz am Freitag Brot eingekauft. | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
+45 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Noah jeden Tag im Garten Trompete geübt? | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
+46 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Pause hat der Kaktus ein Bild gemalt. | hat: linke Klammer; gemalt: rechte Klammer | hat: rechte Klammer; gemalt: linke Klammer
 47 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Nach der Schule ruft Lina ihren Opa an. | ruft: linke Klammer; an: rechte Klammer | ruft: rechte Klammer; an: linke Klammer
-48 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Darf die Ente im Bett ein spannendes Buch lesen? | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
+48 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Darf Emma im Bett ein spannendes Buch lesen? | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
 49 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Lina hat nach der Schule ihren Opa angerufen. | hat: linke Klammer; angerufen: rechte Klammer | hat: rechte Klammer; angerufen: linke Klammer
-50 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Bruder muss Mia am Mittag von der Kita abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
+50 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Chor will der Kühlschrank am Abend singen. | will: linke Klammer; singen: rechte Klammer | will: rechte Klammer; singen: linke Klammer
 51 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofort will das Baby nach dem Essen einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
 52 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Einen Brief hat Frau Weber am Abend geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-53 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Katze übt jeden Tag im Garten Trompete. | übt: linke Klammer | übt: rechte Klammer
+53 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Noah übt jeden Tag im Garten Trompete. | übt: linke Klammer | übt: rechte Klammer
 54 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Lina möchte nach der Schule ihren Opa anrufen. | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
 55 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Mia holt am Mittag ihren Bruder von der Kita ab. | holt: linke Klammer; ab: rechte Klammer | holt: rechte Klammer; ab: linke Klammer
 56 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Mia am Mittag ihren Bruder von der Kita abgeholt? | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
 57 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend hat Frau Weber einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-58 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Ente darf im Bett ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
+58 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma darf im Bett ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
 59 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will das Baby nach dem Essen sofort einschlafen? | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
 60 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emil ist am Nachmittag mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-61 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Darf die Katze jeden Tag im Garten Trompete üben? | darf: linke Klammer; üben: rechte Klammer | darf: rechte Klammer; üben: linke Klammer
-62 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Ente liest im Bett ein spannendes Buch. | liest: linke Klammer | liest: rechte Klammer
+61 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Darf Noah jeden Tag im Garten Trompete üben? | darf: linke Klammer; üben: rechte Klammer | darf: rechte Klammer; üben: linke Klammer
+62 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma liest im Bett ein spannendes Buch. | liest: linke Klammer | liest: rechte Klammer
 63 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom hat am Samstag sein Zimmer aufgeräumt. | hat: linke Klammer; aufgeräumt: rechte Klammer | hat: rechte Klammer; aufgeräumt: linke Klammer
 64 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe bügelt heute im Keller eine Wolke. | bügelt: linke Klammer | bügelt: rechte Klammer
 65 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Singt der Kühlschrank am Abend im Chor? | singt: linke Klammer | singt: rechte Klammer
-66 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche kocht der Pinguin am Abend eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
-67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe hat der Pinguin am Abend in der Küche gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
+66 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche kocht Jonas am Abend eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
+67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe hat Jonas am Abend in der Küche gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
 ```
 
 ### Aufgabe nur-gebeugt
@@ -230,6 +232,18 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Erklärung: Nicht jeder Satz füllt beide Klammern.
 - Link: [../?via=tutor#weg-leer](../?via=tutor#weg-leer)
 
+### Aufgabe warten-aufs-ende
+
+- Aufgabe: Du hörst nur den Anfang: „Die Trainerin stellt am Montag nach dem Training die neue Spielerin …“ Warum weißt du noch nicht, was passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird. – Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn.
+  - ✗ Das Subjekt fehlt noch. Erst es sagt, wer etwas tut. – Das Subjekt ist schon da: „Die Trainerin“.
+  - ✗ Die Zeitangabe fehlt noch. Erst sie sagt, wann es geschieht. – „am Montag nach dem Training“ sagt schon, wann.
+- Lösung: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
+- Erklärung: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
+- Link: [../?via=tutor#warten-aufs-ende](../?via=tutor#warten-aufs-ende)
+
 ### Aufgabe klammer-ueben
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.
@@ -256,15 +270,15 @@ Nr. | Auftrag | Satz | Lösung | F12
 
 ```
 Nr. | Auftrag | Satz | Lösung | F12
-1 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat der Igel heute auf dem Dach getanzt? | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
+1 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Sofia heute im Garten getanzt? | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
 2 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Mia am Mittag ihren Bruder von der Kita abholen? | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
 3 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Mit dem Rad ist Emil am Nachmittag zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-4 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Igel hat heute auf dem Dach getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
+4 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofia hat heute im Garten getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
 5 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ruft Lina nach der Schule ihren Opa an? | ruft: linke Klammer; an: rechte Klammer | ruft: rechte Klammer; an: linke Klammer
-6 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Garten übt die Katze jeden Tag Trompete. | übt: linke Klammer | übt: rechte Klammer
+6 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Garten übt Noah jeden Tag Trompete. | übt: linke Klammer | übt: rechte Klammer
 7 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sein Zimmer räumt Tom am Samstag auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
-8 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby will nach dem Essen sofort einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
-9 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche kocht der Pinguin am Abend eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
+8 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kühlschrank will am Abend im Chor singen. | will: linke Klammer; singen: rechte Klammer | will: rechte Klammer; singen: linke Klammer
+9 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche kocht Jonas am Abend eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
 10 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will die Giraffe im Keller eine Wolke bügeln. | will: linke Klammer; bügeln: rechte Klammer | will: rechte Klammer; bügeln: linke Klammer
 11 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Herr Yilmaz hat am Freitag im Dorfladen Brot eingekauft. | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
 12 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Dorfladen kauft Herr Yilmaz am Freitag Brot ein. | kauft: linke Klammer; ein: rechte Klammer | kauft: rechte Klammer; ein: linke Klammer
@@ -272,55 +286,55 @@ Nr. | Auftrag | Satz | Lösung | F12
 14 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Gießt der Nachbar am Morgen die Blumen? | gießt: linke Klammer | gießt: rechte Klammer
 15 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Fährt Emil am Nachmittag mit dem Rad zum Schwimmbad? | fährt: linke Klammer | fährt: rechte Klammer
 16 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Bruder hat Mia am Mittag von der Kita abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-17 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe kocht der Pinguin am Abend in der Küche. | kocht: linke Klammer | kocht: rechte Klammer
+17 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe kocht Jonas am Abend in der Küche. | kocht: linke Klammer | kocht: rechte Klammer
 18 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend will der Kühlschrank im Chor singen. | will: linke Klammer; singen: rechte Klammer | will: rechte Klammer; singen: linke Klammer
-19 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will der Igel heute auf dem Dach tanzen? | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
+19 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Sofia heute im Garten tanzen? | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
 20 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofort will das Baby nach dem Essen einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
 21 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag hat Mia ihren Bruder von der Kita abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
 22 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe bügelt heute im Keller eine Wolke. | bügelt: linke Klammer | bügelt: rechte Klammer
-23 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita muss Mia am Mittag ihren Bruder abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
-24 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat der Pinguin am Abend in der Küche eine Suppe gekocht? | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
-25 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kaktus malt in der Pause ein Bild. | malt: linke Klammer | malt: rechte Klammer
-26 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Blumen soll der Nachbar am Morgen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
-27 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Pinguin hat am Abend in der Küche eine Suppe gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
-28 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Morgen soll der Nachbar die Blumen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
-29 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby ist nach dem Essen sofort eingeschlafen. | ist: linke Klammer; eingeschlafen: rechte Klammer | ist: rechte Klammer; eingeschlafen: linke Klammer
-30 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber möchte am Abend einen Brief schreiben. | möchte: linke Klammer; schreiben: rechte Klammer | möchte: rechte Klammer; schreiben: linke Klammer
-31 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Brot kauft Herr Yilmaz am Freitag im Dorfladen ein. | kauft: linke Klammer; ein: rechte Klammer | kauft: rechte Klammer; ein: linke Klammer
-32 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Samstag muss Tom sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-33 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Tom am Samstag sein Zimmer aufräumen? | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-34 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom räumt am Samstag sein Zimmer auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
-35 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend will der Pinguin in der Küche eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-36 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Nach dem Essen schläft das Baby sofort ein. | schläft: linke Klammer; ein: rechte Klammer | schläft: rechte Klammer; ein: linke Klammer
-37 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Mia am Mittag ihren Bruder von der Kita abgeholt? | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-38 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute hat der Igel auf dem Dach getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
-39 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad ist Emil am Nachmittag mit dem Rad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-40 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom muss am Samstag sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-41 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad fährt Emil am Nachmittag mit dem Rad. | fährt: linke Klammer | fährt: rechte Klammer
-42 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche will der Pinguin am Abend eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-43 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will der Igel auf dem Dach tanzen. | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
-44 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa möchte Lina nach der Schule anrufen. | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
-45 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ist Emil am Nachmittag mit dem Rad zum Schwimmbad gefahren? | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-46 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Lina nach der Schule ihren Opa angerufen? | hat: linke Klammer; angerufen: rechte Klammer | hat: rechte Klammer; angerufen: linke Klammer
-47 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat die Katze jeden Tag im Garten Trompete geübt? | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
-48 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe will heute im Keller eine Wolke bügeln. | will: linke Klammer; bügeln: rechte Klammer | will: rechte Klammer; bügeln: linke Klammer
-49 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Herr Yilmaz am Freitag im Dorfladen Brot eingekauft? | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
-50 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag muss Mia ihren Bruder von der Kita abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
-51 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend schreibt Frau Weber einen Brief. | schreibt: linke Klammer | schreibt: rechte Klammer
-52 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita hat Mia am Mittag ihren Bruder abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-53 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Bett darf die Ente ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
-54 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Emil am Nachmittag mit dem Rad zum Schwimmbad fahren? | will: linke Klammer; fahren: rechte Klammer | will: rechte Klammer; fahren: linke Klammer
-55 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend hat Frau Weber einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-56 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emil ist am Nachmittag mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-57 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Igel tanzt heute auf dem Dach. | tanzt: linke Klammer | tanzt: rechte Klammer
-58 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute tanzt der Igel auf dem Dach. | tanzt: linke Klammer | tanzt: rechte Klammer
-59 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch hat die Ente im Bett gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
-60 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Sonntag backt meine Schwester einen Kuchen. | backt: linke Klammer | backt: rechte Klammer
-61 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag ist Emil mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-62 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Ente darf im Bett ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
-63 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber hat am Abend einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-64 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Ente hat im Bett ein spannendes Buch gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
-65 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sein Zimmer hat Tom am Samstag aufgeräumt. | hat: linke Klammer; aufgeräumt: rechte Klammer | hat: rechte Klammer; aufgeräumt: linke Klammer
-66 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag fährt Emil mit dem Rad zum Schwimmbad. | fährt: linke Klammer | fährt: rechte Klammer
-67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Garten darf die Katze jeden Tag Trompete üben. | darf: linke Klammer; üben: rechte Klammer | darf: rechte Klammer; üben: linke Klammer
+23 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby will nach dem Essen sofort einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
+24 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita muss Mia am Mittag ihren Bruder abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
+25 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Jonas am Abend in der Küche eine Suppe gekocht? | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
+26 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kaktus malt in der Pause ein Bild. | malt: linke Klammer | malt: rechte Klammer
+27 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Blumen soll der Nachbar am Morgen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
+28 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Jonas hat am Abend in der Küche eine Suppe gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
+29 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Morgen soll der Nachbar die Blumen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
+30 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby ist nach dem Essen sofort eingeschlafen. | ist: linke Klammer; eingeschlafen: rechte Klammer | ist: rechte Klammer; eingeschlafen: linke Klammer
+31 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber möchte am Abend einen Brief schreiben. | möchte: linke Klammer; schreiben: rechte Klammer | möchte: rechte Klammer; schreiben: linke Klammer
+32 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Brot kauft Herr Yilmaz am Freitag im Dorfladen ein. | kauft: linke Klammer; ein: rechte Klammer | kauft: rechte Klammer; ein: linke Klammer
+33 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Samstag muss Tom sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
+34 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Tom am Samstag sein Zimmer aufräumen? | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
+35 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom räumt am Samstag sein Zimmer auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
+36 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend will Jonas in der Küche eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
+37 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Nach dem Essen schläft das Baby sofort ein. | schläft: linke Klammer; ein: rechte Klammer | schläft: rechte Klammer; ein: linke Klammer
+38 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Mia am Mittag ihren Bruder von der Kita abgeholt? | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
+39 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute hat Sofia im Garten getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
+40 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad ist Emil am Nachmittag mit dem Rad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
+41 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom muss am Samstag sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
+42 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad fährt Emil am Nachmittag mit dem Rad. | fährt: linke Klammer | fährt: rechte Klammer
+43 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche will Jonas am Abend eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
+44 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will Sofia im Garten tanzen. | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
+45 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa möchte Lina nach der Schule anrufen. | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
+46 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ist Emil am Nachmittag mit dem Rad zum Schwimmbad gefahren? | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
+47 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Lina nach der Schule ihren Opa angerufen? | hat: linke Klammer; angerufen: rechte Klammer | hat: rechte Klammer; angerufen: linke Klammer
+48 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Noah jeden Tag im Garten Trompete geübt? | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
+49 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe will heute im Keller eine Wolke bügeln. | will: linke Klammer; bügeln: rechte Klammer | will: rechte Klammer; bügeln: linke Klammer
+50 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Herr Yilmaz am Freitag im Dorfladen Brot eingekauft? | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
+51 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag muss Mia ihren Bruder von der Kita abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
+52 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend schreibt Frau Weber einen Brief. | schreibt: linke Klammer | schreibt: rechte Klammer
+53 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita hat Mia am Mittag ihren Bruder abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
+54 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Bett darf Emma ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
+55 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Emil am Nachmittag mit dem Rad zum Schwimmbad fahren? | will: linke Klammer; fahren: rechte Klammer | will: rechte Klammer; fahren: linke Klammer
+56 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend hat Frau Weber einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
+57 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emil ist am Nachmittag mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
+58 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofia tanzt heute im Garten. | tanzt: linke Klammer | tanzt: rechte Klammer
+59 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute tanzt Sofia im Garten. | tanzt: linke Klammer | tanzt: rechte Klammer
+60 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch hat Emma im Bett gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
+61 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Sonntag backt meine Schwester einen Kuchen. | backt: linke Klammer | backt: rechte Klammer
+62 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag ist Emil mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
+63 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma darf im Bett ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
+64 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber hat am Abend einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
+65 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma hat im Bett ein spannendes Buch gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
+66 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sein Zimmer hat Tom am Samstag aufgeräumt. | hat: linke Klammer; aufgeräumt: rechte Klammer | hat: rechte Klammer; aufgeräumt: linke Klammer
+67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag fährt Emil mit dem Rad zum Schwimmbad. | fährt: linke Klammer | fährt: rechte Klammer
 ```

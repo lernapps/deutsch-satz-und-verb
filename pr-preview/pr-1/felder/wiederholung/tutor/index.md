@@ -48,7 +48,7 @@ Kurz wiederholt: Hauptsatz und Nebensatz an der Stellung des Verbs unterscheiden
 In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Hauptsätze und Nebensätze an der Stellung
 des Verbs unterscheiden.**
 
-Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Die Ente **übt** heute.“ Im **Nebensatz** mit
+Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Emma **übt** heute.“ Im **Nebensatz** mit
 „weil“, „obwohl“ oder „wenn“ steht es am Ende: „…, weil sie singen **will**.“
 
 - Aufgabe `nebensatz-erkennen` (unten)

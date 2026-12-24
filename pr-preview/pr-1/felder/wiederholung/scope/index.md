@@ -1,6 +1,6 @@
 # Das brauchst du hier
 
-Die Wiederholungsseite frischt auf: Im Hauptsatz (Aussagesatz) steht das gebeugte Verb an zweiter Stelle, im Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Die Ente übt, weil sie singen will.“
+Die Wiederholungsseite frischt auf: Im Hauptsatz (Aussagesatz) steht das gebeugte Verb an zweiter Stelle, im Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Emma übt, weil sie im Chor singen will.“
 
 ## Gehört nicht dazu
 
