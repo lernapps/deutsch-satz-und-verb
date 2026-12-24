@@ -210,14 +210,10 @@ Nr. | Auftrag | Teile | Lösung | F1
 
 ### Aufgabe wird-subjekt
 
-- Aufgabe: Welche Wörter werden im Passiv zum Subjekt? „Am Morgen bringt der Bote den Nachbarn ein Paket.“
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ ein Paket – Es ist das Akkusativobjekt. Im Passiv: „Ein Paket wird den Nachbarn gebracht.“
-  - ✗ den Nachbarn – Frag „Wem?“. Das ist das Dativobjekt, es bleibt im Dativ.
-  - ✗ der Bote – Das ist das Subjekt im Aktiv. Im Passiv kommt es höchstens mit „von“ vor.
-- Lösung: ein Paket
-- Erklärung: Zum neuen Subjekt wird das Akkusativobjekt (Wen oder was?).
+- Aufgabe: „Am Morgen bringt der Bote den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: ein Paket – wird zum Subjekt; den Nachbarn – bleibt Objekt im Dativ; der Bote – fällt weg oder kommt mit „von“ dazu; bringt – wird zu „wird … gebracht“; Am Morgen – bleibt eine Zeitangabe
+- Erklärung: Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Am Morgen wird den Nachbarn ein Paket gebracht.“
 - Link: [../?via=tutor#wird-subjekt](../?via=tutor#wird-subjekt)
 
 ### Aufgabe passiv-bauen

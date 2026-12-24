@@ -404,14 +404,15 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ### Aufgabe wirklich-oder-nicht
 
-- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was stimmt?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lina hat viel geschlafen und ist jetzt wach. – Der Konjunktiv II dreht die Wirklichkeit um: Überleg, was in Wahrheit passiert ist.
   - ✓ Lina hat nicht genug geschlafen. – „hätte … geschlafen“ zeigt: Es war nicht so.
-  - ✗ Jemand erzählt, dass Lina geschlafen hat. – Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung.
-- Lösung: Lina hat nicht genug geschlafen.
-- Erklärung: Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war.
+  - ✗ Lina hat lange geschlafen. – Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?
+  - ✓ Lina ist jetzt nicht so wach, wie sie sein könnte. – Auch „wäre … wacher“ ist nur gedacht.
+  - ✗ Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat. – Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung.
+- Lösung: Lina hat nicht genug geschlafen.; Lina ist jetzt nicht so wach, wie sie sein könnte.
+- Erklärung: Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist.
 - Link: [../?via=tutor#wirklich-oder-nicht](../?via=tutor#wirklich-oder-nicht)
 
 ### Aufgabe bitte-wirkung

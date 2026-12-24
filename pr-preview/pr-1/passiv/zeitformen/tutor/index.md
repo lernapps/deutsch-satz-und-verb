@@ -89,6 +89,8 @@ zuerst auf die Zeit, dann auf die Zahl.
 
 - Aufgabe `zeit-gemischt` (unten)
 
+- Aufgabe `passiv-neu` (unten)
+
 - Aufgabe `saal-deuten` (unten)
 
 ### Aufgabe zeit-einstieg
@@ -419,6 +421,88 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 65 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Ein Ball traf die Lampe. | war · die Lampe · getroffen · von einem Ball · wurde · treffen · wurden | Die Lampe wurde von einem Ball getroffen. | Getroffen die Lampe wurde von einem Ball.
 66 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Der Hausmeister schließt die Türen ab. | werden · vom Hausmeister · die Türen · sind · abgeschlossen · wird · wurden | Die Türen werden vom Hausmeister abgeschlossen. | Abgeschlossen die Türen werden vom Hausmeister.
 67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Die Jury verleiht den Preis. | von der Jury · werden · wird · verliehen · der Preis · wurde · ist | Der Preis wird von der Jury verliehen. | Verliehen der Preis wird von der Jury.
+```
+
+### Aufgabe passiv-neu
+
+- Was zu tun ist: Das Kind baut einen Satz nach Auftrag neu: Es legt Karten in eine Zeile, manche bleiben übrig, und drückt „Prüfen“.
+- Aufgabe: „{Auftrag} Satz: „{Satz}“ Karten: {Karten}“
+- Antwortformat: Die gelegten Karten in ihrer Reihenfolge.
+- Was als richtig zählt: Eine der richtigen Reihenfolgen mit genau den nötigen Karten.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Karten in falscher Reihenfolge, zum Beispiel das gebeugte Verb an falscher Stelle.
+- Link zu Nummer n: `../?passiv-neu=n&via=tutor#passiv-neu`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Auftrag | Satz | Karten | Lösung | F1
+1 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch wusch das Auto. | wurde · vom Koch · das Auto · gewaschen · war · wird | Das Auto wurde vom Koch gewaschen. | Gewaschen das Auto wurde vom Koch.
+2 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater backte den Kuchen. | wird · der Kuchen · vom Vater · gebacken · wurde · war | Der Kuchen wurde vom Vater gebacken. | Gebacken der Kuchen wurde vom Vater.
+3 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar repariert den Zaun. | ist · repariert · wurde · vom Nachbarn · wird · der Zaun | Der Zaun wird vom Nachbarn repariert. | Repariert der Zaun wird vom Nachbarn.
+4 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar deckt den Tisch. | gedeckt · der Tisch · ist · wird · wurde · vom Nachbarn | Der Tisch wird vom Nachbarn gedeckt. | Gedeckt der Tisch wird vom Nachbarn.
+5 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin trägt den Korb. | getragen · ist · wurde · von der Köchin · wird · der Korb | Der Korb wird von der Köchin getragen. | Getragen der Korb wird von der Köchin.
+6 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin hat den Kuchen gebacken. | worden · hat · ist · gebacken · der Kuchen · geworden · von der Köchin | Der Kuchen ist von der Köchin gebacken worden. | Worden der Kuchen ist von der Köchin gebacken.
+7 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma deckt den Tisch. | wird · gedeckt · der Tisch · wurde · von Oma · ist | Der Tisch wird von Oma gedeckt. | Gedeckt der Tisch wird von Oma.
+8 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin hat die Suppe gekocht. | von der Köchin · geworden · worden · die Suppe · gekocht · ist · hat | Die Suppe ist von der Köchin gekocht worden. | Worden die Suppe ist von der Köchin gekocht.
+9 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch deckt den Tisch. | wird · vom Koch · der Tisch · gedeckt · ist · wurde | Der Tisch wird vom Koch gedeckt. | Gedeckt der Tisch wird vom Koch.
+10 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater kochte die Suppe. | gekocht · vom Vater · war · die Suppe · wird · wurde | Die Suppe wurde vom Vater gekocht. | Gekocht die Suppe wurde vom Vater.
+11 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma wäscht das Auto. | ist · wurde · wird · von Oma · gewaschen · das Auto | Das Auto wird von Oma gewaschen. | Gewaschen das Auto wird von Oma.
+12 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch deckt den Tisch. | ist · wurde · gedeckt · wird · der Tisch · vom Koch | Der Tisch wird vom Koch gedeckt. | Gedeckt der Tisch wird vom Koch.
+13 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch reparierte den Zaun. | repariert · war · der Zaun · wird · wurde · vom Koch | Der Zaun wurde vom Koch repariert. | Repariert der Zaun wurde vom Koch.
+14 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma hat die Suppe gekocht. | ist · hat · geworden · die Suppe · gekocht · worden · von Oma | Die Suppe ist von Oma gekocht worden. | Worden die Suppe ist von Oma gekocht.
+15 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin backt den Kuchen. | gebacken · ist · wird · wurde · von der Köchin · der Kuchen | Der Kuchen wird von der Köchin gebacken. | Gebacken der Kuchen wird von der Köchin.
+16 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar hat den Zaun repariert. | worden · repariert · vom Nachbarn · geworden · der Zaun · hat · ist | Der Zaun ist vom Nachbarn repariert worden. | Worden der Zaun ist vom Nachbarn repariert.
+17 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma backt den Kuchen. | gebacken · von Oma · der Kuchen · wird · wurde · ist | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
+18 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter hat den Korb getragen. | geworden · getragen · der Korb · von der Mutter · worden · ist · hat | Der Korb ist von der Mutter getragen worden. | Worden der Korb ist von der Mutter getragen.
+19 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater backt den Kuchen. | vom Vater · der Kuchen · wurde · gebacken · wird · ist | Der Kuchen wird vom Vater gebacken. | Gebacken der Kuchen wird vom Vater.
+20 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater reparierte den Zaun. | repariert · wurde · wird · vom Vater · der Zaun · war | Der Zaun wurde vom Vater repariert. | Repariert der Zaun wurde vom Vater.
+21 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter backt den Kuchen. | wird · von der Mutter · der Kuchen · wurde · gebacken · ist | Der Kuchen wird von der Mutter gebacken. | Gebacken der Kuchen wird von der Mutter.
+22 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar trägt den Korb. | vom Nachbarn · ist · wurde · der Korb · getragen · wird | Der Korb wird vom Nachbarn getragen. | Getragen der Korb wird vom Nachbarn.
+23 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch backt den Kuchen. | ist · wurde · vom Koch · gebacken · der Kuchen · wird | Der Kuchen wird vom Koch gebacken. | Gebacken der Kuchen wird vom Koch.
+24 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter trägt den Korb. | wurde · getragen · wird · von der Mutter · der Korb · ist | Der Korb wird von der Mutter getragen. | Getragen der Korb wird von der Mutter.
+25 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch repariert den Zaun. | vom Koch · wurde · wird · repariert · ist · der Zaun | Der Zaun wird vom Koch repariert. | Repariert der Zaun wird vom Koch.
+26 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin wäscht das Auto. | wird · ist · gewaschen · das Auto · von der Köchin · wurde | Das Auto wird von der Köchin gewaschen. | Gewaschen das Auto wird von der Köchin.
+27 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar wäscht das Auto. | wird · das Auto · gewaschen · wurde · ist · vom Nachbarn | Das Auto wird vom Nachbarn gewaschen. | Gewaschen das Auto wird vom Nachbarn.
+28 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma deckte den Tisch. | wird · wurde · war · von Oma · der Tisch · gedeckt | Der Tisch wurde von Oma gedeckt. | Gedeckt der Tisch wurde von Oma.
+29 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter wäscht das Auto. | gewaschen · von der Mutter · wurde · das Auto · wird · ist | Das Auto wird von der Mutter gewaschen. | Gewaschen das Auto wird von der Mutter.
+30 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin hat den Korb getragen. | worden · ist · hat · der Korb · geworden · getragen · von der Köchin | Der Korb ist von der Köchin getragen worden. | Worden der Korb ist von der Köchin getragen.
+31 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin trägt den Korb. | ist · wird · wurde · von der Köchin · der Korb · getragen | Der Korb wird von der Köchin getragen. | Getragen der Korb wird von der Köchin.
+32 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch reparierte den Zaun. | wurde · der Zaun · repariert · wird · vom Koch · war | Der Zaun wurde vom Koch repariert. | Repariert der Zaun wurde vom Koch.
+33 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin putzt das Fenster. | geputzt · ist · das Fenster · wird · wurde · von der Köchin | Das Fenster wird von der Köchin geputzt. | Geputzt das Fenster wird von der Köchin.
+34 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter hat den Korb getragen. | worden · hat · der Korb · von der Mutter · ist · getragen · geworden | Der Korb ist von der Mutter getragen worden. | Worden der Korb ist von der Mutter getragen.
+35 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater hat den Tisch gedeckt. | hat · gedeckt · vom Vater · der Tisch · geworden · worden · ist | Der Tisch ist vom Vater gedeckt worden. | Worden der Tisch ist vom Vater gedeckt.
+36 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater deckte den Tisch. | war · gedeckt · vom Vater · wird · wurde · der Tisch | Der Tisch wurde vom Vater gedeckt. | Gedeckt der Tisch wurde vom Vater.
+37 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar putzte das Fenster. | wird · vom Nachbarn · das Fenster · geputzt · war · wurde | Das Fenster wurde vom Nachbarn geputzt. | Geputzt das Fenster wurde vom Nachbarn.
+38 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch backte den Kuchen. | wird · war · der Kuchen · gebacken · vom Koch · wurde | Der Kuchen wurde vom Koch gebacken. | Gebacken der Kuchen wurde vom Koch.
+39 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin backte den Kuchen. | der Kuchen · von der Köchin · war · wurde · gebacken · wird | Der Kuchen wurde von der Köchin gebacken. | Gebacken der Kuchen wurde von der Köchin.
+40 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter backt den Kuchen. | von der Mutter · wurde · gebacken · der Kuchen · wird · ist | Der Kuchen wird von der Mutter gebacken. | Gebacken der Kuchen wird von der Mutter.
+41 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch kochte die Suppe. | gekocht · die Suppe · wurde · wird · war · vom Koch | Die Suppe wurde vom Koch gekocht. | Gekocht die Suppe wurde vom Koch.
+42 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater trägt den Korb. | vom Vater · der Korb · getragen · wird · ist · wurde | Der Korb wird vom Vater getragen. | Getragen der Korb wird vom Vater.
+43 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar hat den Kuchen gebacken. | ist · der Kuchen · vom Nachbarn · gebacken · geworden · worden · hat | Der Kuchen ist vom Nachbarn gebacken worden. | Worden der Kuchen ist vom Nachbarn gebacken.
+44 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma hat das Fenster geputzt. | geworden · worden · von Oma · das Fenster · ist · geputzt · hat | Das Fenster ist von Oma geputzt worden. | Worden das Fenster ist von Oma geputzt.
+45 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Nachbar wäscht das Auto. | vom Nachbarn · wird · gewaschen · wurde · ist · das Auto | Das Auto wird vom Nachbarn gewaschen. | Gewaschen das Auto wird vom Nachbarn.
+46 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch hat den Kuchen gebacken. | geworden · hat · der Kuchen · vom Koch · ist · gebacken · worden | Der Kuchen ist vom Koch gebacken worden. | Worden der Kuchen ist vom Koch gebacken.
+47 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter repariert den Zaun. | wird · von der Mutter · ist · repariert · der Zaun · wurde | Der Zaun wird von der Mutter repariert. | Repariert der Zaun wird von der Mutter.
+48 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma hat den Zaun repariert. | hat · von Oma · der Zaun · worden · ist · repariert · geworden | Der Zaun ist von Oma repariert worden. | Worden der Zaun ist von Oma repariert.
+49 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma hat die Suppe gekocht. | worden · hat · von Oma · geworden · ist · die Suppe · gekocht | Die Suppe ist von Oma gekocht worden. | Worden die Suppe ist von Oma gekocht.
+50 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma repariert den Zaun. | wurde · von Oma · der Zaun · ist · wird · repariert | Der Zaun wird von Oma repariert. | Repariert der Zaun wird von Oma.
+51 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater kocht die Suppe. | ist · wurde · gekocht · vom Vater · wird · die Suppe | Die Suppe wird vom Vater gekocht. | Gekocht die Suppe wird vom Vater.
+52 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter backte den Kuchen. | wird · gebacken · wurde · war · von der Mutter · der Kuchen | Der Kuchen wurde von der Mutter gebacken. | Gebacken der Kuchen wurde von der Mutter.
+53 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater hat das Fenster geputzt. | vom Vater · hat · geputzt · das Fenster · ist · worden · geworden | Das Fenster ist vom Vater geputzt worden. | Worden das Fenster ist vom Vater geputzt.
+54 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma deckt den Tisch. | wurde · gedeckt · ist · von Oma · der Tisch · wird | Der Tisch wird von Oma gedeckt. | Gedeckt der Tisch wird von Oma.
+55 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch wäscht das Auto. | vom Koch · gewaschen · ist · wird · das Auto · wurde | Das Auto wird vom Koch gewaschen. | Gewaschen das Auto wird vom Koch.
+56 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin trägt den Korb. | ist · getragen · wird · von der Köchin · wurde · der Korb | Der Korb wird von der Köchin getragen. | Getragen der Korb wird von der Köchin.
+57 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch deckte den Tisch. | wurde · war · der Tisch · vom Koch · wird · gedeckt | Der Tisch wurde vom Koch gedeckt. | Gedeckt der Tisch wurde vom Koch.
+58 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Koch hat den Tisch gedeckt. | gedeckt · worden · vom Koch · geworden · ist · der Tisch · hat | Der Tisch ist vom Koch gedeckt worden. | Worden der Tisch ist vom Koch gedeckt.
+59 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin reparierte den Zaun. | wurde · wird · repariert · war · von der Köchin · der Zaun | Der Zaun wurde von der Köchin repariert. | Repariert der Zaun wurde von der Köchin.
+60 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin hat das Fenster geputzt. | von der Köchin · geworden · worden · das Fenster · hat · ist · geputzt | Das Fenster ist von der Köchin geputzt worden. | Worden das Fenster ist von der Köchin geputzt.
+61 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater putzte das Fenster. | vom Vater · das Fenster · geputzt · wird · war · wurde | Das Fenster wurde vom Vater geputzt. | Geputzt das Fenster wurde vom Vater.
+62 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter repariert den Zaun. | von der Mutter · der Zaun · wird · repariert · wurde · ist | Der Zaun wird von der Mutter repariert. | Repariert der Zaun wird von der Mutter.
+63 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin trug den Korb. | getragen · wurde · war · von der Köchin · der Korb · wird | Der Korb wurde von der Köchin getragen. | Getragen der Korb wurde von der Köchin.
+64 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Mutter backte den Kuchen. | war · wurde · von der Mutter · wird · gebacken · der Kuchen | Der Kuchen wurde von der Mutter gebacken. | Gebacken der Kuchen wurde von der Mutter.
+65 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Die Köchin hat die Suppe gekocht. | gekocht · geworden · die Suppe · von der Köchin · ist · worden · hat | Die Suppe ist von der Köchin gekocht worden. | Worden die Suppe ist von der Köchin gekocht.
+66 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Der Vater deckte den Tisch. | vom Vater · wurde · gedeckt · der Tisch · wird · war | Der Tisch wurde vom Vater gedeckt. | Gedeckt der Tisch wurde vom Vater.
+67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. | Oma deckte den Tisch. | wird · gedeckt · der Tisch · von Oma · war · wurde | Der Tisch wurde von Oma gedeckt. | Gedeckt der Tisch wurde von Oma.
 ```
 
 ### Aufgabe saal-deuten

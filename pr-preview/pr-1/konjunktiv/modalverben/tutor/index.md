@@ -343,12 +343,8 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ### Aufgabe soll-wirkung
 
-- Aufgabe: In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde. – So verspricht sie nichts, was sie nicht sicher weiß.
-  - ✗ Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss. – Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat.
-  - ✗ Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist. – Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“.
-- Lösung: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
-- Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht.
+- Aufgabe: Vier Sätze über einen Spielplatz. Wie sicher ist sich, wer das schreibt? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Er soll im Mai öffnen. – Das habe ich nur gehört.; Er muss schon offen sein, ich höre Kinder. – Ich schließe es aus einem Anzeichen und bin fast sicher.; Er kann schon offen sein. – Möglich ist es, mehr weiß ich nicht.; Er ist seit gestern offen. – Ich stelle es als Tatsache hin.
+- Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz wie eine Tatsache.
 - Link: [../?via=tutor#soll-wirkung](../?via=tutor#soll-wirkung)
