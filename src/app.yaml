@@ -8,7 +8,7 @@ intro: |
   aus Sätzen ein Text wird. Die Sätze setzt die App immer neu zusammen. Manche sind ein bisschen verrückt: „Die
   Giraffe bügelt im Keller eine Wolke.“ Das Feldermodell prüft den Bau eines Satzes, nicht seinen Sinn.
 languages: [de]
-chapters: [felder]
+chapters: [felder, gruppen]
 scope:
   text: >-
     Die App zeigt mit dem Feldermodell, wie ein deutscher Satz gebaut ist: Vorfeld, linke Klammer, Mittelfeld, rechte

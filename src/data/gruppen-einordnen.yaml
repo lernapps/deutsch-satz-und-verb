@@ -1,0 +1,441 @@
+# Sätze für Einordnen im Kapitel „gruppen“, kuratiert. art = Block-Auswahl, stelle = markierter Teil.
+- {
+    id: "verbform-1",
+    art: "verbform",
+    satz: "Emma joggt, damit sie fit bleibt.",
+    stelle: "damit sie fit bleibt",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-2",
+    art: "verbform",
+    satz: "Ben bleibt zu Hause, weil er Fieber hat.",
+    stelle: "weil er Fieber hat",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-3",
+    art: "verbform",
+    satz: "Mia fragt, ob der Bus schon fährt.",
+    stelle: "ob der Bus schon fährt",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-4",
+    art: "verbform",
+    satz: "Emma joggt, um fit zu bleiben.",
+    stelle: "um fit zu bleiben",
+    loesung: "Infinitiv mit „zu“",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-5",
+    art: "verbform",
+    satz: "Ben geht, ohne sich zu verabschieden.",
+    stelle: "ohne sich zu verabschieden",
+    loesung: "Infinitiv mit „zu“",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-6",
+    art: "verbform",
+    satz: "Lina hofft, das Spiel zu gewinnen.",
+    stelle: "das Spiel zu gewinnen",
+    loesung: "Infinitiv mit „zu“",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-7",
+    art: "verbform",
+    satz: "Von der Sonne geweckt, steht Tim auf.",
+    stelle: "Von der Sonne geweckt",
+    loesung: "Partizip",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-8",
+    art: "verbform",
+    satz: "In eine Decke gewickelt, liest Oma Zeitung.",
+    stelle: "In eine Decke gewickelt",
+    loesung: "Partizip",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "verbform-9",
+    art: "verbform",
+    satz: "Laut lachend, kommt Mia herein.",
+    stelle: "Laut lachend",
+    loesung: "Partizip",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt, steht „zu“ dabei, oder ist es eine andere Form?",
+  }
+- {
+    id: "partizipform-1",
+    art: "partizipform",
+    satz: "Ole räumt auf, während er laut singt.",
+    stelle: "während er laut singt",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-2",
+    art: "partizipform",
+    satz: "Weil der Wecker klingelt, wacht Nina auf.",
+    stelle: "Weil der Wecker klingelt",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-3",
+    art: "partizipform",
+    satz: "Paul friert, obwohl er zwei Pullover trägt.",
+    stelle: "obwohl er zwei Pullover trägt",
+    loesung: "gebeugtes Verb",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-4",
+    art: "partizipform",
+    satz: "Freundlich winkend, steigt Tante Jo in den Zug.",
+    stelle: "Freundlich winkend",
+    loesung: "Partizip I",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-5",
+    art: "partizipform",
+    satz: "Fröhlich pfeifend, kocht Opa eine Suppe.",
+    stelle: "Fröhlich pfeifend",
+    loesung: "Partizip I",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-6",
+    art: "partizipform",
+    satz: "Auf einem Bein hüpfend, holt Lia die Zeitung.",
+    stelle: "Auf einem Bein hüpfend",
+    loesung: "Partizip I",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-7",
+    art: "partizipform",
+    satz: "Vom Regen überrascht, laufen wir ins Haus.",
+    stelle: "Vom Regen überrascht",
+    loesung: "Partizip II",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-8",
+    art: "partizipform",
+    satz: "Von der Reise erschöpft, schläft Ali sofort ein.",
+    stelle: "Von der Reise erschöpft",
+    loesung: "Partizip II",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "partizipform-9",
+    art: "partizipform",
+    satz: "Gut ausgerüstet, beginnt die Klasse die Wanderung.",
+    stelle: "Gut ausgerüstet",
+    loesung: "Partizip II",
+    hinweis: "Schau auf das Verb im markierten Teil: Richtet es sich nach einem Subjekt? Wenn nicht: Ist es der Infinitiv mit angehängtem „d“?",
+  }
+- {
+    id: "gruppe-1",
+    art: "gruppe",
+    satz: "Jana rennt los, weil der Bus schon kommt.",
+    stelle: "weil der Bus schon kommt",
+    loesung: "Nebensatz",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-2",
+    art: "gruppe",
+    satz: "Obwohl er müde ist, liest Finn weiter.",
+    stelle: "Obwohl er müde ist",
+    loesung: "Nebensatz",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-3",
+    art: "gruppe",
+    satz: "Sofia spart, damit sie ein Rad kaufen kann.",
+    stelle: "damit sie ein Rad kaufen kann",
+    loesung: "Nebensatz",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-4",
+    art: "gruppe",
+    satz: "Noah verspricht, dass er pünktlich kommt.",
+    stelle: "dass er pünktlich kommt",
+    loesung: "Nebensatz",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-5",
+    art: "gruppe",
+    satz: "Jana rennt los, um den Bus zu erwischen.",
+    stelle: "um den Bus zu erwischen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-6",
+    art: "gruppe",
+    satz: "Noah verspricht, pünktlich zu kommen.",
+    stelle: "pünktlich zu kommen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-7",
+    art: "gruppe",
+    satz: "Anstatt zu schlafen, liest Finn weiter.",
+    stelle: "Anstatt zu schlafen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-8",
+    art: "gruppe",
+    satz: "Lina hofft, zu gewinnen.",
+    stelle: "zu gewinnen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-9",
+    art: "gruppe",
+    satz: "Lina will das Spiel unbedingt gewinnen.",
+    stelle: "gewinnen",
+    loesung: "Teil des Prädikats",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-10",
+    art: "gruppe",
+    satz: "Tom muss heute noch sein Zimmer aufräumen.",
+    stelle: "aufräumen",
+    loesung: "Teil des Prädikats",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-11",
+    art: "gruppe",
+    satz: "Du brauchst heute nicht zu kochen.",
+    stelle: "zu kochen",
+    loesung: "Teil des Prädikats",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "gruppe-12",
+    art: "gruppe",
+    satz: "Der Hund scheint tief zu schlafen.",
+    stelle: "zu schlafen",
+    loesung: "Teil des Prädikats",
+    hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
+  }
+- {
+    id: "umbaubar-1",
+    art: "umbaubar",
+    satz: "Emma joggt, damit sie fit bleibt.",
+    stelle: "damit sie fit bleibt",
+    loesung: "ja, mit „um … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-2",
+    art: "umbaubar",
+    satz: "Ali liest leise, damit er alles versteht.",
+    stelle: "damit er alles versteht",
+    loesung: "ja, mit „um … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-3",
+    art: "umbaubar",
+    satz: "Sofia spart, damit sie ein Rad kaufen kann.",
+    stelle: "damit sie ein Rad kaufen kann",
+    loesung: "ja, mit „um … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-4",
+    art: "umbaubar",
+    satz: "Ben geht, ohne dass er sich verabschiedet.",
+    stelle: "ohne dass er sich verabschiedet",
+    loesung: "ja, mit „ohne … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-5",
+    art: "umbaubar",
+    satz: "Mia überquert die Straße, ohne dass sie nach links schaut.",
+    stelle: "ohne dass sie nach links schaut",
+    loesung: "ja, mit „ohne … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-6",
+    art: "umbaubar",
+    satz: "Paul antwortet, ohne dass er lange überlegt.",
+    stelle: "ohne dass er lange überlegt",
+    loesung: "ja, mit „ohne … zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-7",
+    art: "umbaubar",
+    satz: "Lina hofft, dass sie das Spiel gewinnt.",
+    stelle: "dass sie das Spiel gewinnt",
+    loesung: "ja, nur mit „zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-8",
+    art: "umbaubar",
+    satz: "Noah verspricht, dass er pünktlich kommt.",
+    stelle: "dass er pünktlich kommt",
+    loesung: "ja, nur mit „zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-9",
+    art: "umbaubar",
+    satz: "Nele freut sich, dass sie Oma besucht.",
+    stelle: "dass sie Oma besucht",
+    loesung: "ja, nur mit „zu“",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-10",
+    art: "umbaubar",
+    satz: "Papa stellt den Wecker, damit Tom rechtzeitig aufsteht.",
+    stelle: "damit Tom rechtzeitig aufsteht",
+    loesung: "nein, verschiedene Subjekte",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-11",
+    art: "umbaubar",
+    satz: "Lina gießt die Blumen, damit sie nicht vertrocknen.",
+    stelle: "damit sie nicht vertrocknen",
+    loesung: "nein, verschiedene Subjekte",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-12",
+    art: "umbaubar",
+    satz: "Ben schleicht hinaus, ohne dass seine Eltern es merken.",
+    stelle: "ohne dass seine Eltern es merken",
+    loesung: "nein, verschiedene Subjekte",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "umbaubar-13",
+    art: "umbaubar",
+    satz: "Oma hofft, dass ihr Enkel bald anruft.",
+    stelle: "dass ihr Enkel bald anruft",
+    loesung: "nein, verschiedene Subjekte",
+    hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
+  }
+- {
+    id: "drei-1",
+    art: "drei",
+    satz: "Ole räumt auf, während er laut singt.",
+    stelle: "während er laut singt",
+    loesung: "Nebensatz",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-2",
+    art: "drei",
+    satz: "Weil er nichts Böses ahnt, öffnet Paul die Tür.",
+    stelle: "Weil er nichts Böses ahnt",
+    loesung: "Nebensatz",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-3",
+    art: "drei",
+    satz: "Tim ist schon wach, bevor der Wecker klingelt.",
+    stelle: "bevor der Wecker klingelt",
+    loesung: "Nebensatz",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-4",
+    art: "drei",
+    satz: "Nina bleibt am Fenster, obwohl es zieht.",
+    stelle: "obwohl es zieht",
+    loesung: "Nebensatz",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-5",
+    art: "drei",
+    satz: "Ole öffnet das Fenster, um zu lüften.",
+    stelle: "um zu lüften",
+    loesung: "Infinitivgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-6",
+    art: "drei",
+    satz: "Ohne ein Wort zu sagen, geht Ida hinaus.",
+    stelle: "Ohne ein Wort zu sagen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-7",
+    art: "drei",
+    satz: "Paul vergisst oft, die Tür zu schließen.",
+    stelle: "die Tür zu schließen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-8",
+    art: "drei",
+    satz: "Tim versucht, früher aufzustehen.",
+    stelle: "früher aufzustehen",
+    loesung: "Infinitivgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-9",
+    art: "drei",
+    satz: "Laut singend, räumt Ole auf.",
+    stelle: "Laut singend",
+    loesung: "Partizipgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-10",
+    art: "drei",
+    satz: "Nichts Böses ahnend, öffnet Paul die Tür.",
+    stelle: "Nichts Böses ahnend",
+    loesung: "Partizipgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-11",
+    art: "drei",
+    satz: "Ganz in Decken verpackt, sitzt Oma auf dem Balkon.",
+    stelle: "Ganz in Decken verpackt",
+    loesung: "Partizipgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }
+- {
+    id: "drei-12",
+    art: "drei",
+    satz: "Vom Lärm geweckt, bellt der Hund.",
+    stelle: "Vom Lärm geweckt",
+    loesung: "Partizipgruppe",
+    hinweis: "Such im markierten Teil das Verb: Ist es gebeugt, ein Infinitiv mit „zu“ oder ein Partizip?",
+  }

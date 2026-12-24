@@ -1,0 +1,231 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Infinitivgruppen
+description: "Infinitivgruppen erkennen und prüfen, wann man einen Nebensatz zu einer Gruppe umbauen kann."
+competencies: [infinitiv-und-partizipgruppen]
+scope: >-
+  Die Seite zeigt Infinitivgruppen: ein Infinitiv mit „zu“ und was zu ihm gehört, oft mit „um“, „ohne“ oder
+  „anstatt“. Sie haben kein gebeugtes Verb und kein eigenes Subjekt; wer etwas tut, sagt der Hauptsatz, meist mit
+  seinem Subjekt, bei Verben wie „bitten“ mit dem Objekt. Proben: gebeugte Verben zählen; vor dem Umbau eines
+  Nebensatzes prüfen, ob beide Teile dasselbe Subjekt haben. Beispiel: „Emma joggt, um fit zu bleiben.“ Nach „will“,
+  „muss“ (Infinitiv ohne „zu“), „scheint“ und „braucht nicht“ gehört der Infinitiv zum Prädikat. Manche Bücher nennen
+  die Infinitivgruppe einen infiniten Nebensatz (Nebensatz ohne gebeugtes Verb). Typische Fehler: die Gruppe für
+  einen Nebensatz mit gebeugtem Verb halten; umbauen, obwohl die Subjekte verschieden sind.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welches Verb steckt darin?
+    blocks:
+      - type: text
+        text: |
+          Ein **gebeugtes Verb** richtet sich nach dem Subjekt: „sie joggt“. Der **Infinitiv** ist die Grundform:
+          „joggen“. Ein **Partizip** ist eine Form wie „geweckt“ oder „lachend“. Schau genau hin und wähle für jeden
+          markierten Teil.
+      - type: vue-component
+        id: verbform-einstieg
+        component: Einordnen
+        props:
+          saetze: { data: gruppen-einordnen }
+          kategorien: ["gebeugtes Verb", "Infinitiv mit „zu“", "Partizip"]
+          frage: Welches Verb steckt im markierten Teil?
+          art: verbform
+          runde: 1
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Partizip", seed: 1 }
+          rejected:
+            - { answer: "gebeugtes Verb", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Eine Gruppe ist kein Nebensatz mit gebeugtem Verb
+    blocks:
+      - type: table
+        caption: Nebensatz und Infinitivgruppe im Vergleich
+        header: [Satz, gebeugte Verben]
+        rows:
+          - ["Emma joggt, **damit sie fit bleibt**.", "joggt, bleibt (zwei)"]
+          - ["Emma joggt, **um fit zu bleiben**.", "joggt (eins)"]
+      - type: definition
+        term: Infinitivgruppe
+        explanation: "Ein Infinitiv mit „zu“ und alles, was zu ihm gehört: „um fit zu bleiben“."
+      - type: text
+        text: |
+          Die Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. Manche Bücher nennen sie
+          „infiniten Nebensatz“.
+
+          **Probe: Zähl die gebeugten Verben.**
+
+          Bei trennbaren Verben steht „zu“ mitten im Wort: „anrufen“ wird „an**zu**rufen“. Am Anfang der Gruppe steht
+          oft ein Wort, das die Beziehung zeigt: **um … zu** (Zweck: wozu?), **ohne … zu** (etwas passiert nicht),
+          **anstatt … zu** (etwas anderes passiert).
+
+          Steht die Gruppe vorn, ist sie eine Karte im Vorfeld. Danach kommt sofort das gebeugte Verb: „Um fit zu
+          bleiben, **joggt** Emma.“
+      - type: text
+        text: |
+          **Nicht jeder Infinitiv bildet eine Gruppe.** In „Lina will ihren Opa **anrufen**“ bilden „will“ und
+          „anrufen“ zusammen das Prädikat. So ist es auch bei „Du brauchst nicht **zu kochen**“ und „Er scheint
+          **zu schlafen**“: Hier hängt der Infinitiv fest an „brauchst“ und „scheint“.
+  - type: section
+    id: subjekt
+    title: Wer tut es? Die Subjektprobe
+    blocks:
+      - type: text
+        text: |
+          Einen Nebensatz baust du nur um, wenn **beide Teile dasselbe Subjekt** haben.
+
+          Ja: „Emma joggt, damit **sie** fit bleibt.“ Sie ist Emma, also: „Emma joggt, um fit zu bleiben.“
+
+          Nein: „Papa stellt den Wecker, damit **Tom** aufsteht.“ Aus „Papa stellt den Wecker, um aufzustehen“ würde
+          Papa, der aufsteht. Der Sinn wäre falsch.
+
+          Achte auf Pronomen wie „sie“: Sie können jemand anderen meinen, zum Beispiel „Lina gießt die Blumen, damit
+          sie nicht vertrocknen“. Hier sind „sie“ die Blumen.
+      - type: table
+        caption: Aus dem Nebensatz wird die Gruppe (nur bei gleichem Subjekt)
+        header: [Nebensatz mit, Gruppe mit]
+        rows:
+          - [damit, um … zu]
+          - [ohne dass, ohne … zu]
+          - [anstatt dass, anstatt … zu]
+          - [dass, zu]
+      - type: text
+        text: |
+          Nach einigen Verben wie „bitten“ oder „raten“ tut nicht das Subjekt das, was in der Gruppe steht, sondern
+          die angesprochene Person: „Ich bitte **dich**, leise zu sein“ heißt: Du sollst leise sein.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Eine Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. Bevor du umbaust, frag:
+              **Wer tut es in beiden Teilen?** Sind es zwei verschiedene, bleibt der Nebensatz.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: number
+        id: verben-zaehlen
+        text: "Wie viele gebeugte Verben hat der Satz: „Ohne auf die Uhr zu schauen, liest Mia ihr Buch zu Ende.“?"
+        answer: 1
+        tolerance: 0
+        mistakes:
+          - { answer: 2, message: "Prüf „zu schauen“: Richtet sich die Form nach einem Subjekt?" }
+          - { answer: 3, message: "Ist „zu Ende“ überhaupt ein Verb? Schau auf die Großschreibung." }
+        explanation: Nur „liest“ ist gebeugt. „zu schauen“ ist ein Infinitiv, „zu Ende“ enthält ein Nomen.
+      - type: vue-component
+        id: gruppe-oder
+        component: Einordnen
+        props:
+          saetze: { data: gruppen-einordnen }
+          kategorien: ["Nebensatz", "Infinitivgruppe", "Teil des Prädikats"]
+          frage: Was ist der markierte Teil?
+          art: gruppe
+          runde: 2
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Nebensatz", seed: 2 }
+          rejected:
+            - { answer: "Infinitivgruppe", seed: 2 }
+      - type: single-choice
+        id: wer-giesst
+        text: "„Oma bittet Tom, die Blumen zu gießen.“ Wer soll gießen?"
+        options:
+          - text: Oma
+            correct: false
+            info: "Schau auf das Verb im Hauptsatz: Wer wird gebeten?"
+          - text: Tom
+            correct: true
+            info: Nach „bitten“ tut die angesprochene Person, was in der Gruppe steht.
+          - text: Oma und Tom zusammen
+            correct: false
+            info: Jemand bittet, und jemand soll etwas tun. Das sind zwei Rollen.
+        explanation: Nach „bitten“ und „raten“ gehört die Gruppe zum Objekt, nicht zum Subjekt.
+      - type: single-choice
+        id: komisch
+        text: "„Die Lehrerin gibt viele Übungen auf, um sicherer zu werden.“ Warum liest sich der Satz seltsam?"
+        options:
+          - text: Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden.
+            correct: true
+            info: Gemeint sind wohl die Kinder. Dafür braucht man einen Nebensatz mit eigenem Subjekt.
+          - text: Nach „um“ muss ein gebeugtes Verb stehen, hier steht aber ein Infinitiv.
+            correct: false
+            info: "„um … zu“ steht gerade mit dem Infinitiv."
+          - text: "„sicherer zu werden“ ist ein Nebensatz, der vor dem Hauptsatz stehen muss."
+            correct: false
+            info: Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
+        explanation: "Besser: „…, damit die Kinder sicherer werden.“"
+      - type: vue-component
+        id: umbaubar
+        component: Einordnen
+        props:
+          saetze: { data: gruppen-einordnen }
+          kategorien: ["ja, mit „um … zu“", "ja, mit „ohne … zu“", "ja, nur mit „zu“", "nein, verschiedene Subjekte"]
+          frage: Kannst du den markierten Nebensatz zu einer Infinitivgruppe machen?
+          art: umbaubar
+          runde: 3
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "ja, mit „um … zu“", seed: 1 }
+          rejected:
+            - { answer: "ja, mit „ohne … zu“", seed: 1 }
+      - type: vue-component
+        id: zur-gruppe
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: inf-bauen
+          runde: 1
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 7, 3, 6], seed: 1 }
+          rejected:
+            - { answer: [6, 0, 1, 7, 3], seed: 1 }
+      - type: vue-component
+        id: zum-nebensatz
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: inf-ns
+          runde: 2
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 3, 1, 5, 2, 8], seed: 2 }
+          rejected:
+            - { answer: [8, 6, 3, 1, 5, 2], seed: 2 }
+      - type: single-choice
+        id: gruppe-vorn
+        text: Welcher Satz ist richtig gebaut?
+        options:
+          - text: Um fit zu bleiben, Emma joggt jeden Morgen.
+            correct: false
+            info: "Die Gruppe füllt schon das Vorfeld. Was steht dann direkt danach?"
+          - text: Um fit zu bleiben, joggt Emma jeden Morgen.
+            correct: true
+            info: Die Gruppe ist eine Karte im Vorfeld, danach kommt das gebeugte Verb.
+          - text: Um fit bleiben zu, joggt Emma jeden Morgen.
+            correct: false
+            info: "Wo steht „zu“ beim Infinitiv?"
+        explanation: Eine Infinitivgruppe vorn zählt wie ein Satzglied.
+      - type: single-choice
+        id: gruppe-wirkung
+        text: "„Um den letzten Zug noch zu erwischen, rennt Jana los.“ Was ist anders als bei „Jana rennt los, um den letzten Zug noch zu erwischen“?"
+        options:
+          - text: Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut.
+            correct: true
+            info: Die Gruppe im Vorfeld stellt das Ziel an den Anfang und macht neugierig.
+          - text: Im ersten Satz rennt der Zug, im zweiten Jana.
+            correct: false
+            info: In beiden Sätzen ist Jana das Subjekt. Die Gruppe hat kein eigenes.
+          - text: Nur im zweiten Satz erwischt Jana den Zug wirklich.
+            correct: false
+            info: Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
+        explanation: Die Stellung ändert nicht den Inhalt, sondern was zuerst kommt.
