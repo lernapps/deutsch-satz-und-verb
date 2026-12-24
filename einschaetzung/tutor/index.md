@@ -42,69 +42,75 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Die Satzklammer“ · Aufgaben A1
-- „Vorfeld, Mittelfeld, Nachfeld“ · Aufgaben A2
-- „Der Nebensatz im Feldermodell“ · Aufgaben A3
+- „Die Satzklammer“ · nicht abgefragt
+- „Vorfeld, Mittelfeld, Nachfeld“ · Aufgaben A1, A2
+- „Der Nebensatz im Feldermodell“ · Aufgaben A3, A4
 
 ### Kapitel „Gliedsätze“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Adverbialsätze“ · Aufgaben A4
-- „Satzglied und Gliedsatz tauschen“ · nicht abgefragt
+- „Adverbialsätze“ · Aufgaben A5, A6
+- „Satzglied und Gliedsatz tauschen“ · Aufgaben A7, A8
 - „Subjektsatz und Objektsatz“ · nicht abgefragt
-- „Subjekt und Objekt umformen“ · Aufgaben A5, A6
+- „Subjekt und Objekt umformen“ · nicht abgefragt
 
 ### Kapitel „Infinitiv- und Partizipgruppen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Infinitivgruppen“ · Aufgaben A7, A8
-- „Partizipgruppen“ · Aufgaben A9
+- „Infinitivgruppen“ · Aufgaben A9, A10
+- „Partizipgruppen“ · Aufgaben A11, A12
 
 ### Kapitel „Textzusammenhang“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Verweiswörter“ · Aufgaben A10
-- „Sätze verknüpfen“ · Aufgaben A11
-- „Klarer Bezug“ · Aufgaben A12
+- „Verweiswörter“ · Aufgaben A13, A14
+- „Sätze verknüpfen“ · nicht abgefragt
+- „Klarer Bezug“ · Aufgaben A15, A16
 
 ### Kapitel „Aktiv und Passiv“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Vom Aktiv zum Passiv“ · Aufgaben A13
-- „Passiv in vier Zeiten“ · Aufgaben A14
-- „Wann Passiv?“ · Aufgaben A15
+- „Vom Aktiv zum Passiv“ · nicht abgefragt
+- „Passiv in vier Zeiten“ · Aufgaben A17, A18
+- „Wann Passiv?“ · Aufgaben A19, A20
 
 ### Kapitel „Modalverben und Konjunktiv“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Modalverben“ · Aufgaben A16
-- „Den Konjunktiv II bilden“ · Aufgaben A17
+- „Modalverben“ · nicht abgefragt
+- „Den Konjunktiv II bilden“ · Aufgaben A21, A22
 - „Wunsch, Bedingung, Bitte“ · nicht abgefragt
 - „Indirekte Rede“ · nicht abgefragt
-- „Indirekte Rede anpassen“ · Aufgaben A18
+- „Indirekte Rede anpassen“ · Aufgaben A23, A24
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe klammer-ueben der Seite „Die Satzklammer“
+- A1: Aufgabe leer-ueben der Seite „Vorfeld, Mittelfeld, Nachfeld“
 - A2: Aufgabe leer-ueben der Seite „Vorfeld, Mittelfeld, Nachfeld“
 - A3: Aufgabe alles-gemischt der Seite „Der Nebensatz im Feldermodell“
-- A4: Aufgabe bedeutung-ueben der Seite „Adverbialsätze“
-- A5: Aufgabe so-satz-ueben der Seite „Subjekt und Objekt umformen“
-- A6: Aufgabe ersatzprobe-gemischt der Seite „Subjekt und Objekt umformen“
-- A7: Aufgabe gruppe-oder der Seite „Infinitivgruppen“
-- A8: Aufgabe zum-nebensatz der Seite „Infinitivgruppen“
-- A9: Aufgabe drei-gemischt der Seite „Partizipgruppen“
-- A10: Aufgabe bezug-pronomen der Seite „Verweiswörter“
-- A11: Aufgabe wahl-adverb der Seite „Sätze verknüpfen“
-- A12: Aufgabe misch-text der Seite „Klarer Bezug“
-- A13: Aufgabe erkennen der Seite „Vom Aktiv zum Passiv“
-- A14: Aufgabe zeit-bauen der Seite „Passiv in vier Zeiten“
-- A15: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
-- A16: Aufgabe modal-bedeutung der Seite „Modalverben“
-- A17: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“
-- A18: Aufgabe anpassen-bauen der Seite „Indirekte Rede anpassen“
+- A4: Aufgabe alles-gemischt der Seite „Der Nebensatz im Feldermodell“
+- A5: Aufgabe bedeutung-ueben der Seite „Adverbialsätze“
+- A6: Aufgabe bedeutung-ueben der Seite „Adverbialsätze“
+- A7: Aufgabe umform-neu der Seite „Satzglied und Gliedsatz tauschen“
+- A8: Aufgabe umform-neu der Seite „Satzglied und Gliedsatz tauschen“
+- A9: Aufgabe zur-gruppe-neu der Seite „Infinitivgruppen“
+- A10: Aufgabe zur-gruppe-neu der Seite „Infinitivgruppen“
+- A11: Aufgabe drei-gemischt der Seite „Partizipgruppen“
+- A12: Aufgabe drei-gemischt der Seite „Partizipgruppen“
+- A13: Aufgabe bezug-pronomen der Seite „Verweiswörter“
+- A14: Aufgabe bezug-pronomen der Seite „Verweiswörter“
+- A15: Aufgabe misch-text der Seite „Klarer Bezug“
+- A16: Aufgabe misch-text der Seite „Klarer Bezug“
+- A17: Aufgabe zeit-gemischt der Seite „Passiv in vier Zeiten“
+- A18: Aufgabe zeit-gemischt der Seite „Passiv in vier Zeiten“
+- A19: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
+- A20: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
+- A21: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“
+- A22: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“
+- A23: Aufgabe anpassen-bauen der Seite „Indirekte Rede anpassen“
+- A24: Aufgabe anpassen-bauen der Seite „Indirekte Rede anpassen“

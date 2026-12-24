@@ -60,7 +60,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Infinitivgruppen“ · Aufgaben A1, A2
-- „Partizipgruppen“ · Aufgaben A3
+- „Partizipgruppen“ · Aufgaben A3, A4
 
 ### Kapitel „Textzusammenhang“
 
@@ -90,6 +90,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe gruppe-oder der Seite „Infinitivgruppen“
-- A2: Aufgabe zum-nebensatz der Seite „Infinitivgruppen“
+- A1: Aufgabe zur-gruppe-neu der Seite „Infinitivgruppen“
+- A2: Aufgabe zur-gruppe-neu der Seite „Infinitivgruppen“
 - A3: Aufgabe drei-gemischt der Seite „Partizipgruppen“
+- A4: Aufgabe drei-gemischt der Seite „Partizipgruppen“

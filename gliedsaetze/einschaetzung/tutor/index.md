@@ -50,10 +50,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Adverbialsätze“ · Aufgaben A1
-- „Satzglied und Gliedsatz tauschen“ · nicht abgefragt
+- „Adverbialsätze“ · Aufgaben A1, A2
+- „Satzglied und Gliedsatz tauschen“ · Aufgaben A3, A4
 - „Subjektsatz und Objektsatz“ · nicht abgefragt
-- „Subjekt und Objekt umformen“ · Aufgaben A2, A3
+- „Subjekt und Objekt umformen“ · nicht abgefragt
 
 ### Kapitel „Infinitiv- und Partizipgruppen“
 
@@ -91,5 +91,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe bedeutung-ueben der Seite „Adverbialsätze“
-- A2: Aufgabe so-satz-ueben der Seite „Subjekt und Objekt umformen“
-- A3: Aufgabe ersatzprobe-gemischt der Seite „Subjekt und Objekt umformen“
+- A2: Aufgabe bedeutung-ueben der Seite „Adverbialsätze“
+- A3: Aufgabe umform-neu der Seite „Satzglied und Gliedsatz tauschen“
+- A4: Aufgabe umform-neu der Seite „Satzglied und Gliedsatz tauschen“
