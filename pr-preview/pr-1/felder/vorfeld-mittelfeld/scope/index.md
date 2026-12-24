@@ -5,7 +5,9 @@ Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klamme
 ## Gehört nicht dazu
 
 - Nebensätze mit Relativpronomen oder Fragewort im Feldermodell
-- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) vor dem Vorfeld
+- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
+- Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Fragen und Aufforderungen in der indirekten Rede
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

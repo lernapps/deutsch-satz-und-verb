@@ -1,6 +1,6 @@
 # Satz und Verb
 
-Die App zeigt mit dem Feldermodell, wie ein deutscher Satz gebaut ist: Vorfeld, linke Klammer, Mittelfeld, rechte Klammer, Nachfeld. Die Teile des Prädikats bilden die Klammer.
+Die App zeigt, wie deutsche Sätze gebaut sind: mit dem Feldermodell (Vorfeld, linke Klammer, Mittelfeld, rechte Klammer, Nachfeld), mit Adverbial-, Subjekt- und Objektsätzen, mit Infinitiv- und Partizipgruppen, mit Verweis- und Verknüpfungswörtern im Text, mit Aktiv und Passiv, Modalverben, Konjunktiv und indirekter Rede.
 
 ## Das Feldermodell
 
@@ -20,8 +20,90 @@ Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klamme
 
 Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht in der linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz ist eine Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist. Steht er im Vorfeld, folgt das gebeugte Verb des Hauptsatzes sofort: „Weil Opa Geburtstag hat, backt meine Schwester einen Kuchen.“ Typischer Fehler: das gebeugte Verb im Nebensatz wie im Hauptsatz an die zweite Stelle setzen.
 
+## Gliedsätze
+
+### Das brauchst du hier
+
+Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art und Weise oder Grund an (Frage: Wann? Wo? Wie? Warum?). Objekte erfragt man mit „Wen oder was?“ (Akkusativ), „Wem?“ (Dativ) oder „Wessen?“ (Genitiv). Ein Satzgefüge besteht aus Hauptsatz und Nebensatz, eine Satzreihe aus zwei Hauptsätzen. Beispiel: „Lina liest, weil sie Zeit hat.“
+
+### Adverbialsätze
+
+Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Fünf Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
+
+### Satzglied und Gliedsatz tauschen
+
+Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen des Regens“ und „weil es regnet“, „trotz“ und „obwohl“, „nach dem Essen“ und „nachdem wir gegessen haben“, „bei Regen“ und „wenn es regnet“, „zum Lesen“ und „damit sie lesen kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz. Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
+
+### Subjektsatz und Objektsatz
+
+Die Seite zeigt Subjektsatz (Frage: Wer oder was?) und Objektsatz (Wen oder was? Wem?). Gliedsätze können mit dass, ob, wer, was, wann, wie beginnen. Ersatzprobe: Ein Satzglied mit derselben Rolle tritt an die Stelle des Gliedsatzes. Das Wort „es“ kann als Platzhalter für den nachgestellten Subjektsatz stehen. Beispiel: „Dass Mia hilft, freut alle.“ → „Mias Hilfe freut alle.“ Typischer Fehler: jeden dass-Satz für einen Objektsatz halten.
+
+### Subjekt und Objekt umformen
+
+Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+
+## Infinitiv- und Partizipgruppen
+
+### Das brauchst du hier
+
+Die Wiederholungsseite frischt auf: Eine Satzreihe verbindet Hauptsätze, ein Satzgefüge verbindet Hauptsatz und Nebensatz. Beispiele: „Ich lese, und Tom malt.“ (Satzreihe), „Ich lese, während Tom malt.“ (Satzgefüge).
+
+### Infinitivgruppen
+
+Die Seite zeigt Infinitivgruppen: ein Infinitiv mit „zu“ und was zu ihm gehört, oft mit „um“, „ohne“ oder „anstatt“. Sie haben kein gebeugtes Verb und kein eigenes Subjekt; wer etwas tut, sagt der Hauptsatz, meist mit seinem Subjekt, bei Verben wie „bitten“ mit dem Objekt. Proben: gebeugte Verben zählen; vor dem Umbau eines Nebensatzes prüfen, ob beide Teile dasselbe Subjekt haben. Beispiel: „Emma joggt, um fit zu bleiben.“ Nach „will“, „muss“ (Infinitiv ohne „zu“), „scheint“ und „braucht nicht“ gehört der Infinitiv zum Prädikat. Manche Bücher nennen die Infinitivgruppe einen infiniten Nebensatz (Nebensatz ohne gebeugtes Verb). Typische Fehler: die Gruppe für einen Nebensatz mit gebeugtem Verb halten; umbauen, obwohl die Subjekte verschieden sind.
+
+### Partizipgruppen
+
+Die Seite zeigt Partizipgruppen: ein Partizip I (lachend) oder Partizip II (geweckt) und was zu ihm gehört. Sie haben kein gebeugtes Verb und kein eigenes Subjekt und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben: gebeugte Verben zählen; fragen, wer etwas tut; in einen Nebensatz umbauen und zurück. Beispiel: „Laut lachend, kommt Mia herein.“ = „Mia kommt herein, während sie laut lacht.“ Typische Fehler: die Gruppe auf das nächste Nomen beziehen; die Gruppe für einen Nebensatz halten; nach der Gruppe im Vorfeld das Subjekt vor das Verb stellen.
+
+## Textzusammenhang
+
+### Das brauchst du hier
+
+Die Wiederholungsseite frischt auf: Pronomen stehen für ein Nomen oder begleiten es (er, sie, sein, dieser, der als Relativpronomen). Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze, unterordnende (weil, obwohl, damit) leiten einen Nebensatz mit dem gebeugten Verb am Ende ein.
+
+### Verweiswörter
+
+Die Seite zeigt, wie Verweiswörter Sätze verbinden: Personalpronomen (er, sie, es), Possessivpronomen (sein, ihr), Demonstrativpronomen (dieser, diese) und Wörter wie dort, damit, darin verweisen auf ein Bezugswort, das meist davor steht. Probe: Setz das Bezugswort für das Verweiswort ein und lies, ob Genus, Numerus und Sinn passen. Beispiel: „Der Rucksack liegt auf der Bank. Er ist neu.“ „er“ bezieht sich auf „der Rucksack“, nicht auf „die Bank“. Typischer Fehler: einfach das nächste Nomen nehmen.
+
+### Sätze verknüpfen
+
+Die Seite zeigt Verknüpfungswörter: Verbindungsadverbien (deshalb, darum, trotzdem, außerdem, dagegen, vorher, danach) stehen meist im Vorfeld, danach folgt sofort das gebeugte Verb. Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze, unterordnende (weil, obwohl, damit, bevor, während, sobald, sodass, seit) leiten Nebensätze mit dem Verb am Ende ein. Beispiel: „Es regnet. Deshalb bleiben wir drin.“ Typische Fehler: „trotzdem“ für einen Grund; „Deshalb wir bleiben drin“.
+
+### Klarer Bezug
+
+Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist. Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen oder den Satz umstellen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss überarbeitet das Kind einen kurzen Text mit unklarem Bezug und falschem Verknüpfungswort.
+
+## Modalverben und Konjunktiv
+
+### Das brauchst du hier
+
+Die Wiederholungsseite frischt auf: Infinitiv (Grundform) und gebeugtes Verb (Personalform), Präsens und Präteritum sowie die wörtliche Rede mit Anführungszeichen und Redebegleitsatz. Beispiel: Tom rief: „Ich komme!“
+
+### Modalverben
+
+Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und „möchte“ (eine Form von mögen): Sie stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht. Sie zeigen auch, wie sicher etwas ist: „er muss zu Hause sein“ (fast sicher), „er kann zu Hause sein“ (möglich), „er soll zu Hause sein“ (vom Hörensagen). „nicht müssen“ heißt: es ist nicht nötig. „nicht dürfen“ heißt: es ist verboten. Typischer Fehler: „muss“ und „soll“ gleich behandeln.
+
+### Den Konjunktiv II bilden
+
+Die Seite zeigt den Weg zum Konjunktiv II: Man nimmt das Präteritum, hängt ein „e“ an, wenn die Form noch keines hat, und bei a, o, u starker Verben sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der Umlaut dazu: ich kam – ich käme, ich hatte – ich hätte. sollen und wollen bekommen keinen Umlaut. Ist die Form gleich dem Präteritum (ich spielte), nimmt man „würde“ und den Infinitiv. haben, sein und die Modalverben stehen meist in der eigenen Form. Typischer Fehler: „spielte“ als Konjunktiv verwenden, wenn es wie die Vergangenheit klingt.
+
+### Wunsch, Bedingung, Bitte
+
+Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit hätte!“), die gedachte (irreale) Bedingung mit „wenn“ („Wenn ich Zeit hätte, käme ich.“) und die höfliche Bitte („Könntest du mir helfen?“). Bei der irrealen Bedingung stehen beide Verben im Konjunktiv II oder mit „würde“. Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
+
+### Indirekte Rede
+
+Die Seite zeigt, wie man eine Aussage wiedergibt, ohne sie wörtlich zu zitieren: Begleitsatz, Komma, dann das Pronomen anpassen und das Verb in den Konjunktiv I setzen: Infinitivstamm und Endung (er komme, er habe, sie könne, er sei). Nur Aussagesätze, ohne „dass“; Fragen und Aufforderungen kommen nicht vor. Beispiel: „Ich komme“, sagt Tom. – Tom sagt, er komme. Typischer Fehler: den Indikativ stehen lassen oder „wäre“ nehmen, obwohl die Konjunktiv-I-Form eindeutig ist.
+
+### Indirekte Rede anpassen
+
+Die Seite zeigt die Ersatzformen der indirekten Rede: Ist der Konjunktiv I gleich dem Indikativ Präsens (sie haben), nimmt man den Konjunktiv II (sie hätten). Sieht auch der wie das Präteritum aus (sie gingen), nimmt man „würde“ und den Infinitiv. Angepasst werden Pronomen (ich – er oder sie, wir – sie, mein – sein oder ihr) und, wenn später an einem anderen Ort berichtet wird, Zeit- und Ortsangaben (heute – an diesem Tag, gestern – am Tag davor, morgen – am nächsten Tag, hier – dort). Vergangenes steht als „sei“ oder „habe“ mit Partizip II. Typischer Fehler: die Ersatzform vergessen oder das Pronomen nicht anpassen.
+
 ## Gehört nicht dazu
 
 - Nebensätze mit Relativpronomen oder Fragewort im Feldermodell
-- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) vor dem Vorfeld
+- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
+- Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Fragen und Aufforderungen in der indirekten Rede

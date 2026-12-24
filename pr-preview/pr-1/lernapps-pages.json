@@ -28,6 +28,135 @@
       "competencies": [
         "feldermodell"
       ]
+    },
+    {
+      "path": "gliedsaetze/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/adverbiale",
+        "deutsch/objekte",
+        "deutsch/satzreihe-und-satzgefuege"
+      ]
+    },
+    {
+      "path": "gliedsaetze/adverbialsaetze/",
+      "title": "Adverbialsätze",
+      "competencies": [
+        "adverbialsaetze"
+      ]
+    },
+    {
+      "path": "gliedsaetze/adverbiale-umformen/",
+      "title": "Satzglied und Gliedsatz tauschen",
+      "competencies": [
+        "adverbialsaetze"
+      ]
+    },
+    {
+      "path": "gliedsaetze/subjekt-objektsatz/",
+      "title": "Subjektsatz und Objektsatz",
+      "competencies": [
+        "subjektsatz-und-objektsatz"
+      ]
+    },
+    {
+      "path": "gliedsaetze/satzglied-umformen/",
+      "title": "Subjekt und Objekt umformen",
+      "competencies": [
+        "subjektsatz-und-objektsatz"
+      ]
+    },
+    {
+      "path": "gruppen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/satzreihe-und-satzgefuege"
+    },
+    {
+      "path": "gruppen/infinitivgruppen/",
+      "title": "Infinitivgruppen",
+      "competencies": [
+        "infinitiv-und-partizipgruppen"
+      ]
+    },
+    {
+      "path": "gruppen/partizipgruppen/",
+      "title": "Partizipgruppen",
+      "competencies": [
+        "infinitiv-und-partizipgruppen"
+      ]
+    },
+    {
+      "path": "zusammenhang/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/pronomen",
+        "deutsch/konjunktionen"
+      ]
+    },
+    {
+      "path": "zusammenhang/verweiswoerter/",
+      "title": "Verweiswörter",
+      "competencies": [
+        "textzusammenhang"
+      ]
+    },
+    {
+      "path": "zusammenhang/verknuepfen/",
+      "title": "Sätze verknüpfen",
+      "competencies": [
+        "textzusammenhang"
+      ]
+    },
+    {
+      "path": "zusammenhang/klarer-bezug/",
+      "title": "Klarer Bezug",
+      "competencies": [
+        "textzusammenhang"
+      ]
+    },
+    {
+      "path": "konjunktiv/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/verb-konjugieren",
+        "deutsch/tempus-praesens-praeteritum",
+        "deutsch/woertliche-rede-zeichensetzen"
+      ]
+    },
+    {
+      "path": "konjunktiv/modalverben/",
+      "title": "Modalverben",
+      "competencies": [
+        "modalverben"
+      ]
+    },
+    {
+      "path": "konjunktiv/konjunktiv-bilden/",
+      "title": "Den Konjunktiv II bilden",
+      "competencies": [
+        "konjunktiv-zwei"
+      ]
+    },
+    {
+      "path": "konjunktiv/wunsch-bedingung-bitte/",
+      "title": "Wunsch, Bedingung, Bitte",
+      "competencies": [
+        "konjunktiv-zwei"
+      ]
+    },
+    {
+      "path": "konjunktiv/indirekte-rede/",
+      "title": "Indirekte Rede",
+      "competencies": [
+        "indirekte-rede"
+      ]
+    },
+    {
+      "path": "konjunktiv/rede-anpassen/",
+      "title": "Indirekte Rede anpassen",
+      "competencies": [
+        "indirekte-rede"
+      ]
     }
   ]
 }

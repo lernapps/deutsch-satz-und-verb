@@ -19,7 +19,9 @@ Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, 
 ## Gehört nicht dazu
 
 - Nebensätze mit Relativpronomen oder Fragewort im Feldermodell
-- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) vor dem Vorfeld
+- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
+- Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Fragen und Aufforderungen in der indirekten Rede
 
 Die ganze App: [Scope der App](../../scope/)
