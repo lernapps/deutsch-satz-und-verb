@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Klarer Bezug
+description: "Unklare Bezüge finden und so umschreiben, dass nur eine Deutung bleibt."
+competencies: [textzusammenhang]
+scope: >-
+  Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist.
+  Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen oder den Satz umstellen. Beispiel: „Lina trifft
+  Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss überarbeitet das Kind einen
+  kurzen Text mit unklarem Bezug und falschem Verknüpfungswort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer lacht?
+    blocks:
+      - type: text
+        text: |
+          „Tim erzählt Ole einen Witz. Dann lacht er.“ Wer lacht? Man kann es nicht wissen: Beide passen zu „er“.
+          Probier zuerst: Bau den zweiten Satz so, dass es klar ist.
+      - type: vue-component
+        id: unklar-einstieg
+        component: Umbau
+        props:
+          art: unklar
+          runde: 2
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 3, 0], seed: 1 }
+          rejected:
+            - { answer: [0, 2, 3], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Wann ist ein Bezug unklar?
+    blocks:
+      - type: text
+        text: |
+          Ein Bezug ist **unklar**, wenn mehr als ein Nomen oder Name zum Verweiswort passt: gleiches Genus, gleicher
+          Numerus, und beide ergeben Sinn.
+
+          **Unklar:** „Lina trifft Sara. Sie hat einen Hund.“ Lina und Sara passen zu „sie“.
+
+          **Klar:** „Lina trifft ihren Onkel. Er hat einen Hund.“ Nur der Onkel passt zu „er“.
+
+          So hilfst du der Leserin:
+
+          - Nenn das Wort noch einmal: „**Sara** hat einen Hund.“
+          - Nimm ein anderes Wort, das nur eine Person meint: „**Die Jüngere** hat einen Hund.“
+          - Stell um, sodass nur noch eine Person passt: „Sara, **die** einen Hund hat, trifft Lina.“
+          - Bei Personen und Besitz: „**dessen**“ und „**deren**“ zeigen auf die zuletzt genannte Person. „Ben ruft Jan
+            und **dessen** Bruder an.“ meint den Bruder von Jan.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Lies deinen Text wie eine Fremde: Passt ein „er“, „sie“ oder „es“ auf zwei Wörter? Dann nenn, wen du
+              meinst. Für dich ist es klar, für die Leserin nicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: unklar-finden
+        text: "In welchen Texten weiß man nicht, worauf sich das Verweiswort bezieht?"
+        options:
+          - text: Der Vater ruft den Onkel an. Er ist in Köln.
+            correct: true
+            info: "Vater und Onkel passen beide zu „er“."
+          - text: Die Mutter ruft den Onkel an. Er ist in Köln.
+            correct: false
+            info: "Nur der Onkel passt zu „er“."
+          - text: Das Kind sieht das Pony. Es ist sehr klein.
+            correct: true
+            info: "Kind und Pony passen beide zu „es“."
+          - text: Ali streichelt die Katzen. Sie schnurren.
+            correct: false
+            info: "„schnurren“ steht in der Mehrzahl, und nur Katzen schnurren."
+        explanation: Unklar ist ein Bezug, wenn zwei Wörter grammatisch und dem Sinn nach passen.
+      - type: single-choice
+        id: besser-schreiben
+        text: "„Frau Sommer gibt Frau Berg ihr Heft.“ Welche Fassung macht klar, dass das Heft Frau Berg gehört?"
+        options:
+          - text: Frau Sommer gibt Frau Berg deren Heft.
+            correct: true
+            info: "„deren“ zeigt auf die zuletzt genannte Person, Frau Berg."
+          - text: Frau Sommer gibt ihr das Heft.
+            correct: false
+            info: "Wer „ihr“ ist und wem das Heft gehört, bleibt offen."
+          - text: Frau Sommer gibt Frau Berg sein Heft.
+            correct: false
+            info: "„sein“ passt zu „er“ oder „es“, nicht zu Frau Berg."
+        explanation: "„deren“ und „dessen“ verweisen auf die zuletzt genannte Person."
+      - type: single-choice
+        id: warum-wiederholen
+        text: "Warum wiederholt eine Autorin hier absichtlich den Namen: „Tim erzählt Ole einen Witz. Ole lacht.“?"
+        options:
+          - text: Damit die Leserin sicher weiß, wer lacht.
+            correct: true
+            info: "„er“ hätte auf Tim oder Ole passen können."
+          - text: Damit der Satz länger und feierlicher klingt.
+            correct: false
+            info: "Um die Länge geht es nicht. Schau, wer lachen könnte."
+          - text: Damit man merkt, dass Ole der Erzähler ist.
+            correct: false
+            info: "Erzählt hat Tim."
+        explanation: Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre.
+      - type: vue-component
+        id: unklar-ueben
+        component: Umbau
+        props:
+          art: unklar
+          runde: 3
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 3, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 0, 3], seed: 1 }
+      - type: vue-component
+        id: misch-bezug
+        component: Textfaden
+        props:
+          modus: bezug
+          runde: 6
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: 1, seed: 1 }
+          rejected:
+            - { answer: 8, seed: 1 }
+      - type: vue-component
+        id: misch-wahl
+        component: Textfaden
+        props:
+          modus: wahl
+          runde: 7
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "weil", seed: 1 }
+          rejected:
+            - { answer: "damit", seed: 1 }
+      - type: vue-component
+        id: misch-umbau
+        component: Umbau
+        props:
+          runde: 4
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 1, 2], seed: 1 }
+          rejected:
+            - { answer: [2, 4, 1], seed: 1 }
+      - type: open-task
+        id: text-ueberarbeiten
+        task: |
+          Überarbeite den Text. Zwei Stellen stören: Ein Bezug ist unklar, und zwei Sätze sind falsch verbunden.
+          Pia hat ihren Ausweis vergessen, und man kommt ohne Ausweis nicht ins Bad.
+
+          „Lea trifft Pia vor dem Schwimmbad. Sie hat ihren Ausweis vergessen. Der Eintritt ist heute frei.
+          Deshalb sie gehen nicht hinein.“
+        points:
+          - text: Es ist klar, wer den Ausweis vergessen hat.
+            source: /zusammenhang/klarer-bezug/#erklaerung
+          - text: Das Verknüpfungswort passt zur Beziehung (Gegensatz zur Erwartung).
+            source: /zusammenhang/verknuepfen/#erklaerung
+          - text: Nach dem Verknüpfungswort am Satzanfang steht sofort das gebeugte Verb.
+            source: /zusammenhang/verknuepfen/#merke
+          - text: Ganze Sätze mit Punkt am Ende.
+            kind: form
+        solution: |
+          „Lea trifft Pia vor dem Schwimmbad. Pia hat ihren Ausweis vergessen. Der Eintritt ist heute frei.
+          Trotzdem gehen die beiden nicht hinein, denn ohne Ausweis kommt Pia nicht ins Bad.“
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Du findest zu einem Verweiswort das Bezugswort und prüfst es mit der Ersatzprobe. Du wählst Verknüpfungswörter
+          nach der Beziehung zwischen den Sätzen, stellst das Verb an die richtige Stelle und machst unklare Bezüge klar.
