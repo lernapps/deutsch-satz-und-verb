@@ -98,9 +98,9 @@ Ersatzprobe.
 
 ### Aufgabe bezug-einstieg
 
-- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke passt, und drückt „Prüfen“.
+- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke oder in jede der Lücken passt, und drückt „Prüfen“.
 - Aufgabe: „Worauf bezieht sich „{Wort}“? Tippe das Bezugswort an. Text: „{Text}““
-- Antwortformat: Das angetippte Wort oder das gewählte Angebot.
+- Antwortformat: Das angetippte Wort, das gewählte Angebot oder je Lücke ein Angebot.
 - Was als richtig zählt: Das Wort, auf das sich das markierte Wort bezieht, oder das Angebot, das zum Sinn und zum Satzbau passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Ein anderes Nomen in der Nähe angetippt oder ein Angebot gewählt, das eine andere Beziehung ausdrückt.
@@ -134,9 +134,9 @@ Nr. | Wort | Text | Lösung | F1
 
 ### Aufgabe bezug-pronomen
 
-- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke passt, und drückt „Prüfen“.
+- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke oder in jede der Lücken passt, und drückt „Prüfen“.
 - Aufgabe: „Worauf bezieht sich „{Wort}“? Tippe das Bezugswort an. Text: „{Text}““
-- Antwortformat: Das angetippte Wort oder das gewählte Angebot.
+- Antwortformat: Das angetippte Wort, das gewählte Angebot oder je Lücke ein Angebot.
 - Was als richtig zählt: Das Wort, auf das sich das markierte Wort bezieht, oder das Angebot, das zum Sinn und zum Satzbau passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Ein anderes Nomen in der Nähe angetippt oder ein Angebot gewählt, das eine andere Beziehung ausdrückt.
@@ -170,9 +170,9 @@ Nr. | Wort | Text | Lösung | F1
 
 ### Aufgabe bezug-verweis
 
-- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke passt, und drückt „Prüfen“.
+- Was zu tun ist: Ein kurzer Text. Das Kind tippt das Bezugswort zum markierten Wort an oder wählt, was in die Lücke oder in jede der Lücken passt, und drückt „Prüfen“.
 - Aufgabe: „Worauf bezieht sich „{Wort}“? Tippe das Bezugswort an. Text: „{Text}““
-- Antwortformat: Das angetippte Wort oder das gewählte Angebot.
+- Antwortformat: Das angetippte Wort, das gewählte Angebot oder je Lücke ein Angebot.
 - Was als richtig zählt: Das Wort, auf das sich das markierte Wort bezieht, oder das Angebot, das zum Sinn und zum Satzbau passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Ein anderes Nomen in der Nähe angetippt oder ein Angebot gewählt, das eine andere Beziehung ausdrückt.
