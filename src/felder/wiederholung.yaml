@@ -4,14 +4,14 @@ description: "Kurz wiederholt: Hauptsatz und Nebensatz an der Stellung des Verbs
 recap: deutsch/hauptsatz-und-nebensatz
 scope: >-
   Die Wiederholungsseite frischt auf: Im Hauptsatz (Aussagesatz) steht das gebeugte Verb an zweiter Stelle, im
-  Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Die Ente übt, weil sie singen will.“
+  Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Emma übt, weil sie im Chor singen will.“
 blocks:
   - type: text
     text: |
       In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Hauptsätze und Nebensätze an der Stellung
       des Verbs unterscheiden.**
 
-      Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Die Ente **übt** heute.“ Im **Nebensatz** mit
+      Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Emma **übt** heute.“ Im **Nebensatz** mit
       „weil“, „obwohl“ oder „wenn“ steht es am Ende: „…, weil sie singen **will**.“
   - type: single-choice
     id: nebensatz-erkennen

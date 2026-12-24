@@ -23,7 +23,7 @@ const props = defineProps<{
   rollen?: string[];
   /** ersetzen: pronomen (Standard) oder fragewort. @verbatim */
   ersatz?: string;
-  /** satzart: erkennen (Standard) oder umbauen; felder: klammer, alle, leer, nebensatz, gefuege. @verbatim */
+  /** satzart: erkennen (Standard) oder umbauen; felder: klammer, alle, leer, nebensatz, gefuege, gemischt. @verbatim */
   variante?: string;
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];

@@ -7,7 +7,7 @@ scope: >-
   Stelle, in der linken Klammer. Die anderen Verbteile (Partizip II, Infinitiv, abgetrennter Verbzusatz wie „an“ in
   „ruft … an“) stehen am Satzende, in der rechten Klammer. Ist kein zweiter Verbteil da, bleibt die rechte Klammer
   leer. In der Entscheidungsfrage steht das gebeugte Verb vorn, auch dort in der linken Klammer. Probe: Streich alles
-  außer den Verbteilen; was übrig bleibt, ist die Klammer. Beispiel: „Die Ente hat im Bett ein Buch gelesen.“
+  außer den Verbteilen; was übrig bleibt, ist die Klammer. Beispiel: „Emma hat im Bett ein Buch gelesen.“
   Klammer „hat … gelesen“. Typischer Fehler: nur das gebeugte Verb als Prädikat zu zählen und das Partizip ins
   Mittelfeld zu legen.
 blocks:
@@ -49,18 +49,18 @@ blocks:
         caption: Die Klammer in vier Sätzen
         header: [Satz, linke Klammer, rechte Klammer]
         rows:
-          - [Die Ente **hat** im Bett ein Buch **gelesen**., hat, gelesen]
+          - [Emma **hat** im Bett ein Buch **gelesen**., hat, gelesen]
           - [Lina **ruft** nach der Schule ihren Opa **an**., ruft, an]
-          - [Der Pinguin **will** am Abend eine Suppe **kochen**., will, kochen]
-          - [Der Igel **tanzt** heute auf dem Dach., tanzt, (bleibt leer)]
+          - [Jonas **will** am Abend eine Suppe **kochen**., will, kochen]
+          - [Sofia **tanzt** heute im Garten., tanzt, (bleibt leer)]
       - type: definition
         term: Satzklammer
         explanation: Im Hauptsatz sind das die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
       - type: text
         text: |
-          **Weglassprobe:** Streich alles außer den Verbteilen. Aus „Die Ente hat im Bett ein Buch gelesen“ bleibt
+          **Weglassprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
           „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
-          Verb an den Anfang, in die linke Klammer: „**Hat** die Ente im Bett ein Buch **gelesen**?“
+          Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -123,6 +123,20 @@ blocks:
             correct: false
             info: "„beim“ gehört zu „beim Lernen“."
         explanation: Nicht jeder Satz füllt beide Klammern.
+      - type: single-choice
+        id: warten-aufs-ende
+        text: "Du hörst nur den Anfang: „Die Trainerin stellt am Montag nach dem Training die neue Spielerin …“ Warum weißt du noch nicht, was passiert?"
+        options:
+          - text: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
+            correct: true
+            info: "Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn."
+          - text: Das Subjekt fehlt noch. Erst es sagt, wer etwas tut.
+            correct: false
+            info: "Das Subjekt ist schon da: „Die Trainerin“."
+          - text: Die Zeitangabe fehlt noch. Erst sie sagt, wann es geschieht.
+            correct: false
+            info: "„am Montag nach dem Training“ sagt schon, wann."
+        explanation: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
       - type: vue-component
         id: klammer-ueben
         component: SatzKarten

@@ -14,7 +14,7 @@ const fertig = (s: string | undefined) => {
   expect(s).not.toMatch(/[{}]|^sk\./);
 };
 
-for (const variante of ["klammer", "alle", "leer", "nebensatz", "gefuege"]) {
+for (const variante of ["klammer", "alle", "leer", "nebensatz", "gefuege", "gemischt"]) {
   const props = { ...basis, modus: "felder", variante } as unknown as Props;
   test(`felder ${variante}`, () => {
     for (const seed of SEEDS) {
@@ -25,6 +25,7 @@ for (const variante of ["klammer", "alle", "leer", "nebensatz", "gefuege"]) {
       // Höchstens eine Karte im Vorfeld und in der linken Klammer.
       expect(task.soll.filter((f) => f === 0).length).toBeLessThanOrEqual(1);
       expect(task.soll.filter((f) => f === 1).length).toBe(1);
+      expect(task.variante).not.toBe("gemischt");
       expect(check(task, solution(task))).toBe(true);
       expect(reason(task, solution(task), props)).toBeUndefined();
       const falsch = wrong(task);

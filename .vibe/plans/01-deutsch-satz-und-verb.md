@@ -201,8 +201,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Für alle Seiten: absurde Sätze nur ab und zu (etwa einer von sieben, Erklärbeispiele alltäglich); Kartenaufgaben abwechseln (Satzart, Länge des Vorfelds, rechte Klammer; letzte Runde mischt alles); auf jeder Seite eine Aufgabe zum Deuten; grammis und Regelwerk beim Bau nachprüfen.
 - [ ] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
 - [ ] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
 - [ ] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests

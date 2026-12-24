@@ -6,7 +6,7 @@ scope: >-
   Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht in der
   linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz ist eine
   Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist. Steht er im Vorfeld, folgt das gebeugte Verb des
-  Hauptsatzes sofort: „Weil der Mond Besuch bekommt, bügelt die Giraffe eine Wolke.“ Typischer Fehler: das gebeugte
+  Hauptsatzes sofort: „Weil Opa Geburtstag hat, backt meine Schwester einen Kuchen.“ Typischer Fehler: das gebeugte
   Verb im Nebensatz wie im Hauptsatz an die zweite Stelle setzen.
 blocks:
   - type: section
@@ -43,7 +43,7 @@ blocks:
         caption: Ein Nebensatz im Feldermodell
         header: [links, Mittelfeld, rechts]
         rows:
-          - [weil, der Mond Besuch, bekommen hat]
+          - [weil, Opa Geburtstag, gehabt hat]
           - [obwohl, er keine Lust, hat]
       - type: text
         text: |
@@ -108,6 +108,34 @@ blocks:
             correct: true
             info: Der Nebensatz ist eine Karte im Vorfeld, dann kommt das gebeugte Verb.
         explanation: Der Nebensatz ist eine Karte. Im Vorfeld folgt ihm das gebeugte Verb.
+      - type: single-choice
+        id: nebensatz-wirkung
+        text: "„Weil es in Strömen regnet, fällt das Schulfest aus.“ Was ist anders als bei „Das Schulfest fällt aus, weil es in Strömen regnet“?"
+        options:
+          - text: Zuerst erfährst du den Grund, die Folge kommt erst danach.
+            correct: true
+            info: "Der Nebensatz im Vorfeld stellt den Grund an den Anfang."
+          - text: Der erste Satz nennt eine Bedingung, der zweite einen Grund.
+            correct: false
+            info: "„weil“ nennt in beiden Sätzen den Grund. Die Stellung ändert das nicht."
+          - text: Nur im ersten Satz ist das Fest wirklich abgesagt.
+            correct: false
+            info: "Beide Sätze sagen dasselbe über das Fest."
+        explanation: Vorfeld oder Nachfeld ändert nicht den Inhalt, sondern was zuerst kommt.
+      - type: vue-component
+        id: alles-gemischt
+        component: SatzKarten
+        props:
+          runde: 12
+          modus: felder
+          variante: gemischt
+          saetze: { data: saetze }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2, 3], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 2, 3], seed: 1 }
       - type: open-task
         id: eigener-satz-felder
         task: "Schreib zwei eigene Sätze mit je einem Nebensatz (weil, obwohl, wenn oder bevor): einmal mit dem Nebensatz im Vorfeld, einmal im Nachfeld. Mindestens ein Hauptsatz hat beide Klammern. Zeichne dann zu einem Satz die fünf Felder und trag die Wörter ein."

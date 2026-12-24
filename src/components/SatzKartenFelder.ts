@@ -24,7 +24,7 @@ export interface Satzteile {
 
 export interface FelderProps extends Props {
   saetze?: Satzteile[] | undefined;
-  /** klammer, alle, leer, nebensatz, gefuege. */
+  /** klammer, alle, leer, nebensatz, gefuege, gemischt. */
   variante?: string | undefined;
 }
 
@@ -77,6 +77,7 @@ function satzAus(teile: Stueck[], ende: string): string {
 }
 
 interface Gebaut {
+  variante: string;
   teile: Stueck[];
   ende: string;
   satz: string;
@@ -86,9 +87,12 @@ interface Gebaut {
 
 function baue(seed: number, d: FelderProps): Gebaut {
   const z = zufall(seed * 7727 + 3);
-  const variante = d.variante ?? "alle";
+  // „gemischt“: die letzte Runde, jede Aufgabe aus einer anderen Variante.
+  const variante =
+    d.variante === "gemischt" ? z.wahl(["alle", "leer", "gefuege", "nebensatz"] as const) : (d.variante ?? "alle");
   const alle = d.saetze ?? [];
-  const absurd = z.zahl() < 0.1;
+  // Verrückte Sätze nur zur Auflockerung: etwa einer von sieben.
+  const absurd = z.zahl() < 0.14;
   const pool = alle.filter((s) => !!s.absurd === absurd && (variante !== "leer" || !!s.befehl));
   const s = z.wahl(pool.length > 0 ? pool : alle);
   if (!s) throw new Error("keine Sätze");
@@ -104,6 +108,7 @@ function baue(seed: number, d: FelderProps): Gebaut {
     ];
     const satz = `${satzAus(haupt, "").trim()}, ${nsText(s, zf)}.`;
     return {
+      variante,
       teile,
       ende: "",
       satz,
@@ -119,6 +124,7 @@ function baue(seed: number, d: FelderProps): Gebaut {
       ? [ns, ...hauptsatz(s.karten, s[form], undefined)]
       : [...hauptsatz(s.karten, s[form], z.wahl(s.karten)), ns];
     return {
+      variante,
       teile,
       ende: ".",
       satz: satzAus(teile, "."),
@@ -129,6 +135,7 @@ function baue(seed: number, d: FelderProps): Gebaut {
   let art = "aussage";
   if (variante === "leer") art = z.wahl(["aussage", "frage", "befehl", "frage", "befehl"]);
   if (variante === "klammer" && z.zahl() < 0.25) art = "frage";
+  if (variante === "alle") art = z.wahl(["aussage", "aussage", "aussage", "frage", "befehl"]);
   let teile: Stueck[];
   let ende = ".";
   if (art === "befehl" && s.befehl) {
@@ -142,12 +149,12 @@ function baue(seed: number, d: FelderProps): Gebaut {
     if (art === "frage") ende = "?";
   }
   const auftrag = t(d, `sk.auftrag.felder.${variante === "klammer" || variante === "leer" ? variante : "alle"}`);
-  return { teile, ende, satz: satzAus(teile, ende), auftrag, absurd: !!s.absurd };
+  return { variante, teile, ende, satz: satzAus(teile, ende), auftrag, absurd: !!s.absurd };
 }
 
 export function generate(seed: number, d: FelderProps): Aufgabe {
   const g = baue(seed, d);
-  const variante = d.variante ?? "alle";
+  const variante = g.variante;
   const einheiten = g.teile.map((x, i) => ({
     text: x.text,
     gross: i === 0 ? gross(x.text) : x.text,

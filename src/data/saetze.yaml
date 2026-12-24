@@ -13,7 +13,7 @@
   befehl: [bügle]
   ns: { konj: weil, karten: [der Mond, Besuch], praesens: [bekommt], perfekt: [bekommen, hat] }
 - id: kochen
-  karten: [der Pinguin, am Abend, in der Küche, eine Suppe]
+  karten: [Jonas, am Abend, in der Küche, eine Suppe]
   praesens: [kocht]
   perfekt: [hat, gekocht]
   modal: [will, kochen]
@@ -36,7 +36,7 @@
   befehlKarten: [am Samstag, dein Zimmer]
   ns: { konj: obwohl, karten: [er, keine Lust], praesens: [hat], perfekt: [gehabt, hat] }
 - id: lesen
-  karten: [die Ente, im Bett, ein spannendes Buch]
+  karten: [Emma, im Bett, ein spannendes Buch]
   praesens: [liest]
   perfekt: [hat, gelesen]
   modal: [darf, lesen]
@@ -57,7 +57,7 @@
   befehl: [back]
   ns: { konj: weil, karten: [Opa, Geburtstag], praesens: [hat], perfekt: [gehabt, hat] }
 - id: tanzen
-  karten: [der Igel, heute, auf dem Dach]
+  karten: [Sofia, heute, im Garten]
   praesens: [tanzt]
   perfekt: [hat, getanzt]
   modal: [will, tanzen]
@@ -78,7 +78,7 @@
   befehl: [schreib]
   ns: { konj: weil, karten: [ihr Bruder, Geburtstag], praesens: [hat], perfekt: [gehabt, hat] }
 - id: ueben
-  karten: [die Katze, jeden Tag, im Garten, Trompete]
+  karten: [Noah, jeden Tag, im Garten, Trompete]
   praesens: [übt]
   perfekt: [hat, geübt]
   modal: [darf, üben]
