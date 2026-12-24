@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -136,10 +136,11 @@ Umfang: die 9 Bausteine. Nicht: Kommaregeln bei Infinitiv- und Partizipgruppen (
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan. Einordnen selbst bauen, wenn die markierte Stelle im Satz nötig ist (Sortieren aus deutsch-schreiben-planen-beschreiben kann sie nicht), Grund im Plan; WortProbe-Schluss 'eindeutig / gleich Indikativ, also Ersatzform' melden; kuratierte Satzpaare. Musterseite felder/klammer.
 
 ### Content method
 
@@ -162,7 +163,7 @@ Komponenten:
 - `WortProbe` (K-03, Kopie): Konjugationsprobe für Konjunktiv I und II; Ergänzung: Schluss „eindeutig / gleich dem Indikativ, also Ersatzform“.
 - `Umbau` (eigene, Issue): Karten legen; `check` nimmt alle Fassungen des Bauplans; `reason` zeigt beide Sätze im Feldermodell.
 - `Textfaden` (eigene): Bezugswort antippen; Verknüpfungs- und Verweiswort wählen; Satz mit unklarem Bezug verbessern.
-- `Einordnen` (eigene): Satz mit markierter Stelle, Kategorie wählen (Bedeutung, Rolle, Aktiv/Passiv, Zeitform, Modalbedeutung, Gebrauch). Kein Block kann generierte Sätze abfragen (`generated` lädt keine TS-Module).
+- `Einordnen` (eigene): Satz mit markierter Stelle, Kategorie wählen (Bedeutung, Rolle, Aktiv/Passiv, Zeitform, Modalbedeutung, Gebrauch). Grund gegen `Sortieren` (E10): Die Aufgabe hängt an der markierten Stelle im Satz. Kein Block kann generierte Sätze abfragen (`generated` lädt keine TS-Module).
 - Kann nicht: freie eigene Sätze prüfen (deshalb `open-task` zur Selbstkontrolle).
 
 Satzbaukasten (K-15, Kopie aus saetze-bauen samt Zeitformen): neue Module `SatzbaukastenFelder`, `SatzbaukastenPassiv`, `SatzbaukastenModus` (Konjunktiv, indirekte Rede). Sinnvolle Paare (Grund, Zweck, Gegensatz …) stehen kuratiert in `src/data/gliedsaetze.yaml`, `texte.yaml`, `rede.yaml`, `modal.yaml`: freie Verbwahl ergäbe unsinnige Beziehungen. Verben bekommen `konj1`, `konj2`, jede Form am Wörterbuch geprüft.
@@ -183,7 +184,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
