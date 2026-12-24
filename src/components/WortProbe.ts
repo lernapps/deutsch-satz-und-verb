@@ -365,7 +365,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   const schluss = task.schluesse.find((o) => o.id === task.schluss)?.text ?? "";
   return {
     task: `${task.auftrag}\n\n${satzMitMarke(task)}\n\n${task.frage} (${angebote})\n\nSchluss: ${schluesse}`,
-    solution: `Probe: ${richtig}${/[?!.]$/.test(richtig) ? "" : "."} Schluss: ${schluss}. ${task.erklaerung}`,
+    solution: `Probe: ${richtig}${/[?!.]$/.test(richtig) ? "" : "."} Schluss: ${schluss.replace(/\.$/, "")}. ${task.erklaerung}`,
   };
 }
 

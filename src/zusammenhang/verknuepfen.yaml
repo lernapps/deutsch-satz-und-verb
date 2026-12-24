@@ -83,10 +83,10 @@ blocks:
           - text: Das Gewinnen wird überraschend, weil man es nicht erwartet.
             correct: true
             info: "„trotzdem“ stellt das Gewinnen gegen die Erwartung."
-          - text: Das Üben wird zum Grund für das Gewinnen.
+          - text: Das wenige Üben wird jetzt zum Grund dafür, dass er gewinnt.
             correct: false
             info: "Einen Grund nennt „trotzdem“ nicht."
-          - text: Das Gewinnen passiert erst viel später.
+          - text: Das Gewinnen passiert jetzt zeitlich erst nach dem Üben.
             correct: false
             info: "„trotzdem“ sagt nichts über die Zeit."
         explanation: "„trotzdem“ zeigt einen Gegensatz zur Erwartung."

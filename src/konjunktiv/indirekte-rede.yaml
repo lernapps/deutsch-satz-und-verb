@@ -108,10 +108,10 @@ blocks:
           - text: Der Bericht gibt nur weiter, was die Trainerin sagt, und behauptet es nicht selbst.
             correct: true
             info: "Der Konjunktiv I hält Abstand: Es ist ihre Aussage."
-          - text: Der Bericht will sagen, dass das Team nicht bereit ist.
+          - text: Der Bericht will damit sagen, dass das Team in Wahrheit noch nicht bereit ist.
             correct: false
             info: "Der Konjunktiv I sagt nichts darüber, ob die Aussage falsch ist."
-          - text: "„sei“ ist die Vergangenheit von „ist“."
+          - text: "„sei“ ist die Vergangenheit von „ist“ und zeigt, dass das Gespräch schon vorbei ist."
             correct: false
             info: "Die Vergangenheit von „ist“ heißt „war“."
         explanation: "Der Konjunktiv I zeigt, wessen Aussage es ist."

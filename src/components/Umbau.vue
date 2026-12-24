@@ -49,7 +49,10 @@ function setze(neu: number[]): void {
 
 <template>
   <div class="umbau">
-    <p class="um-auftrag">{{ task.auftrag }}</p>
+    <p class="um-auftrag">
+      {{ task.auftrag }}
+      <template v-if="task.karten.includes(',')">{{ t(props, "um.komma-hinweis") }}</template>
+    </p>
     <p class="um-ausgang">{{ t(props, "um.ausgang", { satz: task.ausgang }) }}</p>
     <p class="um-name">{{ t(props, "um.vorrat") }}</p>
     <ul class="um-reihe" :aria-label="t(props, 'um.vorrat')">

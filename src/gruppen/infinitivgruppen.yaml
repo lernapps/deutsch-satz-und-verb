@@ -153,10 +153,10 @@ blocks:
           - text: Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden.
             correct: true
             info: Gemeint sind wohl die Kinder. Dafür braucht man einen Nebensatz mit eigenem Subjekt.
-          - text: Nach „um“ muss ein gebeugtes Verb stehen, hier steht aber ein Infinitiv.
+          - text: Nach „um“ muss ein gebeugtes Verb stehen. Weil hier nur ein Infinitiv steht, weiß man nicht, wann geübt wird.
             correct: false
             info: "„um … zu“ steht gerade mit dem Infinitiv."
-          - text: "„sicherer zu werden“ ist ein Nebensatz, der vor dem Hauptsatz stehen muss."
+          - text: "Die Gruppe ist ein Nebensatz. Er muss vor dem Hauptsatz stehen, damit klar ist, dass die Kinder gemeint sind."
             correct: false
             info: Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
         explanation: "Besser: „…, damit die Kinder sicherer werden.“"
@@ -196,10 +196,10 @@ blocks:
           - text: Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut.
             correct: true
             info: Die Gruppe im Vorfeld stellt das Ziel an den Anfang und macht neugierig.
-          - text: Im ersten Satz rennt der Zug, im zweiten Jana.
+          - text: Im ersten Satz rennt Jana, weil sie den Zug schon sicher erwischt hat.
             correct: false
             info: In beiden Sätzen ist Jana das Subjekt. Die Gruppe hat kein eigenes.
-          - text: Nur im zweiten Satz erwischt Jana den Zug wirklich.
+          - text: Im zweiten Satz ist das Erwischen der Grund, im ersten nur eine Vermutung.
             correct: false
             info: Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
         explanation: Die Stellung ändert nicht den Inhalt, sondern was zuerst kommt.

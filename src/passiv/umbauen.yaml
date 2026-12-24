@@ -125,10 +125,10 @@ blocks:
           - text: Den Rasen und was mit ihm geschieht.
             correct: true
             info: "Der Rasen ist das Subjekt. Wer mäht, fehlt."
-          - text: Herrn Sommer und was er tut.
+          - text: Herrn Sommer und was er täglich tut.
             correct: false
             info: "Herr Sommer kommt auf dem Schild gar nicht vor."
-          - text: Dass das Mähen schon vorbei ist.
+          - text: Dass das Mähen schon länger vorbei ist.
             correct: false
             info: "„wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder."
         explanation: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.

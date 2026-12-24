@@ -135,7 +135,7 @@ blocks:
           rejected:
             - { answer: 11, seed: 1 }
       - type: ordering
-        id: text-ordnen
+        id: satzfolge
         text: "Bring die Sätze in die richtige Reihenfolge. Die Verweiswörter zeigen dir den Weg."
         items:
           - Nina findet im Keller eine Kiste.
@@ -151,10 +151,10 @@ blocks:
           - text: "„Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen."
             correct: true
             info: "Die Leserin merkt: Es geht weiter um denselben Ort."
-          - text: "„Dort“ macht den zweiten Satz zu einem Nebensatz."
+          - text: "„Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt."
             correct: false
             info: "„baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz."
-          - text: "„Dort“ nennt einen neuen Ort, der noch nicht vorkam."
+          - text: "„Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt."
             correct: false
             info: "Ein Verweiswort zeigt auf etwas, das schon genannt wurde."
         explanation: Verweiswörter vermeiden Wiederholungen und halten den Text zusammen.

@@ -100,8 +100,8 @@
   satz: "Ob Tom mitspielt, ist noch unklar."
   stelle: "Ob Tom mitspielt"
   muster: "{x} ist noch unklar."
-  loesung: "der Einsatz von Tom"
-  falsch: ["den Einsatz von Tom", "beim Einsatz von Tom", "der Geburtstag von Tom"]
+  loesung: "die Teilnahme von Tom"
+  falsch: ["der Teilnahme von Tom", "bei der Teilnahme von Tom", "der Geburtstag von Tom"]
   grund: ["fall", "frage", "sinn"]
 - id: "subjekt-6"
   art: "subjekt"

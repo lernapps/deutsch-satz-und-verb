@@ -146,10 +146,10 @@ blocks:
           - text: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
             correct: true
             info: "So verspricht sie nichts, was sie nicht sicher weiß."
-          - text: Mit „soll“ befiehlt die Zeitung dem Spielplatz, zu öffnen.
+          - text: Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss.
             correct: false
             info: "Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat."
-          - text: Mit „soll“ sagt die Zeitung, dass das Öffnen ganz sicher ist.
+          - text: Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist.
             correct: false
             info: "Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“."
         explanation: "Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht."

@@ -130,10 +130,10 @@ blocks:
           - text: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
             correct: true
             info: "Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn."
-          - text: Das Subjekt fehlt noch. Erst es sagt, wer etwas tut.
+          - text: Das Subjekt fehlt noch. Erst es sagt, wer die neue Spielerin dem Team zeigt.
             correct: false
             info: "Das Subjekt ist schon da: „Die Trainerin“."
-          - text: Die Zeitangabe fehlt noch. Erst sie sagt, wann es geschieht.
+          - text: Die Zeitangabe fehlt noch. Erst sie sagt, ob es schon passiert ist oder erst kommt.
             correct: false
             info: "„am Montag nach dem Training“ sagt schon, wann."
         explanation: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.

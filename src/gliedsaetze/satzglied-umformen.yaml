@@ -120,10 +120,10 @@ blocks:
           - text: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
             correct: true
             info: "Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar."
-          - text: Die zweite Fassung nennt einen Grund für die Miete.
+          - text: Die zweite Fassung nennt den Grund, warum man Miete zahlen muss.
             correct: false
             info: "Ein Grund wird in keiner Fassung genannt."
-          - text: Die zweite Fassung lässt offen, ob gezahlt wird.
+          - text: Die zweite Fassung klingt amtlicher und lässt offen, wer zahlt.
             correct: false
             info: "Beide sagen, dass gezahlt wird."
         explanation: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.

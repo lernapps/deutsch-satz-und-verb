@@ -136,10 +136,10 @@ blocks:
           - text: Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich.
             correct: true
             info: Das Partizip I packt beides in einen Satz und stellt die Stimmung voran.
-          - text: Du erfährst, dass Ida erst strahlt und lange danach erzählt.
+          - text: Du erfährst, dass Ida zuerst strahlt und erst lange danach von ihrem Sieg erzählt.
             correct: false
             info: "Das Partizip I zeigt, was gleichzeitig passiert."
-          - text: Du erfährst, unter welcher Bedingung Ida erzählen darf.
+          - text: Du erfährst, unter welcher Bedingung Ida überhaupt von ihrem Sieg erzählen darf.
             correct: false
             info: "Eine Bedingung würde man mit „wenn“ sagen."
         explanation: Die Gruppe macht den Satz knapp und zeigt das Bild gleich am Anfang.

@@ -143,10 +143,10 @@ blocks:
           - text: Die Freude steht zuerst, und der lange Gliedsatz kommt am Ende, wo man ihm gut folgen kann.
             correct: true
             info: "„es“ hält den Platz vorn frei, die Wertung kommt sofort."
-          - text: Mit „es“ wird aus dem Gliedsatz ein Objektsatz.
+          - text: Mit „es“ wird aus dem Gliedsatz ein Objektsatz, der auf „wen oder was?“ antwortet.
             correct: false
             info: "Er antwortet weiter auf „Wer oder was?“."
-          - text: Mit „es“ wird aus der Aussage eine Frage.
+          - text: "Mit „es“ klingt der Satz wie eine Vermutung: Vielleicht sind gar nicht alle gekommen."
             correct: false
             info: "Beides sind Aussagen."
         explanation: Die Stellung ändert die Betonung, nicht die Rolle des Gliedsatzes.

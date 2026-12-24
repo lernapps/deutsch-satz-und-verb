@@ -129,13 +129,13 @@ blocks:
         id: umform-wirkung
         text: "Eine Zeitung schreibt: „Wegen eines Stromausfalls fiel die Vorstellung aus.“ Jemand erzählt: „Weil der Strom ausgefallen ist, ist die Vorstellung ausgefallen.“ Was ist bei der Zeitung anders?"
         options:
-          - text: Sie nennt eine Bedingung statt eines Grundes.
+          - text: Sie nennt statt eines Grundes eine Bedingung, unter der die Vorstellung ausfällt.
             correct: false
             info: "„wegen“ nennt wie „weil“ einen Grund."
           - text: Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb.
             correct: true
             info: "Ein Satzglied braucht kein eigenes gebeugtes Verb, der Satz wird kürzer."
-          - text: Sie sagt, dass die Vorstellung nur vielleicht ausfiel.
+          - text: Sie lässt offen, ob die Vorstellung wirklich ausfiel oder nur vielleicht.
             correct: false
             info: "Beide Sätze sagen, dass sie ausgefallen ist."
         explanation: Satzglieder klingen knapp und sachlich, Gliedsätze oft wie erzählt.

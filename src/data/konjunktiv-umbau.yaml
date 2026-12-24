@@ -83,6 +83,8 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "Lina", "tanzen", "könnte,", "würde", "sie", "mitmachen"]
   ablenker: ["kann", "wird"]
+  auch:
+    - ["wenn", "sie", "tanzen", "könnte,", "würde", "Lina", "mitmachen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: w1
   art: wunsch

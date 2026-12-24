@@ -623,7 +623,7 @@
     id: sk.hilfe.felder,
     text: "Tippe eine Karte an, dann ein Feld. Mit Pfeil links und rechts wandert eine Karte von Feld zu Feld.",
   }
-- { id: sk.felder.satz, text: "Satz: „{satz}“" }
+- { id: sk.felder.satz, text: "Satz: {satz}" }
 - { id: sk.felder.vorrat, text: Karten ohne Feld }
 - { id: sk.felder.hierher, text: "hierher: {feld}" }
 - { id: sk.felder.ansage, text: "„{karte}“ liegt jetzt im Feld {feld}." }
@@ -670,10 +670,12 @@
 - { id: ein.unanswered, text: Wähle zuerst eine Antwort. }
 - { id: ein.loesung, text: "{loesung}" }
 - { id: um.unanswered, text: Leg zuerst Karten in die Satzzeile. }
-- { id: um.ausgang, text: "Ausgangssatz: „{satz}“" }
+- { id: um.ausgang, text: "Ausgangssatz: {satz}" }
 - { id: um.karten, text: "Karten: {karten}" }
 - { id: um.vorrat, text: Karten }
 - { id: um.komma, text: "Komma ," }
+- { id: um.komma-hinweis, text: "Setz auch das Komma: Es ist eine eigene Karte." }
+- { id: um.komma-fehlt, text: "Die Wörter stehen richtig. Ein Komma fehlt oder steht falsch: Wo endet ein Teilsatz?" }
 - { id: um.reihe, text: Dein Satz }
 - { id: um.zurueck, text: Zurücksetzen }
 - { id: um.loesung, text: "{satz}" }

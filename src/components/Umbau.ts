@@ -95,11 +95,13 @@ export function wrong(task: Aufgabe): Antwort {
 
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props, _lang?: string): string | undefined {
   if (!Array.isArray(answer) || check(task, answer)) return undefined;
+  const ohne = (folge: string[]) => folge.filter((k) => k !== ",").join("|");
+  if (task.loesungen.some((l) => ohne(l) === ohne(gelegt(task, answer)))) return t(d, "um.komma-fehlt");
   return `${task.hinweis} ${t(d, "um.ausgang", { satz: task.ausgang })}`;
 }
 export const unanswered = (d: Props, _lang?: string) => t(d, "um.unanswered");
 export const describe = (task: Aufgabe, d: Props, _lang?: string) => ({
-  task: `${task.auftrag}\n\n${t(d, "um.ausgang", { satz: task.ausgang })}\n\n${t(d, "um.karten", { karten: task.karten.join(" · ") })}`,
+  task: `${task.auftrag}${task.karten.includes(",") ? ` ${t(d, "um.komma-hinweis")}` : ""}\n\n${t(d, "um.ausgang", { satz: task.ausgang })}\n\n${t(d, "um.karten", { karten: task.karten.join(" · ") })}`,
   solution: t(d, "um.loesung", { satz: task.loesungen.map((l) => alsSatz(l, task.ende)).join(" / ") }),
 });
 export const show = (answer: Antwort, task: Aufgabe, _d: Props, _lang?: string) =>
