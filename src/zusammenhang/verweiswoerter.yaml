@@ -23,15 +23,15 @@ blocks:
         component: Textfaden
         props:
           modus: bezug
-          art: pronomen
+          art: einstieg
           runde: 1
           aufgaben: { data: zusammenhang }
           texte: { data: zusammenhang-meldungen }
         examples:
           accepted:
-            - { answer: 5, seed: 1 }
+            - { answer: 4, seed: 1 }
           rejected:
-            - { answer: 12, seed: 1 }
+            - { answer: 8, seed: 1 }
   - type: section
     id: erklaerung
     title: Verweiswort und Bezugswort
@@ -41,7 +41,7 @@ blocks:
         explanation: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
       - type: definition
         term: Bezugswort
-        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor.
+        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal nicht im ersten, sondern in einem späteren Satz.
       - type: text
         text: |
           **Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches
@@ -80,18 +80,21 @@ blocks:
     blocks:
       - type: single-choice
         id: ersatz-probe
-        text: "„Die Lehrerin hängt ein Plakat auf. Es ist bunt.“ Welcher Satz zeigt, wofür „Es“ steht?"
+        text: "„Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die richtige Ersatzprobe für „Sie“?"
         options:
-          - text: Die Lehrerin ist bunt.
-            correct: false
-            info: "„Die Lehrerin“ ist weiblich. Zu ihr passt „sie“, nicht „es“."
-          - text: Das Plakat ist bunt.
+          - text: "Die Mauer ist frisch gestrichen."
             correct: true
-            info: "„das Plakat“ und „es“ sind beide sächlich, und der Satz ergibt Sinn."
-          - text: Das Aufhängen ist bunt.
+            info: "„die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn."
+          - text: "Das Tor ist frisch gestrichen."
             correct: false
-            info: "Ein Tun kann nicht bunt sein. Such ein Nomen im Satz davor."
-        explanation: Die Ersatzprobe zeigt, ob das Nomen zum Verweiswort passt.
+            info: "„das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“."
+          - text: "Der Roller ist frisch gestrichen."
+            correct: false
+            info: "Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“."
+          - text: "Der Roller und das Tor sind frisch gestrichen."
+            correct: false
+            info: "„Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache."
+        explanation: "Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand."
       - type: vue-component
         id: bezug-pronomen
         component: Textfaden
@@ -103,22 +106,25 @@ blocks:
           texte: { data: zusammenhang-meldungen }
         examples:
           accepted:
-            - { answer: 4, seed: 1 }
+            - { answer: 3, seed: 1 }
           rejected:
             - { answer: 18, seed: 1 }
       - type: single-choice
         id: ihr-besitzer
         text: "„Lina und ihr Bruder räumen ihr Zimmer auf. Seine Sachen liegen überall.“ Wem gehören die Sachen?"
         options:
-          - text: dem Bruder
+          - text: "dem Bruder"
             correct: true
             info: "„Seine“ passt zu „er“, also zum Bruder."
-          - text: Lina
+          - text: "Lina"
             correct: false
             info: "Zu „sie“ passt „ihre“, nicht „seine“."
-          - text: beiden
+          - text: "beiden Kindern"
             correct: false
             info: "Zu mehreren passt „ihre“. „Seine“ meint nur eine männliche oder sächliche Person oder Sache."
+          - text: "dem Zimmer"
+            correct: false
+            info: "„das Zimmer“ passt zum Genus, aber ein Zimmer besitzt keine Sachen."
         explanation: "„sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“."
       - type: vue-component
         id: bezug-verweis
@@ -131,9 +137,9 @@ blocks:
           texte: { data: zusammenhang-meldungen }
         examples:
           accepted:
-            - { answer: 7, seed: 1 }
+            - { answer: 10, seed: 1 }
           rejected:
-            - { answer: 11, seed: 1 }
+            - { answer: 8, seed: 1 }
       - type: ordering
         id: satzfolge
         text: "Bring die Sätze in die richtige Reihenfolge. Die Verweiswörter zeigen dir den Weg."
@@ -157,4 +163,7 @@ blocks:
           - text: "„Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt."
             correct: false
             info: "Ein Verweiswort zeigt auf etwas, das schon genannt wurde."
-        explanation: Verweiswörter vermeiden Wiederholungen und halten den Text zusammen.
+          - text: "„Dort“ kündigt einen Ort an, den erst der nächste Satz mit seinem Namen nennt."
+            correct: false
+            info: "Schau, was vor „Dort“ steht: Der Ort ist schon genannt."
+        explanation: "Verweiswörter vermeiden Wiederholungen und halten den Text zusammen."

@@ -4,9 +4,10 @@ description: "Unklare Bezüge finden und so umschreiben, dass nur eine Deutung b
 competencies: [textzusammenhang]
 scope: >-
   Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist.
-  Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen oder den Satz umstellen. Beispiel: „Lina trifft
-  Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss überarbeitet das Kind einen
-  kurzen Text mit unklarem Bezug und falschem Verknüpfungswort.
+  Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen, mit einem Relativsatz umstellen oder bei
+  Besitz „dessen“ und „deren“ nehmen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara
+  hat einen Hund.“ Zum Schluss füllt das Kind Lückentexte mit Verweis- und Verknüpfungswörtern und verbindet selbst
+  vier einzelne Sätze zu einem Text.
 blocks:
   - type: section
     id: einstieg
@@ -20,7 +21,7 @@ blocks:
         id: unklar-einstieg
         component: Umbau
         props:
-          art: unklar
+          art: einstieg
           runde: 2
           saetze: { data: zusammenhang-umbau }
           texte: { data: meldungen }
@@ -45,8 +46,8 @@ blocks:
           So hilfst du der Leserin:
 
           - Nenn das Wort noch einmal: „**Sara** hat einen Hund.“
-          - Nimm ein anderes Wort, das nur eine Person meint: „**Die Jüngere** hat einen Hund.“
-          - Stell um, sodass nur noch eine Person passt: „Sara, **die** einen Hund hat, trifft Lina.“
+          - Nimm ein anderes Wort, das nur eine Person meint: „Anna besucht ihre Tante. **Die Nichte** bringt Blumen mit.“
+          - Stell um: Häng einen Relativsatz direkt hinter die Person: „Lina trifft Sara, **die** einen Hund hat.“
           - Bei Personen und Besitz: „**dessen**“ und „**deren**“ zeigen auf die zuletzt genannte Person. „Ben ruft Jan
             und **dessen** Bruder an.“ meint den Bruder von Jan.
   - type: section
@@ -81,34 +82,6 @@ blocks:
             correct: false
             info: "„schnurren“ steht in der Mehrzahl, und nur Katzen schnurren."
         explanation: Unklar ist ein Bezug, wenn zwei Wörter grammatisch und dem Sinn nach passen.
-      - type: single-choice
-        id: besser-schreiben
-        text: "„Frau Sommer gibt Frau Berg ihr Heft.“ Welche Fassung macht klar, dass das Heft Frau Berg gehört?"
-        options:
-          - text: Frau Sommer gibt Frau Berg deren Heft.
-            correct: true
-            info: "„deren“ zeigt auf die zuletzt genannte Person, Frau Berg."
-          - text: Frau Sommer gibt ihr das Heft.
-            correct: false
-            info: "Wer „ihr“ ist und wem das Heft gehört, bleibt offen."
-          - text: Frau Sommer gibt Frau Berg sein Heft.
-            correct: false
-            info: "„sein“ passt zu „er“ oder „es“, nicht zu Frau Berg."
-        explanation: "„deren“ und „dessen“ verweisen auf die zuletzt genannte Person."
-      - type: single-choice
-        id: warum-wiederholen
-        text: "Warum wiederholt eine Autorin hier absichtlich den Namen: „Tim erzählt Ole einen Witz. Ole lacht.“?"
-        options:
-          - text: Damit die Leserin sicher weiß, wer lacht.
-            correct: true
-            info: "„er“ hätte auf Tim oder Ole passen können."
-          - text: Damit der Satz länger und feierlicher klingt.
-            correct: false
-            info: "Um die Länge geht es nicht. Schau, wer lachen könnte."
-          - text: Damit man merkt, dass Ole der Erzähler ist.
-            correct: false
-            info: "Erzählt hat Tim."
-        explanation: Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre.
       - type: vue-component
         id: unklar-ueben
         component: Umbau
@@ -122,64 +95,129 @@ blocks:
             - { answer: [0, 3, 1], seed: 1 }
           rejected:
             - { answer: [1, 0, 3], seed: 1 }
+      - type: text
+        text: |
+          Jetzt darfst du den Namen nicht nehmen. Such ein anderes Wort für die Person.
       - type: vue-component
-        id: misch-bezug
-        component: Textfaden
-        props:
-          modus: bezug
-          runde: 6
-          aufgaben: { data: zusammenhang }
-          texte: { data: zusammenhang-meldungen }
-        examples:
-          accepted:
-            - { answer: 1, seed: 1 }
-          rejected:
-            - { answer: 8, seed: 1 }
-      - type: vue-component
-        id: misch-wahl
-        component: Textfaden
-        props:
-          modus: wahl
-          runde: 7
-          aufgaben: { data: zusammenhang }
-          texte: { data: zusammenhang-meldungen }
-        examples:
-          accepted:
-            - { answer: "weil", seed: 1 }
-          rejected:
-            - { answer: "damit", seed: 1 }
-      - type: vue-component
-        id: misch-umbau
+        id: anderes-ueben
         component: Umbau
         props:
-          runde: 4
+          art: anderes
+          runde: 1
           saetze: { data: zusammenhang-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [4, 1, 2], seed: 1 }
+            - { answer: [1, 4], seed: 1 }
           rejected:
-            - { answer: [2, 4, 1], seed: 1 }
+            - { answer: [4, 1], seed: 1 }
+      - type: text
+        text: |
+          Wem gehört es? Wähl das Wort, das auch ohne die anderen Sätze nur auf die zuletzt genannte Person zeigt.
+      - type: vue-component
+        id: besitz-ueben
+        component: Textfaden
+        props:
+          modus: wahl
+          art: besitz
+          runde: 1
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "dessen", seed: 1 }
+          rejected:
+            - { answer: "ihre", seed: 1 }
+      - type: text
+        text: |
+          Jetzt stellst du um: Aus zwei Sätzen wird einer mit einem Relativsatz.
+      - type: vue-component
+        id: umstellen-ueben
+        component: Umbau
+        props:
+          art: umstellen
+          runde: 1
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 0, 5, 8, 7, 6, 2], seed: 1 }
+          rejected:
+            - { answer: [2, 1, 0, 5, 8, 7, 6], seed: 1 }
+      - type: single-choice
+        id: dessen-wirkung
+        text: "„Ben ruft Jan und seinen Bruder an.“ wird zu „Ben ruft Jan und dessen Bruder an.“ Was ändert sich für die Leserin?"
+        options:
+          - text: "Jetzt ist sicher Jans Bruder gemeint und nicht Bens Bruder."
+            correct: true
+            info: "„dessen“ zeigt auf die zuletzt genannte Person, Jan."
+          - text: "Jetzt ist sicher Bens Bruder gemeint, weil Ben das Subjekt ist."
+            correct: false
+            info: "„dessen“ richtet sich nicht nach dem Subjekt. Schau, wer direkt davor steht."
+          - text: "Jetzt ruft Ben nur noch den Bruder an und nicht mehr Jan."
+            correct: false
+            info: "„Jan und“ steht weiterhin im Satz: Beide werden angerufen."
+          - text: "Jetzt geht es um mehrere Brüder, weil „dessen“ für die Mehrzahl steht."
+            correct: false
+            info: "„Bruder“ steht in der Einzahl, und „dessen“ meint eine Person."
+        explanation: "„dessen“ und „deren“ machen den Besitzer eindeutig."
+      - type: single-choice
+        id: warum-wiederholen
+        text: "„Tim erzählt Ole einen Witz. Ole lacht.“ Warum steht im zweiten Satz „Ole“ und nicht „er“?"
+        options:
+          - text: "„er“ könnte auch Tim meinen, dann lachte der Erzähler selbst."
+            correct: true
+            info: "Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu."
+          - text: "„er“ würde immer die zuerst genannte Person meinen, also Tim."
+            correct: false
+            info: "Eine solche Regel gibt es nicht: Probier beide Namen aus."
+          - text: "„er“ steht nur für Sachen, für Personen nimmt man den Namen."
+            correct: false
+            info: "„er“ kann für Personen stehen, etwa in „Ole kommt. Er lacht.“"
+          - text: "„er“ darf nach einem Punkt nicht auf den Satz davor zeigen."
+            correct: false
+            info: "Verweiswörter verbinden gerade Sätze miteinander."
+        explanation: "Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre."
+      - type: text
+        text: |
+          Zum Schluss alles gemischt: Verweiswörter, Verknüpfungswörter und klare Bezüge in einem Text.
+      - type: vue-component
+        id: misch-text
+        component: Textfaden
+        props:
+          modus: luecken
+          art: text
+          runde: 1
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: ["Nora", "während", "Trotzdem"], seed: 1 }
+          rejected:
+            - { answer: ["Jule", "während", "Trotzdem"], seed: 1 }
       - type: open-task
         id: text-ueberarbeiten
         task: |
-          Überarbeite den Text. Zwei Stellen stören: Ein Bezug ist unklar, und zwei Sätze sind falsch verbunden.
-          Pia hat ihren Ausweis vergessen, und man kommt ohne Ausweis nicht ins Bad.
+          Mach aus diesen vier einzelnen Sätzen einen Text, der gut zusammenhängt:
 
-          „Lea trifft Pia vor dem Schwimmbad. Sie hat ihren Ausweis vergessen. Der Eintritt ist heute frei.
-          Deshalb sie gehen nicht hinein.“
+          „Mia trifft Emma auf dem Spielplatz. Mia hat einen neuen Ball. Es fängt an zu regnen. Die Mädchen spielen
+          weiter.“
+
+          Schreib danach zwei eigene Sätze dazu, wie es weitergeht, und binde sie an den Text an.
         points:
-          - text: Es ist klar, wer den Ausweis vergessen hat.
+          - text: Bei jedem Verweiswort weiß man, wer oder was gemeint ist.
             source: /zusammenhang/klarer-bezug/#erklaerung
-          - text: Das Verknüpfungswort passt zur Beziehung (Gegensatz zur Erwartung).
+          - text: Jedes Verknüpfungswort passt zur Beziehung zwischen seinen Sätzen.
             source: /zusammenhang/verknuepfen/#erklaerung
-          - text: Nach dem Verknüpfungswort am Satzanfang steht sofort das gebeugte Verb.
+          - text: Bei jedem Verknüpfungswort steht das gebeugte Verb an der richtigen Stelle.
             source: /zusammenhang/verknuepfen/#merke
+          - text: Auch die eigenen Sätze sind durch Verweis- oder Verknüpfungswörter angebunden.
+            source: /zusammenhang/verweiswoerter/#erklaerung
           - text: Ganze Sätze mit Punkt am Ende.
             kind: form
         solution: |
-          „Lea trifft Pia vor dem Schwimmbad. Pia hat ihren Ausweis vergessen. Der Eintritt ist heute frei.
-          Trotzdem gehen die beiden nicht hinein, denn ohne Ausweis kommt Pia nicht ins Bad.“
+          „Mia trifft Emma auf dem Spielplatz. Mia bringt ihren neuen Ball mit. Dann fängt es an zu regnen. Trotzdem
+          spielen die Mädchen weiter. Nach einer Weile sind sie ganz nass. Deshalb laufen sie schnell nach Hause.“
   - type: section
     id: rueckblick
     title: Das kannst du jetzt
@@ -187,4 +225,4 @@ blocks:
       - type: text
         text: |
           Du findest zu einem Verweiswort das Bezugswort und prüfst es mit der Ersatzprobe. Du wählst Verknüpfungswörter
-          nach der Beziehung zwischen den Sätzen, stellst das Verb an die richtige Stelle und machst unklare Bezüge klar.
+          nach der Beziehung zwischen den Sätzen, stellst das Verb an die richtige Stelle und machst unklare Bezüge auf vier Wegen klar.

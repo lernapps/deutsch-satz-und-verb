@@ -32,6 +32,9 @@ blocks:
       - text: Hof
         correct: false
         info: "„Hof“ ist ein Nomen mit Artikel davor („im“ = „in dem“)."
+      - text: steht
+        correct: false
+        info: "„steht“ ist ein Verb: Es sagt, was das Rad tut."
     explanation: Ein Possessivpronomen begleitet ein Nomen und zeigt, wem es gehört.
   - type: single-choice
     id: konjunktion-art
@@ -46,4 +49,7 @@ blocks:
       - text: Ich bleibe hier, obwohl ich friere.
         correct: false
         info: "Schau, wo „friere“ steht: am Ende. Das ist ein Nebensatz."
+      - text: Ich bleibe hier, damit du mich findest.
+        correct: false
+        info: "Schau, wo „findest“ steht: am Ende. Das ist ein Nebensatz."
     explanation: "„denn“ ist nebenordnend. „weil“ und „obwohl“ sind unterordnend."
