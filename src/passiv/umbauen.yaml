@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Aktiv zum Passiv
+description: "Aus einem Aktivsatz einen Passivsatz bauen: Das Objekt wird Subjekt, „werden“ und das Partizip bilden die Klammer."
+competencies: [aktiv-und-passiv]
+scope: >-
+  Die Seite zeigt Aktiv und Vorgangspassiv im Präsens. Im Aktiv sagt das Subjekt, wer etwas tut. Im Passiv wird das
+  Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich
+  nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder
+  wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur
+  („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Typische Fehler: das neue Subjekt bleibt im
+  Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer kommt nach vorn?
+    blocks:
+      - type: text
+        text: |
+          „Oma backt den Kuchen.“ Hier geht es vor allem um Oma. Manchmal ist aber wichtiger, was mit dem Kuchen
+          geschieht. Dann baut man den Satz um. Probier es mit dem Satz in der Aufgabe: Wähle die Karten, die du
+          brauchst, und leg sie in die Reihenfolge. Manche Karten bleiben übrig. Überleg,
+          was in die **linke** und was in die **rechte Klammer** gehört.
+      - type: vue-component
+        id: passiv-einstieg
+        component: Umbau
+        props:
+          art: bau
+          runde: 1
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 2, 5, 3], seed: 1 }
+          rejected:
+            - { answer: [3, 0, 2, 5], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Aktiv und Passiv
+    blocks:
+      - type: text
+        text: |
+          Im **Aktiv** sagt der Satz, wer etwas tut: „Der Koch wäscht den Salat.“ Im **Passiv** sagt er, was mit
+          jemandem oder etwas geschieht: „Der Salat wird vom Koch gewaschen.“ Das Passiv baust du in drei Schritten:
+
+          1. Das **Akkusativobjekt** („den Salat“) wird zum **Subjekt** und steht jetzt im Nominativ („der Salat“).
+          2. In die **linke Klammer** kommt eine Form von „**werden**“. Sie richtet sich nach dem neuen Subjekt.
+          3. In die **rechte Klammer** kommt das **Partizip II** des Verbs („gewaschen“).
+
+          Wer es tut, kannst du mit „**von**“ anhängen („vom Koch“) oder weglassen.
+      - type: table
+        caption: Derselbe Vorgang im Aktiv und im Passiv
+        header: [Vorfeld, links, Mittelfeld, rechts]
+        rows:
+          - [Der Koch, wäscht, den Salat, (leer)]
+          - [Der Salat, wird, vom Koch, gewaschen]
+          - [Die Salate, werden, vom Koch, gewaschen]
+      - type: definition
+        term: Passiv
+        explanation: >-
+          Die Form des Satzes, die sagt, was mit jemandem oder etwas geschieht: eine Form von „werden“ plus Partizip II.
+      - type: text
+        text: |
+          **Gegenbeispiel:** „Der Koch wird den Salat waschen.“ Hier steht am Ende die Grundform („waschen“), nicht
+          das Partizip. Das ist **Futur** im Aktiv: Der Koch tut es selbst, nur später.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Partizip II beginnt oft mit „ge-“, trotzdem ist „wird gewaschen“ **keine** Vergangenheit und **kein**
+              Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: erkennen
+        component: Einordnen
+        props:
+          art: erkennen
+          kategorien: [Passiv, Aktiv im Perfekt, Aktiv im Futur]
+          frage: Was für ein Satz ist das? Schau auf das markierte Verb und das Satzende.
+          saetze: { data: passiv }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Passiv", seed: 1 }
+          rejected:
+            - { answer: "Aktiv im Perfekt", seed: 1 }
+      - type: single-choice
+        id: wird-subjekt
+        text: "Welche Wörter werden im Passiv zum Subjekt? „Am Morgen bringt der Bote den Nachbarn ein Paket.“"
+        options:
+          - text: ein Paket
+            correct: true
+            info: "Es ist das Akkusativobjekt. Im Passiv: „Ein Paket wird den Nachbarn gebracht.“"
+          - text: den Nachbarn
+            correct: false
+            info: "Frag „Wem?“. Das ist das Dativobjekt, es bleibt im Dativ."
+          - text: der Bote
+            correct: false
+            info: "Das ist das Subjekt im Aktiv. Im Passiv kommt es höchstens mit „von“ vor."
+        explanation: Zum neuen Subjekt wird das Akkusativobjekt (Wen oder was?).
+      - type: vue-component
+        id: passiv-bauen
+        component: Umbau
+        props:
+          art: bau
+          runde: 2
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 4, 2, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 3, 4, 2], seed: 1 }
+      - type: single-choice
+        id: schild-rasen
+        text: "Am Park steht: „Der Rasen wird täglich gemäht.“ Ein Nachbar sagt: „Herr Sommer mäht den Rasen täglich.“ Was rückt der Satz auf dem Schild in den Vordergrund?"
+        options:
+          - text: Den Rasen und was mit ihm geschieht.
+            correct: true
+            info: "Der Rasen ist das Subjekt. Wer mäht, fehlt."
+          - text: Herrn Sommer und was er tut.
+            correct: false
+            info: "Herr Sommer kommt auf dem Schild gar nicht vor."
+          - text: Dass das Mähen schon vorbei ist.
+            correct: false
+            info: "„wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder."
+        explanation: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.
+      - type: vue-component
+        id: zurueck-ins-aktiv
+        component: Umbau
+        props:
+          art: zurueck
+          runde: 1
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 4, 3], seed: 1 }
+          rejected:
+            - { answer: [3, 1, 4], seed: 1 }

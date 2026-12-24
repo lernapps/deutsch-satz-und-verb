@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Subjekt und Prädikat bestimmen, Perfekt und Plusquamperfekt bilden."
+recap: [deutsch/subjekt-und-praedikat, deutsch/tempus-perfekt-plusquamperfekt]
+scope: >-
+  Die Wiederholungsseite frischt auf: Das Subjekt antwortet auf „Wer oder was?“, das Prädikat sind die Verbteile.
+  Perfekt und Plusquamperfekt bildet man mit einer Form von „haben“ oder „sein“ und dem Partizip II. Beispiel:
+  „Emma hat gelesen“ (Perfekt), „Emma hatte gelesen“ (Plusquamperfekt).
+blocks:
+  - type: text
+    text: |
+      Für dieses Kapitel brauchst du zwei Dinge. **Ich kann in einem Satz Subjekt und Prädikat bestimmen.** Und:
+      **Ich kann Perfekt und Plusquamperfekt mit haben oder sein bilden und richtig verwenden.**
+
+      Das **Subjekt** antwortet auf „Wer oder was?“. Das **Prädikat** besteht aus den Verbteilen: In „Emma **hat**
+      das Buch **gelesen**“ sind das „hat“ und „gelesen“ (**Partizip II**). Das **Perfekt** hat „hat“ oder „ist“,
+      das **Plusquamperfekt** „hatte“ oder „war“. Das **Akkusativobjekt** antwortet auf „Wen oder was?“ (hier:
+      „das Buch“).
+  - type: single-choice
+    id: subjekt-finden
+    text: "Was ist das Subjekt? „Am Morgen weckt den Hund ein lautes Geräusch.“"
+    options:
+      - text: den Hund
+        correct: false
+        info: "Frag „Wer oder was weckt?“. „den Hund“ antwortet auf „Wen oder was?“."
+      - text: ein lautes Geräusch
+        correct: true
+        info: "Es antwortet auf „Wer oder was weckt?“."
+      - text: Am Morgen
+        correct: false
+        info: "Diese Wörter antworten auf „Wann?“."
+    explanation: Das Subjekt steht nicht immer am Anfang. Die Frage „Wer oder was?“ findet es.
+  - type: single-choice
+    id: plusquamperfekt-bilden
+    text: "Welche Form steht im Plusquamperfekt?"
+    options:
+      - text: Tom ist gelaufen.
+        correct: false
+        info: "„ist“ steht in der Gegenwart. Zusammen mit „gelaufen“ ist das eine andere Zeitform."
+      - text: Tom war gelaufen.
+        correct: true
+        info: "„war“ plus Partizip II."
+      - text: Tom lief.
+        correct: false
+        info: "Hier gibt es kein Hilfsverb und kein Partizip II."
+    explanation: Im Plusquamperfekt steht „hatte“ oder „war“ mit dem Partizip II.

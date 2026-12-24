@@ -1,0 +1,154 @@
+# Umbau-Aufgaben im Kapitel „Aktiv und Passiv“: art bau (Aktiv→Passiv, Präsens), zurueck (Passiv→Aktiv), zeit.
+# `auch`: alle weiteren richtigen Reihenfolgen.
+- id: "kuchen"
+  art: "bau"
+  ausgang: "Oma backt den Kuchen."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["der Kuchen", "wird", "von Oma", "gebacken"]
+  ablenker: ["den Kuchen", "ist"]
+  auch: [["von Oma", "wird", "der Kuchen", "gebacken"]]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+- id: "katzen"
+  art: "bau"
+  ausgang: "Der Tierarzt untersucht die Katzen."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["die Katzen", "werden", "vom Tierarzt", "untersucht"]
+  ablenker: ["wird", "der Tierarzt"]
+  auch: [["vom Tierarzt", "werden", "die Katzen", "untersucht"]]
+  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+- id: "roller"
+  art: "bau"
+  ausgang: "Jonas repariert den Roller."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["der Roller", "wird", "von Jonas", "repariert"]
+  ablenker: ["den Roller", "ist"]
+  auch: [["von Jonas", "wird", "der Roller", "repariert"]]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+- id: "blumen"
+  art: "bau"
+  ausgang: "Die Nachbarin gießt die Blumen."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["die Blumen", "werden", "von der Nachbarin", "gegossen"]
+  ablenker: ["wird", "gießt"]
+  auch: [["von der Nachbarin", "werden", "die Blumen", "gegossen"]]
+  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+- id: "torwart"
+  art: "bau"
+  ausgang: "Der Trainer lobt den Torwart."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["der Torwart", "wird", "vom Trainer", "gelobt"]
+  ablenker: ["den Torwart", "lobt"]
+  auch: [["vom Trainer", "wird", "der Torwart", "gelobt"]]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+- id: "tor"
+  art: "bau"
+  ausgang: "Jemand schließt am Abend das Tor."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer."
+  ziel: ["das Tor", "wird", "am Abend", "geschlossen"]
+  ablenker: ["von jemand", "ist"]
+  auch: [["am Abend", "wird", "das Tor", "geschlossen"]]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+- id: "eier"
+  art: "bau"
+  ausgang: "Man verkauft hier frische Eier."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer."
+  ziel: ["frische Eier", "werden", "hier", "verkauft"]
+  ablenker: ["von man", "wird"]
+  auch: [["hier", "werden", "frische Eier", "verkauft"]]
+  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+- id: "hund"
+  art: "zurueck"
+  ausgang: "Der Hund wird von Lina gefüttert."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Lina", "füttert", "den Hund"]
+  ablenker: ["der Hund", "wird"]
+  auch: [["den Hund", "füttert", "Lina"]]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+- id: "ball"
+  art: "zurueck"
+  ausgang: "Der Ball wird von Emil geworfen."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Emil", "wirft", "den Ball"]
+  ablenker: ["der Ball", "geworfen"]
+  auch: [["den Ball", "wirft", "Emil"]]
+  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+- id: "suppe"
+  art: "zurueck"
+  ausgang: "Die Suppe wird vom Koch gewürzt."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["der Koch", "würzt", "die Suppe"]
+  ablenker: ["den Koch", "gewürzt"]
+  auch: [["die Suppe", "würzt", "der Koch"]]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+- id: "brief"
+  art: "zurueck"
+  ausgang: "Der Brief wird von Frau Weber geschrieben."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Frau Weber", "schreibt", "den Brief"]
+  ablenker: ["der Brief", "wird"]
+  auch: [["den Brief", "schreibt", "Frau Weber"]]
+  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+- id: "karten"
+  art: "zurueck"
+  ausgang: "Die Fahrkarten werden vom Schaffner geprüft."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["der Schaffner", "prüft", "die Fahrkarten"]
+  ablenker: ["den Schaffner", "prüfen"]
+  auch: [["die Fahrkarten", "prüft", "der Schaffner"]]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+- id: "rasen"
+  art: "zurueck"
+  ausgang: "Der Rasen wird von Herrn Yilmaz gemäht."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Herr Yilmaz", "mäht", "den Rasen"]
+  ablenker: ["Herrn Yilmaz", "gemäht"]
+  auch: [["den Rasen", "mäht", "Herr Yilmaz"]]
+  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+- id: "kuchen"
+  art: "zeit"
+  ausgang: "Oma hat den Kuchen gebacken."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["der Kuchen", "ist", "von Oma", "gebacken", "worden"]
+  ablenker: ["geworden", "hat"]
+  auch: [["von Oma", "ist", "der Kuchen", "gebacken", "worden"]]
+  hinweis: "Der Ausgangssatz steht im Perfekt. Im Passiv steht links eine Form von „sein“, ganz rechts auch eine Form von „werden“."
+- id: "hecken"
+  art: "zeit"
+  ausgang: "Der Gärtner hat die Hecken geschnitten."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["die Hecken", "sind", "vom Gärtner", "geschnitten", "worden"]
+  ablenker: ["geworden", "haben"]
+  auch: [["vom Gärtner", "sind", "die Hecken", "geschnitten", "worden"]]
+  hinweis: "Der Ausgangssatz steht im Perfekt. Im Passiv steht links eine Form von „sein“, ganz rechts auch eine Form von „werden“."
+- id: "schild"
+  art: "zeit"
+  ausgang: "Mia malte das Schild."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["das Schild", "wurde", "von Mia", "gemalt"]
+  ablenker: ["war", "worden"]
+  auch: [["von Mia", "wurde", "das Schild", "gemalt"]]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "daecher"
+  art: "zeit"
+  ausgang: "Der Sturm beschädigte die Dächer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["die Dächer", "wurden", "vom Sturm", "beschädigt"]
+  ablenker: ["wurde", "waren"]
+  auch: [["vom Sturm", "wurden", "die Dächer", "beschädigt"]]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "suppe"
+  art: "zeit"
+  ausgang: "Jonas hatte die Suppe gekocht."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["die Suppe", "war", "von Jonas", "gekocht", "worden"]
+  ablenker: ["hatte", "geworden"]
+  auch: [["von Jonas", "war", "die Suppe", "gekocht", "worden"]]
+  hinweis: "Der Ausgangssatz steht im Plusquamperfekt. Links steht „sein“ in der Vergangenheit, ganz rechts auch eine Form von „werden“."
+- id: "hof"
+  art: "zeit"
+  ausgang: "Die Klasse hatte den Hof gefegt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  ziel: ["der Hof", "war", "von der Klasse", "gefegt", "worden"]
+  ablenker: ["geworden", "hatte"]
+  auch: [["von der Klasse", "war", "der Hof", "gefegt", "worden"]]
+  hinweis: "Der Ausgangssatz steht im Plusquamperfekt. Links steht „sein“ in der Vergangenheit, ganz rechts auch eine Form von „werden“."

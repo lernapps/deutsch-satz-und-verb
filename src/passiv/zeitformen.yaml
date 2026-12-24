@@ -1,0 +1,132 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passiv in allen Zeiten
+description: "Passiv im Präsens, Präteritum, Perfekt und Plusquamperfekt bilden. Im Perfekt heißt es „worden“."
+competencies: [aktiv-und-passiv]
+scope: >-
+  Die Seite zeigt das Vorgangspassiv in vier Zeiten: Präsens „wird gewaschen“, Präteritum „wurde gewaschen“,
+  Perfekt „ist gewaschen worden“, Plusquamperfekt „war gewaschen worden“. Nur die Form von „werden“ ändert sich,
+  das Partizip II des Verbs bleibt. Im Perfekt und Plusquamperfekt steht „sein“ links und „worden“ ganz am Ende,
+  nie „geworden“. „geworden“ gehört zum Verb „werden“ allein („Er ist Arzt geworden“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Und in der Vergangenheit?
+    blocks:
+      - type: text
+        text: |
+          Passiv gibt es auch in der Vergangenheit. Probier es mit dem Satz in der Aufgabe. Die Zeitform bleibt gleich,
+          und die rechte Klammer hat jetzt manchmal **zwei** Teile.
+      - type: vue-component
+        id: zeit-einstieg
+        component: Umbau
+        props:
+          art: zeit
+          runde: 1
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 3, 6, 5, 4], seed: 1 }
+          rejected:
+            - { answer: [4, 0, 3, 6, 5], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Nur „werden“ ändert sich
+    blocks:
+      - type: text
+        text: |
+          Welche Zeit ein Passivsatz hat, zeigt die Form von „werden“. Das Partizip II des Verbs bleibt immer
+          gleich. Die Beispiele heißen alle: „Der Salat … gewaschen.“
+      - type: table
+        caption: Der Salat wird gewaschen, in vier Zeiten
+        header: [Zeitform, linke Klammer, rechte Klammer]
+        rows:
+          - [Präsens, wird, gewaschen]
+          - [Präteritum, wurde, gewaschen]
+          - [Perfekt, ist, gewaschen worden]
+          - [Plusquamperfekt, war, gewaschen worden]
+      - type: text
+        text: |
+          Im **Perfekt** und **Plusquamperfekt** steht links „ist“ oder „war“, ganz rechts „**worden**“:
+          „Der Salat ist gewaschen worden.“
+
+          **Gegenbeispiel:** „Mia ist Ärztin **geworden**.“ Hier ist „werden“ das ganze Verb (etwas wird anders). Es
+          gibt kein zweites Partizip, also ist es kein Passiv.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Im Passiv heißt es „**worden**“, nie „geworden“: „Die Tür ist geöffnet **worden**.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: zeitform-einordnen
+        component: Einordnen
+        props:
+          art: zeit
+          kategorien: [Präsens, Präteritum, Perfekt, Plusquamperfekt]
+          frage: In welcher Zeitform steht der Passivsatz?
+          saetze: { data: passiv }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Plusquamperfekt", seed: 2 }
+          rejected:
+            - { answer: "Präsens", seed: 2 }
+      - type: matching
+        id: felder-passiv
+        text: "„Die Fenster sind am Morgen geputzt worden.“ Ordne jedem Teil sein Feld zu."
+        pairs:
+          - { left: Die Fenster, right: Vorfeld }
+          - { left: sind, right: linke Klammer }
+          - { left: am Morgen, right: Mittelfeld }
+          - { left: geputzt worden, right: rechte Klammer }
+        explanation: Beide Partizipien stehen zusammen in der rechten Klammer.
+      - type: single-choice
+        id: worden-geworden
+        text: "Welcher Satz ist richtiges Passiv im Perfekt?"
+        options:
+          - text: Das Fahrrad ist repariert geworden.
+            correct: false
+            info: "Schau auf das letzte Wort. Diese Form gehört zum Verb „werden“, wenn es allein steht."
+          - text: Das Fahrrad ist repariert worden.
+            correct: true
+            info: "„ist“ links, Partizip II und „worden“ rechts."
+          - text: Das Fahrrad hat repariert worden.
+            correct: false
+            info: "Im Passiv steht im Perfekt links eine Form von „sein“."
+        explanation: Das Perfekt Passiv bildet man mit „sein“, dem Partizip II und „worden“.
+      - type: vue-component
+        id: zeit-bauen
+        component: Umbau
+        props:
+          art: zeit
+          runde: 2
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 4, 2, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 3, 4, 2], seed: 1 }
+      - type: single-choice
+        id: saal-deuten
+        text: "Vergleiche: „Als Mia ankam, wurde der Saal geschmückt.“ und „Als Mia ankam, war der Saal geschmückt worden.“ Was erfährst du nur aus dem zweiten Satz?"
+        options:
+          - text: Das Schmücken war schon vorbei, als Mia kam.
+            correct: true
+            info: "Das Plusquamperfekt liegt vor dem „Ankam“."
+          - text: Mia kam an, während noch geschmückt wurde.
+            correct: false
+            info: "Das sagt eher der erste Satz."
+          - text: Mia hat den Saal selbst geschmückt.
+            correct: false
+            info: "Wer geschmückt hat, steht in keinem der beiden Sätze."
+        explanation: Die Zeitform sagt, ob etwas gerade geschieht oder schon abgeschlossen ist.

@@ -8,7 +8,7 @@ intro: |
   aus Sätzen ein Text wird. Die Sätze setzt die App immer neu zusammen. Manche sind ein bisschen verrückt: „Die
   Giraffe bügelt im Keller eine Wolke.“ Das Feldermodell prüft den Bau eines Satzes, nicht seinen Sinn.
 languages: [de]
-chapters: [felder, gliedsaetze, gruppen, zusammenhang, konjunktiv]
+chapters: [felder, gliedsaetze, gruppen, zusammenhang, passiv, konjunktiv]
 scope:
   text: >-
     Die App zeigt, wie deutsche Sätze gebaut sind: mit dem Feldermodell (Vorfeld, linke Klammer, Mittelfeld, rechte
@@ -19,4 +19,5 @@ scope:
     - "Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell"
     - "Kommaregeln bei Infinitiv- und Partizipgruppen"
     - "Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze"
+    - "Zustandspassiv, unpersönliches Passiv und Verben ohne Akkusativobjekt"
     - "Fragen und Aufforderungen in der indirekten Rede"

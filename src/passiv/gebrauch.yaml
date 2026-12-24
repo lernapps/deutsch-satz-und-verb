@@ -1,0 +1,151 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann Passiv?
+description: "Das Passiv verwenden, wenn der Täter unbekannt oder unwichtig ist, und merken, was es verschweigt."
+competencies: [aktiv-und-passiv]
+scope: >-
+  Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder
+  wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv
+  besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv
+  sei immer unehrlich.
+blocks:
+  - type: section
+    id: einstieg
+    title: Warum steht da niemand?
+    blocks:
+      - type: text
+        text: |
+          Im Passiv fehlt oft, wer etwas tut. Das hat Gründe. Lies genau und entscheide, welcher Grund passt.
+      - type: vue-component
+        id: gebrauch-einstieg
+        component: Einordnen
+        props:
+          art: gebrauch
+          runde: 1
+          kategorien:
+            - Man weiß nicht, wer es war
+            - Es ist nicht wichtig, wer es war
+            - Jemand will nicht sagen, wer es war
+          frage: Warum steht hier nicht, wer es war?
+          saetze: { data: passiv }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Jemand will nicht sagen, wer es war", seed: 1 }
+          rejected:
+            - { answer: "Man weiß nicht, wer es war", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Was das Passiv weglassen kann
+    blocks:
+      - type: text
+        text: |
+          Im Passiv muss nicht stehen, wer etwas tut. Mit „**von**“ kannst du es sagen: „Das Lied wird von unserer
+          Klasse gesungen.“ Oft lässt man es weg:
+
+          - **Unbekannt:** „Im Park wurde eine Bank beschädigt.“ Niemand weiß, wer es war.
+          - **Unwichtig:** „Die Pakete werden am Vormittag zugestellt.“ Es zählt, dass und wann sie kommen.
+          - **Verschwiegen:** „Leider wurde deine Tasse zerbrochen.“ So klingt es, als wäre niemand schuld.
+
+          **Gegenbeispiel:** „Unsere Klasse hat den ersten Preis gewonnen.“ Hier ist gerade wichtig, **wer** es war.
+          Deshalb passt das Aktiv.
+      - type: text
+        text: |
+          **Probe:** Frag beim Passivsatz „**Von wem?**“. Steht die Antwort nicht da, überleg, ob du sie brauchst.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Passiv ist nicht automatisch unehrlich. Aber es **kann** verschweigen, wer etwas getan hat. Beim
+              Lesen lohnt sich die Frage: Wer soll hier nicht vorkommen?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gebrauch-ueben
+        component: Einordnen
+        props:
+          art: gebrauch
+          runde: 2
+          kategorien:
+            - Man weiß nicht, wer es war
+            - Es ist nicht wichtig, wer es war
+            - Jemand will nicht sagen, wer es war
+          frage: Warum steht hier nicht, wer es war?
+          saetze: { data: passiv }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Jemand will nicht sagen, wer es war", seed: 1 }
+          rejected:
+            - { answer: "Man weiß nicht, wer es war", seed: 1 }
+      - type: single-choice
+        id: bestellung-verschweigt
+        text: "In einer Nachricht steht: „Leider ist Ihre Bestellung verwechselt worden.“ Was verschweigt der Satz?"
+        options:
+          - text: Wer die Bestellung verwechselt hat.
+            correct: true
+            info: "Frag „Von wem?“: Der Satz antwortet nicht."
+          - text: Dass überhaupt etwas schiefgegangen ist.
+            correct: false
+            info: "„Leider“ und „verwechselt“ sagen gerade, dass etwas schiefging."
+          - text: Welche Bestellung gemeint ist.
+            correct: false
+            info: "„Ihre Bestellung“ steht da: Es ist das Subjekt."
+        explanation: Das Passiv lässt den Täter weg. So klingt die Nachricht, als wäre niemand verantwortlich.
+      - type: single-choice
+        id: taeter-wichtig
+        text: "Bei welchem Satz würde am meisten fehlen, wenn man wegließe, wer es tut?"
+        options:
+          - text: Die Turnhalle wird jeden Morgen vom Hausmeister aufgeschlossen.
+            correct: false
+            info: "Dass die Halle offen ist, zählt. Wer aufschließt, ist meist nebensächlich."
+          - text: Das Lied ist von meiner Schwester geschrieben worden.
+            correct: true
+            info: "Ohne „von meiner Schwester“ geht gerade das Besondere verloren."
+          - text: Der Müll wird am Montag von der Müllabfuhr abgeholt.
+            correct: false
+            info: "Wer Müll abholt, weiß man schon."
+        explanation: Ob „von …“ wichtig ist, hängt davon ab, was die Leserin erfahren will.
+      - type: vue-component
+        id: alles-gemischt
+        component: Umbau
+        props:
+          runde: 3
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 4, 2, 3], seed: 3 }
+          rejected:
+            - { answer: [3, 1, 4, 2], seed: 3 }
+      - type: open-task
+        id: paket-erklaeren
+        task: >-
+          In einem Brief steht: „Leider wurde Ihr Paket falsch zugestellt.“ Schreib den Satz im Aktiv und erkläre in
+          zwei bis drei Sätzen, was das Passiv verschweigt und warum der Absender so geschrieben haben könnte.
+        points:
+          - text: Im Aktivsatz steht, wer das Paket falsch zugestellt hat. „Ihr Paket“ ist darin das Akkusativobjekt.
+            source: /passiv/umbauen/#erklaerung
+          - text: Der Aktivsatz steht in derselben Zeit wie der Passivsatz (Präteritum).
+            source: /passiv/zeitformen/#erklaerung
+          - text: Das Passiv lässt weg, wer es war. So klingt es, als wäre niemand verantwortlich.
+            source: /passiv/gebrauch/#erklaerung
+          - text: Ganze Sätze mit einer Begründung (weil …, damit …).
+            kind: form
+        solution: >-
+          Zum Beispiel: „Leider stellte unser Fahrer Ihr Paket falsch zu.“ Das Passiv verschweigt, wer den Fehler
+          gemacht hat. Vielleicht schreibt der Absender so, weil er niemandem die Schuld geben will, auch nicht sich selbst.
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du kannst jetzt Aktivsätze ins Passiv umbauen und zurück, in vier Zeiten, und du weißt, wann das Passiv
+          passt und was es weglässt. Die Klammer hilft dir dabei: „**werden**“ links, das Partizip rechts.
