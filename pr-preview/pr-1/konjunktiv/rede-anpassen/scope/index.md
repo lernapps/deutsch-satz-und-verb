@@ -8,6 +8,7 @@ Die Seite zeigt die Ersatzformen der indirekten Rede: Ist der Konjunktiv I gleic
 - Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
 - Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Zustandspassiv, unpersönliches Passiv und Verben ohne Akkusativobjekt
 - Fragen und Aufforderungen in der indirekten Rede
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

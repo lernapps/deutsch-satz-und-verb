@@ -115,6 +115,35 @@
       ]
     },
     {
+      "path": "passiv/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/subjekt-und-praedikat",
+        "deutsch/tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "passiv/umbauen/",
+      "title": "Vom Aktiv zum Passiv",
+      "competencies": [
+        "aktiv-und-passiv"
+      ]
+    },
+    {
+      "path": "passiv/zeitformen/",
+      "title": "Passiv in allen Zeiten",
+      "competencies": [
+        "aktiv-und-passiv"
+      ]
+    },
+    {
+      "path": "passiv/gebrauch/",
+      "title": "Wann Passiv?",
+      "competencies": [
+        "aktiv-und-passiv"
+      ]
+    },
+    {
       "path": "konjunktiv/wiederholung/",
       "title": "Das brauchst du hier",
       "recap": [

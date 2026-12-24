@@ -8,6 +8,7 @@ Die Seite zeigt, wie man eine Aussage wiedergibt, ohne sie wörtlich zu zitieren
 - Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
 - Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Zustandspassiv, unpersönliches Passiv und Verben ohne Akkusativobjekt
 - Fragen und Aufforderungen in der indirekten Rede
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

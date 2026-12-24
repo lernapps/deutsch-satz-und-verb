@@ -26,6 +26,7 @@ Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen 
 - Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell
 - Kommaregeln bei Infinitiv- und Partizipgruppen
 - Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze
+- Zustandspassiv, unpersönliches Passiv und Verben ohne Akkusativobjekt
 - Fragen und Aufforderungen in der indirekten Rede
 
 Die ganze App: [Scope der App](../../scope/)
