@@ -3,3 +3,9 @@ title: Textzusammenhang
 summary: |
   Verweiswörter und Verknüpfungswörter machen aus einzelnen Sätzen einen Text.
 pages: [wiederholung, verweiswoerter, verknuepfen, klarer-bezug]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammenhang/verweiswoerter/#bezug-pronomen
+        - /zusammenhang/verknuepfen/#wahl-adverb
+        - /zusammenhang/klarer-bezug/#misch-umbau

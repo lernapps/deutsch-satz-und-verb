@@ -3,3 +3,9 @@ title: Gliedsätze
 summary: |
   Ein Nebensatz kann wie ein Satzglied arbeiten: als Angabe von Zeit oder Grund, als Subjekt oder als Objekt.
 pages: [wiederholung, adverbialsaetze, adverbiale-umformen, subjekt-objektsatz, satzglied-umformen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gliedsaetze/adverbialsaetze/#bedeutung-ueben
+        - /gliedsaetze/satzglied-umformen/#so-satz-ueben
+        - /gliedsaetze/satzglied-umformen/#ersatzprobe-gemischt

@@ -4,3 +4,9 @@ summary: |
   Mit Modalverben und dem Konjunktiv sagst du, was sein kann, sein muss oder nur gedacht ist, und gibst weiter, was
   andere gesagt haben.
 pages: [wiederholung, modalverben, konjunktiv-bilden, wunsch-bedingung-bitte, indirekte-rede, rede-anpassen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /konjunktiv/modalverben/#modal-bedeutung
+        - /konjunktiv/konjunktiv-bilden/#k2-probe
+        - /konjunktiv/rede-anpassen/#anpassen-bauen
