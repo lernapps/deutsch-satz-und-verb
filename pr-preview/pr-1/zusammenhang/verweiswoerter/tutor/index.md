@@ -55,7 +55,7 @@ das sicher prüfst.
 
 - **Verweiswort**: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
 
-- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal nicht im ersten, sondern in einem späteren Satz.
+- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal mehrere Sätze vorher.
 
 **Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches
 Geschlecht: der, die, das) und denselben **Numerus** (Einzahl oder Mehrzahl).
@@ -115,9 +115,9 @@ Nr. | Wort | Text | Lösung | F1
 4 | Es | Lea liest ein Buch. Es hat viele Bilder. Die Mutter hört zu. | Buch | Bilder
 5 | Es | Pia hat ein Fahrrad. Es steht im Keller. Die Klingel ist kaputt. | Fahrrad | Keller
 6 | Er | Die Klasse bastelt einen Drachen. Er hat eine lange Schnur. Die Schere liegt bereit. | Drachen | Klasse
-7 | Es | Vor dem Haus parkt ein Auto. Es ist blau. Die Tür steht offen. | Auto | Die
+7 | Es | Auf der Straße parkt ein Auto. Es ist blau. Die Tür steht offen. | Auto | Die
 8 | Sie | Im Garten steht eine Bank. Sie ist aus Holz. Der Opa ruht sich aus. | Bank | Holz
-9 | Er | Auf dem Tisch liegt ein Brief. Er ist von der Oma. Ali öffnet ihn sofort. | Brief | Tisch
+9 | Er | Auf der Kommode liegt ein Brief. Er ist von der Oma. Ali öffnet ihn sofort. | Brief | Kommode
 10 | Er | Tom hat einen Ball. Er ist rot und ganz neu. Die Kinder spielen damit im Hof. | Ball | Tom
 11 | Er | Neben der Schule wächst ein Baum. Er trägt viele Äpfel. Die Kinder staunen. | Baum | Äpfel
 12 | Sie | Jan kauft eine Melone. Sie ist sehr schwer. Der Korb wackelt. | Melone | Jan
@@ -156,7 +156,7 @@ Nr. | Wort | Text | Lösung | F1
 5 | sie | Heute ist Markt. Die Mutter legt die Eier vorsichtig in den Korb neben die Birnen. Am Abend schlägt der Vater sie in die Pfanne. | Eier | Vater
 6 | er | Der Gärtner pflanzt im Frühling eine Rose. Jeden Abend gießt er den Boden. Bald blüht die Rose. | Gärtner | Abend
 7 | es | Jonas leiht sich in der Bücherei ein Buch. Die Frau am Tisch stempelt eine Karte. Zu Hause liest er es bis zum Abend. | Buch | Hause
-8 | es | Die Familie fährt ans Meer. Im Kofferraum liegt das Zelt neben der Kiste. Am Strand stellen alle es auf. | Zelt | Strand
+8 | es | Die Familie fährt ans Meer. Im Kofferraum liegt das Zelt neben der Kiste. Am Strand stellen es alle auf. | Zelt | Strand
 9 | er | Unsere Klasse hat Pläne. Wir wollen einen Ausflug machen. Am Ende entscheiden wir, dass er in den Wald führt. | Ausflug | Wald
 10 | sie | Tim will etwas Süßes. Er backt am Nachmittag Kekse in der Küche. Nach zwanzig Minuten sind sie fertig und duften. | Kekse | Minuten
 11 | sie | Es ist Abend. In der Küche brennt eine Lampe über der Spüle. Doch sie flackert, und der Vater muss die Birne wechseln. | Lampe | Doch

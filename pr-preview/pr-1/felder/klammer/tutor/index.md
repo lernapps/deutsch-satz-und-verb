@@ -68,7 +68,7 @@ Die Klammer in vier Sätzen:
 
 - **Satzklammer**: Im Hauptsatz sind das die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
 
-**Weglassprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
+**Klammerprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
 „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
 Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
 

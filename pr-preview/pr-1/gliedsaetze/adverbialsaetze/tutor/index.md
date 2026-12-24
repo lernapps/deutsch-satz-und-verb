@@ -167,7 +167,7 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Auftrag | Teile | Lösung | F1
-1 | Tippe alle Wörter des Adverbialsatzes an. | Jonas · spart, · damit · er · ein · Rad · kaufen · kann. | damit · er · ein · Rad · kaufen · kann. · | Jonas · damit · er · ein · Rad · kaufen · kann. ·
+1 | Tippe alle Wörter des Adverbialsatzes an. | Jonas · spart, · damit · er · ein · Rad · kaufen · kann. | damit · er · ein · Rad · kaufen · kann. | Jonas · damit · er · ein · Rad · kaufen · kann.
 2 | Tippe alle Wörter des Adverbialsatzes an. | Der · Ausflug · fällt · aus, · wenn · es · stürmt. | wenn · es · stürmt. | Der · wenn · es · stürmt.
 3 | Tippe alle Wörter des Adverbialsatzes an. | Falls · der · Hund · bellt, · wird · das · Baby · wach. | Falls · der · Hund · bellt, | Falls · der · Hund · bellt, · wird
 4 | Tippe alle Wörter des Adverbialsatzes an. | Ben · bleibt · im · Bett, · weil · er · Fieber · hat. | weil · er · Fieber · hat. | Ben · weil · er · Fieber · hat.
@@ -322,7 +322,7 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Was sagt der markierte Nebensatz? | Wenngleich er wenig übt, spielt Ben gut. | Wenngleich er wenig übt | Einräumung (konzessiv) | Zeit (temporal)
+1 | Was sagt der markierte Nebensatz? | Obgleich er wenig übt, spielt Ben gut. | Obgleich er wenig übt | Einräumung (konzessiv) | Zeit (temporal)
 2 | Was sagt der markierte Nebensatz? | Seit die Ampel dort steht, gibt es weniger Unfälle. | Seit die Ampel dort steht | Zeit (temporal) | Grund (kausal)
 3 | Was sagt der markierte Nebensatz? | Während Ben gern liest, spielt Mia lieber Fußball. | Während Ben gern liest | Gegensatz (adversativ) | Zeit (temporal)
 4 | Was sagt der markierte Nebensatz? | Damit wir nichts vergessen, schreiben wir eine Liste. | Damit wir nichts vergessen | Zweck (final) | Zeit (temporal)
@@ -344,12 +344,12 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ### Aufgabe adv-wirkung
 
-- Aufgabe: „Mia übt Geige, obwohl ihr Arm weh tut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?
+- Aufgabe: „Mia übt Geige, obwohl ihr Arm wehtut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt. – „weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben.
-  - ✗ Sie erfährt, dass der Arm erst vom Üben weh tut und Mia danach aufhören will. – Ein Zeitpunkt wird mit „weil“ nicht genannt.
-  - ✗ Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm weh tut. – Eine Bedingung wäre „wenn“ oder „falls“.
+  - ✗ Sie erfährt, dass der Arm erst vom Üben wehtut und Mia danach aufhören will. – Ein Zeitpunkt wird mit „weil“ nicht genannt.
+  - ✗ Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm wehtut. – Eine Bedingung wäre „wenn“ oder „falls“.
 - Lösung: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
 - Erklärung: Die Konjunktion sagt, wie der Umstand zum Üben steht.
 - Link: [../?via=tutor#adv-wirkung](../?via=tutor#adv-wirkung)

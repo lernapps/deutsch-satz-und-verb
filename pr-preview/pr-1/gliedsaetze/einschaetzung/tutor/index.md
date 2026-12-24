@@ -75,7 +75,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Vom Aktiv zum Passiv“
-- „Passiv in allen Zeiten“
+- „Passiv in vier Zeiten“
 - „Wann Passiv?“
 
 ### Kapitel „Modalverben und Konjunktiv“

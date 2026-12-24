@@ -1,6 +1,6 @@
 # Wann Passiv?
 
-Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft vorkommt.
+Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer handelt, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft vorkommt.
 
 ## Gehört nicht dazu
 

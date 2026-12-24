@@ -215,7 +215,7 @@ der Infinitiv.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „kaufte“ kann auch Vergangenheit sein. „würde kaufen“ zeigt sofort, dass es nur gedacht ist. – So muss niemand überlegen, ob der Kauf schon passiert ist.
   - ✗ „würde kaufen“ zeigt, dass der Kauf sicher stattfindet, sobald Geld da ist. – Beide Sätze sagen: Es ist nur gedacht. Sicher ist nichts.
-  - ✗ „kaufte“ ist falsch gebildet, weil regelmäßige Verben keinen Konjunktiv II haben. – Die Form ist richtig gebildet, sie sieht nur wie die Vergangenheit aus.
+  - ✗ „kaufte“ ist falsch gebildet, weil schwache Verben keinen Konjunktiv II haben. – Die Form ist richtig gebildet, sie sieht nur wie die Vergangenheit aus.
 - Lösung: „kaufte“ kann auch Vergangenheit sein. „würde kaufen“ zeigt sofort, dass es nur gedacht ist.
 - Erklärung: Die Ersatzform macht für die Leserin sichtbar, dass etwas nicht wirklich ist.
 - Link: [../?via=tutor#wuerde-wirkung](../?via=tutor#wuerde-wirkung)

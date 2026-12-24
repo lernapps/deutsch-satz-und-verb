@@ -1,4 +1,4 @@
-# Passiv in allen Zeiten
+# Passiv in vier Zeiten
 
 Die Seite zeigt das Vorgangspassiv in vier Zeiten: Präsens „wird gewaschen“, Präteritum „wurde gewaschen“, Perfekt „ist gewaschen worden“, Plusquamperfekt „war gewaschen worden“. Nur die Form von „werden“ ändert sich, das Partizip II des Verbs bleibt. Im Perfekt und Plusquamperfekt steht „sein“ links und „worden“ ganz am Ende, nie „geworden“. „geworden“ gehört zum Verb „werden“ allein („Er ist Arzt geworden“).
 

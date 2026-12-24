@@ -75,7 +75,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Vom Aktiv zum Passiv“ · Aufgaben A13
-- „Passiv in allen Zeiten“ · Aufgaben A14
+- „Passiv in vier Zeiten“ · Aufgaben A14
 - „Wann Passiv?“ · Aufgaben A15
 
 ### Kapitel „Modalverben und Konjunktiv“
@@ -103,7 +103,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A11: Aufgabe wahl-adverb der Seite „Sätze verknüpfen“
 - A12: Aufgabe misch-text der Seite „Klarer Bezug“
 - A13: Aufgabe erkennen der Seite „Vom Aktiv zum Passiv“
-- A14: Aufgabe zeit-bauen der Seite „Passiv in allen Zeiten“
+- A14: Aufgabe zeit-bauen der Seite „Passiv in vier Zeiten“
 - A15: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
 - A16: Aufgabe modal-bedeutung der Seite „Modalverben“
 - A17: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“

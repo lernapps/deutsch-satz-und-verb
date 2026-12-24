@@ -233,7 +233,7 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 Nr. | Auftrag | Satz | Karten | Lösung | F1
 1 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | ihr · benutzt · sollt · den Computer · benutzen · dürft · müsst | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
 2 | Sag: Das ist sein eigener Plan für den Urlaub. Beginne mit „Ali“. | Ali sammelt Muscheln. | sammelt · muss · Muscheln · sammeln · Ali · soll · will · im Urlaub | Ali will im Urlaub Muscheln sammeln. | Sammeln Ali will im Urlaub Muscheln.
-3 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmt · Mira · schwimmen · kann · darf · muss | Mira darf schwimmen. | Schwimmen Mira darf.
+3 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | möchte · Mira · schwimmen · muss · darf · schwimmt | Mira darf schwimmen. | Schwimmen Mira darf.
 4 | Sag: Das ist sein eigener Plan für den Urlaub. Beginne mit „Ali“. | Ali sammelt Muscheln. | im Urlaub · Muscheln · will · muss · Ali · sammeln · sammelt · soll | Ali will im Urlaub Muscheln sammeln. | Sammeln Ali will im Urlaub Muscheln.
 5 | Sag: Das ist ihr eigener Wunsch. Beginne mit „Nora“. | Nora tanzt auf dem Fest. | tanzen · soll · Nora · möchte · tanzt · muss · auf dem Fest | Nora möchte auf dem Fest tanzen. | Tanzen Nora möchte auf dem Fest.
 6 | Sag: Die Lage zwingt uns dazu, der Bus fährt nicht. Beginne mit „Wir“. | Wir nehmen die Räder mit. | wollen · nehmen · dürfen · müssen · mitnehmen · wir · die Räder | Wir müssen die Räder mitnehmen. | Mitnehmen wir müssen die Räder.
@@ -242,7 +242,7 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 9 | Sag: Jemand anderes will das von Tom. Beginne mit „Tom“. | Tom räumt sein Zimmer auf. | räumt · sein Zimmer · soll · Tom · will · muss · aufräumen | Tom soll sein Zimmer aufräumen. | Aufräumen Tom soll sein Zimmer.
 10 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | mit drei Bällen · kann · jongliert · jonglieren · Ida · darf · soll | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
 11 | Sag: Er hat die Aufgabe von seinem Vater. Beginne mit „Emil“. | Emil putzt die Fenster. | Emil · soll · will · die Fenster · putzen · putzt · darf | Emil soll die Fenster putzen. | Putzen Emil soll die Fenster.
-12 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | kann · schwimmen · Mira · schwimmt · muss · darf | Mira darf schwimmen. | Schwimmen Mira darf.
+12 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | muss · schwimmen · Mira · möchte · schwimmt · darf | Mira darf schwimmen. | Schwimmen Mira darf.
 13 | Sag: Jemand anderes will das von Tom. Beginne mit „Tom“. | Tom räumt sein Zimmer auf. | soll · Tom · will · räumt · muss · sein Zimmer · aufräumen | Tom soll sein Zimmer aufräumen. | Aufräumen Tom soll sein Zimmer.
 14 | Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“. | Wir bleiben heute drinnen. | wollen · heute · dürfen · bleiben · wir · müssen · drinnen | Wir müssen heute drinnen bleiben. | Bleiben wir müssen heute drinnen.
 15 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | den Computer · ihr · benutzt · dürft · müsst · sollt · benutzen | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
@@ -253,12 +253,12 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 20 | Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“. | Wir bleiben heute drinnen. | bleiben · wollen · dürfen · wir · drinnen · müssen · heute | Wir müssen heute drinnen bleiben. | Bleiben wir müssen heute drinnen.
 21 | Sag: Er versteht, wie man das macht. Beginne mit „Ben“. | Ben repariert sein Fahrrad. | reparieren · kann · repariert · soll · darf · Ben · sein Fahrrad | Ben kann sein Fahrrad reparieren. | Reparieren Ben kann sein Fahrrad.
 22 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | dürft · müsst · benutzt · sollt · den Computer · benutzen · ihr | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
-23 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | kann · schwimmt · Mira · schwimmen · darf · muss | Mira darf schwimmen. | Schwimmen Mira darf.
+23 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | muss · möchte · Mira · schwimmen · darf · schwimmt | Mira darf schwimmen. | Schwimmen Mira darf.
 24 | Sag: Er versteht, wie man das macht. Beginne mit „Ben“. | Ben repariert sein Fahrrad. | soll · darf · kann · Ben · sein Fahrrad · repariert · reparieren | Ben kann sein Fahrrad reparieren. | Reparieren Ben kann sein Fahrrad.
 25 | Sag: Jemand anderes will das von Tom. Beginne mit „Tom“. | Tom räumt sein Zimmer auf. | muss · will · sein Zimmer · räumt · aufräumen · soll · Tom | Tom soll sein Zimmer aufräumen. | Aufräumen Tom soll sein Zimmer.
 26 | Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“. | Wir bleiben heute drinnen. | drinnen · wir · müssen · wollen · dürfen · bleiben · heute | Wir müssen heute drinnen bleiben. | Bleiben wir müssen heute drinnen.
 27 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | jonglieren · soll · kann · jongliert · Ida · mit drei Bällen · darf | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
-28 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | muss · Mira · kann · darf · schwimmt · schwimmen | Mira darf schwimmen. | Schwimmen Mira darf.
+28 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmt · Mira · muss · darf · möchte · schwimmen | Mira darf schwimmen. | Schwimmen Mira darf.
 29 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | jongliert · soll · Ida · mit drei Bällen · darf · kann · jonglieren | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
 30 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | sollt · benutzt · benutzen · ihr · den Computer · dürft · müsst | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
 31 | Sag: Das ist ihr eigener Plan. Beginne mit „Lina“. | Lina lernt Gitarre. | Lina · muss · lernen · will · soll · lernt · Gitarre | Lina will Gitarre lernen. | Lernen Lina will Gitarre.
@@ -268,7 +268,7 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 35 | Sag: Er versteht, wie man das macht. Beginne mit „Ben“. | Ben repariert sein Fahrrad. | Ben · darf · reparieren · soll · sein Fahrrad · repariert · kann | Ben kann sein Fahrrad reparieren. | Reparieren Ben kann sein Fahrrad.
 36 | Sag: Er versteht, wie man das macht. Beginne mit „Ben“. | Ben repariert sein Fahrrad. | repariert · soll · sein Fahrrad · Ben · reparieren · kann · darf | Ben kann sein Fahrrad reparieren. | Reparieren Ben kann sein Fahrrad.
 37 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | Ida · darf · jonglieren · soll · kann · mit drei Bällen · jongliert | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
-38 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmt · kann · schwimmen · darf · Mira · muss | Mira darf schwimmen. | Schwimmen Mira darf.
+38 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | möchte · muss · schwimmen · darf · Mira · schwimmt | Mira darf schwimmen. | Schwimmen Mira darf.
 39 | Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“. | Wir bleiben heute drinnen. | heute · wir · wollen · bleiben · müssen · dürfen · drinnen | Wir müssen heute drinnen bleiben. | Bleiben wir müssen heute drinnen.
 40 | Sag: Das ist ihr eigener Plan. Beginne mit „Lina“. | Lina lernt Gitarre. | will · muss · lernen · Gitarre · Lina · lernt · soll | Lina will Gitarre lernen. | Lernen Lina will Gitarre.
 41 | Sag: Das ist sein eigener Plan für den Urlaub. Beginne mit „Ali“. | Ali sammelt Muscheln. | sammelt · soll · im Urlaub · Ali · muss · will · sammeln · Muscheln | Ali will im Urlaub Muscheln sammeln. | Sammeln Ali will im Urlaub Muscheln.
@@ -281,9 +281,9 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 48 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | den Computer · ihr · sollt · dürft · benutzt · benutzen · müsst | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
 49 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | den Computer · benutzen · benutzt · dürft · müsst · ihr · sollt | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
 50 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | kann · jongliert · darf · jonglieren · mit drei Bällen · Ida · soll | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
-51 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmen · muss · kann · Mira · darf · schwimmt | Mira darf schwimmen. | Schwimmen Mira darf.
-52 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmt · Mira · darf · kann · schwimmen · muss | Mira darf schwimmen. | Schwimmen Mira darf.
-53 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | muss · schwimmen · schwimmt · darf · kann · Mira | Mira darf schwimmen. | Schwimmen Mira darf.
+51 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmen · schwimmt · muss · Mira · darf · möchte | Mira darf schwimmen. | Schwimmen Mira darf.
+52 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | möchte · Mira · darf · muss · schwimmen · schwimmt | Mira darf schwimmen. | Schwimmen Mira darf.
+53 | Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“. | Mira schwimmt. | schwimmt · schwimmen · möchte · darf · muss · Mira | Mira darf schwimmen. | Schwimmen Mira darf.
 54 | Sag: Sie versteht, wie das geht. Beginne mit „Ida“. | Ida jongliert mit drei Bällen. | kann · darf · Ida · mit drei Bällen · jongliert · jonglieren · soll | Ida kann mit drei Bällen jonglieren. | Jonglieren Ida kann mit drei Bällen.
 55 | Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“. | Ihr benutzt den Computer. | müsst · benutzen · sollt · den Computer · ihr · dürft · benutzt | Ihr dürft den Computer benutzen. | Benutzen ihr dürft den Computer.
 56 | Sag: Er versteht, wie man das macht. Beginne mit „Ben“. | Ben repariert sein Fahrrad. | kann · sein Fahrrad · reparieren · repariert · darf · Ben · soll | Ben kann sein Fahrrad reparieren. | Reparieren Ben kann sein Fahrrad.
