@@ -1,0 +1,229 @@
+# Texte für Finden auf der Seite „Vom Aktiv zum Passiv“: nur Präsens-Passiv, dazu Futur und Perfekt im Aktiv. gesucht: Indizes.
+- id: "fest"
+  teile: ["Die Halle", "wird", "heute", "geschmückt.", "Lea", "wird", "die Musik", "aussuchen."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 5,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„aussuchen“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+    ]
+- id: "kueche"
+  teile: ["Papa", "hat", "Brot", "gekauft.", "Jetzt", "wird", "die Suppe", "gekocht."]
+  gesucht: [5, 7]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„hat“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„gekauft“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "schule"
+  teile: ["Morgen", "werden", "die Kinder", "früh", "aufstehen.", "Die Brote", "werden", "am Abend", "geschmiert."]
+  gesucht: [6, 8]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„werden“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 4,
+        "meldung": "„aufstehen“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+    ]
+- id: "park"
+  teile: ["Die Bänke", "werden", "neu", "gestrichen.", "Die Arbeiter", "sind", "früh", "gekommen."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 5,
+        "meldung": "„sind“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„gekommen“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "zoo"
+  teile: ["Um zehn", "werden", "die Affen", "gefüttert.", "Der Wärter", "wird", "dabei", "viel", "erzählen."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 5,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 8,
+        "meldung": "„erzählen“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+    ]
+- id: "rad"
+  teile: ["Das Rad", "wird", "geflickt,", "und", "die Kette", "wird", "geölt."]
+  gesucht: [1, 2, 5, 6]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+- id: "post"
+  teile: ["Die Pakete", "werden", "mittags", "abgeholt.", "Frau Kurz", "hat", "sie", "gepackt."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 5,
+        "meldung": "„hat“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„gepackt“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "chor"
+  teile: ["Der Chor", "wird", "bald", "auftreten.", "Die Lieder", "haben", "allen", "gefallen."]
+  gesucht: []
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„auftreten“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 5,
+        "meldung": "„haben“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„gefallen“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "garten"
+  teile: ["Tom", "hat", "den Rasen", "gemäht.", "Die Blätter", "wird", "er", "morgen", "zusammenfegen."]
+  gesucht: []
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„hat“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„gemäht“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 5,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 8,
+        "meldung": "„zusammenfegen“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+    ]
+- id: "bad"
+  teile: ["Der Hund", "ist", "in den Teich", "gesprungen.", "Gleich", "wird", "er", "gebadet."]
+  gesucht: [5, 7]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„ist“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„gesprungen“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "markt"
+  teile: ["Auf dem Markt", "wird", "Obst", "verkauft.", "Die Sonne", "wird", "langsam", "warm."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+- id: "bus"
+  teile: ["Der Bus", "wird", "gleich", "kommen.", "Wir", "haben", "lange", "gewartet."]
+  gesucht: []
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„kommen“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 5,
+        "meldung": "„haben“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„gewartet“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+    ]
+- id: "turnen"
+  teile: ["Die Matten", "werden", "aufgebaut.", "Danach", "werden", "die Gruppen", "eingeteilt."]
+  gesucht: [1, 2, 4, 6]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+- id: "ferien"
+  teile: ["Oma", "ist", "früh", "angekommen.", "Sie", "wird", "eine Woche", "bleiben."]
+  gesucht: []
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
+  fehler:
+    [
+      {
+        "teil": 1,
+        "meldung": "„ist“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 3,
+        "meldung": "„angekommen“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+      },
+      {
+        "teil": 5,
+        "meldung": "„wird“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+      {
+        "teil": 7,
+        "meldung": "„bleiben“ gehört zu einem Satz mit der Grundform am Ende. Dort tut das Subjekt später selbst etwas.",
+      },
+    ]
+- id: "teig"
+  teile: ["Zuerst", "wird", "der Teig", "geknetet.", "Dann", "wird", "er", "ganz weich."]
+  gesucht: [1, 3]
+  auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
+  hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"

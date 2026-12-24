@@ -1,0 +1,158 @@
+# Feste Feldersätze mit Vorgangspassiv in vier Zeiten (SatzKarten felder, variante fest). feld: 0 Vorfeld … 4 Nachfeld.
+- id: "kuchen"
+  art: "passiv"
+  teile:
+    [
+      { "text": "der Kuchen", "feld": 0 },
+      { "text": "wird", "feld": 1, "verb": true, "finit": true },
+      { "text": "von Oma", "feld": 2 },
+      { "text": "gebacken", "feld": 3, "verb": true },
+    ]
+- id: "hof"
+  art: "passiv"
+  teile:
+    [
+      { "text": "am Freitag", "feld": 0 },
+      { "text": "wird", "feld": 1, "verb": true, "finit": true },
+      { "text": "der Hof", "feld": 2 },
+      { "text": "gefegt", "feld": 3, "verb": true },
+    ]
+- id: "tore"
+  art: "passiv"
+  teile:
+    [
+      { "text": "wann", "feld": 0 },
+      { "text": "werden", "feld": 1, "verb": true, "finit": true },
+      { "text": "die Tore", "feld": 2 },
+      { "text": "geöffnet", "feld": 3, "verb": true },
+    ]
+  ende: "?"
+- id: "suppe"
+  art: "passiv"
+  teile:
+    [
+      { "text": "wird", "feld": 1, "verb": true, "finit": true },
+      { "text": "die Suppe", "feld": 2 },
+      { "text": "noch", "feld": 2 },
+      { "text": "gewürzt", "feld": 3, "verb": true },
+    ]
+  ende: "?"
+- id: "zimmer"
+  art: "passiv"
+  teile:
+    [
+      { "text": "das Zimmer", "feld": 0 },
+      { "text": "wurde", "feld": 1, "verb": true, "finit": true },
+      { "text": "am Samstag", "feld": 2 },
+      { "text": "gestrichen", "feld": 3, "verb": true },
+    ]
+- id: "briefe"
+  art: "passiv"
+  teile:
+    [
+      { "text": "am Mittag", "feld": 0 },
+      { "text": "wurden", "feld": 1, "verb": true, "finit": true },
+      { "text": "die Briefe", "feld": 2 },
+      { "text": "verteilt", "feld": 3, "verb": true },
+    ]
+- id: "dach"
+  art: "passiv"
+  teile:
+    [
+      { "text": "wurde", "feld": 1, "verb": true, "finit": true },
+      { "text": "das Dach", "feld": 2 },
+      { "text": "schon", "feld": 2 },
+      { "text": "repariert", "feld": 3, "verb": true },
+    ]
+  ende: "?"
+- id: "brot"
+  art: "passiv"
+  teile:
+    [
+      { "text": "das Brot", "feld": 0 },
+      { "text": "ist", "feld": 1, "verb": true, "finit": true },
+      { "text": "heute", "feld": 2 },
+      { "text": "gebacken", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "tisch"
+  art: "passiv"
+  teile:
+    [
+      { "text": "vor dem Essen", "feld": 0 },
+      { "text": "ist", "feld": 1, "verb": true, "finit": true },
+      { "text": "der Tisch", "feld": 2 },
+      { "text": "gedeckt", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "blumen"
+  art: "passiv"
+  teile:
+    [
+      { "text": "die Blumen", "feld": 0 },
+      { "text": "sind", "feld": 1, "verb": true, "finit": true },
+      { "text": "schon", "feld": 2 },
+      { "text": "gegossen", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "paket"
+  art: "passiv"
+  teile:
+    [
+      { "text": "ist", "feld": 1, "verb": true, "finit": true },
+      { "text": "das Paket", "feld": 2 },
+      { "text": "gestern", "feld": 2 },
+      { "text": "abgeholt", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+  ende: "?"
+- id: "karten"
+  art: "passiv"
+  teile:
+    [
+      { "text": "die Karten", "feld": 0 },
+      { "text": "waren", "feld": 1, "verb": true, "finit": true },
+      { "text": "schnell", "feld": 2 },
+      { "text": "verkauft", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "licht"
+  art: "passiv"
+  teile:
+    [
+      { "text": "um Mitternacht", "feld": 0 },
+      { "text": "war", "feld": 1, "verb": true, "finit": true },
+      { "text": "das Licht", "feld": 2 },
+      { "text": "ausgeschaltet", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "aepfel"
+  art: "passiv"
+  teile:
+    [
+      { "text": "die Äpfel", "feld": 0 },
+      { "text": "waren", "feld": 1, "verb": true, "finit": true },
+      { "text": "am Vormittag", "feld": 2 },
+      { "text": "gepflückt", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+- id: "rad"
+  art: "passiv"
+  teile:
+    [
+      { "text": "von wem", "feld": 0 },
+      { "text": "ist", "feld": 1, "verb": true, "finit": true },
+      { "text": "das Rad", "feld": 2 },
+      { "text": "geflickt", "feld": 3, "verb": true },
+      { "text": "worden", "feld": 3, "verb": true },
+    ]
+  ende: "?"
+- id: "gast"
+  art: "passiv"
+  teile:
+    [
+      { "text": "jeder Gast", "feld": 0 },
+      { "text": "wird", "feld": 1, "verb": true, "finit": true },
+      { "text": "am Eingang", "feld": 2 },
+      { "text": "begrüßt", "feld": 3, "verb": true },
+    ]

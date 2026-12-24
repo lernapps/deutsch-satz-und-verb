@@ -7,7 +7,8 @@ scope: >-
   Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich
   nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder
   wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur
-  („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Typische Fehler: das neue Subjekt bleibt im
+  („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Geübt wird auch, die Verbteile des
+  Passivs in einem Text zu finden, und der Weg zurück ins Aktiv. Typische Fehler: das neue Subjekt bleibt im
   Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
 blocks:
   - type: section
@@ -24,15 +25,15 @@ blocks:
         id: passiv-einstieg
         component: Umbau
         props:
-          art: bau
+          art: bau-start
           runde: 1
           saetze: { data: passiv-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 2, 5, 3], seed: 1 }
+            - { answer: [0, 3, 6, 5], seed: 1 }
           rejected:
-            - { answer: [3, 0, 2, 5], seed: 1 }
+            - { answer: [5, 0, 3, 6], seed: 1 }
   - type: section
     id: erklaerung
     title: Aktiv und Passiv
@@ -77,20 +78,22 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Wo steckt das Passiv? Lies zuerst den ganzen Text. Nicht jeder Satz mit „werden“ ist Passiv, und manchmal
+          gibt es gar keins.
       - type: vue-component
         id: erkennen
-        component: Einordnen
+        component: Finden
         props:
-          art: erkennen
-          kategorien: [Passiv, Aktiv im Perfekt, Aktiv im Futur]
-          frage: Was für ein Satz ist das? Schau auf das markierte Verb und das Satzende.
-          saetze: { data: passiv }
+          keine: true
+          saetze: { data: passiv-finden }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "Passiv", seed: 1 }
+            - { answer: [1, 3], seed: 1 }
           rejected:
-            - { answer: "Aktiv im Perfekt", seed: 1 }
+            - { answer: [0, 1, 3], seed: 1 }
       - type: single-choice
         id: wird-subjekt
         text: "Welche Wörter werden im Passiv zum Subjekt? „Am Morgen bringt der Bote den Nachbarn ein Paket.“"
@@ -115,9 +118,22 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 4, 2, 1], seed: 1 }
+            - { answer: [4, 5, 3, 0], seed: 1 }
           rejected:
-            - { answer: [1, 3, 4, 2], seed: 1 }
+            - { answer: [0, 4, 5, 3], seed: 1 }
+      - type: vue-component
+        id: zurueck-ins-aktiv
+        component: Umbau
+        props:
+          art: zurueck
+          runde: 1
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 2, 5], seed: 1 }
+          rejected:
+            - { answer: [5, 0, 2], seed: 1 }
       - type: single-choice
         id: schild-rasen
         text: "Am Park steht: „Der Rasen wird täglich gemäht.“ Ein Nachbar sagt: „Herr Sommer mäht den Rasen täglich.“ Was rückt der Satz auf dem Schild in den Vordergrund?"
@@ -132,16 +148,3 @@ blocks:
             correct: false
             info: "„wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder."
         explanation: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.
-      - type: vue-component
-        id: zurueck-ins-aktiv
-        component: Umbau
-        props:
-          art: zurueck
-          runde: 1
-          saetze: { data: passiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [1, 4, 3], seed: 1 }
-          rejected:
-            - { answer: [3, 1, 4], seed: 1 }

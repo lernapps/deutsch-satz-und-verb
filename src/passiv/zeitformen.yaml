@@ -20,15 +20,15 @@ blocks:
         id: zeit-einstieg
         component: Umbau
         props:
-          art: zeit
+          art: zeit-start
           runde: 1
           saetze: { data: passiv-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 3, 6, 5, 4], seed: 1 }
+            - { answer: [0, 3, 6, 5], seed: 1 }
           rejected:
-            - { answer: [4, 0, 3, 6, 5], seed: 1 }
+            - { answer: [5, 0, 3, 6], seed: 1 }
   - type: section
     id: erklaerung
     title: Nur „werden“ ändert sich
@@ -80,15 +80,20 @@ blocks:
             - { answer: "Plusquamperfekt", seed: 2 }
           rejected:
             - { answer: "Präsens", seed: 2 }
-      - type: matching
+      - type: vue-component
         id: felder-passiv
-        text: "„Die Fenster sind am Morgen geputzt worden.“ Ordne jedem Teil sein Feld zu."
-        pairs:
-          - { left: Die Fenster, right: Vorfeld }
-          - { left: sind, right: linke Klammer }
-          - { left: am Morgen, right: Mittelfeld }
-          - { left: geputzt worden, right: rechte Klammer }
-        explanation: Beide Partizipien stehen zusammen in der rechten Klammer.
+        component: SatzKarten
+        props:
+          modus: felder
+          variante: fest
+          art: passiv
+          feste: { data: passiv-felder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 3], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 3, 3], seed: 1 }
       - type: single-choice
         id: worden-geworden
         text: "Welcher Satz ist richtiges Passiv im Perfekt?"
@@ -113,9 +118,26 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 4, 2, 1], seed: 1 }
+            - { answer: [5, 3, 6, 4, 2], seed: 1 }
           rejected:
-            - { answer: [1, 3, 4, 2], seed: 1 }
+            - { answer: [2, 5, 3, 6, 4], seed: 1 }
+      - type: text
+        text: |
+          Jetzt gemischt: Die vier Zeiten kommen durcheinander, mal ist das neue Subjekt Einzahl, mal Mehrzahl. Schau
+          zuerst auf die Zeit, dann auf die Zahl.
+      - type: vue-component
+        id: zeit-gemischt
+        component: Umbau
+        props:
+          art: zeit-mix
+          runde: 4
+          saetze: { data: passiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 0, 3, 2], seed: 1 }
+          rejected:
+            - { answer: [2, 6, 0, 3], seed: 1 }
       - type: single-choice
         id: saal-deuten
         text: "Vergleiche: „Als Mia ankam, wurde der Saal geschmückt.“ und „Als Mia ankam, war der Saal geschmückt worden.“ Was erfährst du nur aus dem zweiten Satz?"
