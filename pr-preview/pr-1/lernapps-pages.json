@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "felder/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/hauptsatz-und-nebensatz"
+    },
+    {
+      "path": "felder/klammer/",
+      "title": "Die Satzklammer",
+      "competencies": [
+        "feldermodell"
+      ]
+    },
+    {
+      "path": "felder/vorfeld-mittelfeld/",
+      "title": "Vorfeld, Mittelfeld, Nachfeld",
+      "competencies": [
+        "feldermodell"
+      ]
+    },
+    {
+      "path": "felder/nebensatz/",
+      "title": "Der Nebensatz im Feldermodell",
+      "competencies": [
+        "feldermodell"
+      ]
+    }
+  ]
+}

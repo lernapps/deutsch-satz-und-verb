@@ -1,0 +1,11 @@
+# Vorfeld, Mittelfeld, Nachfeld
+
+Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte Klammer leer. Beispiel: „Heute | will | die Ente im Keller eine Wolke | bügeln.“ Typischer Fehler: zwei Karten ins Vorfeld legen.
+
+## Gehört nicht dazu
+
+- Nebensätze mit Relativpronomen oder Fragewort im Feldermodell
+- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) vor dem Vorfeld
+- Kommaregeln bei Infinitiv- und Partizipgruppen
+
+Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

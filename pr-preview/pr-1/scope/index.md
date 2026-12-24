@@ -1,0 +1,27 @@
+# Satz und Verb
+
+Die App zeigt mit dem Feldermodell, wie ein deutscher Satz gebaut ist: Vorfeld, linke Klammer, Mittelfeld, rechte Klammer, Nachfeld. Die Teile des Prädikats bilden die Klammer.
+
+## Das Feldermodell
+
+### Das brauchst du hier
+
+Die Wiederholungsseite frischt auf: Im Hauptsatz (Aussagesatz) steht das gebeugte Verb an zweiter Stelle, im Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Die Ente übt, weil sie singen will.“
+
+### Die Satzklammer
+
+Die Seite zeigt, wie die Teile des Prädikats eine Klammer bilden: Im Aussagesatz steht das gebeugte Verb an zweiter Stelle, in der linken Klammer. Die anderen Verbteile (Partizip II, Infinitiv, abgetrennter Verbzusatz wie „an“ in „ruft … an“) stehen am Satzende, in der rechten Klammer. Ist kein zweiter Verbteil da, bleibt die rechte Klammer leer. In der Entscheidungsfrage steht das gebeugte Verb vorn, auch dort in der linken Klammer. Probe: Streich alles außer den Verbteilen; was übrig bleibt, ist die Klammer. Beispiel: „Die Ente hat im Bett ein Buch gelesen.“ Klammer „hat … gelesen“. Typischer Fehler: nur das gebeugte Verb als Prädikat zu zählen und das Partizip ins Mittelfeld zu legen.
+
+### Vorfeld, Mittelfeld, Nachfeld
+
+Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte Klammer leer. Beispiel: „Heute | will | die Ente im Keller eine Wolke | bügeln.“ Typischer Fehler: zwei Karten ins Vorfeld legen.
+
+### Der Nebensatz im Feldermodell
+
+Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht in der linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz ist eine Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist. Steht er im Vorfeld, folgt das gebeugte Verb des Hauptsatzes sofort: „Weil der Mond Besuch bekommt, bügelt die Giraffe eine Wolke.“ Typischer Fehler: das gebeugte Verb im Nebensatz wie im Hauptsatz an die zweite Stelle setzen.
+
+## Gehört nicht dazu
+
+- Nebensätze mit Relativpronomen oder Fragewort im Feldermodell
+- Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) vor dem Vorfeld
+- Kommaregeln bei Infinitiv- und Partizipgruppen
