@@ -39,25 +39,30 @@ export interface Aufgabe {
 /** Die gelegten Karten als Indizes in `karten`. */
 export type Antwort = number[];
 
+// Ein Komma an einer Karte verriete, womit ein Teilsatz endet: Es wird eine eigene Karte, die das Kind legt.
+const teile = (folge: string[]) =>
+  folge.flatMap((k) => (k.length > 1 && k.endsWith(",") ? [k.slice(0, -1), ","] : [k]));
+
 const gross = (s: string) => (s ? (s[0] ?? "").toUpperCase() + s.slice(1) : s);
-export const alsSatz = (karten: string[], ende: string) => gross(karten.join(" ")) + ende;
+export const alsSatz = (karten: string[], ende: string) => gross(karten.join(" ").replaceAll(" ,", ",")) + ende;
 
 export function generate(seed: number, d: Props): Aufgabe {
   const z = zufall(seed * 4447 + (d.runde ?? 0) * 613 + 5);
   const pool = d.saetze.filter((s) => d.art === undefined || s.art === d.art);
   const s = z.wahl(pool);
-  const karten = [...s.ziel, ...s.ablenker];
+  const ziel = teile(s.ziel);
+  const karten = [...ziel, ...teile(s.ablenker)];
   for (let i = karten.length - 1; i > 0; i--) {
     const j = z.ganz(i + 1);
     [karten[i], karten[j]] = [karten[j] as string, karten[i] as string];
   }
   // Nie schon fertig hinlegen.
-  if (karten.join("|").startsWith(s.ziel.join("|"))) karten.reverse();
+  if (karten.join("|").startsWith(ziel.join("|"))) karten.reverse();
   return {
     ausgang: s.ausgang,
     auftrag: s.auftrag,
     karten,
-    loesungen: [s.ziel, ...(s.auch ?? [])],
+    loesungen: [ziel, ...(s.auch ?? []).map(teile)],
     ende: s.ende ?? ".",
     hinweis: s.hinweis,
   };

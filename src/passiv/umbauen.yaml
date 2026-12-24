@@ -49,11 +49,11 @@ blocks:
           Wer es tut, kannst du mit „**von**“ anhängen („vom Koch“) oder weglassen.
       - type: table
         caption: Derselbe Vorgang im Aktiv und im Passiv
-        header: [Vorfeld, Klammer, Mittelfeld]
+        header: [Satz, Satzklammer]
         rows:
-          - [Der Koch, wäscht, den Salat]
-          - [Der Salat, wird … gewaschen, vom Koch]
-          - [Die Salate, werden … gewaschen, vom Koch]
+          - [Der Koch wäscht den Salat., wäscht]
+          - [Der Salat wird vom Koch gewaschen., wird … gewaschen]
+          - [Die Salate werden vom Koch gewaschen., werden … gewaschen]
       - type: definition
         term: Passiv
         explanation: >-

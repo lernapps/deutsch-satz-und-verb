@@ -50,7 +50,7 @@
   hinweis: "„damit“ heißt „mit diesem“. Womit kann man etwas kaufen?"
 - id: v4
   art: verweis
-  text: "Frau Sommer hat zwei Söhne und eine {Tochter}. Die Söhne spielen Fußball. [Diese] spielt lieber Schach."
+  text: "Herr Sommer hat zwei Söhne und eine {Tochter}. [Diese] spielt Schach, die Jungen spielen Fußball. So hat jedes Kind sein Hobby."
   hinweis: "„diese“ steht hier für eine einzelne weibliche Person. Achte auf „spielt“."
 - id: v5
   art: verweis

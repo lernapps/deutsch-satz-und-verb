@@ -175,32 +175,6 @@ blocks:
             - { answer: "ja, mit „um … zu“", seed: 1 }
           rejected:
             - { answer: "ja, mit „ohne … zu“", seed: 1 }
-      - type: vue-component
-        id: zur-gruppe
-        component: Umbau
-        props:
-          saetze: { data: gruppen-umbau }
-          art: inf-bauen
-          runde: 1
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [0, 1, 7, 3, 6], seed: 1 }
-          rejected:
-            - { answer: [6, 0, 1, 7, 3], seed: 1 }
-      - type: vue-component
-        id: zum-nebensatz
-        component: Umbau
-        props:
-          saetze: { data: gruppen-umbau }
-          art: inf-ns
-          runde: 2
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [6, 3, 1, 5, 2, 8], seed: 2 }
-          rejected:
-            - { answer: [8, 6, 3, 1, 5, 2], seed: 2 }
       - type: single-choice
         id: gruppe-vorn
         text: Welcher Satz ist richtig gebaut?
@@ -229,3 +203,29 @@ blocks:
             correct: false
             info: Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
         explanation: Die Stellung ändert nicht den Inhalt, sondern was zuerst kommt.
+      - type: vue-component
+        id: zur-gruppe
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: inf-bauen
+          runde: 1
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 0, 5, 8, 7, 6], seed: 1 }
+          rejected:
+            - { answer: [6, 1, 0, 5, 8, 7], seed: 1 }
+      - type: vue-component
+        id: zum-nebensatz
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: inf-ns
+          runde: 2
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [7, 5, 4, 2, 6, 9, 0], seed: 2 }
+          rejected:
+            - { answer: [0, 7, 5, 4, 2, 6, 9], seed: 2 }

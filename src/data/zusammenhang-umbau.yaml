@@ -43,7 +43,7 @@
   ablenker: ["es", "das Buch"]
   auch:
     - ["ganz neu", "ist", "das Tablet"]
-  hinweis: "Wer ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt."
+  hinweis: "Was ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt."
 - id: u6
   art: unklar
   ausgang: "Mia backt mit ihrer Mutter Kuchen. Sie nascht vom Teig."
@@ -57,10 +57,10 @@
   art: unklar
   ausgang: "Tim erzählt Ole einen Witz. Dann lacht er laut."
   auftrag: "Gemeint ist, wer den Witz hört. Bau den zweiten Satz so, dass das klar ist."
-  ziel: ["dann", "lacht", "Ole"]
+  ziel: ["dann", "lacht", "Ole", "laut"]
   ablenker: ["er", "Tim"]
   auch:
-    - ["Ole", "lacht", "dann"]
+    - ["Ole", "lacht", "dann", "laut"]
   hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
 - id: j1
   art: verbinden

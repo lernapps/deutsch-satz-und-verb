@@ -109,9 +109,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 6, 3, 8, 2, 0], seed: 2 }
+            - { answer: [2, 7, 5, 9, 0, 1, 4], seed: 2 }
           rejected:
-            - { answer: [0, 1, 6, 3, 8, 2], seed: 2 }
+            - { answer: [4, 2, 7, 5, 9, 0, 1], seed: 2 }
       - type: single-choice
         id: ersatz-wirkung
         text: "„Der Trainer sagte, die Spieler hätten gut trainiert.“ Warum schreibt die Reporterin „hätten“ statt „haben“?"

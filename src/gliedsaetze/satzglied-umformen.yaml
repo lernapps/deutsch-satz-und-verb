@@ -24,9 +24,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 3, 6, 5, 4], seed: 1 }
+            - { answer: [1, 0, 5, 3, 7, 6], seed: 1 }
           rejected:
-            - { answer: [4, 0, 3, 6, 5], seed: 1 }
+            - { answer: [6, 1, 0, 5, 3, 7], seed: 1 }
   - type: section
     id: erklaerung
     title: Beide Richtungen
@@ -82,9 +82,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 4, 3, 5], seed: 1 }
+            - { answer: [0, 5, 3, 4, 6], seed: 1 }
           rejected:
-            - { answer: [5, 1, 4, 3], seed: 1 }
+            - { answer: [6, 0, 5, 3, 4], seed: 1 }
       - type: single-choice
         id: wann-ob
         text: "Welcher Gliedsatz passt für „Ich frage nach Lenas Ankunftszeit.“, wenn du wissen willst, um wie viel Uhr sie ankommt?"
@@ -149,7 +149,7 @@ blocks:
               source: /gliedsaetze/adverbialsaetze/#erklaerung,
             }
           - {
-              text: "Subjekt- und Objektsatz beantworten „Wer oder was?“ oder „Wen oder was?“ und „Wem?“.",
+              text: "Der Subjektsatz antwortet auf „Wer oder was?“, der Objektsatz auf „Wen oder was?“ oder „Wem?“.",
               source: /gliedsaetze/subjekt-objektsatz/#erklaerung,
             }
           - { text: "Im Gliedsatz steht das gebeugte Verb am Ende.", source: /gliedsaetze/adverbiale-umformen/#merke }

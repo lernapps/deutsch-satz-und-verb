@@ -57,8 +57,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. Er ist nicht dafür da, zu
-              berichten, was andere gesagt haben. Das lernst du auf den nächsten Seiten.
+              Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. Fremde Rede gibst du eigentlich mit
+              dem Konjunktiv I wieder. Der Konjunktiv II hilft dort nur als Ersatz. Das lernst du auf den nächsten Seiten.
   - type: section
     id: uebung
     title: Übung
@@ -77,19 +77,6 @@ blocks:
           rejected:
             - { answer: [6, 4, 0, 3], seed: 2 }
       - type: vue-component
-        id: bedingung-bauen
-        component: Umbau
-        props:
-          art: bedingung
-          runde: 3
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [3, 6, 0, 2, 4, 7], seed: 3 }
-          rejected:
-            - { answer: [7, 3, 6, 0, 2, 4], seed: 3 }
-      - type: vue-component
         id: bitte-bauen
         component: Umbau
         props:
@@ -102,6 +89,19 @@ blocks:
             - { answer: [5, 3, 4, 1, 6], seed: 4 }
           rejected:
             - { answer: [6, 5, 3, 4, 1], seed: 4 }
+      - type: vue-component
+        id: bedingung-bauen
+        component: Umbau
+        props:
+          art: bedingung
+          runde: 3
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 7, 2, 0, 3, 5, 8], seed: 3 }
+          rejected:
+            - { answer: [8, 4, 7, 2, 0, 3, 5], seed: 3 }
       - type: single-choice
         id: wirklich-oder-nicht
         text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was stimmt?"

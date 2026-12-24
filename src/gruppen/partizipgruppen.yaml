@@ -113,9 +113,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 6, 0, 5, 2], seed: 1 }
+            - { answer: [0, 2, 7, 1, 6, 8], seed: 1 }
           rejected:
-            - { answer: [2, 1, 6, 0, 5], seed: 1 }
+            - { answer: [8, 0, 2, 7, 1, 6], seed: 1 }
       - type: vue-component
         id: nebensatz-bauen
         component: Umbau
@@ -126,9 +126,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 6, 3, 8, 2, 0, 7], seed: 2 }
+            - { answer: [2, 7, 5, 9, 0, 1, 4, 8], seed: 2 }
           rejected:
-            - { answer: [7, 1, 6, 3, 8, 2, 0], seed: 2 }
+            - { answer: [8, 2, 7, 5, 9, 0, 1, 4], seed: 2 }
       - type: single-choice
         id: strahlend
         text: "„Vor Freude strahlend, erzählt Ida von ihrem Sieg.“ Was bewirkt die Gruppe am Anfang?"
@@ -167,9 +167,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [7, 1, 5, 4, 6, 2], seed: 1 }
+            - { answer: [8, 1, 6, 4, 7, 3, 2], seed: 1 }
           rejected:
-            - { answer: [2, 7, 1, 5, 4, 6], seed: 1 }
+            - { answer: [2, 8, 1, 6, 4, 7, 3], seed: 1 }
       - type: open-task
         id: eigene-gruppen
         task: "Schreib zwei eigene Sätze: einen mit einer Infinitivgruppe und einen mit einer Partizipgruppe. Schreib zu jedem den passenden Nebensatz dazu und erkläre in einem Satz, wer in der Gruppe etwas tut."

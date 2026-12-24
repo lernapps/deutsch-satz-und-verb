@@ -18,7 +18,7 @@ blocks:
       - type: text
         text: |
           Du kennst die Klammer. Jetzt geht es um den Platz davor. Probier: Hol die genannte Karte vor das gebeugte
-          Verb (den **Pfosten** aus „Sätze bauen“).
+          Verb. Es steht fest wie ein Pfosten, deshalb heißt es in der Aufgabe **Pfosten**.
       - type: vue-component
         id: vorfeld-einstieg
         component: SatzKarten

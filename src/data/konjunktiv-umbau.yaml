@@ -20,8 +20,6 @@
   auftrag: "Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“."
   ziel: ["wir", "müssen", "heute", "drinnen", "bleiben"]
   ablenker: ["dürfen", "wollen"]
-  auch:
-    - ["wir", "müssen", "drinnen", "heute", "bleiben"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u4
   art: modal
@@ -64,8 +62,6 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "dir", "das Buch"]
   ablenker: ["ist", "gibt"]
-  auch:
-    - ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "das Buch", "dir"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b4
   art: bedingung
@@ -94,8 +90,6 @@
   auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
   ziel: ["hätte", "ich", "doch", "Ferien"]
   ablenker: ["habe", "hatte", "wenn"]
-  auch:
-    - ["hätte", "doch", "ich", "Ferien"]
   ende: "!"
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w2
@@ -112,8 +106,6 @@
   auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
   ziel: ["könnte", "ich", "doch", "fliegen"]
   ablenker: ["kann", "konnte", "wenn"]
-  auch:
-    - ["könnte", "doch", "ich", "fliegen"]
   ende: "!"
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w4
@@ -130,6 +122,8 @@
   auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
   ziel: ["wüssten", "wir", "doch", "das Ergebnis"]
   ablenker: ["wissen", "wussten", "wenn"]
+  auch:
+    - ["wüssten", "wir", "das Ergebnis", "doch"]
   ende: "!"
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w6
@@ -156,8 +150,6 @@
   auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
   ziel: ["würdet", "ihr", "mir", "beim Tragen", "helfen"]
   ablenker: ["werdet", "helft"]
-  auch:
-    - ["würdet", "ihr", "beim Tragen", "mir", "helfen"]
   ende: "?"
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h3
@@ -166,8 +158,6 @@
   auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
   ziel: ["könntest", "du", "mir", "deinen Stift", "geben"]
   ablenker: ["kannst", "gib"]
-  auch:
-    - ["könntest", "du", "deinen Stift", "mir", "geben"]
   ende: "?"
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h4
@@ -176,8 +166,6 @@
   auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
   ziel: ["würden", "Sie", "mir", "den Weg", "zeigen"]
   ablenker: ["werden", "zeigt"]
-  auch:
-    - ["würden", "Sie", "den Weg", "mir", "zeigen"]
   ende: "?"
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h5
@@ -257,15 +245,13 @@
   auftrag: "Später erzählst du davon. Beginne mit „Ben sagte, er“."
   ziel: ["Ben", "sagte,", "er", "helfe", "mir", "am nächsten Tag"]
   ablenker: ["ich", "dir", "morgen"]
-  auch:
-    - ["Ben", "sagte,", "er", "helfe", "am nächsten Tag", "mir"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a3
   art: anpassen
   ausgang: "„Wir bleiben hier“, sagten die Gäste."
   auftrag: "Später erzählst du davon. Beginne mit „Die Gäste sagten, sie“."
   ziel: ["die Gäste", "sagten,", "sie", "würden", "dort", "bleiben"]
-  ablenker: ["wir", "bleiben,", "hier"]
+  ablenker: ["wir", "blieben", "hier"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a4
   art: anpassen

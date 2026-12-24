@@ -55,7 +55,7 @@ function setze(neu: number[]): void {
     <ul class="um-reihe" :aria-label="t(props, 'um.vorrat')">
       <li v-for="(k, i) in task.karten" :key="i">
         <button type="button" class="um-karte" :disabled="reihe.includes(i)" @click="setze([...reihe, i])">
-          {{ k }}
+          {{ k === "," ? t(props, "um.komma") : k }}
         </button>
       </li>
     </ul>
@@ -63,7 +63,13 @@ function setze(neu: number[]): void {
     <ol class="um-reihe um-satz" :aria-label="t(props, 'um.reihe')">
       <li v-for="(i, pos) in reihe" :key="i">
         <button type="button" class="um-karte" @click="setze(reihe.filter((_, p) => p !== pos))">
-          {{ pos === 0 ? alsSatz([task.karten[i] ?? ""], "") : task.karten[i] }}
+          {{
+            task.karten[i] === ","
+              ? t(props, "um.komma")
+              : pos === 0
+                ? alsSatz([task.karten[i] ?? ""], "")
+                : task.karten[i]
+          }}
         </button>
       </li>
       <li v-if="reihe.length" class="um-ende">{{ task.ende }}</li>

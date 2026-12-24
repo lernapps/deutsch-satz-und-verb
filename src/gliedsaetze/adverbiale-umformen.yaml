@@ -27,9 +27,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 7, 3, 6, 2], seed: 1 }
+            - { answer: [1, 0, 5, 8, 7, 6, 2], seed: 1 }
           rejected:
-            - { answer: [2, 0, 1, 7, 3, 6], seed: 1 }
+            - { answer: [2, 1, 0, 5, 8, 7, 6], seed: 1 }
   - type: section
     id: erklaerung
     title: Dieselbe Angabe, zwei Formen
@@ -52,7 +52,7 @@ blocks:
         text: |
           Beispiel: „**Trotz seiner Angst** klettert Ben.“ → „**Obwohl er Angst hat**, klettert Ben.“
 
-          Gegenbeispiel: „**Wegen** seiner Angst klettert Ben.“ Das fragt nach dem Grund und sagt etwas anderes.
+          Gegenbeispiel: „**Wegen** seiner Angst klettert Ben.“ Das nennt einen Grund und sagt etwas anderes.
 
           Nach „wegen“ und „trotz“ steht in der Standardsprache der **Genitiv** (Wessen-Fall): „wegen de**s** Regen**s**“.
           Zwischen Gliedsatz und Hauptsatz steht ein **Komma**.
@@ -81,9 +81,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [6, 2, 7, 1, 5, 3, 8], seed: 1 }
+            - { answer: [7, 0, 8, 3, 6, 4, 2, 9], seed: 1 }
           rejected:
-            - { answer: [8, 6, 2, 7, 1, 5, 3], seed: 1 }
+            - { answer: [9, 7, 0, 8, 3, 6, 4, 2], seed: 1 }
       - type: vue-component
         id: zu-glied-ueben
         component: Umbau

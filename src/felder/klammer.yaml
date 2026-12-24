@@ -78,9 +78,9 @@ blocks:
     blocks:
       - type: true-false
         id: nur-gebeugt
-        text: "In „Tom hat am Samstag keine Zeit.“ ist „hat“ das ganze Prädikat."
-        answer: true
-        explanation: "Es gibt keinen zweiten Verbteil. Die rechte Klammer bleibt leer."
+        text: "In „Tom gibt am Samstag nicht auf.“ ist „gibt“ das ganze Prädikat."
+        answer: false
+        explanation: "Das Verb heißt „aufgeben“. „auf“ steht in der rechten Klammer und gehört zum Prädikat."
       - type: single-choice
         id: weg-warten
         text: "Streich alles außer der Klammer: „Der Hund hat den ganzen Tag an der Tür gewartet.“ Was bleibt?"

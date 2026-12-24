@@ -363,11 +363,19 @@ function legeInFeld(k: number, f: number): void {
   const fertig = klammer ? neu.some((x) => x >= 0) : neu.every((x) => x >= 0);
   gib(fertig ? [...neu] : undefined);
 }
+// Bei „nur die Klammer“ gibt es nur die zwei Klammern: Die anderen Felder führt erst die nächste Seite ein.
+const felderSicht = computed(() => {
+  const tk = task.value;
+  const alle = [...FELDER.keys()];
+  return tk.modus === "felder" && tk.variante === "klammer" ? [1, 3] : alle;
+});
 function feldTaste(e: KeyboardEvent, k: number): void {
   const jetzt = felderWahl.value[k] ?? -1;
   if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
     e.preventDefault();
-    const neu = Math.max(-1, Math.min(4, jetzt + (e.key === "ArrowRight" ? 1 : -1)));
+    const orte = [-1, ...felderSicht.value];
+    const pos = orte.indexOf(jetzt) + (e.key === "ArrowRight" ? 1 : -1);
+    const neu = orte[Math.max(0, Math.min(orte.length - 1, pos))] ?? -1;
     if (neu !== jetzt) legeInFeld(k, neu);
     void nextTick(() => wurzel.value?.querySelector<HTMLElement>(`[data-karte="${k}"]`)?.focus());
   } else if (e.key === "Escape") {
@@ -782,8 +790,8 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
       </ul>
       <div class="sk-felder">
         <section
-          v-for="(f, fi) in FELDER"
-          :key="f"
+          v-for="fi in felderSicht"
+          :key="fi"
           class="sk-feldplatz"
           :aria-label="feldName(fi)"
           @click="feldKarte !== undefined && felderWahl[feldKarte] !== fi && legeInFeld(feldKarte, fi)"
@@ -1120,7 +1128,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 }
 .sk-felder {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
   gap: 0.4rem;
   margin: 0.5rem 0;
 }

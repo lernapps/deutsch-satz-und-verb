@@ -673,6 +673,7 @@
 - { id: um.ausgang, text: "Ausgangssatz: „{satz}“" }
 - { id: um.karten, text: "Karten: {karten}" }
 - { id: um.vorrat, text: Karten }
+- { id: um.komma, text: "Komma ," }
 - { id: um.reihe, text: Dein Satz }
 - { id: um.zurueck, text: Zurücksetzen }
 - { id: um.loesung, text: "{satz}" }
