@@ -15,12 +15,15 @@ blocks:
       „weil“, „obwohl“ oder „wenn“ steht es am Ende: „…, weil sie singen **will**.“
   - type: single-choice
     id: nebensatz-erkennen
-    text: "Welcher Teil ist der Nebensatz? „Weil es regnet, bleibt Tom zu Hause.“"
+    text: "„Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem Komma ein Nebensatz steht?"
     options:
-      - text: bleibt Tom zu Hause
+      - text: bleibt
         correct: false
-        info: "Wo steht hier das gebeugte Verb „bleibt“? Nicht am Ende."
-      - text: Weil es regnet
+        info: "„bleibt“ steht an zweiter Stelle. Das ist der Platz im Hauptsatz."
+      - text: den
+        correct: false
+        info: "„den“ begleitet nur „Tag“. Such das gebeugte Verb nach dem Komma."
+      - text: regnet
         correct: true
-        info: "„regnet“ steht am Ende, und „weil“ leitet den Nebensatz ein."
+        info: "Das gebeugte Verb steht am Ende."
     explanation: Im Nebensatz steht das gebeugte Verb am Ende.

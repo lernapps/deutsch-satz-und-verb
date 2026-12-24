@@ -1,0 +1,195 @@
+# Finden im Kapitel Feldermodell. art praedikat: alle Teile des Prädikats antippen (mit Fallen).
+# art fehler: den Verbteil am falschen Platz antippen; leere Liste: Der Satz ist richtig.
+- id: p-ampel
+  art: praedikat
+  teile: ["Der", "Zug", "hält", "an", "der", "Ampel", "an."]
+  gesucht: [2, 6]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 3, meldung: "Dieses „an“ steht vor „der Ampel“ und gehört zu dieser Ortsangabe." }
+- id: p-ferien
+  art: praedikat
+  teile: ["Tom", "denkt", "oft", "an", "die", "Ferien."]
+  gesucht: [1]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 3, meldung: "„an“ gehört hier zu „an die Ferien“. Es steht direkt vor seinem Nomen." }
+- id: p-bus
+  art: praedikat
+  teile: ["Lina", "kommt", "mit", "dem", "Bus", "an."]
+  gesucht: [1, 5]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+- id: p-warten
+  art: praedikat
+  teile: ["Emma", "friert", "beim", "Warten", "ein", "bisschen."]
+  gesucht: [1]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - {
+        teil: 3,
+        meldung: "„Warten“ ist hier ein Nomen: „beim Warten“. Es ist großgeschrieben und hat einen Begleiter.",
+      }
+- id: p-schuhe
+  art: praedikat
+  teile: ["Ben", "zieht", "vor", "dem", "Spiel", "seine", "Schuhe", "an."]
+  gesucht: [1, 7]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+- id: p-tuer
+  art: praedikat
+  teile: ["Hast", "du", "heute", "schon", "an", "der", "Tür", "geklingelt?"]
+  gesucht: [0, 7]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 4, meldung: "„an“ gehört hier zu „an der Tür“." }
+- id: p-schwimmen
+  art: praedikat
+  teile: ["Mia", "will", "nach", "dem", "Essen", "noch", "schwimmen", "gehen."]
+  gesucht: [1, 6, 7]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 4, meldung: "„Essen“ ist hier ein Nomen: „nach dem Essen“." }
+- id: p-gefaellt
+  art: praedikat
+  teile: ["Das", "Schwimmen", "gefällt", "Ali", "sehr."]
+  gesucht: [2]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 1, meldung: "„Schwimmen“ ist hier ein Nomen: Es hat den Begleiter „Das“ und ist großgeschrieben." }
+- id: p-kuchen
+  art: praedikat
+  teile: ["Oma", "hat", "den", "Kuchen", "schon", "gestern", "gebacken."]
+  gesucht: [1, 6]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+- id: p-auf
+  art: praedikat
+  teile: ["Paul", "steht", "am", "Morgen", "nicht", "gern", "auf."]
+  gesucht: [1, 6]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 2, meldung: "„am“ gehört zu „am Morgen“, einer Zeitangabe." }
+- id: p-einsteigen
+  art: praedikat
+  teile: ["Die", "Kinder", "steigen", "am", "Markt", "in", "den", "Bus", "ein."]
+  gesucht: [2, 8]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 5, meldung: "„in“ steht vor „den Bus“ und gehört dorthin." }
+- id: p-training
+  art: praedikat
+  teile: ["Nora", "ist", "mit", "ihrem", "Rad", "zum", "Training", "gefahren."]
+  gesucht: [1, 7]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 6, meldung: "„Training“ ist ein Nomen: „zum Training“." }
+- id: p-mit
+  art: praedikat
+  teile: ["Kommst", "du", "am", "Freitag", "mit?"]
+  gesucht: [0, 4]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+- id: p-balkon
+  art: praedikat
+  teile: ["Jonas", "sitzt", "auf", "dem", "Balkon."]
+  gesucht: [1]
+  auftrag: "Tippe alle Teile des Prädikats an."
+  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  fehler:
+    - { teil: 2, meldung: "„auf“ gehört zu „auf dem Balkon“. Es steht vor seinem Nomen." }
+- id: f-krank
+  art: fehler
+  teile: ["Tom", "bleibt", "heute", "zu Hause,", "weil", "er", "ist", "krank."]
+  gesucht: [6]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-fest
+  art: fehler
+  teile: ["Weil", "es", "regnet,", "das Fest", "fällt", "aus."]
+  gesucht: [4]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-angerufen
+  art: fehler
+  teile: ["Lina", "hat", "angerufen", "ihre Oma."]
+  gesucht: [2]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-auf
+  art: fehler
+  teile: ["Ben", "räumt", "auf", "am Samstag", "sein Zimmer."]
+  gesucht: [2]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-kochen
+  art: fehler
+  teile: ["Mia", "will", "kochen", "heute", "eine Suppe."]
+  gesucht: [2]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-sonne
+  art: fehler
+  teile: ["Wenn", "die Sonne", "scheint,", "wir", "gehen", "raus."]
+  gesucht: [4]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-quatsch
+  art: fehler
+  teile: ["Ali", "lacht,", "weil", "sein Hund", "macht", "Quatsch."]
+  gesucht: [4]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-muede
+  art: fehler
+  teile: ["Obwohl", "er", "müde", "ist,", "Paul", "liest", "weiter."]
+  gesucht: [5]
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-drinnen
+  art: fehler
+  teile: ["Weil", "es", "regnet,", "bleiben", "wir", "drinnen."]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-bruder
+  art: fehler
+  teile: ["Nora", "ist", "schneller", "gerannt", "als ihr Bruder."]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+  fehler:
+    - { teil: 4, meldung: "Vergleiche mit „als“ dürfen hinter der rechten Klammer stehen. Das ist das Nachfeld." }
+- id: f-sobald
+  art: fehler
+  teile: ["Mia", "ruft", "an,", "sobald", "sie", "zu Hause", "ist."]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-kino
+  art: fehler
+  teile: ["Kommt", "ihr", "mit,", "wenn", "wir", "ins Kino", "gehen?"]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-bevor
+  art: fehler
+  teile: ["Bevor", "der Bus", "kommt,", "isst", "Ben", "noch", "einen Apfel."]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"
+- id: f-fieber
+  art: fehler
+  teile: ["Tom", "bleibt", "zu Hause,", "weil", "er", "Fieber", "hat."]
+  gesucht: []
+  auftrag: "Steht ein Verbteil am falschen Platz? Tippe ihn an. Wenn alles stimmt, wähle „Nichts davon“."
+  hinweis: "Prüf jeden Teilsatz für sich: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile?"

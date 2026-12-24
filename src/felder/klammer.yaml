@@ -44,7 +44,7 @@ blocks:
           Das Prädikat besteht manchmal aus zwei Teilen. Im Aussagesatz (er endet mit einem Punkt) steht das
           **gebeugte Verb** (es richtet sich nach dem Subjekt) an zweiter Stelle. Davor steht genau ein Satzglied, das
           auch aus mehreren Wörtern bestehen kann. Die Stelle des gebeugten Verbs ist die **linke Klammer**. Der zweite Teil steht am Satzende: die
-          **rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du beim Nebensatz.) Zusammen halten sie den Satz wie zwei Klammern.
+          **rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du auf der nächsten Seite.) Zusammen halten sie den Satz wie zwei Klammern.
       - type: table
         caption: Die Klammer in vier Sätzen
         header: [Satz, linke Klammer, rechte Klammer]
@@ -61,6 +61,14 @@ blocks:
           **Weglassprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
           „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
           Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
+
+          **Gegenbeispiele:** Nicht alles, was wie ein Verbteil aussieht, gehört in die Klammer.
+
+          - „Ben **wartet** auf den Bus.“ Hier ist „auf“ eine **Präposition** (ein Verhältniswort): Es steht vor seinem
+            Nomen. Anders in „Ben **steht** um sieben **auf**.“: Dort steht „auf“ allein am Satzende. Es ist der
+            abgetrennte Teil von „aufstehen“ (**Verbzusatz**).
+          - „Das Tanzen **macht** Sofia Freude.“ „Tanzen“ ist hier ein Nomen (mit „das“, großgeschrieben), kein
+            Verbteil.
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -70,17 +78,34 @@ blocks:
         blocks:
           - type: text
             text: |
-              Das Partizip („gelesen“), der Infinitiv („kochen“) und der abgetrennte Teil eines trennbaren
+              Das **Partizip II** („gelesen“), der **Infinitiv** (die Grundform, „kochen“) und der abgetrennte Teil eines trennbaren
               Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte Verb als Prädikat zählt, legt sie fälschlich ins Mittelfeld.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: true-false
+      - type: single-choice
         id: nur-gebeugt
-        text: "In „Tom gibt am Samstag nicht auf.“ ist „gibt“ das ganze Prädikat."
-        answer: false
-        explanation: "Das Verb heißt „aufgeben“. „auf“ steht in der rechten Klammer und gehört zum Prädikat."
+        text: "Tom gibt am Samstag beim Lauf nicht auf. Was ist das ganze Prädikat?"
+        options:
+          - text: gibt
+            correct: false
+            info: "Am Satzende steht noch ein Wort, das zum Verb gehört. Welches Verb ist gemeint?"
+          - text: gibt … auf
+            correct: true
+            info: "Das Verb heißt „aufgeben“."
+          - text: gibt … beim … auf
+            correct: false
+            info: "„beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen."
+        explanation: "„auf“ steht in der rechten Klammer und gehört zum Prädikat."
+      - type: matching
+        id: verbteil-art
+        text: "Was steht in der rechten Klammer? Ordne jedem Satz die Art des Verbteils zu."
+        pairs:
+          - { left: Mia steht heute früh auf., right: abgetrennter Teil eines trennbaren Verbs }
+          - { left: Ben soll am Abend leise spielen., right: Infinitiv }
+          - { left: Tom ist gestern spät gekommen., right: Partizip II }
+        explanation: In der rechten Klammer kann ein Verbzusatz, ein Infinitiv oder ein Partizip II stehen.
       - type: single-choice
         id: weg-warten
         text: "Streich alles außer der Klammer: „Der Hund hat den ganzen Tag an der Tür gewartet.“ Was bleibt?"
@@ -130,24 +155,26 @@ blocks:
           - text: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
             correct: true
             info: "Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn."
-          - text: Das Subjekt fehlt noch. Erst es sagt, wer die neue Spielerin dem Team zeigt.
+          - text: „stellt“ ist das ganze Prädikat. Es fehlt nur noch die Angabe, wohin die Spielerin gestellt wird.
             correct: false
-            info: "Das Subjekt ist schon da: „Die Trainerin“."
-          - text: Die Zeitangabe fehlt noch. Erst sie sagt, ob es schon passiert ist oder erst kommt.
+            info: "Ein Verbteil in der rechten Klammer kann noch kommen. Was würde er am Sinn ändern?"
+          - text: Die Zeitform ist noch offen. Erst am Satzende wird „stellt“ richtig gebeugt.
             correct: false
-            info: "„am Montag nach dem Training“ sagt schon, wann."
+            info: "„stellt“ ist schon gebeugt und steht an seinem Platz."
         explanation: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
+      - type: text
+        text: |
+          Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wörter sehen nur wie Verbteile
+          aus.
       - type: vue-component
         id: klammer-ueben
-        component: SatzKarten
+        component: Finden
         props:
-          runde: 2
-          modus: felder
-          variante: klammer
-          saetze: { data: saetze }
+          saetze: { data: felder-finden }
+          art: praedikat
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, -1, -1, -1, -1, 3], seed: 2 }
+            - { answer: [1], seed: 1 }
           rejected:
-            - { answer: [3, -1, -1, -1, -1, 1], seed: 2 }
+            - { answer: [0, 1], seed: 1 }
