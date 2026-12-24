@@ -404,7 +404,7 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ### Aufgabe wirklich-oder-nicht
 
-- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz?
+- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Lina hat nicht genug geschlafen. – „hätte … geschlafen“ zeigt: Es war nicht so.

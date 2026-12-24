@@ -100,6 +100,8 @@ heißt: Es ist verboten.
 
 - Aufgabe `modal-sicher` (unten)
 
+- Aufgabe `sicher-zuordnen` (unten)
+
 - Aufgabe `modal-umbau` (unten)
 
 - Aufgabe `modal-felder` (unten)
@@ -217,6 +219,14 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 14 | Wie sicher ist sich der Sprecher? | In der Zeitung steht: Der neue Park soll im Mai öffnen. | soll | Ich habe es nur gehört | Ich bin fast sicher
 15 | Wie sicher ist sich der Sprecher? | Die Kinder lachen so laut, das muss ein guter Witz sein. | muss | Ich bin fast sicher | Ich halte es für möglich
 ```
+
+### Aufgabe sicher-zuordnen
+
+- Aufgabe: Vier Sätze über einen Spielplatz. Wie sicher ist die Person, die das schreibt? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Er soll im Mai öffnen. – nur gehört; Er muss schon offen sein, ich höre Kinder. – fast sicher (Anzeichen); Er kann schon offen sein. – nur möglich; Er ist seit gestern offen. – Tatsache
+- Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz wie eine Tatsache.
+- Link: [../?via=tutor#sicher-zuordnen](../?via=tutor#sicher-zuordnen)
 
 ### Aufgabe modal-umbau
 
@@ -343,8 +353,12 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ### Aufgabe soll-wirkung
 
-- Aufgabe: Vier Sätze über einen Spielplatz. Wie sicher ist sich, wer das schreibt? Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Er soll im Mai öffnen. – Das habe ich nur gehört.; Er muss schon offen sein, ich höre Kinder. – Ich schließe es aus einem Anzeichen und bin fast sicher.; Er kann schon offen sein. – Möglich ist es, mehr weiß ich nicht.; Er ist seit gestern offen. – Ich stelle es als Tatsache hin.
-- Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz wie eine Tatsache.
+- Aufgabe: In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde. – So verspricht sie nichts, was sie nicht sicher weiß.
+  - ✗ Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss. – Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat.
+  - ✗ Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist. – Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“.
+- Lösung: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
+- Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht.
 - Link: [../?via=tutor#soll-wirkung](../?via=tutor#soll-wirkung)

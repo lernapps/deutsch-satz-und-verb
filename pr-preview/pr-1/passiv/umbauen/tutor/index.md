@@ -79,7 +79,8 @@ das Partizip. Das ist **Futur** im Aktiv: Der Koch tut es selbst, nur später.
 **Merke: Merke**
 
 Das Partizip II beginnt oft mit „ge-“, trotzdem ist „wird gewaschen“ **keine** Vergangenheit und **kein**
-Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“.
+Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“. Ein **Dativobjekt** (Wem?)
+bleibt, wie es ist: „Den Nachbarn wird ein Paket gebracht.“
 
 ### Übung
 
@@ -210,10 +211,10 @@ Nr. | Auftrag | Teile | Lösung | F1
 
 ### Aufgabe wird-subjekt
 
-- Aufgabe: „Am Morgen bringt der Bote den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu.
+- Aufgabe: „Der Bote bringt den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: ein Paket – wird zum Subjekt; den Nachbarn – bleibt Objekt im Dativ; der Bote – fällt weg oder kommt mit „von“ dazu; bringt – wird zu „wird … gebracht“; Am Morgen – bleibt eine Zeitangabe
-- Erklärung: Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Am Morgen wird den Nachbarn ein Paket gebracht.“
+- Lösung: ein Paket – wird Subjekt; den Nachbarn – bleibt im Dativ; der Bote – weg oder mit „von“; bringt – „wird gebracht“
+- Erklärung: Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Den Nachbarn wird ein Paket gebracht.“ „den Nachbarn“ antwortet auf „Wem?“ und bleibt im Dativ.
 - Link: [../?via=tutor#wird-subjekt](../?via=tutor#wird-subjekt)
 
 ### Aufgabe passiv-bauen
