@@ -6,6 +6,7 @@ pages: [wiederholung, umbauen, zeitformen, gebrauch]
 selfAssessment:
   pages:
     - exercises:
-        - /passiv/umbauen/#erkennen
-        - /passiv/zeitformen/#zeit-bauen
+        - /passiv/zeitformen/#zeit-gemischt
+        - /passiv/zeitformen/#zeit-gemischt
+        - /passiv/gebrauch/#gebrauch-ueben
         - /passiv/gebrauch/#gebrauch-ueben

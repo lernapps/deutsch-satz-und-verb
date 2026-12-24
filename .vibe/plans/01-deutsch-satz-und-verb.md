@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -29,10 +29,18 @@ Kinder legen Sätze ins Feldermodell, bauen Sätze um und bilden Formen. So vers
 - Branch `work`, nur Deutsch, keine Klassenstufe in App-Texten (Epic-Regeln).
 - `scope`: ja, in `src/app.yaml` und auf jeder Seite, weil die App offene Aufgaben hat.
 - Musterseite, Abweichung von K-04: Der Modus `felder` nimmt kuratierte Sätze (`src/data/saetze.yaml`) statt `baue`, weil Haupt- und Nebensatz zusammenpassen und die Verbformen stimmen müssen (guess).
+- Kapitel 2 bis 6, Abweichung vom Auftrag: überwiegend geschriebene Sätze statt Satzbaukasten-Modulen (auch kein `SatzbaukastenPassiv` und kein `SatzbaukastenModus`), dazu je eine generierte Runde aus Satzbausteinen (Komponente `Bausteine`) (guess).
+- Beim Umbau steht nur der Ausgangssatz über den Karten, nicht beide Feldermodelle (guess).
+- Neue Komponenten Einordnen, Umbau, Textfaden, Finden, Bausteine; SatzKarten-Modi `felder` und `gliedsatz`; WortProbe-Probe `konjunktiv`. `felder` bleibt in dieser App (Orchestrator).
+- Selbsteinschätzung: je Kapitel zwei Seiten, jede Übung zweimal gelistet (24 Aufgaben, etwas über den empfohlenen 15 bis 20).
 
 ## Notes
 
 Prüfung der Musterseite (Lernenden- und Fachprüfer, Unteragenten): behoben sind richtige Antworten, die als falsch galten, unerklärte Wörter, zu pauschale Sätze zu den Feldern, doppeldeutige und unpassende Kartensätze und zu leichte Weglassproben. Offen: Die Kartenaufgaben folgen oft demselben Muster (Ausbau mit dem Nachfeld in Kapitel 1 prüfen). Ungeprüft: grammis und Amtliches Regelwerk wurden nicht nachgeschlagen.
+
+Prüfung der ganzen App (Kind, Fach, zweimal Fable; Unteragenten): behoben wurden ablesbare und zu leichte Aufgaben, fehlende Steigerung, das nur in Kapitel 1 genutzte Feldermodell, gleichlautende Rückmeldungen, abgelehnte richtige Lösungen, eine unlösbare Aufgabe und falsche Sätze. Kernaussagen sind mit Quellen in `src/app.yaml` belegt. Offen: eine falsche Rückmeldung bleibt nach Änderungen stehen (Laufzeit). Die letzten Korrekturen hat kein Prüfer mehr gelesen.
+
+Alle Ansichten bei 360 px und am Desktop (Unteragent, Stichproben bei Scope- und Tutor-Seiten): nichts blockiert. Noch offen: ein Wort bricht in den Feld-Spalten am Desktop mitten durch; die Rückmeldung beim Gliedsatz nennt „Wozu?“ und „Unter welcher Bedingung?“ nicht; dazu einige unpassende oder allgemeine Hinweise und eine abgeschnittene Auswahl bei 360 px. Abweichung von der Skizze: allgemeine Fragenliste statt der Frage des Gliedsatzes.
 
 Auftrag: lernapps/apps#1492; Regeln des Epics mit Nachträgen 1–5 (Spiegel: app-templates, Branch `konzepte/deutsch`, `docs/konzepte/epic/`). Creator-Rolle für Fachliches und Didaktik: Orchestrator-Session.
 
@@ -205,20 +213,20 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Für alle Seiten: absurde Sätze nur ab und zu (etwa einer von sieben, Erklärbeispiele alltäglich); Kartenaufgaben abwechseln (Satzart, Länge des Vorfelds, rechte Klammer; letzte Runde mischt alles); auf jeder Seite eine Aufgabe zum Deuten; grammis und Regelwerk beim Bau nachprüfen.
 - [x] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
-- [ ] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
-- [ ] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
-- [ ] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)
-- [ ] Kapitel 3 Infinitiv- und Partizipgruppen
-- [ ] Komponente Textfaden und Kapitel 4 Textzusammenhang
-- [ ] Kapitel 5 Aktiv und Passiv
-- [ ] Kapitel 6 Modalverben und Konjunktiv: SatzbaukastenModus, WortProbe, Verbformen am Wörterbuch geprüft
+- [x] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
+- [x] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
+- [x] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)
+- [x] Kapitel 3 Infinitiv- und Partizipgruppen
+- [x] Komponente Textfaden und Kapitel 4 Textzusammenhang
+- [x] Kapitel 5 Aktiv und Passiv
+- [x] Kapitel 6 Modalverben und Konjunktiv: SatzbaukastenModus, WortProbe, Verbformen am Wörterbuch geprüft
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

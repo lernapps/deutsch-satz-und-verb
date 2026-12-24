@@ -7,6 +7,7 @@ pages: [wiederholung, modalverben, konjunktiv-bilden, wunsch-bedingung-bitte, in
 selfAssessment:
   pages:
     - exercises:
-        - /konjunktiv/modalverben/#modal-bedeutung
         - /konjunktiv/konjunktiv-bilden/#k2-probe
+        - /konjunktiv/konjunktiv-bilden/#k2-probe
+        - /konjunktiv/rede-anpassen/#anpassen-bauen
         - /konjunktiv/rede-anpassen/#anpassen-bauen
