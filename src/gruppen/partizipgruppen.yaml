@@ -4,7 +4,7 @@ description: "Partizipgruppen erkennen, auf das richtige Wort beziehen und in Ne
 competencies: [infinitiv-und-partizipgruppen]
 scope: >-
   Die Seite zeigt Partizipgruppen: ein Partizip I (lachend) oder Partizip II (geweckt) und was zu ihm gehört. Sie
-  haben kein gebeugtes Verb und kein eigenes Subjekt und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben:
+  haben kein gebeugtes Verb und kein eigenes Subjekt, stehen vorn oder hinten im Satz und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben:
   gebeugte Verben zählen; fragen, wer etwas tut; in einen Nebensatz umbauen und zurück. Beispiel: „Laut lachend,
   kommt Mia herein.“ = „Mia kommt herein, während sie laut lacht.“ Typische Fehler: die Gruppe auf das nächste Nomen
   beziehen; die Gruppe für einen Nebensatz halten; nach der Gruppe im Vorfeld das Subjekt vor das Verb stellen.
@@ -24,7 +24,7 @@ blocks:
           saetze: { data: gruppen-einordnen }
           kategorien: ["gebeugtes Verb", "Partizip I", "Partizip II"]
           frage: Welches Verb steckt im markierten Teil?
-          art: partizipform
+          art: einstieg-part
           runde: 4
           texte: { data: meldungen }
         examples:
@@ -59,7 +59,12 @@ blocks:
           Zurück geht es nur bei **gleichem Subjekt**. Aus „Mia kommt herein, während **Tom** lacht“ wird keine
           Gruppe: Sonst würde Mia lachen.
 
-          Steht die Gruppe vorn, füllt sie das Vorfeld: Danach kommt sofort das gebeugte Verb.
+          **Partizip II:** Ist etwas mit dem Subjekt geschehen, baust du einen Nebensatz mit „weil“ und „ist“: „Von der
+          Reise erschöpft, schläft Ali.“ = „Ali schläft, weil er von der Reise erschöpft **ist**.“
+
+          Steht die Gruppe vorn, füllt sie das Vorfeld: Danach kommt sofort das gebeugte Verb. Sie kann auch **hinten**
+          stehen: „Mia kommt herein, laut lachend.“ Nicht jedes Partizip bildet eine Gruppe: In „Mia hat laut gelacht“
+          gehört „gelacht“ mit „hat“ zum Prädikat.
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -77,18 +82,18 @@ blocks:
     blocks:
       - type: single-choice
         id: wer-liegt
-        text: "„Auf dem Sofa liegend, beobachtet Paul die Katze.“ Wer liegt?"
+        text: "„In eine Decke gewickelt, reicht Oma dem Baby die Flasche.“ Wer ist nach dem Bau des Satzes in die Decke gewickelt?"
         options:
-          - text: die Katze
+          - text: das Baby
             correct: false
-            info: "Sie steht am Satzende, aber die Gruppe richtet sich nicht nach der Nähe. Wer ist Subjekt?"
-          - text: das Sofa
-            correct: false
-            info: "„Auf dem Sofa“ sagt nur, wo jemand liegt."
-          - text: Paul
+            info: "Vielleicht erwartest du das. Aber auf welches Satzglied bezieht sich die Gruppe?"
+          - text: Oma
             correct: true
-            info: Paul ist das Subjekt, auf das sich die Gruppe bezieht.
-        explanation: "Frag: Wer beobachtet? Diese Person liegt auch."
+            info: Oma ist das Subjekt. Ist das Baby gemeint, muss man den Satz anders bauen.
+          - text: die Flasche
+            correct: false
+            info: "Die Flasche wird gereicht. Frag: Wer reicht?"
+        explanation: "Frag: Wer reicht? Diese Person ist auch gewickelt, auch wenn man es anders erwartet."
       - type: single-choice
         id: ecke
         text: "„Um die Ecke biegend, steht plötzlich ein Bus vor mir.“ Wer biegt nach dem Bau des Satzes um die Ecke?"
@@ -104,6 +109,20 @@ blocks:
             info: Die Ecke ist der Ort, um den jemand biegt.
         explanation: "Klarer wäre: „Als ich um die Ecke biege, steht plötzlich ein Bus vor mir.“"
       - type: vue-component
+        id: gruppe-finden
+        component: Finden
+        props:
+          runde: 8
+          saetze: { data: gruppen-finden }
+          art: finden-part
+          keine: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 6, 7], seed: 1 }
+          rejected:
+            - { answer: [0, 4, 5, 6, 7], seed: 1 }
+      - type: vue-component
         id: gruppe-bauen
         component: Umbau
         props:
@@ -113,9 +132,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 2, 7, 1, 6, 8], seed: 1 }
+            - { answer: [0, 1, 9, 6, 3, 8, 5], seed: 1 }
           rejected:
-            - { answer: [8, 0, 2, 7, 1, 6], seed: 1 }
+            - { answer: [5, 0, 1, 9, 6, 3, 8], seed: 1 }
       - type: vue-component
         id: nebensatz-bauen
         component: Umbau
@@ -126,9 +145,24 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 7, 5, 9, 0, 1, 4, 8], seed: 2 }
+            - { answer: [2, 8, 6, 1, 10, 3, 0, 5, 9], seed: 2 }
           rejected:
-            - { answer: [8, 2, 7, 5, 9, 0, 1, 4], seed: 2 }
+            - { answer: [9, 2, 8, 6, 1, 10, 3, 0, 5], seed: 2 }
+      - type: vue-component
+        id: gruppe-felder
+        component: SatzKarten
+        props:
+          runde: 9
+          modus: felder
+          variante: fest
+          feste: { data: gruppen-felder }
+          art: felder-part
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 2], seed: 1 }
       - type: single-choice
         id: strahlend
         text: "„Vor Freude strahlend, erzählt Ida von ihrem Sieg.“ Was bewirkt die Gruppe am Anfang?"
@@ -167,9 +201,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [8, 1, 6, 4, 7, 3, 2], seed: 1 }
+            - { answer: [9, 2, 0, 7, 5, 8, 4, 3], seed: 1 }
           rejected:
-            - { answer: [2, 8, 1, 6, 4, 7, 3], seed: 1 }
+            - { answer: [3, 9, 2, 0, 7, 5, 8, 4], seed: 1 }
       - type: open-task
         id: eigene-gruppen
         task: "Schreib zwei eigene Sätze: einen mit einer Infinitivgruppe und einen mit einer Partizipgruppe. Schreib zu jedem den passenden Nebensatz dazu und erkläre in einem Satz, wer in der Gruppe etwas tut."

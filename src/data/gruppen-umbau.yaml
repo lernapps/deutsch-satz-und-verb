@@ -1,262 +1,835 @@
 # Umbauten im Kapitel „gruppen“, kuratiert. Kommas hängen an der Karte davor; der Auftrag legt den Anfang fest.
 - {
-    id: "inf-bauen-1",
-    art: "inf-bauen",
-    ausgang: "Emma joggt, damit sie fit bleibt.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Emma", "joggt,", "um", "fit", "zu bleiben"],
-    ablenker: ["damit", "sie", "bleibt"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["joggt"],
+    "id": "inf-bauen-1",
+    "art": "inf-bauen",
+    "ausgang": "Emma joggt, damit sie fit bleibt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Emma", "joggt,", "um", "fit", "zu", "bleiben"],
+    "ablenker": ["damit", "bleibt", "geblieben"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["joggt"],
+    "fehler":
+      [
+        {
+          "karte": "bleibt",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „bleibt“ die Grundform?",
+        },
+        {
+          "karte": "geblieben",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „geblieben“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-bauen-2",
-    art: "inf-bauen",
-    ausgang: "Lina hofft, dass sie das Spiel gewinnt.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Lina", "hofft,", "das Spiel", "zu gewinnen"],
-    ablenker: ["dass", "sie", "gewinnt"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["hofft"],
+    "id": "inf-bauen-2",
+    "art": "inf-bauen",
+    "ausgang": "Lina hofft, dass sie das Spiel gewinnt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Lina", "hofft,", "das Spiel", "zu", "gewinnen"],
+    "ablenker": ["dass", "gewinnt", "gewonnen"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["hofft"],
+    "fehler":
+      [
+        {
+          "karte": "gewinnt",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „gewinnt“ die Grundform?",
+        },
+        {
+          "karte": "gewonnen",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „gewonnen“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-bauen-3",
-    art: "inf-bauen",
-    ausgang: "Ben geht, ohne dass er sich verabschiedet.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Ben", "geht,", "ohne", "sich", "zu verabschieden"],
-    ablenker: ["dass", "er", "verabschiedet"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["geht"],
+    "id": "inf-bauen-3",
+    "art": "inf-bauen",
+    "ausgang": "Ben geht, ohne dass er sich verabschiedet.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Ben", "geht,", "ohne", "sich", "zu", "verabschieden"],
+    "ablenker": ["dass", "verabschiedet", "er"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["geht"],
+    "fehler":
+      [
+        {
+          "karte": "verabschiedet",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „verabschiedet“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-bauen-4",
-    art: "inf-bauen",
-    ausgang: "Mia spielt draußen, anstatt dass sie lernt.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Mia", "spielt", "draußen,", "anstatt", "zu lernen"],
-    ablenker: ["dass", "sie", "lernt"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["spielt"],
+    "id": "inf-bauen-4",
+    "art": "inf-bauen",
+    "ausgang": "Mia spielt draußen, anstatt dass sie lernt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Mia", "spielt", "draußen,", "anstatt", "zu", "lernen"],
+    "ablenker": ["dass", "lernt", "gelernt"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["spielt"],
+    "fehler":
+      [
+        { "karte": "lernt", "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „lernt“ die Grundform?" },
+        {
+          "karte": "gelernt",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „gelernt“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-bauen-5",
-    art: "inf-bauen",
-    ausgang: "Noah verspricht, dass er pünktlich kommt.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Noah", "verspricht,", "pünktlich", "zu kommen"],
-    ablenker: ["dass", "er", "kommt"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["verspricht"],
+    "id": "inf-bauen-5",
+    "art": "inf-bauen",
+    "ausgang": "Noah verspricht, dass er pünktlich kommt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Noah", "verspricht,", "pünktlich", "zu", "kommen"],
+    "ablenker": ["dass", "kommt", "gekommen"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["verspricht"],
+    "fehler":
+      [
+        { "karte": "kommt", "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „kommt“ die Grundform?" },
+        {
+          "karte": "gekommen",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „gekommen“ die Grundform?",
+        },
+      ],
+    auch: [[Noah, verspricht, pünktlich, zu, kommen]],
   }
 - {
-    id: "inf-bauen-6",
-    art: "inf-bauen",
-    ausgang: "Sofia spart, damit sie ein Rad kaufen kann.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
-    ziel: ["Sofia", "spart,", "um", "ein Rad", "zu kaufen"],
-    ablenker: ["damit", "sie", "kann"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["spart"],
+    "id": "inf-bauen-6",
+    "art": "inf-bauen",
+    "ausgang": "Sofia spart, damit sie ein Rad kaufen kann.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Sofia", "spart,", "um", "ein Rad", "zu", "kaufen"],
+    "ablenker": ["damit", "kauft", "gekauft"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["spart"],
+    "fehler":
+      [
+        { "karte": "kauft", "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „kauft“ die Grundform?" },
+        {
+          "karte": "gekauft",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „gekauft“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-bauen-7",
-    art: "inf-bauen",
-    ausgang: "Der Pinguin übt, damit er besser tanzt.",
-    auftrag: "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Subjekt.",
-    ziel: ["der Pinguin", "übt,", "um", "besser", "zu tanzen"],
-    ablenker: ["damit", "er", "tanzt"],
-    hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
-    klammer: ["übt"],
+    "id": "inf-bauen-7",
+    "art": "inf-bauen",
+    "ausgang": "Der Pinguin übt, damit er besser tanzt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Subjekt.",
+    "ziel": ["der Pinguin", "übt,", "um", "besser", "zu", "tanzen"],
+    "ablenker": ["damit", "tanzt", "getanzt"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["übt"],
+    "fehler":
+      [
+        { "karte": "tanzt", "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „tanzt“ die Grundform?" },
+        {
+          "karte": "getanzt",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „getanzt“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-ns-1",
-    art: "inf-ns",
-    ausgang: "Tom übt, um besser zu werden.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
-    ziel: ["Tom", "übt,", "damit", "er", "besser", "wird"],
-    ablenker: ["um", "zu werden", "werden"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["übt", "wird"],
+    "id": "inf-bauen-8",
+    "art": "inf-bauen",
+    "ausgang": "Lina verspricht, dass sie Opa anruft.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Lina", "verspricht,", "Opa", "anzurufen"],
+    "ablenker": ["zu", "anrufen", "anruft"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["verspricht"],
+    "fehler":
+      [
+        { "karte": "zu", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        { "karte": "anrufen", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        {
+          "karte": "anruft",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „anruft“ die Grundform?",
+        },
+      ],
+    auch: [[Lina, verspricht, Opa, anzurufen]],
   }
 - {
-    id: "inf-ns-2",
-    art: "inf-ns",
-    ausgang: "Jana rennt, um den Bus zu erwischen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
-    ziel: ["Jana", "rennt,", "damit", "sie", "den Bus", "erwischt"],
-    ablenker: ["um", "zu erwischen", "erwischen"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["rennt", "erwischt"],
+    "id": "inf-bauen-9",
+    "art": "inf-bauen",
+    "ausgang": "Tim verspricht, dass er früh aufsteht.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Tim", "verspricht,", "früh", "aufzustehen"],
+    "ablenker": ["zu", "aufstehen", "aufsteht"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["verspricht"],
+    "fehler":
+      [
+        { "karte": "zu", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        { "karte": "aufstehen", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        {
+          "karte": "aufsteht",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „aufsteht“ die Grundform?",
+        },
+      ],
+    auch: [[Tim, verspricht, früh, aufzustehen]],
   }
 - {
-    id: "inf-ns-3",
-    art: "inf-ns",
-    ausgang: "Emma stellt den Wecker, um pünktlich aufzustehen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
-    ziel: ["Emma", "stellt", "den Wecker,", "damit", "sie", "pünktlich", "aufsteht"],
-    ablenker: ["um", "aufzustehen", "steht"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["stellt", "aufsteht"],
+    "id": "inf-bauen-10",
+    "art": "inf-bauen",
+    "ausgang": "Nele hofft, dass sie bald zurückkommt.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Nele", "hofft,", "bald", "zurückzukommen"],
+    "ablenker": ["zu", "zurückkommen", "zurückkommt"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["hofft"],
+    "fehler":
+      [
+        { "karte": "zu", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        { "karte": "zurückkommen", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        {
+          "karte": "zurückkommt",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „zurückkommt“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-ns-4",
-    art: "inf-ns",
-    ausgang: "Paul schleicht in die Küche, ohne das Licht anzumachen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „ohne dass“. Beginne mit dem Namen.",
-    ziel: ["Paul", "schleicht", "in die Küche,", "ohne", "dass", "er", "das Licht", "anmacht"],
-    ablenker: ["anzumachen", "macht"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["schleicht", "anmacht"],
+    "id": "inf-bauen-11",
+    "art": "inf-bauen",
+    "ausgang": "Paul geht ins Bett, ohne dass er den Fernseher ausschaltet.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Paul", "geht", "ins Bett,", "ohne", "den Fernseher", "auszuschalten"],
+    "ablenker": ["zu", "ausschalten", "ausschaltet"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["geht"],
+    "fehler":
+      [
+        { "karte": "zu", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        { "karte": "ausschalten", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        {
+          "karte": "ausschaltet",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „ausschaltet“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-ns-5",
-    art: "inf-ns",
-    ausgang: "Finn sieht fern, anstatt zu schlafen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „anstatt dass“. Beginne mit dem Namen.",
-    ziel: ["Finn", "sieht", "fern,", "anstatt", "dass", "er", "schläft"],
-    ablenker: ["zu schlafen", "damit"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["sieht", "fern", "schläft"],
+    "id": "inf-bauen-12",
+    "art": "inf-bauen",
+    "ausgang": "Finn räumt auf, anstatt dass er fernsieht.",
+    "auftrag": "Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen.",
+    "ziel": ["Finn", "räumt", "auf,", "anstatt", "fernzusehen"],
+    "ablenker": ["zu", "fernsehen", "fernsieht"],
+    "hinweis": "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    "klammer": ["räumt", "auf"],
+    "fehler":
+      [
+        { "karte": "zu", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        { "karte": "fernsehen", "meldung": "Ist das Verb trennbar? Dann schau, wo „zu“ bei ihm steht." },
+        {
+          "karte": "fernsieht",
+          "meldung": "Die Gruppe braucht den Infinitiv, die Grundform. Ist „fernsieht“ die Grundform?",
+        },
+      ],
   }
 - {
-    id: "inf-ns-6",
-    art: "inf-ns",
-    ausgang: "Nele hofft, bald wieder zu tanzen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
-    ziel: ["Nele", "hofft,", "dass", "sie", "bald", "wieder", "tanzt"],
-    ablenker: ["zu tanzen", "damit"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["hofft", "tanzt"],
+    "id": "inf-ns-1",
+    "art": "inf-ns",
+    "ausgang": "Tom übt, um besser zu werden.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
+    "ziel": ["Tom", "übt,", "damit", "er", "besser", "wird"],
+    "ablenker": ["um", "zu werden", "werden"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["übt", "wird"],
   }
 - {
-    id: "inf-ns-7",
-    art: "inf-ns",
-    ausgang: "Ali freut sich, Oma zu besuchen.",
-    auftrag: "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
-    ziel: ["Ali", "freut", "sich,", "dass", "er", "Oma", "besucht"],
-    ablenker: ["zu besuchen", "damit"],
-    hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
-    klammer: ["freut", "besucht"],
+    "id": "inf-ns-2",
+    "art": "inf-ns",
+    "ausgang": "Jana rennt, um den Bus zu erwischen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
+    "ziel": ["Jana", "rennt,", "damit", "sie", "den Bus", "erwischt"],
+    "ablenker": ["um", "zu erwischen", "erwischen"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["rennt", "erwischt"],
   }
 - {
-    id: "part-bauen-1",
-    art: "part-bauen",
-    ausgang: "Während er laut singt, räumt Ole sein Zimmer auf.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["laut", "singend,", "räumt", "Ole", "sein Zimmer", "auf"],
-    ablenker: ["während", "er", "singt"],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["räumt", "auf"],
+    "id": "inf-ns-3",
+    "art": "inf-ns",
+    "ausgang": "Emma stellt den Wecker, um pünktlich aufzustehen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
+    "ziel": ["Emma", "stellt", "den Wecker,", "damit", "sie", "pünktlich", "aufsteht"],
+    "ablenker": ["um", "aufzustehen", "steht"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["stellt", "aufsteht"],
   }
 - {
-    id: "part-bauen-2",
-    art: "part-bauen",
-    ausgang: "Während sie vor Freude strahlt, erzählt Ida vom Sieg.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["vor Freude", "strahlend,", "erzählt", "Ida", "vom Sieg"],
-    ablenker: ["während", "sie", "strahlt"],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["erzählt"],
+    "id": "inf-ns-4",
+    "art": "inf-ns",
+    "ausgang": "Paul schleicht in die Küche, ohne das Licht anzumachen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „ohne dass“. Beginne mit dem Namen.",
+    "ziel": ["Paul", "schleicht", "in die Küche,", "ohne", "dass", "er", "das Licht", "anmacht"],
+    "ablenker": ["anzumachen", "macht"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["schleicht", "anmacht"],
   }
 - {
-    id: "part-bauen-3",
-    art: "part-bauen",
-    ausgang: "Weil er nichts Böses ahnte, öffnete Paul die Tür.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["nichts Böses", "ahnend,", "öffnete", "Paul", "die Tür"],
-    ablenker: ["weil", "er", "ahnte"],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["öffnete"],
+    "id": "inf-ns-5",
+    "art": "inf-ns",
+    "ausgang": "Finn sieht fern, anstatt zu schlafen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „anstatt dass“. Beginne mit dem Namen.",
+    "ziel": ["Finn", "sieht", "fern,", "anstatt", "dass", "er", "schläft"],
+    "ablenker": ["zu schlafen", "damit"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["sieht", "fern", "schläft"],
   }
 - {
-    id: "part-bauen-4",
-    art: "part-bauen",
-    ausgang: "Während sie am Fenster sitzt, liest Nina ein Buch.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["am Fenster", "sitzend,", "liest", "Nina", "ein Buch"],
-    ablenker: ["während", "sie", "sitzt"],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["liest"],
+    "id": "inf-ns-6",
+    "art": "inf-ns",
+    "ausgang": "Nele hofft, bald wieder zu tanzen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
+    "ziel": ["Nele", "hofft,", "dass", "sie", "bald", "wieder", "tanzt"],
+    "ablenker": ["zu tanzen", "damit"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["hofft", "tanzt"],
   }
 - {
-    id: "part-bauen-5",
-    art: "part-bauen",
-    ausgang: "Während er fröhlich pfeift, kocht Opa eine Suppe.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["fröhlich", "pfeifend,", "kocht", "Opa", "eine Suppe"],
-    ablenker: ["während", "er", "pfeift"],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["kocht"],
+    "id": "inf-ns-7",
+    "art": "inf-ns",
+    "ausgang": "Ali freut sich, Oma zu besuchen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
+    "ziel": ["Ali", "freut", "sich,", "dass", "er", "Oma", "besucht"],
+    "ablenker": ["zu besuchen", "damit"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["freut", "besucht"],
   }
 - {
-    id: "part-bauen-6",
-    art: "part-bauen",
-    ausgang: "Während sie leise kichern, verstecken sich die Kinder hinter dem Sofa.",
-    auftrag: "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
-    ziel: ["leise", "kichernd,", "verstecken", "sich", "die Kinder", "hinter dem Sofa"],
-    ablenker: ["während", "sie", "kichern"],
-    auch: [["leise", "kichernd,", "verstecken", "die Kinder", "sich", "hinter dem Sofa"]],
-    hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
-    klammer: ["verstecken"],
+    "id": "inf-ns-8",
+    "art": "inf-ns",
+    "ausgang": "Mia lernt, um die Prüfung zu bestehen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
+    "ziel": ["Mia", "lernt,", "damit", "sie", "die Prüfung", "besteht"],
+    "ablenker": ["um", "zu bestehen", "bestehen"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["lernt", "besteht"],
   }
 - {
-    id: "part-ns-1",
-    art: "part-ns",
-    ausgang: "Laut lachend, kommt Mia herein.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Mia", "kommt", "herein,", "während", "sie", "laut", "lacht"],
-    ablenker: ["lachend", "lachen"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["kommt", "herein", "lacht"],
+    "id": "inf-ns-9",
+    "art": "inf-ns",
+    "ausgang": "Ben flüstert, um niemanden zu wecken.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen.",
+    "ziel": ["Ben", "flüstert,", "damit", "er", "niemanden", "weckt"],
+    "ablenker": ["um", "zu wecken", "wecken"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["flüstert", "weckt"],
   }
 - {
-    id: "part-ns-2",
-    art: "part-ns",
-    ausgang: "Vor sich hin summend, gießt Oma die Blumen.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Oma", "gießt", "die Blumen,", "während", "sie", "vor sich hin", "summt"],
-    ablenker: ["summend", "summen"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["gießt", "summt"],
+    "id": "inf-ns-10",
+    "art": "inf-ns",
+    "ausgang": "Lia geht hinaus, ohne die Tür zuzumachen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „ohne dass“. Beginne mit dem Namen.",
+    "ziel": ["Lia", "geht", "hinaus,", "ohne", "dass", "sie", "die Tür", "zumacht"],
+    "ablenker": ["zuzumachen", "macht"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["geht", "hinaus", "zumacht"],
   }
 - {
-    id: "part-ns-3",
-    art: "part-ns",
-    ausgang: "Ein Lied pfeifend, fährt Ben zur Schule.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Ben", "fährt", "zur Schule,", "während", "er", "ein Lied", "pfeift"],
-    ablenker: ["pfeifend", "pfeifen"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["fährt", "pfeift"],
+    "id": "inf-ns-11",
+    "art": "inf-ns",
+    "ausgang": "Oma hofft, ihren Enkel bald zu sehen.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
+    "ziel": ["Oma", "hofft,", "dass", "sie", "ihren Enkel", "bald", "sieht"],
+    "ablenker": ["zu sehen", "damit"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["hofft", "sieht"],
+    "auch": [["Oma", "hofft,", "dass", "sie", "bald", "ihren Enkel", "sieht"]],
   }
 - {
-    id: "part-ns-4",
-    art: "part-ns",
-    ausgang: "Auf einem Bein hüpfend, holt Lia die Zeitung.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Lia", "holt", "die Zeitung,", "während", "sie", "auf einem Bein", "hüpft"],
-    ablenker: ["hüpfend", "hüpfen"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["holt", "hüpft"],
+    "id": "inf-ns-12",
+    "art": "inf-ns",
+    "ausgang": "Ida freut sich, bei Opa zu übernachten.",
+    "auftrag": "Mach aus der Infinitivgruppe einen Nebensatz mit „dass“. Beginne mit dem Namen.",
+    "ziel": ["Ida", "freut", "sich,", "dass", "sie", "bei Opa", "übernachtet"],
+    "ablenker": ["zu übernachten", "damit"],
+    "hinweis":
+      "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte
+      Verb im Nebensatz?",
+    "klammer": ["freut", "übernachtet"],
   }
 - {
-    id: "part-ns-5",
-    art: "part-ns",
-    ausgang: "Im Sessel liegend, hört Tim Musik.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Tim", "hört", "Musik,", "während", "er", "im Sessel", "liegt"],
-    ablenker: ["liegend", "liegen"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["hört", "liegt"],
+    "id": "part-bauen-1",
+    "art": "part-bauen",
+    "ausgang": "Während er laut singt, räumt Ole sein Zimmer auf.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["laut", "singend,", "räumt", "Ole", "sein Zimmer", "auf"],
+    "ablenker": ["während", "er", "singt", "gesungen"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["räumt", "auf"],
+    "fehler":
+      [
+        {
+          "karte": "singt",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „singt“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "gesungen", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gesungen“ ist." },
+      ],
+    auch: [[laut, singend, räumt, Ole, sein Zimmer, auf]],
   }
 - {
-    id: "part-ns-6",
-    art: "part-ns",
-    ausgang: "Freundlich winkend, steigt Tante Jo in den Zug.",
-    auftrag: "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
-    ziel: ["Tante Jo", "steigt", "in den Zug,", "während", "sie", "freundlich", "winkt"],
-    ablenker: ["winkend", "winken"],
-    hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
-    klammer: ["steigt", "winkt"],
+    "id": "part-bauen-2",
+    "art": "part-bauen",
+    "ausgang": "Während sie vor Freude strahlt, erzählt Ida vom Sieg.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["vor Freude", "strahlend,", "erzählt", "Ida", "vom Sieg"],
+    "ablenker": ["während", "sie", "strahlt", "gestrahlt"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["erzählt"],
+    "fehler":
+      [
+        {
+          "karte": "strahlt",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „strahlt“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "gestrahlt", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gestrahlt“ ist." },
+      ],
+    auch: [[vor Freude, strahlend, erzählt, Ida, vom Sieg]],
+  }
+- {
+    "id": "part-bauen-3",
+    "art": "part-bauen",
+    "ausgang": "Weil er nichts Böses ahnte, öffnete Paul die Tür.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["nichts Böses", "ahnend,", "öffnete", "Paul", "die Tür"],
+    "ablenker": ["weil", "er", "ahnte", "geahnt"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["öffnete"],
+    "fehler":
+      [
+        {
+          "karte": "ahnte",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „ahnte“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "geahnt", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „geahnt“ ist." },
+      ],
+    auch: [[nichts Böses, ahnend, öffnete, Paul, die Tür]],
+  }
+- {
+    "id": "part-bauen-4",
+    "art": "part-bauen",
+    "ausgang": "Während sie am Fenster sitzt, liest Nina ein Buch.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["am Fenster", "sitzend,", "liest", "Nina", "ein Buch"],
+    "ablenker": ["während", "sie", "sitzt", "gesessen"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["liest"],
+    "fehler":
+      [
+        {
+          "karte": "sitzt",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „sitzt“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "gesessen", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gesessen“ ist." },
+      ],
+    auch: [[am Fenster, sitzend, liest, Nina, ein Buch]],
+  }
+- {
+    "id": "part-bauen-5",
+    "art": "part-bauen",
+    "ausgang": "Während er fröhlich pfeift, kocht Opa eine Suppe.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["fröhlich", "pfeifend,", "kocht", "Opa", "eine Suppe"],
+    "ablenker": ["während", "er", "pfeift", "gepfiffen"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["kocht"],
+    "fehler":
+      [
+        {
+          "karte": "pfeift",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „pfeift“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "gepfiffen", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gepfiffen“ ist." },
+      ],
+    auch: [[fröhlich, pfeifend, kocht, Opa, eine Suppe]],
+  }
+- {
+    "id": "part-bauen-6",
+    "art": "part-bauen",
+    "ausgang": "Während sie leise kichern, verstecken sich die Kinder hinter dem Sofa.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["leise", "kichernd,", "verstecken", "sich", "die Kinder", "hinter dem Sofa"],
+    "ablenker": ["während", "sie", "kichern", "gekichert"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt
+      direkt danach?",
+    "klammer": ["verstecken"],
+    "auch":
+      [
+        [leise, "kichernd,", verstecken, die Kinder, sich, hinter dem Sofa],
+        [leise, kichernd, verstecken, sich, die Kinder, hinter dem Sofa],
+        [leise, kichernd, verstecken, die Kinder, sich, hinter dem Sofa],
+      ],
+    "fehler":
+      [
+        {
+          "karte": "kichern",
+          "meldung": "In der Gruppe steht kein gebeugtes Verb. „kichern“ richtet sich nach einem Subjekt.",
+        },
+        { "karte": "gekichert", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gekichert“ ist." },
+      ],
+  }
+- {
+    "id": "part-bauen-7",
+    "art": "part-bauen",
+    "ausgang": "Weil er von der Reise erschöpft ist, schläft Ali sofort ein.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["von der Reise", "erschöpft,", "schläft", "Ali", "sofort", "ein"],
+    "ablenker": ["weil", "er", "ist", "erschöpfend"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["schläft", "ein"],
+    "fehler":
+      [
+        {
+          "karte": "erschöpfend",
+          "meldung": "„erschöpfend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "er", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+    auch: [[von der Reise, erschöpft, schläft, Ali, sofort, ein]],
+  }
+- {
+    "id": "part-bauen-8",
+    "art": "part-bauen",
+    "ausgang": "Weil sie gut ausgerüstet ist, beginnt die Klasse die Wanderung.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["gut", "ausgerüstet,", "beginnt", "die Klasse", "die Wanderung"],
+    "ablenker": ["weil", "sie", "ist", "ausrüstend"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["beginnt"],
+    "fehler":
+      [
+        {
+          "karte": "ausrüstend",
+          "meldung": "„ausrüstend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+    auch: [[gut, ausgerüstet, beginnt, die Klasse, die Wanderung]],
+  }
+- {
+    "id": "part-bauen-9",
+    "art": "part-bauen",
+    "ausgang": "Weil sie vom Regen durchnässt ist, rennt Lia ins Haus.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["vom Regen", "durchnässt,", "rennt", "Lia", "ins Haus"],
+    "ablenker": ["weil", "sie", "ist", "durchnässend"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["rennt"],
+    "fehler":
+      [
+        {
+          "karte": "durchnässend",
+          "meldung": "„durchnässend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+    auch: [[vom Regen, durchnässt, rennt, Lia, ins Haus]],
+  }
+- {
+    "id": "part-bauen-10",
+    "art": "part-bauen",
+    "ausgang": "Weil sie von der Idee begeistert ist, ruft Mia ihre Freundin an.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["von der Idee", "begeistert,", "ruft", "Mia", "ihre Freundin", "an"],
+    "ablenker": ["weil", "sie", "ist", "begeisternd"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["ruft", "an"],
+    "fehler":
+      [
+        {
+          "karte": "begeisternd",
+          "meldung": "„begeisternd“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+    auch: [[von der Idee, begeistert, ruft, Mia, ihre Freundin, an]],
+  }
+- {
+    "id": "part-bauen-11",
+    "art": "part-bauen",
+    "ausgang": "Weil er in eine Decke gewickelt ist, friert Opa nicht.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["in eine Decke", "gewickelt,", "friert", "Opa", "nicht"],
+    "ablenker": ["weil", "er", "ist", "wickelnd"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["friert"],
+    "fehler":
+      [
+        {
+          "karte": "wickelnd",
+          "meldung": "„wickelnd“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "er", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+    auch: [[in eine Decke, gewickelt, friert, Opa, nicht]],
+  }
+- {
+    "id": "part-bauen-12",
+    "art": "part-bauen",
+    "ausgang": "Weil sie vom Lob ermutigt ist, meldet sich Nina noch einmal.",
+    "auftrag": "Mach aus dem Nebensatz eine Partizipgruppe. Beginne mit der Gruppe.",
+    "ziel": ["vom Lob", "ermutigt,", "meldet", "sich", "Nina", "noch einmal"],
+    "ablenker": ["weil", "sie", "ist", "ermutigend"],
+    "hinweis":
+      "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und kein gebeugtes Verb. Sie füllt das Vorfeld: Was
+      kommt direkt danach?",
+    "klammer": ["meldet"],
+    "auch":
+      [
+        [vom Lob, "ermutigt,", meldet, Nina, sich, noch einmal],
+        [vom Lob, ermutigt, meldet, sich, Nina, noch einmal],
+        [vom Lob, ermutigt, meldet, Nina, sich, noch einmal],
+      ],
+    "fehler":
+      [
+        {
+          "karte": "ermutigend",
+          "meldung": "„ermutigend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+        { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
+      ],
+  }
+- {
+    "id": "part-ns-1",
+    "art": "part-ns",
+    "ausgang": "Laut lachend, kommt Mia herein.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Mia", "kommt", "herein,", "während", "sie", "laut", "lacht"],
+    "ablenker": ["lachend", "lachen", "gelacht"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["kommt", "herein", "lacht"],
+    "fehler": [{ "karte": "gelacht", "meldung": "Mit „gelacht“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-2",
+    "art": "part-ns",
+    "ausgang": "Vor sich hin summend, gießt Oma die Blumen.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Oma", "gießt", "die Blumen,", "während", "sie", "vor sich hin", "summt"],
+    "ablenker": ["summend", "summen", "gesummt"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["gießt", "summt"],
+    "fehler": [{ "karte": "gesummt", "meldung": "Mit „gesummt“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-3",
+    "art": "part-ns",
+    "ausgang": "Ein Lied pfeifend, fährt Ben zur Schule.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Ben", "fährt", "zur Schule,", "während", "er", "ein Lied", "pfeift"],
+    "ablenker": ["pfeifend", "pfeifen", "gepfiffen"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["fährt", "pfeift"],
+    "fehler": [{ "karte": "gepfiffen", "meldung": "Mit „gepfiffen“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-4",
+    "art": "part-ns",
+    "ausgang": "Auf einem Bein hüpfend, holt Lia die Zeitung.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Lia", "holt", "die Zeitung,", "während", "sie", "auf einem Bein", "hüpft"],
+    "ablenker": ["hüpfend", "hüpfen", "gehüpft"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["holt", "hüpft"],
+    "fehler": [{ "karte": "gehüpft", "meldung": "Mit „gehüpft“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-5",
+    "art": "part-ns",
+    "ausgang": "Im Sessel liegend, hört Tim Musik.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Tim", "hört", "Musik,", "während", "er", "im Sessel", "liegt"],
+    "ablenker": ["liegend", "liegen", "gelegen"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["hört", "liegt"],
+    "fehler": [{ "karte": "gelegen", "meldung": "Mit „gelegen“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-6",
+    "art": "part-ns",
+    "ausgang": "Freundlich winkend, steigt Tante Jo in den Zug.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „während“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Tante Jo", "steigt", "in den Zug,", "während", "sie", "freundlich", "winkt"],
+    "ablenker": ["winkend", "winken", "gewinkt"],
+    "hinweis":
+      "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am
+      Ende.",
+    "klammer": ["steigt", "winkt"],
+    "fehler": [{ "karte": "gewinkt", "meldung": "Mit „gewinkt“ allein hat der Nebensatz kein gebeugtes Verb." }],
+  }
+- {
+    "id": "part-ns-7",
+    "art": "part-ns",
+    "ausgang": "Von der Musik verzaubert, vergisst Ida die Zeit.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Ida", "vergisst", "die Zeit,", "weil", "sie", "von der Musik", "verzaubert", "ist"],
+    "ablenker": ["verzaubernd", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["vergisst", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "verzaubernd",
+          "meldung": "„verzaubernd“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
+  }
+- {
+    "id": "part-ns-8",
+    "art": "part-ns",
+    "ausgang": "Gut vorbereitet, geht Ben in die Prüfung.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Ben", "geht", "in die Prüfung,", "weil", "er", "gut", "vorbereitet", "ist"],
+    "ablenker": ["vorbereitend", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["geht", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "vorbereitend",
+          "meldung": "„vorbereitend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
+  }
+- {
+    "id": "part-ns-9",
+    "art": "part-ns",
+    "ausgang": "Vom Sport erhitzt, trinkt Emma viel Wasser.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Emma", "trinkt", "viel Wasser,", "weil", "sie", "vom Sport", "erhitzt", "ist"],
+    "ablenker": ["erhitzend", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["trinkt", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "erhitzend",
+          "meldung": "„erhitzend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
+  }
+- {
+    "id": "part-ns-10",
+    "art": "part-ns",
+    "ausgang": "Von dem Film gerührt, weint Oma ein wenig.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Oma", "weint", "ein wenig,", "weil", "sie", "von dem Film", "gerührt", "ist"],
+    "ablenker": ["rührend", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["weint", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "rührend",
+          "meldung": "„rührend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
+  }
+- {
+    "id": "part-ns-11",
+    "art": "part-ns",
+    "ausgang": "Von der Nachricht überrascht, setzt sich Paul hin.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Paul", "setzt", "sich", "hin,", "weil", "er", "von der Nachricht", "überrascht", "ist"],
+    "ablenker": ["überraschend", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["setzt", "hin", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "überraschend",
+          "meldung": "„überraschend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
+  }
+- {
+    "id": "part-ns-12",
+    "art": "part-ns",
+    "ausgang": "Vom Schnee begeistert, rennt Finn in den Garten.",
+    "auftrag": "Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt.",
+    "ziel": ["Finn", "rennt", "in den Garten,", "weil", "er", "vom Schnee", "begeistert", "ist"],
+    "ablenker": ["begeisternd", "hat"],
+    "hinweis":
+      "Wer ist gemeint? Der Nebensatz braucht ein Pronomen, das Partizip und am Ende ein gebeugtes Verb: Was ist
+      der Person geschehen?",
+    "klammer": ["rennt", "ist"],
+    "fehler":
+      [
+        { "karte": "hat", "meldung": "Welches Hilfsverb passt? Sag: Die Person … gerade in diesem Zustand." },
+        {
+          "karte": "begeisternd",
+          "meldung": "„begeisternd“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+        },
+      ],
   }
