@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Infinitiv- und Partizipgruppen
+summary: |
+  Manche Teile eines Satzes haben ein Verb, aber kein eigenes Subjekt. Du erkennst sie und baust sie in Nebensätze um
+  und wieder zurück.
+pages: [wiederholung, infinitivgruppen, partizipgruppen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gruppen/infinitivgruppen/#gruppe-oder
+        - /gruppen/infinitivgruppen/#zum-nebensatz
+        - /gruppen/partizipgruppen/#drei-gemischt

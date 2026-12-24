@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Feldermodell
+summary: |
+  Die Teile des Prädikats bilden eine Klammer im Satz. Davor, dazwischen und dahinter liegen die Felder.
+pages: [wiederholung, klammer, vorfeld-mittelfeld, nebensatz]
+selfAssessment:
+  pages:
+    - exercises:
+        - /felder/klammer/#klammer-ueben
+        - /felder/vorfeld-mittelfeld/#leer-ueben
+        - /felder/nebensatz/#alles-gemischt

@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Indirekte Rede anpassen
+description: "Ersatzformen wählen, wenn der Konjunktiv I wie der Indikativ aussieht, und Pronomen und Zeitangaben anpassen."
+competencies: [indirekte-rede]
+scope: >-
+  Die Seite zeigt die Ersatzformen der indirekten Rede: Ist der Konjunktiv I gleich dem Indikativ Präsens (sie haben),
+  nimmt man den Konjunktiv II (sie hätten). Sieht auch der wie das Präteritum aus (sie gingen), nimmt man „würde“ und
+  den Infinitiv. Angepasst werden Pronomen (ich – er oder sie, wir – sie, mein – sein oder ihr) und, wenn später an
+  einem anderen Ort berichtet wird, Zeit- und Ortsangaben (heute – an diesem Tag, gestern – am Tag davor, morgen – am
+  nächsten Tag, hier – dort). Vergangenes steht als „sei“ oder „habe“ mit Partizip II. Typischer Fehler: die
+  Ersatzform vergessen oder das Pronomen nicht anpassen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wenn man den Unterschied nicht hört
+    blocks:
+      - type: text
+        text: |
+          „Wir **haben** Hunger“, sagen die Kinder. Wenn du schreibst „Die Kinder sagen, sie **haben** Hunger“, merkt
+          niemand, dass es eine Wiedergabe ist. Probier zuerst an diesen Formen, was du dann tust.
+      - type: vue-component
+        id: anpassen-einstieg
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k1-start
+          runde: 7
+          formen: { data: konjunktiv-formen }
+          texte: { data: konjunktiv-texte }
+        examples:
+          accepted:
+            - { answer: { ergebnis: "ich habe", schluss: "gleich", ersatz: "ich hätte" }, seed: 1 }
+          rejected:
+            - { answer: { ergebnis: "ich habe", schluss: "eindeutig" }, seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Ersatzformen, Pronomen und Zeit
+    blocks:
+      - type: text
+        text: |
+          **Schritt 1:** Bilde den Konjunktiv I. **Schritt 2:** Sieht er genauso aus wie der Indikativ? Dann nimm die
+          **Ersatzform** Konjunktiv II. **Schritt 3:** Sieht auch der wie das Präteritum aus, nimm „würde“ mit dem
+          Infinitiv.
+      - type: table
+        caption: Welche Form für „sie“ (mehrere)?
+        header: [Indikativ, Konjunktiv I, Du schreibst]
+        rows:
+          - [sie haben, sie haben (gleich), sie hätten]
+          - [sie gehen, sie gehen (gleich), sie würden gehen]
+          - [sie sind, sie seien, sie seien]
+      - type: text
+        text: |
+          **Pronomen und Angaben** gehören jetzt zu dir als Erzähler. Aus „ich“ wird „er“ oder „sie“, aus „wir“ wird
+          „sie“, aus „mein“ wird „sein“ oder „ihr“. Erzählst du **später**, wird aus „heute“ „an diesem Tag“, aus
+          „gestern“ „am Tag davor“, aus „morgen“ „am nächsten Tag“, aus „hier“ „dort“.
+
+          Etwas **Vergangenes** gibst du mit „sei“ oder „habe“ und dem Partizip II wieder: „Ich war krank“, sagte Ole.
+          Ole sagte, er **sei** krank **gewesen**.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ist der Konjunktiv I **gleich dem Indikativ**, nimm die Ersatzform. Frag auch immer: Wer ist „ich“ und wann
+              ist „heute“?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: ersatz-noetig
+        text: "Welcher Satz zeigt klar, dass hier jemand etwas wiedergibt?"
+        options:
+          - text: Die Eltern sagen, sie kommen später.
+            correct: false
+            info: "„sie kommen“ ist auch Indikativ. Man hört keine Wiedergabe."
+          - text: Die Eltern sagen, sie kämen später.
+            correct: true
+            info: "„kämen“ ist anders als „kommen“ und „kamen“."
+          - text: Die Eltern sagen, sie kamen später.
+            correct: false
+            info: "„kamen“ ist Präteritum. Das klingt nach Vergangenheit."
+        explanation: "Die Ersatzform muss sich vom Indikativ unterscheiden."
+      - type: single-choice
+        id: pronomen-zeit
+        text: "Am Montag sagte Ida zu Ben: „Ich bringe dir morgen mein Buch.“ Ben erzählt es eine Woche später. Welcher Satz stimmt?"
+        options:
+          - text: Ida sagte, ich bringe ihr morgen mein Buch.
+            correct: false
+            info: "„ich“ und „mein“ gehören zu Ida. Wer spricht jetzt?"
+          - text: Ida sagte, sie bringe mir am nächsten Tag ihr Buch.
+            correct: true
+            info: "Aus „ich“ wird „sie“, aus „dir“ wird „mir“, aus „morgen“ wird „am nächsten Tag“."
+          - text: Ida sagte, sie bringe mir morgen ihr Buch.
+            correct: false
+            info: "Eine Woche später ist „morgen“ ein anderer Tag."
+        explanation: "Pronomen und Zeitangaben gehören zum Sprecher, der jetzt berichtet."
+      - type: vue-component
+        id: anpassen-bauen
+        component: Umbau
+        props:
+          art: anpassen
+          runde: 4
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 7, 5, 9, 0, 1, 4], seed: 2 }
+          rejected:
+            - { answer: [4, 2, 7, 5, 9, 0, 1], seed: 2 }
+      - type: single-choice
+        id: ersatz-wirkung
+        text: "„Der Trainer sagte, die Spieler hätten gut trainiert.“ Warum schreibt die Reporterin „hätten“ statt „haben“?"
+        options:
+          - text: Sonst könnte man „haben“ für ihre eigene Behauptung halten.
+            correct: true
+            info: "„sie haben“ sieht wie der Indikativ aus. „hätten“ macht die Wiedergabe sichtbar."
+          - text: Sie will sagen, dass die Spieler nicht trainiert haben.
+            correct: false
+            info: "Hier ist „hätten“ eine Ersatzform. Sie sagt nichts darüber, ob es stimmt."
+          - text: Sie wünscht sich, dass die Spieler trainieren.
+            correct: false
+            info: "Ein Wunsch klingt wie „Hätten sie doch trainiert!“."
+        explanation: "Die Ersatzform trennt die Rede anderer von der eigenen Aussage."
+      - type: vue-component
+        id: alles-gemischt-k6
+        component: Umbau
+        props:
+          runde: 5
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 1, 5, 4, 6], seed: 3 }
+          rejected:
+            - { answer: [6, 2, 1, 5, 4], seed: 3 }
+      - type: open-task
+        id: interview-wiedergeben
+        task: "Denk dir ein kurzes Gespräch aus, in dem zwei Personen etwas sagen (zum Beispiel über ein Fest). Schreib drei Aussagen in wörtlicher Rede. Gib sie dann in indirekter Rede wieder, als würdest du eine Woche später berichten. Schreib am Ende einen Wunsch oder eine gedachte Bedingung im Konjunktiv II dazu."
+        points:
+          - {
+              text: Die Verben der indirekten Rede stehen im Konjunktiv I.,
+              source: /konjunktiv/indirekte-rede/#erklaerung,
+            }
+          - {
+              text: "Wo der Konjunktiv I wie der Indikativ aussieht, steht eine Ersatzform.",
+              source: /konjunktiv/rede-anpassen/#erklaerung,
+            }
+          - {
+              text: "Pronomen und Zeitangaben passen zu dir als Berichtender.",
+              source: /konjunktiv/rede-anpassen/#erklaerung,
+            }
+          - {
+              text: "Der Wunsch oder die Bedingung steht im Konjunktiv II.",
+              source: /konjunktiv/wunsch-bedingung-bitte/#erklaerung,
+            }
+          - { text: Vor der indirekten Rede steht ein Komma., kind: form }
+        solution: "Zum Beispiel: „Ich komme heute“, sagt Mira. „Wir bringen Kuchen mit“, sagen die Nachbarn. „Mein Bruder ist krank“, sagt Tom. Eine Woche später: Mira sagte, sie komme an diesem Tag. Die Nachbarn sagten, sie brächten Kuchen mit. Tom sagte, sein Bruder sei krank. Wunsch: Wäre doch bald wieder ein Fest!"
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du kannst jetzt mit Modalverben sagen, wie sicher oder nötig etwas ist, mit dem Konjunktiv II Wünsche,
+          Bedingungen und Bitten formulieren und Rede mit dem Konjunktiv I wiedergeben.

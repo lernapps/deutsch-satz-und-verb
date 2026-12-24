@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Hauptsatz und Nebensatz an der Stellung des Verbs unterscheiden."
+recap: deutsch/hauptsatz-und-nebensatz
+scope: >-
+  Die Wiederholungsseite frischt auf: Im Hauptsatz (Aussagesatz) steht das gebeugte Verb an zweiter Stelle, im
+  Nebensatz mit einer Konjunktion wie „weil“ steht es am Ende. Beispiel: „Emma übt, weil sie im Chor singen will.“
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Hauptsätze und Nebensätze an der Stellung
+      des Verbs unterscheiden.**
+
+      Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Emma **übt** heute.“ Im **Nebensatz** mit
+      „weil“, „obwohl“ oder „wenn“ steht es am Ende: „…, weil sie singen **will**.“
+  - type: single-choice
+    id: nebensatz-erkennen
+    text: "„Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem Komma ein Nebensatz steht?"
+    options:
+      - text: bleibt
+        correct: false
+        info: "„bleibt“ steht an zweiter Stelle. Das ist der Platz im Hauptsatz."
+      - text: den
+        correct: false
+        info: "„den“ begleitet nur „Tag“. Such das gebeugte Verb nach dem Komma."
+      - text: regnet
+        correct: true
+        info: "Das gebeugte Verb steht am Ende."
+    explanation: Im Nebensatz steht das gebeugte Verb am Ende.

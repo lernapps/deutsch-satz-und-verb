@@ -1,0 +1,282 @@
+# Feldersätze im Kapitel „gruppen“ (SatzKarten, variante fest): die ganze Gruppe ist eine Karte.
+- {
+    "id": "felder-inf-1",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "um fit zu bleiben,", "feld": 0 },
+        { "text": "joggt", "feld": 1, "finit": true },
+        { "text": "Emma", "feld": 2 },
+        { "text": "jeden Morgen", "feld": 2 },
+      ],
+  }
+- {
+    "id": "felder-inf-2",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "ohne sich umzudrehen,", "feld": 0 },
+        { "text": "geht", "feld": 1, "finit": true },
+        { "text": "Ben", "feld": 2 },
+        { "text": "zur Tür", "feld": 2 },
+      ],
+  }
+- {
+    "id": "felder-inf-3",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "anstatt zu schlafen,", "feld": 0 },
+        { "text": "liest", "feld": 1, "finit": true },
+        { "text": "Finn", "feld": 2 },
+        { "text": "heimlich", "feld": 2 },
+      ],
+  }
+- {
+    "id": "felder-inf-4",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "um den Bus zu erwischen,", "feld": 0 },
+        { "text": "ist", "feld": 1, "finit": true },
+        { "text": "Jana", "feld": 2 },
+        { "text": "schnell", "feld": 2 },
+        { "text": "gerannt", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-inf-5",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Lina", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "versucht,", "feld": 3, "verb": true },
+        { "text": "Opa anzurufen", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-6",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Noah", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "gestern", "feld": 2 },
+        { "text": "versprochen,", "feld": 3, "verb": true },
+        { "text": "pünktlich zu kommen", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-7",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Sofia", "feld": 0 },
+        { "text": "will", "feld": 1, "finit": true },
+        { "text": "im Sommer", "feld": 2 },
+        { "text": "arbeiten,", "feld": 3, "verb": true },
+        { "text": "um ein Rad zu kaufen", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-8",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Mia", "feld": 0 },
+        { "text": "ist", "feld": 1, "finit": true },
+        { "text": "leise", "feld": 2 },
+        { "text": "hinausgegangen,", "feld": 3, "verb": true },
+        { "text": "ohne jemanden zu wecken", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-9",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Tim", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "sofort", "feld": 2 },
+        { "text": "angefangen,", "feld": 3, "verb": true },
+        { "text": "den Tisch zu decken", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-10",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "wir", "feld": 0 },
+        { "text": "haben", "feld": 1, "finit": true },
+        { "text": "gestern", "feld": 2 },
+        { "text": "vergessen,", "feld": 3, "verb": true },
+        { "text": "die Blumen zu gießen", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-inf-11",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "um besser zu werden,", "feld": 0 },
+        { "text": "will", "feld": 1, "finit": true },
+        { "text": "Tom", "feld": 2 },
+        { "text": "täglich", "feld": 2 },
+        { "text": "üben", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-inf-12",
+    "art": "felder-inf",
+    "teile":
+      [
+        { "text": "Oma", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "sich darauf", "feld": 2 },
+        { "text": "gefreut,", "feld": 3, "verb": true },
+        { "text": "uns bald zu sehen", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-1",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "laut lachend,", "feld": 0 },
+        { "text": "kommt", "feld": 1, "finit": true },
+        { "text": "Mia", "feld": 2 },
+        { "text": "herein", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-part-2",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "vom Regen überrascht,", "feld": 0 },
+        { "text": "laufen", "feld": 1, "finit": true },
+        { "text": "wir", "feld": 2 },
+        { "text": "ins Haus", "feld": 2 },
+      ],
+  }
+- {
+    "id": "felder-part-3",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "von der Reise erschöpft,", "feld": 0 },
+        { "text": "schläft", "feld": 1, "finit": true },
+        { "text": "Ali", "feld": 2 },
+        { "text": "sofort", "feld": 2 },
+        { "text": "ein", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-part-4",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "gut ausgerüstet,", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "die Klasse", "feld": 2 },
+        { "text": "die Wanderung", "feld": 2 },
+        { "text": "begonnen", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-part-5",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "fröhlich pfeifend,", "feld": 0 },
+        { "text": "kocht", "feld": 1, "finit": true },
+        { "text": "Opa", "feld": 2 },
+        { "text": "eine Suppe", "feld": 2 },
+      ],
+  }
+- {
+    "id": "felder-part-6",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "in eine Decke gewickelt,", "feld": 0 },
+        { "text": "will", "feld": 1, "finit": true },
+        { "text": "Oma", "feld": 2 },
+        { "text": "Zeitung", "feld": 2 },
+        { "text": "lesen", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    "id": "felder-part-7",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "Mia", "feld": 0 },
+        { "text": "ist", "feld": 1, "finit": true },
+        { "text": "gerade", "feld": 2 },
+        { "text": "hereingekommen,", "feld": 3, "verb": true },
+        { "text": "laut lachend", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-8",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "Ben", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "den ganzen Abend", "feld": 2 },
+        { "text": "dagesessen,", "feld": 3, "verb": true },
+        { "text": "in ein Buch vertieft", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-9",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "die Kinder", "feld": 0 },
+        { "text": "sind", "feld": 1, "finit": true },
+        { "text": "schnell", "feld": 2 },
+        { "text": "weggelaufen,", "feld": 3, "verb": true },
+        { "text": "vom Gewitter erschreckt", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-10",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "Lia", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "ihren Freunden", "feld": 2 },
+        { "text": "zugewinkt,", "feld": 3, "verb": true },
+        { "text": "am Fenster stehend", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-11",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "Paul", "feld": 0 },
+        { "text": "ist", "feld": 1, "finit": true },
+        { "text": "früh", "feld": 2 },
+        { "text": "eingeschlafen,", "feld": 3, "verb": true },
+        { "text": "vom Sport erschöpft", "feld": 4 },
+      ],
+  }
+- {
+    "id": "felder-part-12",
+    "art": "felder-part",
+    "teile":
+      [
+        { "text": "vor Freude strahlend,", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "Ida", "feld": 2 },
+        { "text": "vom Sieg", "feld": 2 },
+        { "text": "erzählt", "feld": 3, "verb": true },
+      ],
+  }

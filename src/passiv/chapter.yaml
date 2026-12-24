@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aktiv und Passiv
+summary: |
+  Wer tut etwas, und was geschieht mit wem? Im Passiv rückt das Ziel der Handlung nach vorn.
+pages: [wiederholung, umbauen, zeitformen, gebrauch]
+selfAssessment:
+  pages:
+    - exercises:
+        - /passiv/umbauen/#erkennen
+        - /passiv/zeitformen/#zeit-bauen
+        - /passiv/gebrauch/#gebrauch-ueben

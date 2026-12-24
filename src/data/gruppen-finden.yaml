@@ -1,0 +1,220 @@
+# Finden-Runden im Kapitel „gruppen“, kuratiert: ein Teil je Wort, gesucht = Wörter der Gruppe (leer: keine).
+- {
+    "id": "finden-inf-1",
+    "art": "finden-inf",
+    "teile": ["Jana", "spart,", "um", "ein", "Zelt", "zu", "kaufen."],
+    "gesucht": [2, 3, 4, 5, 6],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-2",
+    "art": "finden-inf",
+    "teile": ["Um", "nichts", "zu", "vergessen,", "schreibt", "Ali", "eine", "Liste."],
+    "gesucht": [0, 1, 2, 3],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-3",
+    "art": "finden-inf",
+    "teile": ["Lia", "verlässt", "das", "Zimmer,", "ohne", "das", "Licht", "auszumachen."],
+    "gesucht": [4, 5, 6, 7],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-4",
+    "art": "finden-inf",
+    "teile": ["Anstatt", "zu", "warten,", "läuft", "Tim", "los."],
+    "gesucht": [0, 1, 2],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-5",
+    "art": "finden-inf",
+    "teile": ["Nina", "hat", "versprochen,", "ihrer", "Oma", "zu", "schreiben."],
+    "gesucht": [3, 4, 5, 6],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-6",
+    "art": "finden-inf",
+    "teile": ["Der", "Hund", "bellt,", "um", "in", "den", "Garten", "zu", "kommen."],
+    "gesucht": [3, 4, 5, 6, 7, 8],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-7",
+    "art": "finden-inf",
+    "teile": ["Ida", "vergisst", "oft,", "ihre", "Brotdose", "einzupacken."],
+    "gesucht": [3, 4, 5],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-8",
+    "art": "finden-inf",
+    "teile": ["Ben", "übt", "jeden", "Tag,", "um", "sicher", "Rad", "zu", "fahren."],
+    "gesucht": [4, 5, 6, 7, 8],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+  }
+- {
+    "id": "finden-inf-9",
+    "art": "finden-inf",
+    "teile": ["Der", "Zug", "fährt", "um", "acht", "Uhr", "ab."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 3, "meldung": "„um“ allein macht noch keine Gruppe: Gibt es dazu „zu“ und einen Infinitiv?" }],
+  }
+- {
+    "id": "finden-inf-10",
+    "art": "finden-inf",
+    "teile": ["Wir", "treffen", "uns", "um", "die", "Ecke."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 3, "meldung": "„um“ allein macht noch keine Gruppe: Gibt es dazu „zu“ und einen Infinitiv?" }],
+  }
+- {
+    "id": "finden-inf-11",
+    "art": "finden-inf",
+    "teile": ["Du", "brauchst", "heute", "nicht", "zu", "kochen."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 4, "meldung": "„zu kochen“ gehört fest zum Prädikat. Schau auf das gebeugte Verb davor." }],
+  }
+- {
+    "id": "finden-inf-12",
+    "art": "finden-inf",
+    "teile": ["Die", "Katze", "scheint", "tief", "zu", "schlafen."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 4, "meldung": "„zu schlafen“ gehört fest zum Prädikat. Schau auf das gebeugte Verb davor." }],
+  }
+- {
+    "id": "finden-inf-13",
+    "art": "finden-inf",
+    "teile": ["Paul", "will", "seinen", "Freund", "anrufen."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 4, "meldung": "„anrufen“ gehört fest zum Prädikat. Schau auf das gebeugte Verb davor." }],
+  }
+- {
+    "id": "finden-inf-14",
+    "art": "finden-inf",
+    "teile": ["Oma", "geht", "zu", "Fuß", "zum", "Markt."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Infinitivgruppe an.",
+    "hinweis": "Such „zu“ mit einem Infinitiv: Welche Wörter gehören dazu? Gibt es überhaupt so eine Gruppe?",
+    "fehler": [{ "teil": 2, "meldung": "„zu Fuß“: Folgt auf „zu“ ein Verb? Schau auf die Großschreibung." }],
+  }
+- {
+    "id": "finden-part-1",
+    "art": "finden-part",
+    "teile": ["Von", "der", "Sonne", "geblendet,", "kneift", "Tom", "die", "Augen", "zu."],
+    "gesucht": [0, 1, 2, 3],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-2",
+    "art": "finden-part",
+    "teile": ["Leise", "flüsternd,", "liest", "Mia", "den", "Brief."],
+    "gesucht": [0, 1],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-3",
+    "art": "finden-part",
+    "teile": ["Ali", "steht", "am", "Tor,", "auf", "seinen", "Freund", "wartend."],
+    "gesucht": [4, 5, 6, 7],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-4",
+    "art": "finden-part",
+    "teile": ["Die", "Kinder", "sitzen", "im", "Kreis,", "gespannt", "zuhörend."],
+    "gesucht": [5, 6],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-5",
+    "art": "finden-part",
+    "teile": ["Ganz", "in", "Gedanken", "versunken,", "läuft", "Opa", "am", "Haus", "vorbei."],
+    "gesucht": [0, 1, 2, 3],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-6",
+    "art": "finden-part",
+    "teile": ["Nele", "winkt,", "auf", "der", "Mauer", "stehend."],
+    "gesucht": [2, 3, 4, 5],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-7",
+    "art": "finden-part",
+    "teile": ["Mit", "einer", "Decke", "zugedeckt,", "schläft", "Ida", "ein."],
+    "gesucht": [0, 1, 2, 3],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-8",
+    "art": "finden-part",
+    "teile": ["Emma", "sucht,", "unter", "dem", "Tisch", "kniend,", "ihren", "Stift."],
+    "gesucht": [2, 3, 4, 5],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+  }
+- {
+    "id": "finden-part-9",
+    "art": "finden-part",
+    "teile": ["Ben", "hat", "den", "ganzen", "Tag", "gelacht."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+    "fehler": [{ "teil": 5, "meldung": "„gelacht“ gehört zum gebeugten Verb davor, es bildet mit ihm das Prädikat." }],
+  }
+- {
+    "id": "finden-part-10",
+    "art": "finden-part",
+    "teile": ["Der", "Kuchen", "ist", "im", "Ofen", "verbrannt."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+    "fehler":
+      [{ "teil": 5, "meldung": "„verbrannt“ gehört zum gebeugten Verb davor, es bildet mit ihm das Prädikat." }],
+  }
+- {
+    "id": "finden-part-11",
+    "art": "finden-part",
+    "teile": ["Lia", "hat", "ihre", "Schuhe", "geputzt."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+    "fehler": [{ "teil": 4, "meldung": "„geputzt“ gehört zum gebeugten Verb davor, es bildet mit ihm das Prädikat." }],
+  }
+- {
+    "id": "finden-part-12",
+    "art": "finden-part",
+    "teile": ["Während", "Paul", "singt,", "deckt", "Jana", "den", "Tisch."],
+    "gesucht": [],
+    "auftrag": "Tippe alle Wörter der Partizipgruppe an.",
+    "hinweis": "Such eine Partizipform: Gehört sie fest zu „hat“ oder „ist“, oder bildet sie mit anderen Wörtern eine eigene Gruppe?",
+    "fehler": [{ "teil": 2, "meldung": "„singt“ ist gebeugt. Ist das ein Partizip?" }],
+  }

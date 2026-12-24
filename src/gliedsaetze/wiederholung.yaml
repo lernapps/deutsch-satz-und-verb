@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: adverbiale Bestimmungen, Objekte und Satzgefüge erkennen."
+recap: [deutsch/adverbiale, deutsch/objekte, deutsch/satzreihe-und-satzgefuege]
+scope: >-
+  Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art und Weise oder Grund an (Frage: Wann?
+  Wo? Wie? Warum?). Objekte erfragt man mit „Wen oder was?“ (Akkusativ), „Wem?“ (Dativ) oder „Wessen?“ (Genitiv). Ein
+  Satzgefüge besteht aus Hauptsatz und Nebensatz, eine Satzreihe aus zwei Hauptsätzen. Beispiel: „Lina liest, weil sie
+  Zeit hat.“
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du drei Dinge:
+
+      - **Ich kann adverbiale Bestimmungen der Zeit, des Ortes, der Art und Weise und des Grundes bestimmen.**
+        Frag: Wann? Wo? Wie? Warum? „Lina liest **am Abend**.“
+      - **Ich kann Akkusativ-, Dativ- und Genitivobjekt bestimmen.** Frag: Wen oder was? Wem? Wessen? „Ben hilft
+        **seinem Opa**.“
+      - **Ich kann Satzreihen und Satzgefüge unterscheiden und selbst bilden.** Eine Satzreihe verbindet zwei
+        Hauptsätze, ein Satzgefüge einen Haupt- mit einem Nebensatz.
+
+      Ein **Satzglied** ist ein Teil des Satzes, der beim Umstellen zusammen wandert, zum Beispiel „am Abend“.
+  - type: single-choice
+    id: adverbiale-erkennen
+    text: "„Nach der Schule repariert Tom sein Rad im Keller.“ Welches Satzglied nennt die Zeit?"
+    options:
+      - text: im Keller
+        correct: false
+        info: "„im Keller“ antwortet auf „Wo?“."
+      - text: Nach der Schule
+        correct: true
+        info: "„Wann repariert Tom sein Rad?“ Nach der Schule."
+      - text: sein Rad
+        correct: false
+        info: "„sein Rad“ antwortet auf „Wen oder was?“."
+    explanation: Die adverbiale Bestimmung der Zeit antwortet auf „Wann?“.
+  - type: single-choice
+    id: satzgefuege-erkennen
+    text: "Welcher Satz ist ein Satzgefüge?"
+    options:
+      - text: Mia singt, und Jonas spielt Flöte.
+        correct: false
+        info: "„und“ verbindet hier zwei Hauptsätze: Das ist eine Satzreihe."
+      - text: Mia singt heute besonders laut.
+        correct: false
+        info: "Hier steht nur ein gebeugtes Verb: ein einzelner Satz."
+      - text: Mia singt, weil sie gute Laune hat.
+        correct: true
+        info: "Im Nebensatz mit „weil“ steht „hat“ am Ende."
+    explanation: Im Satzgefüge steht neben dem Hauptsatz ein Nebensatz.

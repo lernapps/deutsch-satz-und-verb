@@ -1,0 +1,1111 @@
+# Texte für Textfaden (Kapitel Textzusammenhang), jeder von Hand geprüft. Modus bezug: [markiert], {Bezugswort}.
+# Modus wahl: ___ ist die Lücke, angebote und loesung. Modus luecken: je ___ eine Auswahl in `luecken`.
+- {
+    id: "be1",
+    art: "einstieg",
+    text: "Tom hat einen {Ball}. [Er] ist rot und ganz neu. Die Kinder spielen damit im Hof.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be2",
+    art: "einstieg",
+    text: "Im Garten steht eine {Bank}. [Sie] ist aus Holz. Der Opa ruht sich aus.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be3",
+    art: "einstieg",
+    text: "Lea liest ein {Buch}. [Es] hat viele Bilder. Die Mutter hört zu.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be4",
+    art: "einstieg",
+    text: "Auf der Straße parkt ein {Auto}. [Es] ist blau. Die Tür steht offen.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be5",
+    art: "einstieg",
+    text: "Jan kauft eine {Melone}. [Sie] ist sehr schwer. Der Korb wackelt.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be6",
+    art: "einstieg",
+    text: "Die Klasse bastelt einen {Drachen}. [Er] hat eine lange Schnur. Die Schere liegt bereit.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be7",
+    art: "einstieg",
+    text: "Auf der Kommode liegt ein {Brief}. [Er] ist von der Oma. Ali öffnet ihn sofort.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be8",
+    art: "einstieg",
+    text: "Neben der Schule wächst ein {Baum}. [Er] trägt viele Äpfel. Die Kinder staunen.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be9",
+    art: "einstieg",
+    text: "Pia hat ein {Fahrrad}. [Es] steht im Keller. Die Klingel ist kaputt.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be10",
+    art: "einstieg",
+    text: "Ben sucht seine {Mütze}. [Sie] liegt unter dem Bett. Der Hund schnüffelt daran.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be11",
+    art: "einstieg",
+    text: "Im Teich schwimmen zwei {Enten}. [Sie] tauchen nach Futter. Das Wasser spritzt.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "be12",
+    art: "einstieg",
+    text: "Der Vater kocht eine {Suppe}. [Sie] riecht nach Kräutern. Alle haben Hunger.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p1",
+    art: "pronomen",
+    text: "Mia hat einen neuen {Rucksack}. Sie trägt ihre Bücher jeden Tag zur Schule. [Er] hat zwei große Taschen.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p2",
+    art: "pronomen",
+    text: "Am Samstag gehen wir in den Park. Dort wartet schon die Nachbarin mit ihrer {Katze}. [Sie] faucht laut und sträubt das Fell.",
+    hinweis: "Zwei Wörter sind weiblich. Wer kann fauchen und das Fell sträuben?",
+  }
+- {
+    id: "p3",
+    art: "pronomen",
+    text: "Jonas leiht sich in der Bücherei ein {Buch}. Die Frau am Tisch stempelt eine Karte. Zu Hause liest er [es] bis zum Abend.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p4",
+    art: "pronomen",
+    text: "Unsere Klasse hat Pläne. Wir wollen einen {Ausflug} machen. Am Ende entscheiden wir, dass [er] in den Wald führt.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p5",
+    art: "pronomen",
+    text: "Lina sucht ihre {Schlüssel}. Die Tasche und das Sofa hat sie schon abgesucht. Schließlich findet sie [sie] im Kühlschrank.",
+    hinweis: "Das erste „sie“ im letzten Satz ist schon die Person, die sucht. Was wird gefunden?",
+  }
+- {
+    id: "p6",
+    art: "pronomen",
+    text: "Herr Kaya hat heute frei. Er repariert das {Fahrrad} von Ben vor der Garage. Am Abend fährt [es] wieder.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p7",
+    art: "pronomen",
+    text: "Tim will etwas Süßes. Er backt am Nachmittag {Kekse} in der Küche. Nach zwanzig Minuten sind [sie] fertig und duften.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p8",
+    art: "pronomen",
+    text: "Der {Gärtner} pflanzt im Frühling eine Rose. Jeden Abend gießt [er] den Boden. Bald blüht die Rose.",
+    hinweis: "Mehrere Wörter sind männlich. Wer von ihnen kann gießen?",
+  }
+- {
+    id: "p9",
+    art: "pronomen",
+    text: "Es ist Abend. In der Küche brennt eine {Lampe} über der Spüle. Doch [sie] flackert, und der Vater muss die Birne wechseln.",
+    hinweis: "Welches weibliche Nomen davor kann flackern?",
+  }
+- {
+    id: "p10",
+    art: "pronomen",
+    text: "Die Familie fährt ans Meer. Im Kofferraum liegt das {Zelt} neben der Kiste. Am Strand stellen [es] alle auf.",
+    hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
+  }
+- {
+    id: "p11",
+    art: "pronomen",
+    text: "Nora besucht den Zoo. Vor dem Zaun steht sie lange bei einem {Affen}. [Er] schält geschickt eine Banane.",
+    hinweis: "Schau auf das Genus. Wer kann eine Banane schälen?",
+  }
+- {
+    id: "p12",
+    art: "pronomen",
+    text: "Heute ist Markt. Die Mutter legt die {Eier} vorsichtig in den Korb neben die Birnen. Am Abend schlägt der Vater [sie] in die Pfanne.",
+    hinweis: "Zwei Wörter stehen in der Mehrzahl. Was davon kann man in eine Pfanne schlagen?",
+  }
+- {
+    id: "v1",
+    art: "verweis",
+    text: "Paul hat eine {Schwester}. [Ihr] Zimmer liegt neben seinem. Abends hören die beiden dort Musik.",
+    hinweis: "„ihr“ zeigt, wem etwas gehört. Wessen Zimmer kann neben Pauls Zimmer liegen?",
+  }
+- {
+    id: "v2",
+    art: "verweis",
+    text: "Die Familie wandert früh los. Hinter dem Wald liegt ein {See}. [Dort] kann man im Sommer baden.",
+    hinweis: "„dort“ steht für einen Ort. An welchem Ort kann man baden?",
+  }
+- {
+    id: "v3",
+    art: "verweis",
+    text: "Die Klasse sammelt {Spenden}. Sie will [damit] neue Bäume kaufen. Die Bäume kommen auf den Schulhof.",
+    hinweis: "„damit“ heißt „mit diesem“. Womit kann man etwas kaufen?",
+  }
+- {
+    id: "v4",
+    art: "verweis",
+    text: "Herr Sommer hat zwei Söhne und eine {Tochter}. [Diese] spielt Schach, die Jungen spielen Fußball. So hat jedes Kind sein Hobby.",
+    hinweis: "„diese“ steht hier für eine einzelne weibliche Person. Achte auf „spielt“.",
+  }
+- {
+    id: "v5",
+    art: "verweis",
+    text: "Die Leute warten am Bahnsteig. Der {Zug} hat Verspätung. [Seine] Ankunft ist erst in zehn Minuten.",
+    hinweis: "„seine“ zeigt, zu wem die Ankunft gehört. Was kann ankommen?",
+  }
+- {
+    id: "v6",
+    art: "verweis",
+    text: "Ali hat viel zu berichten. Er schreibt seiner Oma einen {Brief}. [Darin] erzählt er von der neuen Schule.",
+    hinweis: "„darin“ heißt „in diesem“. Worin kann man etwas erzählen?",
+  }
+- {
+    id: "v7",
+    art: "verweis",
+    text: "Auf dem Dachboden steht eine alte {Kiste}. Der Deckel klemmt. Erst mit viel Mühe öffnen wir [sie] und finden Fotos.",
+    hinweis: "Welches weibliche Nomen davor kann man öffnen?",
+  }
+- {
+    id: "v8",
+    art: "verweis",
+    text: "Der Sturm war stark. Am Morgen sieht Emma die {Vögel} im Garten. [Ihr] Nest liegt auf dem Boden.",
+    hinweis: "„ihr“ zeigt, wem etwas gehört. Wer baut ein Nest?",
+  }
+- {
+    id: "v9",
+    art: "verweis",
+    text: "Am Ende der Straße steht ein {Museum}. [Darin] sieht man alte Kutschen. Der Eintritt kostet wenig.",
+    hinweis: "„darin“ heißt „in diesem“. In welchem Ding kann man Kutschen ansehen?",
+  }
+- {
+    id: "v10",
+    art: "verweis",
+    text: "Jule hat Durst. Sie holt ein {Glas} und eine Flasche aus dem Schrank. [Dieses] füllt sie bis zum Rand.",
+    hinweis: "„dieses“ ist sächlich. Welches der beiden Dinge ist sächlich?",
+  }
+- {
+    id: "v11",
+    art: "verweis",
+    text: "Opa schenkt Leo ein {Taschenmesser} mit Lupe. Leo freut sich riesig. [Damit] schnitzt er sofort einen Stock.",
+    hinweis: "„damit“ heißt „mit diesem“. Womit kann man schnitzen?",
+  }
+- {
+    id: "v12",
+    art: "verweis",
+    text: "Die Fahrt mit dem Bus dauert lange. Endlich sehen wir die {Burg}. [Dort] lebte früher ein Ritter.",
+    hinweis: "„dort“ steht für einen Ort. Wo kann jemand gelebt haben?",
+  }
+- {
+    id: "we1",
+    art: "einstieg",
+    text: "Draußen friert es. ___ zieht Ida Handschuhe an. Dann geht sie los.",
+    angebote: ["Deshalb", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we2",
+    art: "einstieg",
+    text: "Ben ist satt. ___ isst er noch ein Stück Kuchen. Er kann nicht widerstehen.",
+    angebote: ["Trotzdem", "Deshalb", "Vorher", "Außerdem"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we3",
+    art: "einstieg",
+    text: "Lea putzt ihre Zähne. ___ geht sie ins Bett. Bald schläft sie.",
+    angebote: ["Danach", "Trotzdem", "Dagegen", "Vorher"],
+    loesung: "Danach",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we4",
+    art: "einstieg",
+    text: "Der Akku ist leer. ___ bleibt der Bildschirm dunkel. Paul sucht das Kabel.",
+    angebote: ["Deshalb", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we5",
+    art: "einstieg",
+    text: "Die Wiese ist nass. ___ setzt sich Emma ins Gras. Ihre Hose wird feucht.",
+    angebote: ["Trotzdem", "Deshalb", "Vorher", "Außerdem"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we6",
+    art: "einstieg",
+    text: "Der Koffer ist alt und fleckig. ___ ist ein Rad abgebrochen. Jan seufzt.",
+    angebote: ["Außerdem", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Außerdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we7",
+    art: "einstieg",
+    text: "Nina hat Durst. ___ holt sie ein Glas Wasser. Sie trinkt es aus.",
+    angebote: ["Deshalb", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we8",
+    art: "einstieg",
+    text: "Ali ist sehr klein. ___ kommt er an das oberste Regal. Er nimmt einen Hocker.",
+    angebote: ["Trotzdem", "Deshalb", "Vorher", "Außerdem"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we9",
+    art: "einstieg",
+    text: "Am Vormittag war es neblig. ___ schien am Nachmittag die Sonne. So war der Tag doch schön.",
+    angebote: ["Dagegen", "Deshalb", "Vorher", "Außerdem"],
+    loesung: "Dagegen",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we10",
+    art: "einstieg",
+    text: "Die Ampel ist rot. ___ wartet Tom am Rand. Dann darf er gehen.",
+    angebote: ["Deshalb", "Trotzdem", "Vorher", "Außerdem"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we11",
+    art: "einstieg",
+    text: "Sara hat wenig geschlafen. ___ ist sie hellwach. Alle wundern sich.",
+    angebote: ["Trotzdem", "Deshalb", "Vorher", "Dagegen"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "we12",
+    art: "einstieg",
+    text: "Um acht beginnt die Schule. ___ frühstückt Ole in Ruhe. Um sieben sitzt er am Tisch.",
+    angebote: ["Vorher", "Danach", "Außerdem", "Dagegen"],
+    loesung: "Vorher",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a1",
+    art: "adverb",
+    text: "Es regnet stark. ___ spielt die Mannschaft weiter. Die Trikots werden ganz nass.",
+    angebote: ["Trotzdem", "Deshalb", "Vorher", "Außerdem"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a2",
+    art: "adverb",
+    text: "Jana hat verschlafen. ___ kommt sie zu spät. Der Bus ist schon weg.",
+    angebote: ["Deshalb", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a3",
+    art: "adverb",
+    text: "Die Jacke ist zu klein. ___ ist sie zu teuer. Wir suchen eine andere.",
+    angebote: ["Außerdem", "Trotzdem", "Deshalb", "Vorher"],
+    loesung: "Außerdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a4",
+    art: "adverb",
+    text: "Zuerst wäscht Tom sich die Hände. ___ setzt er sich an den Tisch. Dort wartet schon das Essen.",
+    angebote: ["Danach", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Danach",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a5",
+    art: "adverb",
+    text: "Im Norden ist es kalt und windig. ___ scheint im Süden warm die Sonne. So steht es im Wetterbericht.",
+    angebote: ["Dagegen", "Deshalb", "Vorher", "Danach"],
+    loesung: "Dagegen",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a6",
+    art: "adverb",
+    text: "Die Bücherei ist am Montag geschlossen. ___ bringt Ole sein Buch erst am Dienstag zurück. Die Leihfrist läuft noch.",
+    angebote: ["Deshalb", "Trotzdem", "Außerdem", "Vorher"],
+    loesung: "Deshalb",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a7",
+    art: "adverb",
+    text: "Sara mag kein kaltes Wasser. ___ springt sie in den See. Ihre Freunde staunen.",
+    angebote: ["Trotzdem", "Deshalb", "Außerdem", "Vorher"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a8",
+    art: "adverb",
+    text: "Um drei Uhr kommt der Besuch. ___ räumt Lea ihr Zimmer auf. Um zwei fängt sie an.",
+    angebote: ["Vorher", "Danach", "Trotzdem", "Dagegen"],
+    loesung: "Vorher",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a9",
+    art: "adverb",
+    text: "Am Abend will Jan ins Kino. ___ erledigt er seine Aufgaben. Schon am Mittag beginnt er.",
+    angebote: ["Vorher", "Danach", "Dagegen", "Außerdem"],
+    loesung: "Vorher",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a10",
+    art: "adverb",
+    text: "Die Gäste essen um sieben. ___ deckt Mia den Tisch. Um halb sieben liegt alles bereit.",
+    angebote: ["Vorher", "Danach", "Trotzdem", "Dagegen"],
+    loesung: "Vorher",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a11",
+    art: "adverb",
+    text: "Der Weg war weit und steil. ___ war niemand müde. Alle wollten noch auf den Turm.",
+    angebote: ["Trotzdem", "Darum", "Außerdem", "Vorher"],
+    loesung: "Trotzdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a12",
+    art: "adverb",
+    text: "Mein Bruder steht gern früh auf. ___ schlafe ich am liebsten lange. So sind wir eben verschieden.",
+    angebote: ["Dagegen", "Darum", "Vorher", "Danach"],
+    loesung: "Dagegen",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a13",
+    art: "adverb",
+    text: "Der Hals tut weh. ___ trinkt Ben heißen Tee. Die Mutter stellt die Kanne hin.",
+    angebote: ["Darum", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Darum",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "a14",
+    art: "adverb",
+    text: "Im Zelt ist es eng. ___ tropft es durch das Dach. Niemand kann schlafen.",
+    angebote: ["Außerdem", "Trotzdem", "Vorher", "Dagegen"],
+    loesung: "Außerdem",
+    hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
+  }
+- {
+    id: "k1",
+    art: "konjunktion",
+    text: "Ida bleibt heute zu Hause, ___ sie hat Fieber. Die Mutter kocht Tee. Nachmittags schläft Ida.",
+    angebote: ["denn", "aber", "oder", "sondern"],
+    loesung: "denn",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k2",
+    art: "konjunktion",
+    text: "Wir wollten wandern, ___ es regnete den ganzen Tag. Also blieben wir drin. Wir spielten Karten.",
+    angebote: ["aber", "denn", "oder", "sondern"],
+    loesung: "aber",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k3",
+    art: "konjunktion",
+    text: "Du kannst mit dem Bus fahren, ___ du gehst zu Fuß. Beides dauert etwa gleich lang. Entscheide selbst.",
+    angebote: ["oder", "denn", "aber", "sondern"],
+    loesung: "oder",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k4",
+    art: "konjunktion",
+    text: "Max trinkt heute nicht Saft, ___ Wasser. Er hat großen Durst. Das Glas ist sofort leer.",
+    angebote: ["sondern", "denn", "oder", "und"],
+    loesung: "sondern",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k5",
+    art: "konjunktion",
+    text: "Lea übt jeden Tag Geige, ___ sie will im Orchester spielen. Das Vorspiel ist im Juni. Bis dahin hat sie noch Zeit.",
+    angebote: ["denn", "aber", "oder", "sondern"],
+    loesung: "denn",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k6",
+    art: "konjunktion",
+    text: "Der Bus kam pünktlich, ___ er war schon voll. Wir mussten stehen. Das war unbequem.",
+    angebote: ["aber", "denn", "oder", "sondern"],
+    loesung: "aber",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k7",
+    art: "konjunktion",
+    text: "Tom deckt den Tisch, ___ Nina schneidet das Brot. Beide sind schnell fertig. Dann essen alle.",
+    angebote: ["und", "denn", "oder", "sondern"],
+    loesung: "und",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k8",
+    art: "konjunktion",
+    text: "Die Kinder gehen nicht ins Kino, ___ ins Theater. Dort läuft ein Märchen. Die Karten sind schon gekauft.",
+    angebote: ["sondern", "denn", "oder", "und"],
+    loesung: "sondern",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k9",
+    art: "konjunktion",
+    text: "Willst du einen Apfel, ___ möchtest du eine Birne? Beides liegt im Korb. Greif zu.",
+    angebote: ["oder", "denn", "aber", "sondern"],
+    loesung: "oder",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k10",
+    art: "konjunktion",
+    text: "Paul friert, ___ er hat seine Jacke vergessen. Sie hängt noch in der Schule. Morgen holt er sie.",
+    angebote: ["denn", "aber", "oder", "sondern"],
+    loesung: "denn",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k11",
+    art: "konjunktion",
+    text: "Das Eis sieht lecker aus, ___ Emma darf keines essen. Ihr Zahn tut weh. Sie bekommt Joghurt.",
+    angebote: ["aber", "denn", "oder", "sondern"],
+    loesung: "aber",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "k12",
+    art: "konjunktion",
+    text: "Am Nachmittag malt Ali ein Bild, ___ er hört dabei Musik. Die Musik ist leise. Er bleibt lange am Tisch.",
+    angebote: ["und", "denn", "oder", "sondern"],
+    loesung: "und",
+    hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
+  }
+- {
+    id: "s1",
+    art: "subjunktion",
+    text: "Nina zieht Gummistiefel an, ___ ihre Socken trocken bleiben. Draußen ist alles voller Pfützen. Sie hüpft sofort hinein.",
+    angebote: ["damit", "obwohl", "seit", "bevor"],
+    loesung: "damit",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s2",
+    art: "subjunktion",
+    text: "Ben geht zum Training, ___ sein Knie noch wehtut. Der Trainer merkt es sofort. Er schickt Ben nach Hause.",
+    angebote: ["obwohl", "weil", "damit", "bevor"],
+    loesung: "obwohl",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s3",
+    art: "subjunktion",
+    text: "Wir decken den Tisch, ___ die Gäste kommen. Dann ist alles bereit. Niemand muss warten.",
+    angebote: ["bevor", "obwohl", "sodass", "seit"],
+    loesung: "bevor",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s4",
+    art: "subjunktion",
+    text: "Der Unterricht fällt aus, ___ die Heizung kaputt ist. Alle Kinder freuen sich. Nur die Hausaufgaben bleiben.",
+    angebote: ["weil", "obwohl", "damit", "bevor"],
+    loesung: "weil",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s5",
+    art: "subjunktion",
+    text: "Oma liest die Zeitung, ___ der Kaffee durchläuft. Dann gießt sie sich eine Tasse ein. So beginnt ihr Tag.",
+    angebote: ["während", "sodass", "obwohl", "damit"],
+    loesung: "während",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s6",
+    art: "subjunktion",
+    text: "Ich rufe dich an, ___ ich zu Hause bin. Jetzt sitze ich noch im Zug. Hier ist das Netz schlecht.",
+    angebote: ["sobald", "obwohl", "damit", "weil"],
+    loesung: "sobald",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s7",
+    art: "subjunktion",
+    text: "Mia wohnt bei uns, ___ ihre Eltern verreist sind. Das war am Sonntag. Seitdem schläft sie im Gästebett.",
+    angebote: ["seit", "obwohl", "damit", "sodass"],
+    loesung: "seit",
+    hinweis: "„Das war am Sonntag“ und „seitdem“: Geht es um Grund, Ziel oder eine Zeit?",
+  }
+- {
+    id: "s8",
+    art: "subjunktion",
+    text: "Es schneit stark, ___ die Busse nicht fahren. Viele laufen zu Fuß. Die Schule beginnt später.",
+    angebote: ["sodass", "obwohl", "damit", "bevor"],
+    loesung: "sodass",
+    hinweis: "Ist der Nebensatz die Folge, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s9",
+    art: "subjunktion",
+    text: "Jan flüstert, ___ das Baby nicht aufwacht. Die Mutter nickt ihm zu. Alle gehen auf Zehenspitzen.",
+    angebote: ["damit", "obwohl", "seit", "während"],
+    loesung: "damit",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s10",
+    art: "subjunktion",
+    text: "Lea lacht, ___ sie gerade hingefallen ist. Ihr Knie blutet ein wenig. Ihre Freundin staunt.",
+    angebote: ["obwohl", "damit", "bevor", "sobald"],
+    loesung: "obwohl",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s11",
+    art: "subjunktion",
+    text: "Paul putzt sein Rad, ___ es im Regen ganz schmutzig geworden ist. Jetzt glänzt es wieder. Er ist zufrieden.",
+    angebote: ["weil", "obwohl", "damit", "bevor"],
+    loesung: "weil",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "s12",
+    art: "subjunktion",
+    text: "Du musst den Helm aufsetzen, ___ du losfährst. Sonst darfst du nicht mit. Das ist unsere Regel.",
+    angebote: ["bevor", "obwohl", "sodass", "seit"],
+    loesung: "bevor",
+    hinweis: "Lies beide Teile: Ist der Nebensatz ein Grund, ein Gegengrund, ein Ziel oder eine Zeit?",
+  }
+- {
+    id: "o1",
+    art: "stellung",
+    text: "Der Weg ist glatt. Deshalb ___. So fällt niemand hin.",
+    angebote: ["geht Mia langsam", "Mia geht langsam", "Mia langsam geht", "langsam Mia geht"],
+    loesung: "geht Mia langsam",
+    hinweis: "„Deshalb“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o2",
+    art: "stellung",
+    text: "Es ist schon spät. Trotzdem ___. Morgen ist keine Schule.",
+    angebote: ["liest Tim weiter", "Tim liest weiter", "Tim weiter liest", "weiter Tim liest"],
+    loesung: "liest Tim weiter",
+    hinweis: "„Trotzdem“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o3",
+    art: "stellung",
+    text: "Die Sonne brennt. Deshalb ___. Im Schatten ist es kühl.",
+    angebote:
+      [
+        "setzen wir uns unter den Baum",
+        "wir setzen uns unter den Baum",
+        "wir uns unter den Baum setzen",
+        "uns wir setzen unter den Baum",
+      ],
+    loesung: "setzen wir uns unter den Baum",
+    hinweis: "„Deshalb“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o4",
+    art: "stellung",
+    text: "Amir ist klein. Trotzdem ___. Alle klatschen.",
+    angebote: ["wirft er viele Körbe", "er wirft viele Körbe", "er viele Körbe wirft", "viele Körbe er wirft"],
+    loesung: "wirft er viele Körbe",
+    hinweis: "„Trotzdem“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o5",
+    art: "stellung",
+    text: "Pia holt eine Leiter. Außerdem ___. Dann beginnt die Ernte.",
+    angebote:
+      [
+        "bringt sie zwei Körbe mit",
+        "sie bringt zwei Körbe mit",
+        "sie zwei Körbe mitbringt",
+        "zwei Körbe sie bringt mit",
+      ],
+    loesung: "bringt sie zwei Körbe mit",
+    hinweis: "„Außerdem“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o6",
+    art: "stellung",
+    text: "Jonas bleibt im Bett, weil ___. Er trinkt viel Tee. Morgen geht es ihm besser.",
+    angebote: ["er Husten hat", "er hat Husten", "hat er Husten", "hat Husten er"],
+    loesung: "er Husten hat",
+    hinweis: "„weil“ leitet einen Nebensatz ein. Wo steht im Nebensatz das gebeugte Verb?",
+  }
+- {
+    id: "o7",
+    art: "stellung",
+    text: "Das Eis schmilzt schnell, weil ___. Wir essen es sofort. Sonst tropft es.",
+    angebote: ["die Luft heiß ist", "die Luft ist heiß", "ist die Luft heiß", "ist heiß die Luft"],
+    loesung: "die Luft heiß ist",
+    hinweis: "„weil“ leitet einen Nebensatz ein. Wo steht im Nebensatz das gebeugte Verb?",
+  }
+- {
+    id: "o8",
+    art: "stellung",
+    text: "Wir gehen heute nicht schwimmen, denn ___. Vielleicht klappt es morgen. Dann ist es wärmer.",
+    angebote:
+      ["das Bad ist geschlossen", "das Bad geschlossen ist", "ist das Bad geschlossen", "geschlossen das Bad ist"],
+    loesung: "das Bad ist geschlossen",
+    hinweis: "„denn“ verbindet zwei Hauptsätze. Wo steht im Hauptsatz das gebeugte Verb?",
+  }
+- {
+    id: "o9",
+    art: "stellung",
+    text: "Im Flur ist es dunkel. Darum ___. Jetzt sieht man die Stufen.",
+    angebote: ["macht Ole das Licht an", "Ole macht das Licht an", "Ole das Licht anmacht", "das Licht Ole macht an"],
+    loesung: "macht Ole das Licht an",
+    hinweis: "„Darum“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o10",
+    art: "stellung",
+    text: "Zuerst packt Emma den Koffer. Danach ___. Morgen geht die Reise los.",
+    angebote: ["geht sie früh ins Bett", "sie geht früh ins Bett", "sie früh ins Bett geht", "früh sie geht ins Bett"],
+    loesung: "geht sie früh ins Bett",
+    hinweis: "„Danach“ steht schon vor dem gebeugten Verb. Zähl: Wie viele Satzglieder haben vor dem gebeugten Verb Platz?",
+  }
+- {
+    id: "o11",
+    art: "stellung",
+    text: "Nico trägt zwei Pullover, weil ___. Draußen liegt Schnee. Die Fenster sind vereist.",
+    angebote: ["er sehr friert", "er friert sehr", "friert er sehr", "sehr er friert"],
+    loesung: "er sehr friert",
+    hinweis: "„weil“ leitet einen Nebensatz ein. Wo steht im Nebensatz das gebeugte Verb?",
+  }
+- {
+    id: "o12",
+    art: "stellung",
+    text: "Die Kinder sind leise, denn ___. Sie schleichen durch den Flur. Niemand will stören.",
+    angebote: ["der Opa schläft gerade", "der Opa gerade schläft", "schläft der Opa gerade", "gerade der Opa schläft"],
+    loesung: "der Opa schläft gerade",
+    hinweis: "„denn“ verbindet zwei Hauptsätze. Wo steht im Hauptsatz das gebeugte Verb?",
+  }
+- {
+    id: "b1",
+    art: "besitz",
+    text: "Jan hat einen Bruder. Ben ruft Jan und ___ Bruder an. Ben selbst ist nicht mit ihm verwandt.",
+    angebote: ["dessen", "deren", "seinen", "ihren"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b2",
+    art: "besitz",
+    text: "Sara hat eine Katze. Lina besucht Sara und ___ Katze. Lina selbst hat kein Tier.",
+    angebote: ["deren", "dessen", "ihre", "seine"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b3",
+    art: "besitz",
+    text: "Ole hat einen Hund. Tim trifft Ole und ___ Hund. Tim hat selbst keinen.",
+    angebote: ["dessen", "deren", "seinen", "ihren"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b4",
+    art: "besitz",
+    text: "Mia hat eine Schwester. Emma lädt Mia und ___ Schwester ein. Emma ist ein Einzelkind.",
+    angebote: ["deren", "dessen", "ihre", "seine"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b5",
+    art: "besitz",
+    text: "Herr Kaya hat einen Garten. Herr Braun bewundert Herrn Kaya und ___ Garten. Herr Braun hat nur einen Balkon.",
+    angebote: ["dessen", "deren", "seinen", "ihren"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b6",
+    art: "besitz",
+    text: "Frau Berg hat ein neues Auto. Frau Wolf sieht Frau Berg und ___ Auto. Frau Wolf selbst fährt Rad.",
+    angebote: ["deren", "dessen", "ihr", "sein"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b7",
+    art: "besitz",
+    text: "Leo hat eine Oma. Paul begrüßt Leo und ___ Oma. Pauls Oma wohnt weit weg.",
+    angebote: ["dessen", "deren", "seine", "ihre"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b8",
+    art: "besitz",
+    text: "Nina hat einen Opa. Pia winkt Nina und ___ Opa zu. Pia kennt ihn kaum.",
+    angebote: ["deren", "dessen", "ihrem", "seinem"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b9",
+    art: "besitz",
+    text: "Ali hat einen Vater, der gern zeltet. Max hilft Ali und ___ Vater beim Aufbauen. Der Vater von Max ist zu Hause.",
+    angebote: ["dessen", "deren", "seinem", "ihrem"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b10",
+    art: "besitz",
+    text: "Lea hat einen Onkel. Ida fährt mit Lea und ___ Onkel ans Meer. Ida selbst hat keinen Onkel.",
+    angebote: ["deren", "dessen", "ihrem", "seinem"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b11",
+    art: "besitz",
+    text: "Tom hat eine Tante. Nico besucht Tom und ___ Tante. Nicos Familie wohnt woanders.",
+    angebote: ["dessen", "deren", "seine", "ihre"],
+    loesung: "dessen",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "b12",
+    art: "besitz",
+    text: "Jule hat ein Pony. Sofie holt Jule und ___ Pony vom Stall ab. Sofie selbst hat kein Pony.",
+    angebote: ["deren", "dessen", "ihr", "sein"],
+    loesung: "deren",
+    hinweis: "Wen soll die Leserin als Besitzer verstehen? Prüf das Genus dieser Person und welche Form nur auf sie zeigen kann.",
+  }
+- {
+    id: "l1",
+    art: "text",
+    text: "Ben besucht Tim, der krank im Bett liegt. ___ hat hohes Fieber. ___ liest Ben ihm etwas vor. Tim schläft dabei ein, ___ die Geschichte sehr spannend ist.",
+    luecken:
+      [
+        {
+          "angebote": ["Tim", "Es", "Ben"],
+          "loesung": "Tim",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["obwohl", "weil", "damit"],
+          "loesung": "obwohl",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l2",
+    art: "text",
+    text: "Lina besucht Sara in deren Garten. ___ pflückt dort schon seit dem Morgen Kirschen. Lina hilft sofort mit, ___ sie eigentlich nur kurz bleiben wollte. ___ ist der Korb schnell voll.",
+    luecken:
+      [
+        {
+          "angebote": ["Sara", "Er", "Lina"],
+          "loesung": "Sara",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
+        },
+        {
+          "angebote": ["obwohl", "weil", "damit"],
+          "loesung": "obwohl",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l3",
+    art: "text",
+    text: "Am Rand der Stadt liegt ein See. ___ baden im Sommer viele Kinder. Im Herbst ist das Wasser kalt. ___ kommen dann nur noch die Enten. ___ macht die Kälte nichts aus.",
+    luecken:
+      [
+        {
+          "angebote": ["Dort", "Davon", "Dahin"],
+          "loesung": "Dort",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["Ihnen", "Ihm", "Ihr"],
+          "loesung": "Ihnen",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l4",
+    art: "text",
+    text: "Ole hat eine alte Kamera gefunden. ___ ist verstaubt und ein Knopf klemmt. ___ macht sie noch scharfe Bilder. Ole zeigt ___ sofort seinem Vater.",
+    luecken:
+      [
+        {
+          "angebote": ["Sie", "Er", "Es"],
+          "loesung": "Sie",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Trotzdem", "Deshalb", "Außerdem"],
+          "loesung": "Trotzdem",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["sie", "ihn", "es"],
+          "loesung": "sie",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l5",
+    art: "text",
+    text: "Die Klasse will ein Beet anlegen. ___ sammelt sie Geld beim Schulfest. ___ kauft sie Erde und Samen. ___ es regnet, graben alle weiter.",
+    luecken:
+      [
+        {
+          "angebote": ["Dafür", "Darin", "Darauf"],
+          "loesung": "Dafür",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Davon", "Darin", "Darauf"],
+          "loesung": "Davon",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Obwohl", "Weil", "Damit"],
+          "loesung": "Obwohl",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l6",
+    art: "text",
+    text: "Der Trainer spricht mit dem Torwart, der sich am Arm verletzt hat. ___ muss zum Arzt. ___ geht ein anderer ins Tor, ___ das Spiel weitergehen kann.",
+    luecken:
+      [
+        {
+          "angebote": ["Der Torwart", "Sie", "Der Trainer"],
+          "loesung": "Der Torwart",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["damit", "obwohl", "während"],
+          "loesung": "damit",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l7",
+    art: "text",
+    text: "Mia und ihr Bruder backen Waffeln. ___ rührt er den Teig. ___ heizt sie das Waffeleisen vor. Nach zehn Minuten sind die Waffeln fertig, und ___ duften in der ganzen Küche.",
+    luecken:
+      [
+        {
+          "angebote": ["Zuerst", "Trotzdem", "Dagegen"],
+          "loesung": "Zuerst",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["Außerdem", "Trotzdem", "Darum"],
+          "loesung": "Außerdem",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["sie", "es", "er"],
+          "loesung": "sie",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l8",
+    art: "text",
+    text: "Oma schenkt Emma ein Buch über Wale. ___ sind viele Fotos. Emma ist müde. ___ liest sie noch eine Stunde, ___ sie das Licht ausmacht.",
+    luecken:
+      [
+        {
+          "angebote": ["Darin", "Davon", "Dort"],
+          "loesung": "Darin",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Trotzdem", "Deshalb", "Vorher"],
+          "loesung": "Trotzdem",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["bevor", "obwohl", "damit"],
+          "loesung": "bevor",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l9",
+    art: "text",
+    text: "Frau Kurz wartet mit ihrer Tochter auf den Zug. ___ spielt auf dem Handy, während die Mutter auf die Uhr schaut. Der Zug hat Verspätung. ___ verpassen beide den Anschluss. Frau Kurz ruft zu Hause an, ___ niemand auf sie wartet.",
+    luecken:
+      [
+        {
+          "angebote": ["Die Tochter", "Er", "Frau Kurz"],
+          "loesung": "Die Tochter",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["damit", "bevor", "während"],
+          "loesung": "damit",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l10",
+    art: "text",
+    text: "Paul hat einen Hund. ___ Fell ist ganz nass. ___ Paul ihn abtrocknen kann, schüttelt sich der Hund. ___ ist nun auch Pauls Hose nass.",
+    luecken:
+      [
+        {
+          "angebote": ["Sein", "Ihr", "Deren"],
+          "loesung": "Sein",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Bevor", "Weil", "Damit"],
+          "loesung": "Bevor",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["Deshalb", "Trotzdem", "Vorher"],
+          "loesung": "Deshalb",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l11",
+    art: "text",
+    text: "Nora und Jule haben je ein Rad. Noras Rad hat einen Platten, Jules Rad nicht. ___ schiebt ihr Rad, ___ Jule langsam neben ihr fährt. ___ kommen beide pünktlich an.",
+    luecken:
+      [
+        {
+          "angebote": ["Nora", "Er", "Jule"],
+          "loesung": "Nora",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
+        },
+        {
+          "angebote": ["während", "bevor", "damit"],
+          "loesung": "während",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+        {
+          "angebote": ["Trotzdem", "Deshalb", "Vorher"],
+          "loesung": "Trotzdem",
+          "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }
+- {
+    id: "l12",
+    art: "text",
+    text: "Im Schuppen steht eine Leiter. ___ ist sehr lang. Opa braucht ___ für die Kirschen. ___ hält Lea sie gut fest.",
+    luecken:
+      [
+        {
+          "angebote": ["Sie", "Er", "Es"],
+          "loesung": "Sie",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["sie", "ihn", "es"],
+          "loesung": "sie",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+        {
+          "angebote": ["Dabei", "Davor", "Darin"],
+          "loesung": "Dabei",
+          "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
+        },
+      ],
+    hinweis: "Lies den ganzen Text und prüf jede Lücke mit dem Satz davor.",
+  }

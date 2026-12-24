@@ -1,0 +1,861 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/bauplaene.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Baupläne des Satzbaukastens (K-15) für die Wortarten (E01). Jeder Bauplan steht in der Liste, die
+# Satzbaukasten.test.ts mit 1000 Seeds baut. Felder: siehe Typ Bauplan in src/components/Satzbaukasten.ts.
+# Das Prädikat steht bei verbstellung „zweit“ immer hinter dem ersten Glied, bei „end“ am Ende.
+# Absurde Sätze bleiben die Ausnahme (Regeln des Epics, E02): jeder Bauplan hat absurd: 0.05 statt 0.15 (Fable-Prüfung).
+
+# Kapitel 1: ein einfacher Satz mit ein bis drei Nominalgruppen
+- id: nominal
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 2: Nominalgruppen in allen vier Fällen
+- id: faelle
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], vielleicht: 0.25 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.3, begleiter: [bestimmt, unbestimmt] }
+- id: praep
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [akk, dat, gen] }
+- id: wechsel-wo
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { lage: wo }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+- id: wechsel-wohin
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { lage: wohin }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+
+# Kapitel 3: Präsens mit Subjekt in jeder Person, manchmal ein zweites Verb im Infinitiv
+- id: konjugation
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 4: Adjektive als Attribut, nach „sein“, im Vergleich; Adverbien
+- id: adjektiv-attribut
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.9, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, adjektiv: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: adjektiv-sein
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { satz: kopula }
+  absurd: 0
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: praedikativ, form: [adjektiv], stufe: [positiv, komparativ, komparativ, superlativ], vergleich: 0.8 }
+- id: adverb
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.4, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.6,
+        adjektiv: 0.3,
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: adverb-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.6,
+        adjektiv: 0.4,
+        begleiter: [bestimmt, unbestimmt],
+      }
+
+# Kapitel 5: zwei Sätze mit Konjunktion
+- id: einfach
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+- id: meinen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { satz: dass }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: fragen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { satz: ob }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: verbunden-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: nebenordnend, teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-dass
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [meinen, einfach] }
+  glieder: []
+- id: verbunden-ob
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [fragen, einfach] }
+  glieder: []
+
+# Kapitel 6: Pronomen
+- id: ersatz-teil
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: personal, bezug: subjekt }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [pronomen], pronomen: personal, fall: akk, bezug: objekt }
+- id: personalpronomen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: punkt, teile: [einfach-akk, ersatz-teil] }
+  glieder: []
+- id: einfach-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+- id: einfach-ding
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        gruppe: [ding, tier, moebel, papier, pflanze],
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: demonstrativ-teil
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [gehoeren, gefallen] }
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: demonstrativ, bezug: objekt }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+- id: demonstrativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: punkt, teile: [einfach-ding, demonstrativ-teil] }
+  glieder: []
+- id: begleiter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [possessiv, demonstrativ, bestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.4, begleiter: [possessiv, bestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [possessiv, demonstrativ, unbestimmt] }
+- id: relativ-nom
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: relativ }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort, zeit], vielleicht: 0.6 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ-ding-teil
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: relativ }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit], vielleicht: 0.4 }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ-akk
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: akk }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+# Relativpronomen im Dativ (dem, der, denen): Fund der Fable-Prüfung, die Seite erklärt „dem“ und „denen“.
+- id: relativ-dat-teil
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [helfen, danken, winken] }
+  glieder:
+    - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: dat }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-nom }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+- id: relativ-ding
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-ding-teil }
+  verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren, kaufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        gruppe: [ding, tier, papier, pflanze],
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: relativ-objekt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-akk }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+
+# Kapitel 2 ohne Präpositionen (Frageprobe), Kapitel 3 mit Verben mit Besonderheiten im Präsens
+- id: faelle-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.35, begleiter: [bestimmt, unbestimmt] }
+- id: konjugation-besonders
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb:
+    {
+      ids:
+        [
+          lesen,
+          essen,
+          tragen,
+          waschen,
+          sehen,
+          werfen,
+          fangen,
+          fuettern,
+          streicheln,
+          wandern,
+          laecheln,
+          schlafen,
+          helfen,
+          geben,
+        ],
+    }
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [pronomen, pronomen, nominalgruppe],
+        person: [2, 3, 2, 3, 1],
+        begleiter: [bestimmt, unbestimmt],
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 5: Grund oder Gegensatz, damit die Stellung des Verbs zwischen weil und denn, obwohl und aber entscheidet
+- id: verbunden-gg-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-gg-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+
+# Kapitel 3, Seite Person und Numerus: nur Verben ohne Vokalwechsel (der kommt erst auf der Seite danach)
+- id: konjugation-regel
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb:
+    {
+      ids:
+        [
+          putzen,
+          suchen,
+          malen,
+          kaufen,
+          kochen,
+          holen,
+          bauen,
+          reparieren,
+          finden,
+          spielen,
+          lachen,
+          singen,
+          tanzen,
+          traeumen,
+          schwimmen,
+          gehen,
+        ],
+    }
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+
+# ---------- E02 Sätze bauen ----------
+# Kapitel 2 (Proben): ein Aussagesatz mit drei bis fünf Satzgliedern, oft eines aus mehreren Wörtern.
+# Subjekt im Singular (kein „Kluge Onkel kaufen …“ ohne Artikel). Nach während, wegen, trotz nur Singular: „während der Sommer“ läse ein Kind als Subjekt.
+- id: proben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0
+  glieder:
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit, ort],
+        vielleicht: 0.6,
+      }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.85,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.3,
+        genitiv: 0.2,
+      }
+# Kapitel 2, am Ende: längere Satzglieder (Adjektiv, Genitivattribut), die als Ganzes wandern.
+- id: proben-lang
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], numerus: [sg], vielleicht: 0.5 }
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg],
+        adjektiv: 0.6,
+        genitiv: 0.3,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: dat,
+        vielleicht: 0.4,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.5,
+      }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.6,
+        genitiv: 0.6,
+      }
+# Kapitel 2, Weglassprobe (auch Kapitel 4): nur Verben, deren Ergänzung wirklich Pflicht ist („Der Opa liest.“ ist
+# vollständig, „Der Opa findet.“ nicht). Dazu freie Angaben der Zeit und des Ortes.
+- id: weglassen-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [finden, holen, reparieren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort], vielleicht: 0.5 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+- id: weglassen-dat
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [gehoeren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+- id: weglassen-ort
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [legen, stellen], lage: wohin }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+# Weglassprobe mit der freien Angabe in der Mitte (Fund der Fable-Prüfung: nicht immer die erste Karte).
+- id: weglassen-akk-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [finden, holen, reparieren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort], vielleicht: 0.5 }
+- id: weglassen-dat-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [gehoeren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+- id: weglassen-ort-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb: { ids: [legen, stellen], lage: wohin }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+# Kapitel 2, Erweiterungsprobe: ein Satz ohne Angaben, mit zwei Objekten hinter dem Pfosten.
+- id: erweitern
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+# Erweiterungsprobe mit einem Objekt vor dem Pfosten (Fable-Prüfung: nicht immer Subjekt | Pfosten | Dativ | Akkusativ).
+- id: erweitern-objekt-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+# Kapitel 1 (Satzarten): ein Aussagesatz, den SatzbaukastenSatzarten.ts in Frage oder Aufforderung umbaut. Nur
+# Verben mit Befehlsform (Feld imperativ).
+- id: satzarten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verb:
+    ids:
+      [
+        bringen,
+        geben,
+        zeigen,
+        schenken,
+        holen,
+        suchen,
+        putzen,
+        malen,
+        lesen,
+        essen,
+        finden,
+        werfen,
+        helfen,
+        kaufen,
+        tragen,
+        fuettern,
+        giessen,
+        streicheln,
+        leihen,
+        schicken,
+        waschen,
+        kochen,
+        bauen,
+        reparieren,
+        fangen,
+        winken,
+        lachen,
+        singen,
+        tanzen,
+        spielen,
+        schwimmen,
+        warten,
+      ]
+  glieder:
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit],
+        vielleicht: 0.5,
+      }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.2 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.4, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.8, begleiter: [bestimmt, unbestimmt] }
+# Kapitel 3 (Subjekt und Prädikat) und später: Subjekt an wechselnder Stelle, Person und Numerus zufällig.
+- id: rollen-subjekt-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe, nominalgruppe, pronomen],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg, pl],
+        adjektiv: 0.3,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-subjekt-hinten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe, nominalgruppe, pronomen],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg, pl],
+        adjektiv: 0.3,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-objekt-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: praedikat, form: [verb] }
+# Kapitel 4 (Objekte und Adverbiale)
+- id: rollen-objekte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl], adjektiv: 0.2 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.2 }
+- id: rollen-dativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-genitiv
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0
+  verb: { ids: [beduerfen, gedenken] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit], vielleicht: 0.4 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: gen, numerus: [sg], begleiter: [bestimmt] }
+- id: rollen-adverbiale
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
+# Rollen an anderer Stelle (Fable-Prüfung: nicht immer „Subjekt | Prädikat | Objekt“ oder „Adverbiale | Prädikat …“).
+- id: rollen-objekte-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-dativ-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+- id: rollen-adverbiale-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg, pl] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit, ort] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], vielleicht: 0.5 }
+# Kapitel 5 (Haupt- und Nebensatz, Satzreihe und Satzgefüge): zwei kurze Teilsätze.
+- id: teil-kurz
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: satzreihe
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: nebenordnend, teile: [teil-kurz, teil-kurz] }
+  glieder: []
+- id: satzgefuege
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [teil-kurz, teil-kurz] }
+  glieder: []
+# Kapitel 6 (Attribute und Relativsatz). Relativsatz mit Subjekt-Relativpronomen: Bezugsnomen Mensch oder Tier, sonst
+# passt fast kein Verb, und der Satz wird ungewollt absurd.
+- id: attribute
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg],
+        adjektiv: 0.5,
+        genitiv: 0.4,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.8,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.5,
+        genitiv: 0.4,
+      }
+- id: attribute-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+- id: relativsatz-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-nom }
+  verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-dat
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-nom }
+  verb: { ids: [helfen, danken, winken] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-dativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-dat-teil }
+  verb: { ids: [suchen, malen, fuettern, finden, sehen, streicheln, rufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt], gruppe: [person, tier] }
+- id: relativsatz-objekt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.05
+  relativ: { an: objekt, teil: relativ-akk }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt] }

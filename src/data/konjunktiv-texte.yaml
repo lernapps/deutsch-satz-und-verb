@@ -1,0 +1,49 @@
+# Texte der Konjunktivprobe (WortProbe, probe: konjunktiv) für Kinder.
+- { id: probe.titel, text: "1. Die Form bilden" }
+- { id: schluss.titel, text: "2. Der Schluss" }
+- { id: probe.befragt, text: Gefragtes Verb }
+- { id: probe.fehlt, text: Führ zuerst die Probe aus und zieh dann den Schluss. }
+- { id: schluss.fehlt, text: "Zieh noch den Schluss: Was heißt das Ergebnis?" }
+- {
+    id: schluss.falsch,
+    text: "Die Form stimmt. Vergleich sie Buchstabe für Buchstabe mit dem Indikativ derselben Person. Ist sie gleich oder nicht?",
+  }
+- { id: auftrag.probe.konjunktiv, text: "Bilde die Form. Vergleich sie dann mit dem Indikativ." }
+- { id: frage.probe.k1, text: "Wie heißt der Konjunktiv I von „{inf}“ für „{person}“?" }
+- {
+    id: frage.probe.k2,
+    text: "Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „{inf}“ für „{person}“, noch ohne Ersatzform?",
+  }
+- {
+    id: hinweis.probe.k1,
+    text: "Konjunktiv I: Nimm den Stamm aus dem Infinitiv „{inf}“ und häng die Endung für „{person}“ an. Bei „sein“ heißt der Stamm „sei“.",
+  }
+- {
+    id: hinweis.probe.k2,
+    text: "Konjunktiv II: Geh vom Präteritum aus, nicht vom Präsens. Häng ein „e“ an, wenn es fehlt. Wird aus a, o, u ein Umlaut?",
+  }
+- {
+    id: ergebnis.konjunktiv.eindeutig,
+    text: "„{konj}“ ist anders als der Indikativ „{vergleich}“. Die Form ist eindeutig.",
+  }
+- { id: ergebnis.konjunktiv.gleich, text: "„{konj}“ ist gleich dem Indikativ „{vergleich}“. Ersatzform: „{ersatz}“." }
+- { id: schluss.eindeutig, text: "Anders als der Indikativ: eindeutig, ich nehme diese Form." }
+- { id: schluss.gleich, text: "Gleich dem Indikativ: also nehme ich eine Ersatzform." }
+- { id: schluss.doppelt, text: "Anders als der Indikativ: trotzdem nehme ich eine Ersatzform." }
+- {
+    id: hinweis.probe.k2-schwach,
+    text: "„{inf}“ ist ein regelmäßiges Verb: Sein Konjunktiv II sieht genauso aus wie das Präteritum. Ein Umlaut kommt nicht dazu.",
+  }
+- {
+    id: schluss.doppelt-falsch,
+    text: "Stimmt, die Form ist anders als der Indikativ. Brauchst du dann noch eine Ersatzform?",
+  }
+- { id: eingabe.umlaut, text: "Schreib den Umlaut: ä, ö oder ü, nicht „ae“, „oe“, „ue“." }
+- { id: auftrag.eingabe, text: "Schreib die Form selbst. Vergleich sie dann mit dem Indikativ." }
+- { id: eingabe.name, text: Deine Form }
+- { id: ersatz.titel, text: "3. Die Ersatzform" }
+- { id: ersatz.fehlt, text: "Wähle noch die Ersatzform." }
+- {
+    id: ersatz.falsch,
+    text: "Die Ersatzform passt noch nicht. Nimm den Konjunktiv II. Sieht er wie das Präteritum aus, nimm „würde“ mit dem Infinitiv.",
+  }

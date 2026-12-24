@@ -1,0 +1,238 @@
+# Feldersätze mit dem Gliedsatz als Karte (SatzKarten, felder, fest).
+- id: "adv-1"
+  art: "adv"
+  teile:
+    [
+      { "text": "weil es glatt ist,", "feld": 0 },
+      { "text": "gehen", "feld": 1, "verb": true, "finit": true },
+      { "text": "wir", "feld": 2 },
+      { "text": "langsam", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-2"
+  art: "adv"
+  teile:
+    [
+      { "text": "Ben", "feld": 0 },
+      { "text": "bleibt", "feld": 1, "verb": true, "finit": true },
+      { "text": "im Bett,", "feld": 2 },
+      { "text": "weil er Fieber hat", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-3"
+  art: "adv"
+  teile:
+    [
+      { "text": "bevor du gehst,", "feld": 0 },
+      { "text": "musst", "feld": 1, "verb": true, "finit": true },
+      { "text": "du", "feld": 2 },
+      { "text": "das Licht", "feld": 2 },
+      { "text": "ausmachen", "feld": 3, "verb": true },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-4"
+  art: "adv"
+  teile:
+    [
+      { "text": "Oma", "feld": 0 },
+      { "text": "hat", "feld": 1, "verb": true, "finit": true },
+      { "text": "gelacht,", "feld": 3, "verb": true },
+      { "text": "als der Hund tanzte", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-5"
+  art: "adv"
+  teile:
+    [
+      { "text": "obwohl es stürmt,", "feld": 0 },
+      { "text": "will", "feld": 1, "verb": true, "finit": true },
+      { "text": "Tom", "feld": 2 },
+      { "text": "draußen", "feld": 2 },
+      { "text": "spielen", "feld": 3, "verb": true },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-6"
+  art: "adv"
+  teile:
+    [
+      { "text": "wir", "feld": 0 },
+      { "text": "warten,", "feld": 1, "verb": true, "finit": true },
+      { "text": "bis der Bus kommt", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-7"
+  art: "adv"
+  teile:
+    [
+      { "text": "Mia", "feld": 0 },
+      { "text": "liest,", "feld": 1, "verb": true, "finit": true },
+      { "text": "während Papa kocht", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-8"
+  art: "adv"
+  teile:
+    [
+      { "text": "nachdem Lina geduscht hatte,", "feld": 0 },
+      { "text": "frühstückte", "feld": 1, "verb": true, "finit": true },
+      { "text": "sie", "feld": 2 },
+      { "text": "im Garten", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-9"
+  art: "adv"
+  teile:
+    [
+      { "text": "Jonas", "feld": 0 },
+      { "text": "möchte", "feld": 1, "verb": true, "finit": true },
+      { "text": "sparen,", "feld": 3, "verb": true },
+      { "text": "damit er ein Rad kaufen kann", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-10"
+  art: "adv"
+  teile:
+    [
+      { "text": "wenn der Wecker klingelt,", "feld": 0 },
+      { "text": "stehe", "feld": 1, "verb": true, "finit": true },
+      { "text": "ich", "feld": 2 },
+      { "text": "sofort", "feld": 2 },
+      { "text": "auf", "feld": 3, "verb": true },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-11"
+  art: "adv"
+  teile:
+    [
+      { "text": "am Abend", "feld": 0 },
+      { "text": "ruft", "feld": 1, "verb": true, "finit": true },
+      { "text": "Sofia", "feld": 2 },
+      { "text": "an,", "feld": 3, "verb": true },
+      { "text": "weil sie Heimweh hat", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "adv-12"
+  art: "adv"
+  teile:
+    [
+      { "text": "da der Laden zu ist,", "feld": 0 },
+      { "text": "gehen", "feld": 1, "verb": true, "finit": true },
+      { "text": "wir", "feld": 2 },
+      { "text": "nach Hause", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Adverbialsatz ist eine Karte."
+- id: "rolle-1"
+  art: "rolle"
+  teile:
+    [
+      { "text": "dass Mia hilft,", "feld": 0 },
+      { "text": "freut", "feld": 1, "verb": true, "finit": true },
+      { "text": "den Trainer", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Subjektsatz ist eine Karte."
+- id: "rolle-2"
+  art: "rolle"
+  teile:
+    [
+      { "text": "Ben", "feld": 0 },
+      { "text": "weiß,", "feld": 1, "verb": true, "finit": true },
+      { "text": "dass der Laden zu ist", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-3"
+  art: "rolle"
+  teile:
+    [
+      { "text": "wer viel übt,", "feld": 0 },
+      { "text": "lernt", "feld": 1, "verb": true, "finit": true },
+      { "text": "schnell", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Subjektsatz ist eine Karte."
+- id: "rolle-4"
+  art: "rolle"
+  teile:
+    [
+      { "text": "was Oma kocht,", "feld": 0 },
+      { "text": "probiert", "feld": 1, "verb": true, "finit": true },
+      { "text": "Tom", "feld": 2 },
+      { "text": "zuerst", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-5"
+  art: "rolle"
+  teile:
+    [
+      { "text": "es", "feld": 0 },
+      { "text": "ärgert", "feld": 1, "verb": true, "finit": true },
+      { "text": "Jonas,", "feld": 2 },
+      { "text": "dass sein Rad fehlt", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Subjektsatz ist eine Karte."
+- id: "rolle-6"
+  art: "rolle"
+  teile:
+    [
+      { "text": "Lina", "feld": 0 },
+      { "text": "hat", "feld": 1, "verb": true, "finit": true },
+      { "text": "gefragt,", "feld": 3, "verb": true },
+      { "text": "ob wir kommen", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-7"
+  art: "rolle"
+  teile:
+    [
+      { "text": "ob das Spiel stattfindet,", "feld": 0 },
+      { "text": "ist", "feld": 1, "verb": true, "finit": true },
+      { "text": "noch", "feld": 2 },
+      { "text": "offen", "feld": 2 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Subjektsatz ist eine Karte."
+- id: "rolle-8"
+  art: "rolle"
+  teile:
+    [
+      { "text": "wir", "feld": 0 },
+      { "text": "helfen,", "feld": 1, "verb": true, "finit": true },
+      { "text": "wem wir helfen können", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-9"
+  art: "rolle"
+  teile:
+    [
+      { "text": "mich", "feld": 0 },
+      { "text": "wundert,", "feld": 1, "verb": true, "finit": true },
+      { "text": "dass er schon schläft", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Subjektsatz ist eine Karte."
+- id: "rolle-10"
+  art: "rolle"
+  teile:
+    [
+      { "text": "die Trainerin", "feld": 0 },
+      { "text": "hat", "feld": 1, "verb": true, "finit": true },
+      { "text": "gelobt,", "feld": 3, "verb": true },
+      { "text": "wie gut Mia spielt", "feld": 4 },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-11"
+  art: "rolle"
+  teile:
+    [
+      { "text": "wen wir einladen,", "feld": 0 },
+      { "text": "will", "feld": 1, "verb": true, "finit": true },
+      { "text": "Tom", "feld": 2 },
+      { "text": "entscheiden", "feld": 3, "verb": true },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."
+- id: "rolle-12"
+  art: "rolle"
+  teile:
+    [
+      { "text": "dass er gelogen hat,", "feld": 0 },
+      { "text": "hat", "feld": 1, "verb": true, "finit": true },
+      { "text": "niemand", "feld": 2 },
+      { "text": "bemerkt", "feld": 3, "verb": true },
+    ]
+  auftrag: "Leg jede Karte in ihr Feld. Der ganze Objektsatz ist eine Karte."

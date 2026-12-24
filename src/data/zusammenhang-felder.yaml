@@ -1,0 +1,144 @@
+# Feste Feldersätze (Kapitel Textzusammenhang): Wo steht das Verknüpfungswort? Von Hand geprüft.
+- {
+    id: "vk1",
+    art: "adverb",
+    teile:
+      [
+        { "text": "deshalb", "feld": 0 },
+        { "text": "bleibt", "feld": 1, "finit": true },
+        { "text": "Mia", "feld": 2 },
+        { "text": "zu Hause", "feld": 2 },
+      ],
+  }
+- {
+    id: "vk2",
+    art: "adverb",
+    teile:
+      [
+        { "text": "trotzdem", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "Ben", "feld": 2 },
+        { "text": "gut", "feld": 2 },
+        { "text": "gespielt", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk3",
+    art: "adverb",
+    teile:
+      [
+        { "text": "außerdem", "feld": 0 },
+        { "text": "bringt", "feld": 1, "finit": true },
+        { "text": "sie", "feld": 2 },
+        { "text": "zwei Körbe", "feld": 2 },
+        { "text": "mit", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk4",
+    art: "adverb",
+    teile:
+      [
+        { "text": "danach", "feld": 0 },
+        { "text": "will", "feld": 1, "finit": true },
+        { "text": "Tom", "feld": 2 },
+        { "text": "den Tisch", "feld": 2 },
+        { "text": "decken", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk5",
+    art: "adverb",
+    teile:
+      [
+        { "text": "vorher", "feld": 0 },
+        { "text": "räumt", "feld": 1, "finit": true },
+        { "text": "Lea", "feld": 2 },
+        { "text": "ihr Zimmer", "feld": 2 },
+        { "text": "auf", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk6",
+    art: "adverb",
+    teile:
+      [
+        { "text": "dagegen", "feld": 0 },
+        { "text": "scheint", "feld": 1, "finit": true },
+        { "text": "im Süden", "feld": 2 },
+        { "text": "die Sonne", "feld": 2 },
+      ],
+  }
+- {
+    id: "vk7",
+    art: "adverb",
+    teile:
+      [
+        { "text": "Jan", "feld": 0 },
+        { "text": "kommt", "feld": 1, "finit": true },
+        { "text": "deshalb", "feld": 2 },
+        { "text": "zu spät", "feld": 2 },
+      ],
+  }
+- {
+    id: "vk8",
+    art: "adverb",
+    teile:
+      [
+        { "text": "die Kinder", "feld": 0 },
+        { "text": "haben", "feld": 1, "finit": true },
+        { "text": "trotzdem", "feld": 2 },
+        { "text": "draußen", "feld": 2 },
+        { "text": "gespielt", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk9",
+    art: "adverb",
+    teile:
+      [
+        { "text": "darum", "feld": 0 },
+        { "text": "hat", "feld": 1, "finit": true },
+        { "text": "Ole", "feld": 2 },
+        { "text": "das Licht", "feld": 2 },
+        { "text": "angemacht", "feld": 3, "verb": true },
+      ],
+  }
+- {
+    id: "vk10",
+    art: "adverb",
+    teile:
+      [
+        { "text": "weil", "feld": 1 },
+        { "text": "sie", "feld": 2 },
+        { "text": "Fieber", "feld": 2 },
+        { "text": "hat", "feld": 3, "finit": true },
+      ],
+    ende: ",",
+    auftrag: "Das ist ein Nebensatz. Leg jede Karte in ihr Feld.",
+  }
+- {
+    id: "vk11",
+    art: "adverb",
+    teile:
+      [
+        { "text": "obwohl", "feld": 1 },
+        { "text": "sein Knie", "feld": 2 },
+        { "text": "noch", "feld": 2 },
+        { "text": "wehtut", "feld": 3, "finit": true },
+      ],
+    ende: ",",
+    auftrag: "Das ist ein Nebensatz. Leg jede Karte in ihr Feld.",
+  }
+- {
+    id: "vk12",
+    art: "adverb",
+    teile:
+      [
+        { "text": "Ida", "feld": 0 },
+        { "text": "muss", "feld": 1, "finit": true },
+        { "text": "außerdem", "feld": 2 },
+        { "text": "Tee", "feld": 2 },
+        { "text": "trinken", "feld": 3, "verb": true },
+      ],
+  }

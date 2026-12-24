@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Satz und Verb
+intro: |
+  Ein Satz hat eine **Klammer**: Die Teile des Prädikats stehen an zwei festen Stellen, und alles andere hat sein
+  **Feld**. Mit diesem Feldermodell siehst du, wie Nebensätze, Passiv, Modalverben und Konjunktiv gebaut sind und wie
+  aus Sätzen ein Text wird. Die App stellt dir immer wieder
+  andere Sätze: Manche setzt sie neu zusammen, andere sind vorbereitet. In den Übungen ist manchmal ein
+  Satz ein bisschen verrückt. Das Feldermodell prüft den Bau eines Satzes, nicht seinen Sinn.
+languages: [de]
+chapters: [felder, gliedsaetze, gruppen, zusammenhang, passiv, konjunktiv]
+scope:
+  text: >-
+    Die App zeigt, wie deutsche Sätze gebaut sind: mit dem Feldermodell (Vorfeld, linke Klammer, Mittelfeld, rechte
+    Klammer, Nachfeld), mit Adverbial-, Subjekt- und Objektsätzen, mit Infinitiv- und Partizipgruppen, mit Verweis- und
+    Verknüpfungswörtern im Text, mit Aktiv und Passiv, Modalverben, Konjunktiv und indirekter Rede.
+  out:
+    - "Nebensätze mit Relativpronomen oder Fragewort im Feldermodell"
+    - "Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) im Feldermodell"
+    - "Kommaregeln bei Infinitiv- und Partizipgruppen"
+    - "Folge- und Modalsätze (sodass, indem), Genitiv- und Präpositionalobjektsätze"
+    - "Zustandspassiv, unpersönliches Passiv und Verben ohne Akkusativobjekt"
+    - "Fragen und Aufforderungen in der indirekten Rede"
+sources:
+  - title: "Feldermodell: Vorfeld, Mittelfeld, Nachfeld (grammis)"
+    url: "https://grammis.ids-mannheim.de/systematische-grammatik/1241"
+  - title: "Satzklammer (grammis)"
+    url: "https://grammis.ids-mannheim.de/progr@mm/5298"
+  - title: "Gliedsatz (grammis, Terminologie)"
+    url: "https://grammis.ids-mannheim.de/terminologie/1585"
+  - title: "Subjektsatz (grammis, Terminologie)"
+    url: "https://grammis.ids-mannheim.de/terminologie/604"
+  - title: "Arten der Adverbialsätze (grammis)"
+    url: "https://grammis.ids-mannheim.de/systematische-grammatik/2098"
+  - title: "wegen (Duden)"
+    url: "https://www.duden.de/rechtschreibung/wegen"
+  - title: "trotz (Duden)"
+    url: "https://www.duden.de/rechtschreibung/trotz"
+  - title: "Amtliches Regelwerk der deutschen Rechtschreibung 2024, §§ 72 und 73"
+    url: "https://www.mk.niedersachsen.de/download/133486/Regeln_und_Woerterverzeichnis_Aktualisierte_Fassung_des_amtlichen_Regelwerks_entsprechend_den_Empfehlungen_des_Rats_fuer_deutsche_Rechtschreibung_2024.pdf"
+  - title: "Infinitivgruppen (grammis)"
+    url: "https://grammis.ids-mannheim.de/progr@mm/6865"
+  - title: "Pronomen und Bezugsausdruck (grammis)"
+    url: "https://grammis.ids-mannheim.de/kontrastive-grammatik/3749"
+  - title: "Verknüpfungsadverbien (grammis)"
+    url: "https://grammis.ids-mannheim.de/progr@mm/5235"
+  - title: "sodass (Duden)"
+    url: "https://www.duden.de/rechtschreibung/sodass"
+  - title: "Passiv (grammis)"
+    url: "https://grammis.ids-mannheim.de/progr@mm/6723"
+  - title: "worden und geworden (grammis)"
+    url: "https://grammis.ids-mannheim.de/progr@mm/1695"
+  - title: "Konjunktiv: Bildung (grammis)"
+    url: "https://grammis.ids-mannheim.de/vggf/2233"
+  - title: "Konjunktiv I oder II? (Duden)"
+    url: "https://www.duden.de/sprachwissen/sprachratgeber/konjunktiv-1-oder-2"

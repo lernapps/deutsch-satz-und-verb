@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Satzreihe und Satzgefüge unterscheiden."
+recap: deutsch/satzreihe-und-satzgefuege
+scope: >-
+  Die Wiederholungsseite frischt auf: Eine Satzreihe verbindet Hauptsätze, ein Satzgefüge verbindet Hauptsatz und
+  Nebensatz. Beispiele: „Ich lese, und Tom malt.“ (Satzreihe), „Ich lese, während Tom malt.“ (Satzgefüge).
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Satzreihen und Satzgefüge unterscheiden und
+      selbst bilden.**
+
+      Eine **Satzreihe** verbindet Hauptsätze: „Ich lese, **und** Tom malt.“ Ein **Satzgefüge** besteht aus Hauptsatz
+      und **Nebensatz**: „Ich lese, **während** Tom malt.“ Im Nebensatz steht das gebeugte Verb (es richtet sich nach
+      dem Subjekt) am Ende.
+  - type: single-choice
+    id: reihe-erkennen
+    text: Welcher Satz ist eine Satzreihe?
+    options:
+      - text: Als der Film endet, gehen alle nach Hause.
+        correct: false
+        info: "Wo steht das gebeugte Verb „endet“? Am Ende des ersten Teils."
+      - text: Der Film ist zu Ende, und alle gehen nach Hause.
+        correct: true
+        info: In beiden Teilen steht das gebeugte Verb an zweiter Stelle.
+      - text: Alle gehen nach Hause, weil der Film zu Ende ist.
+        correct: false
+        info: "Schau auf den zweiten Teil: Wo steht dort „ist“?"
+    explanation: In einer Satzreihe stehen Hauptsätze nebeneinander.

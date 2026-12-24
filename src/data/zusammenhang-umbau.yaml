@@ -1,0 +1,823 @@
+# Umbau (Kapitel Textzusammenhang): Bezüge klären (Name, anderes Wort, Relativsatz) und Sätze verbinden.
+# Jede Reihenfolge von Hand geprüft.
+- {
+    id: "e1",
+    art: "einstieg",
+    ausgang: "Jan spielt mit Ali Karten. Er lacht laut.",
+    auftrag: "Gemeint ist die Person, mit der Jan spielt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Ali", "lacht", "laut"],
+    ablenker: ["er", "Jan"],
+    auch: [["laut", "lacht", "Ali"]],
+    klammer: ["lacht"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e2",
+    art: "einstieg",
+    ausgang: "Emma läuft neben Nora. Sie stolpert über einen Stein.",
+    auftrag: "Gemeint ist die Person, neben der Emma läuft. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Nora", "stolpert", "über einen Stein"],
+    ablenker: ["sie", "Emma"],
+    auch: [["über einen Stein", "stolpert", "Nora"]],
+    klammer: ["stolpert"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e3",
+    art: "einstieg",
+    ausgang: "Paul ruft Ben vom Balkon. Er trägt eine rote Mütze.",
+    auftrag: "Gemeint ist die Person, die gerufen wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Ben", "trägt", "eine rote Mütze"],
+    ablenker: ["er", "Paul"],
+    auch: [["eine rote Mütze", "trägt", "Ben"]],
+    klammer: ["trägt"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e4",
+    art: "einstieg",
+    ausgang: "Ida sitzt neben Sofie im Bus. Sie liest ein Heft.",
+    auftrag: "Gemeint ist die Person, neben der Ida sitzt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Sofie", "liest", "ein Heft"],
+    ablenker: ["sie", "Ida"],
+    auch: [["ein Heft", "liest", "Sofie"]],
+    klammer: ["liest"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e5",
+    art: "einstieg",
+    ausgang: "Die Oma winkt der Briefträgerin. Sie hat es eilig.",
+    auftrag: "Gemeint ist die Person, der gewinkt wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Briefträgerin", "hat", "es eilig"],
+    ablenker: ["sie", "die Oma"],
+    auch: [["es eilig", "hat", "die Briefträgerin"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e6",
+    art: "einstieg",
+    ausgang: "Der Opa begrüßt den Gärtner. Er hat nasse Schuhe.",
+    auftrag: "Gemeint ist die Person, die begrüßt wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Gärtner", "hat", "nasse Schuhe"],
+    ablenker: ["er", "der Opa"],
+    auch: [["nasse Schuhe", "hat", "der Gärtner"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e7",
+    art: "einstieg",
+    ausgang: "Leo wartet auf Max. Er friert ein wenig.",
+    auftrag: "Gemeint ist die Person, die wartet. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Leo", "friert", "ein wenig"],
+    ablenker: ["er", "Max"],
+    auch: [["ein wenig", "friert", "Leo"]],
+    klammer: ["friert"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e8",
+    art: "einstieg",
+    ausgang: "Die Lehrerin fragt die Köchin. Sie hat wenig Zeit.",
+    auftrag: "Gemeint ist die Person, die fragt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Lehrerin", "hat", "wenig Zeit"],
+    ablenker: ["sie", "die Köchin"],
+    auch: [["wenig Zeit", "hat", "die Lehrerin"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e9",
+    art: "einstieg",
+    ausgang: "Tom filmt Nico beim Skaten. Er trägt einen Helm.",
+    auftrag: "Gemeint ist die Person, die filmt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Tom", "trägt", "einen Helm"],
+    ablenker: ["er", "Nico"],
+    auch: [["einen Helm", "trägt", "Tom"]],
+    klammer: ["trägt"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e10",
+    art: "einstieg",
+    ausgang: "Mia sieht Lea am Fenster. Sie putzt gerade Zähne.",
+    auftrag: "Gemeint ist die Person, die gesehen wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Lea", "putzt", "gerade", "Zähne"],
+    ablenker: ["sie", "Mia"],
+    auch: [["gerade", "putzt", "Lea", "Zähne"]],
+    klammer: ["putzt"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e11",
+    art: "einstieg",
+    ausgang: "Der Vater hilft dem Nachbarn. Er schwitzt sehr.",
+    auftrag: "Gemeint ist die Person, der geholfen wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Nachbar", "schwitzt", "sehr"],
+    ablenker: ["er", "der Vater"],
+    auch: [["sehr", "schwitzt", "der Nachbar"]],
+    klammer: ["schwitzt"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "e12",
+    art: "einstieg",
+    ausgang: "Pia malt Jule. Sie sitzt ganz still.",
+    auftrag: "Gemeint ist die Person, die gemalt wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Jule", "sitzt", "ganz still"],
+    ablenker: ["sie", "Pia"],
+    auch: [["ganz still", "sitzt", "Jule"]],
+    klammer: ["sitzt"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u1",
+    art: "unklar",
+    ausgang: "Lina trifft Sara im Park. Sie hat einen neuen Hund.",
+    auftrag: "Gemeint ist die Person, die im Park getroffen wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["Sara", "hat", "einen neuen Hund"],
+    ablenker: ["sie", "Lina"],
+    auch: [["einen neuen Hund", "hat", "Sara"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u2",
+    art: "unklar",
+    ausgang: "Der Vater ruft den Onkel an. Er ist gerade in Köln.",
+    auftrag: "Gemeint ist die Person, die angerufen wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Onkel", "ist", "gerade in Köln"],
+    ablenker: ["er", "der Vater"],
+    auch: [["gerade in Köln", "ist", "der Onkel"]],
+    klammer: ["ist"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u3",
+    art: "unklar",
+    ausgang: "Der Hund jagt den Briefträger. Er hat große Angst.",
+    auftrag: "Gemeint ist die Person, die gejagt wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Briefträger", "hat", "große Angst"],
+    ablenker: ["er", "der Hund"],
+    auch: [["große Angst", "hat", "der Briefträger"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u4",
+    art: "unklar",
+    ausgang: "Die Trainerin lobt die Torhüterin. Sie hat heute gut gehalten.",
+    auftrag: "Gemeint ist die Person, die gelobt wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Torhüterin", "hat", "heute gut gehalten"],
+    ablenker: ["sie", "die Trainerin"],
+    auch: [["heute gut gehalten", "hat", "die Torhüterin"]],
+    klammer: ["hat"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u5",
+    art: "unklar",
+    ausgang: "Ben legt das Buch neben das Tablet. Es ist ganz neu.",
+    auftrag: "Gemeint ist das, was schon dalag. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["das Tablet", "ist", "ganz neu"],
+    ablenker: ["es", "das Buch"],
+    auch: [["ganz neu", "ist", "das Tablet"]],
+    klammer: ["ist"],
+    hinweis: "Was ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u6",
+    art: "unklar",
+    ausgang: "Mia backt mit ihrer Mutter Kuchen. Sie nascht vom Teig.",
+    auftrag: "Gemeint ist die Person, die mit Mia backt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Mutter", "nascht", "vom Teig"],
+    ablenker: ["sie", "Mia"],
+    auch: [["vom Teig", "nascht", "die Mutter"]],
+    klammer: ["nascht"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u7",
+    art: "unklar",
+    ausgang: "Die Katze beobachtet die Maus. Sie versteckt sich schnell.",
+    auftrag: "Gemeint ist das Tier, das beobachtet wird. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Maus", "versteckt", "sich", "schnell"],
+    ablenker: ["sie", "die Katze"],
+    auch: [["schnell", "versteckt", "sich", "die Maus"]],
+    klammer: ["versteckt"],
+    hinweis: "Was ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u8",
+    art: "unklar",
+    ausgang: "Der Bäcker spricht mit dem Kunden. Er nimmt drei Brötchen.",
+    auftrag: "Gemeint ist die Person, die einkauft. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Kunde", "nimmt", "drei Brötchen"],
+    ablenker: ["er", "der Bäcker"],
+    auch: [["drei Brötchen", "nimmt", "der Kunde"]],
+    klammer: ["nimmt"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u9",
+    art: "unklar",
+    ausgang: "Ali stellt den Stuhl neben den Schrank. Er wackelt stark.",
+    auftrag: "Gemeint ist das Möbelstück, das Ali bewegt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["der Stuhl", "wackelt", "stark"],
+    ablenker: ["er", "der Schrank"],
+    auch: [["stark", "wackelt", "der Stuhl"]],
+    klammer: ["wackelt"],
+    hinweis: "Was ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u10",
+    art: "unklar",
+    ausgang: "Nina schreibt ihrer Cousine. Sie wohnt in Hamburg.",
+    auftrag: "Gemeint ist die Person, die den Brief bekommt. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["die Cousine", "wohnt", "in Hamburg"],
+    ablenker: ["sie", "Nina"],
+    auch: [["in Hamburg", "wohnt", "die Cousine"]],
+    klammer: ["wohnt"],
+    hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u11",
+    art: "unklar",
+    ausgang: "Das Kind streichelt das Lamm. Es macht leise Geräusche.",
+    auftrag: "Gemeint ist das Tier. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["das Lamm", "macht", "leise Geräusche"],
+    ablenker: ["es", "das Kind"],
+    auch: [["leise Geräusche", "macht", "das Lamm"]],
+    klammer: ["macht"],
+    hinweis: "Was ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "u12",
+    art: "unklar",
+    ausgang: "Tim erzählt Ole einen Witz. Dann lacht er laut.",
+    auftrag: "Gemeint ist die Person, die den Witz hört. Bau den zweiten Satz so, dass das klar ist.",
+    ziel: ["dann", "lacht", "Ole", "laut"],
+    ablenker: ["er", "Tim"],
+    auch: [["Ole", "lacht", "dann", "laut"], ["laut", "lacht", "dann", "Ole"]],
+    klammer: ["lacht"],
+    hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
+  }
+- {
+    id: "w1",
+    art: "anderes",
+    ausgang: "Anna besucht ihre Tante Clara. Sie bringt Blumen mit.",
+    auftrag: "Gemeint ist Anna. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["die Nichte", "bringt", "Blumen", "mit"],
+    ablenker: ["sie", "Anna", "die Tante"],
+    auch: [["Blumen", "bringt", "die Nichte", "mit"]],
+    klammer: ["bringt", "mit"],
+    fehler:
+      [
+        {
+          "karte": "Anna",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "sie", "meldung": "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w2",
+    art: "anderes",
+    ausgang: "Ben spielt Schach mit seinem Opa Karl. Er verliert.",
+    auftrag: "Gemeint ist Ben. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Enkel", "verliert"],
+    ablenker: ["er", "Ben", "der Opa"],
+    klammer: ["verliert"],
+    fehler:
+      [
+        {
+          "karte": "Ben",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w3",
+    art: "anderes",
+    ausgang: "Tom besucht seinen Onkel Max. Er zeigt sein Zeugnis.",
+    auftrag: "Gemeint ist Tom. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Neffe", "zeigt", "sein Zeugnis"],
+    ablenker: ["er", "Tom", "der Onkel"],
+    auch: [["sein Zeugnis", "zeigt", "der Neffe"]],
+    klammer: ["zeigt"],
+    fehler:
+      [
+        {
+          "karte": "Tom",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w4",
+    art: "anderes",
+    ausgang: "Lea telefoniert mit ihrer Oma Ruth. Sie erzählt vom Sportfest.",
+    auftrag: "Gemeint ist Lea. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["die Enkelin", "erzählt", "vom Sportfest"],
+    ablenker: ["sie", "Lea", "die Oma"],
+    auch: [["vom Sportfest", "erzählt", "die Enkelin"]],
+    klammer: ["erzählt"],
+    fehler:
+      [
+        {
+          "karte": "Lea",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "sie", "meldung": "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w5",
+    art: "anderes",
+    ausgang: "Der Lehrer lobt Jan. Er strahlt.",
+    auftrag: "Gemeint ist Jan. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Schüler", "strahlt"],
+    ablenker: ["er", "Jan", "der Lehrer"],
+    klammer: ["strahlt"],
+    fehler:
+      [
+        {
+          "karte": "Jan",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w6",
+    art: "anderes",
+    ausgang: "Die Ärztin beruhigt Frau Kaya. Sie ist aufgeregt.",
+    auftrag: "Gemeint ist Frau Kaya. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["die Patientin", "ist", "aufgeregt"],
+    ablenker: ["sie", "Frau Kaya", "die Ärztin"],
+    auch: [["aufgeregt", "ist", "die Patientin"]],
+    klammer: ["ist"],
+    fehler:
+      [
+        {
+          "karte": "Frau Kaya",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "sie", "meldung": "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w7",
+    art: "anderes",
+    ausgang: "Der Friseur begrüßt Herrn Braun. Er will kurze Haare.",
+    auftrag: "Gemeint ist Herr Braun. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Kunde", "will", "kurze Haare"],
+    ablenker: ["er", "Herr Braun", "der Friseur"],
+    auch: [["kurze Haare", "will", "der Kunde"]],
+    klammer: ["will"],
+    fehler:
+      [
+        {
+          "karte": "Herr Braun",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- id: w8
+  art: anderes
+  ausgang: Nina füttert mit ihrer kleinen Schwester Enten. Sie jauchzt vor Freude.
+  auftrag: "Gemeint ist die Schwester von Nina. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese
+    Person meint."
+  ziel: [die Kleine, jauchzt, vor Freude]
+  ablenker: [sie, Nina, die Große]
+  auch:
+    - [vor Freude, jauchzt, die Kleine]
+  klammer: [jauchzt]
+  fehler:
+    - { karte: Nina, meldung: "Nina ist hier nicht gemeint. Wer ist es?" }
+    - { karte: sie, meldung: "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." }
+  hinweis: Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?
+- id: w9
+  art: anderes
+  ausgang: Der Vater geht mit Emil ins Schwimmbad. Er bezahlt den Eintritt.
+  auftrag: "Gemeint ist der Vater. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint."
+  ziel: [der Erwachsene, bezahlt, den Eintritt]
+  ablenker: [er, Emil, das Kind]
+  auch:
+    - [den Eintritt, bezahlt, der Erwachsene]
+  klammer: [bezahlt]
+  fehler:
+    - { karte: Emil, meldung: "Emil ist hier nicht gemeint. Wer ist es?" }
+    - { karte: er, meldung: "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." }
+  hinweis: Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?
+- {
+    id: "w10",
+    art: "anderes",
+    ausgang: "Sara hilft ihrer Mutter im Garten. Sie ist erst neun.",
+    auftrag: "Gemeint ist Sara. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["die Tochter", "ist", "erst neun"],
+    ablenker: ["sie", "Sara", "die Mutter"],
+    auch: [["erst neun", "ist", "die Tochter"]],
+    klammer: ["ist"],
+    fehler:
+      [
+        {
+          "karte": "Sara",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "sie", "meldung": "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w11",
+    art: "anderes",
+    ausgang: "Jonas kocht mit seinem Vater. Er trägt eine viel zu große Schürze.",
+    auftrag: "Gemeint ist Jonas. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Sohn", "trägt", "eine viel zu große Schürze"],
+    ablenker: ["er", "Jonas", "der Vater"],
+    auch: [["eine viel zu große Schürze", "trägt", "der Sohn"]],
+    klammer: ["trägt"],
+    fehler:
+      [
+        {
+          "karte": "Jonas",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "w12",
+    art: "anderes",
+    ausgang: "Der Trainer gratuliert Luca zum ersten Platz. Er jubelt.",
+    auftrag: "Gemeint ist Luca. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
+    ziel: ["der Sieger", "jubelt"],
+    ablenker: ["er", "Luca", "der Trainer"],
+    klammer: ["jubelt"],
+    fehler:
+      [
+        {
+          "karte": "Luca",
+          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
+        },
+        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
+      ],
+    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
+  }
+- {
+    id: "r1",
+    art: "umstellen",
+    ausgang: "Der Vater ruft den Onkel an. Er ist gerade in Köln.",
+    auftrag: "Gemeint ist: Der Onkel ist in Köln. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["der Vater", "ruft", "den Onkel", "an,", "der", "gerade in Köln", "ist"],
+    ablenker: ["er", "den"],
+    auch: [["der Vater", "ruft", "den Onkel,", "der", "gerade in Köln", "ist,", "an"]],
+    klammer: ["ruft", "an", "ist"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz sagt etwas über eine Person: Stell ihn nah an sie heran. Wo steht in ihm das Verb?",
+  }
+- id: r2
+  art: umstellen
+  ausgang: Lina trifft Sara. Sie hat einen Hund.
+  auftrag: "Gemeint ist: Sara hat einen Hund. Mach aus beiden Sätzen einen, in dem das klar ist."
+  ziel: [Lina, trifft, "Sara,", die, einen Hund, hat]
+  ablenker: [sie, der]
+  klammer: [trifft, hat]
+  hinweis: Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?
+  auch:
+    - ["Sara,", die, einen Hund, "hat,", trifft, Lina]
+- {
+    id: "r3",
+    art: "umstellen",
+    ausgang: "Die Mutter besucht die Nachbarin. Sie ist krank.",
+    auftrag: "Gemeint ist: Die Nachbarin ist krank. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["die Mutter", "besucht", "die Nachbarin,", "die", "krank", "ist"],
+    ablenker: ["sie", "der"],
+    klammer: ["besucht", "ist"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r4",
+    art: "umstellen",
+    ausgang: "Ali fragt Ole. Er kennt den Weg.",
+    auftrag: "Gemeint ist: Ole kennt den Weg. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["Ali", "fragt", "Ole,", "der", "den Weg", "kennt"],
+    ablenker: ["er", "den"],
+    klammer: ["fragt", "kennt"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r5",
+    art: "umstellen",
+    ausgang: "Emma zeichnet ihre Freundin. Sie trägt eine Brille.",
+    auftrag: "Gemeint ist: Die Freundin trägt eine Brille. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["Emma", "zeichnet", "ihre Freundin,", "die", "eine Brille", "trägt"],
+    ablenker: ["sie", "der"],
+    klammer: ["zeichnet", "trägt"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r6",
+    art: "umstellen",
+    ausgang: "Der Trainer lobt den Torwart. Er hat gut gehalten.",
+    auftrag: "Gemeint ist: Der Torwart hat gut gehalten. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["der Trainer", "lobt", "den Torwart,", "der", "gut", "gehalten", "hat"],
+    ablenker: ["er", "den"],
+    klammer: ["lobt", "gehalten", "hat"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r7",
+    art: "umstellen",
+    ausgang: "Frau Berg grüßt Frau Kaya. Sie kommt vom Einkaufen.",
+    auftrag: "Gemeint ist: Frau Kaya kommt vom Einkaufen. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["Frau Berg", "grüßt", "Frau Kaya,", "die", "vom Einkaufen", "kommt"],
+    ablenker: ["sie", "der"],
+    klammer: ["grüßt", "kommt"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r8",
+    art: "umstellen",
+    ausgang: "Der Hund jagt den Kater. Er hat ein rotes Halsband.",
+    auftrag: "Gemeint ist: Der Kater hat das Halsband. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["der Hund", "jagt", "den Kater,", "der", "ein rotes Halsband", "hat"],
+    ablenker: ["er", "den"],
+    klammer: ["jagt", "hat"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r9",
+    art: "umstellen",
+    ausgang: "Ben tröstet Jan. Er hat sich verletzt.",
+    auftrag: "Gemeint ist: Jan hat sich verletzt. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["Ben", "tröstet", "Jan,", "der", "sich", "verletzt", "hat"],
+    ablenker: ["er", "den"],
+    klammer: ["tröstet", "verletzt", "hat"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r10",
+    art: "umstellen",
+    ausgang: "Opa besucht Onkel Tom. Er wohnt am Meer.",
+    auftrag: "Gemeint ist: Onkel Tom wohnt am Meer. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["Opa", "besucht", "Onkel Tom,", "der", "am Meer", "wohnt"],
+    ablenker: ["er", "dem"],
+    klammer: ["besucht", "wohnt"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r11",
+    art: "umstellen",
+    ausgang: "Die Köchin winkt der Kellnerin. Sie steht am Herd.",
+    auftrag: "Gemeint ist: Die Köchin steht am Herd. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["die Köchin,", "die", "am Herd", "steht,", "winkt", "der Kellnerin"],
+    ablenker: ["sie", "der"],
+    auch: [["der Kellnerin", "winkt", "die Köchin,", "die", "am Herd", "steht"]],
+    klammer: ["winkt", "steht"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "r12",
+    art: "umstellen",
+    ausgang: "Der Vater ruft den Onkel an. Er sitzt im Zug.",
+    auftrag: "Gemeint ist: Der Vater sitzt im Zug. Mach aus beiden Sätzen einen, in dem das klar ist.",
+    ziel: ["der Vater,", "der", "im Zug", "sitzt,", "ruft", "den Onkel", "an"],
+    ablenker: ["er", "den"],
+    auch:
+      [
+        ["den Onkel", "ruft", "der Vater", "an,", "der", "im Zug", "sitzt"],
+        ["den Onkel", "ruft", "der Vater,", "der", "im Zug", "sitzt,", "an"],
+      ],
+    klammer: ["ruft", "an", "sitzt"],
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz sagt etwas über eine Person: Stell ihn nah an sie heran. Wo steht in ihm das Verb?",
+  }
+- {
+    id: "j1",
+    art: "verbinden",
+    ausgang: "Es ist kalt. Ben setzt eine Mütze auf.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["deshalb", "setzt", "Ben", "eine Mütze", "auf"],
+    ablenker: ["trotzdem", "vorher"],
+    klammer: ["setzt", "auf"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j2",
+    art: "verbinden",
+    ausgang: "Es regnet. Lea geht ohne Schirm los.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["trotzdem", "geht", "Lea", "ohne Schirm", "los"],
+    ablenker: ["deshalb", "außerdem"],
+    klammer: ["geht", "los"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j3",
+    art: "verbinden",
+    ausgang: "Ali hat lange geübt. Er spielt das Lied ohne Fehler.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["deshalb", "spielt", "er", "das Lied", "ohne Fehler"],
+    ablenker: ["trotzdem", "dagegen"],
+    auch: [["deshalb", "spielt", "er", "ohne Fehler", "das Lied"]],
+    klammer: ["spielt"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j4",
+    art: "verbinden",
+    ausgang: "Der Bus ist weg. Wir laufen zur Schule.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["deshalb", "laufen", "wir", "zur Schule"],
+    ablenker: ["trotzdem", "vorher"],
+    klammer: ["laufen"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j5",
+    art: "verbinden",
+    ausgang: "Emma ist sehr müde. Sie liest noch ein Kapitel.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["trotzdem", "liest", "sie", "noch ein Kapitel"],
+    ablenker: ["deshalb", "danach"],
+    klammer: ["liest"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j6",
+    art: "verbinden",
+    ausgang: "Das Rad hat einen Platten. Die Klingel ist kaputt.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["außerdem", "ist", "die Klingel", "kaputt"],
+    ablenker: ["trotzdem", "vorher"],
+    klammer: ["ist"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j7",
+    art: "verbinden",
+    ausgang: "Die Suppe schmeckt fad. Sie ist schon kalt.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["außerdem", "ist", "sie", "schon kalt"],
+    ablenker: ["trotzdem", "danach"],
+    klammer: ["ist"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j8",
+    art: "verbinden",
+    ausgang: "Im Keller ist es kühl. Unter dem Dach ist es heiß.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["dagegen", "ist", "es", "unter dem Dach", "heiß"],
+    ablenker: ["deshalb", "vorher"],
+    auch: [["dagegen", "ist", "es", "heiß", "unter dem Dach"]],
+    klammer: ["ist"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j9",
+    art: "verbinden",
+    ausgang: "Mein Vater trinkt gern Kaffee. Meine Mutter mag lieber Tee.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["dagegen", "mag", "meine Mutter", "lieber Tee"],
+    ablenker: ["deshalb", "danach"],
+    klammer: ["mag"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j10",
+    art: "verbinden",
+    ausgang: "Um drei beginnt das Training. Um zwei macht Nico seine Aufgaben.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. Die Uhrzeit oder den Tag brauchst du dann nicht mehr.",
+    ziel: ["vorher", "macht", "Nico", "seine Aufgaben"],
+    ablenker: ["danach", "trotzdem"],
+    klammer: ["macht"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j11",
+    art: "verbinden",
+    ausgang: "Am Samstag ist das Fest. Am Freitag schmückt die Klasse den Saal.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. Die Uhrzeit oder den Tag brauchst du dann nicht mehr.",
+    ziel: ["vorher", "schmückt", "die Klasse", "den Saal"],
+    ablenker: ["danach", "dagegen"],
+    klammer: ["schmückt"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j12",
+    art: "verbinden",
+    ausgang: "Um zwölf isst Mia zu Mittag. Um eins spült sie das Geschirr.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. Die Uhrzeit oder den Tag brauchst du dann nicht mehr.",
+    ziel: ["danach", "spült", "sie", "das Geschirr"],
+    ablenker: ["vorher", "trotzdem"],
+    klammer: ["spült"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j13",
+    art: "verbinden",
+    ausgang: "Am Montag sät Opa die Samen. Am Dienstag gießt er das Beet.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. Die Uhrzeit oder den Tag brauchst du dann nicht mehr.",
+    ziel: ["danach", "gießt", "er", "das Beet"],
+    ablenker: ["vorher", "dagegen"],
+    klammer: ["gießt"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+- {
+    id: "j14",
+    art: "verbinden",
+    ausgang: "Nico hat wenig Zeit. Er hilft seinem Nachbarn.",
+    auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort.",
+    ziel: ["trotzdem", "hilft", "er", "seinem Nachbarn"],
+    ablenker: ["deshalb", "außerdem"],
+    klammer: ["hilft"],
+    hinweis: "Wie hängt der zweite Satz mit dem ersten zusammen? Und was steht direkt nach dem ersten Wort?",
+  }
+
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-deshalb
+  art: neu-verbinden
+  bausteine:
+    - felder: [p.n]
+      werte:
+        - [Ben]
+        - [Mia]
+        - [Ali]
+        - [Lina]
+        - [Tom]
+        - [Nina]
+        - [Jonas]
+        - [Ida]
+    - felder: [w.satz]
+      werte:
+        - [Es regnet stark.]
+        - [Es schneit heftig.]
+        - [Draußen stürmt es.]
+        - [Es schüttet wie aus Eimern.]
+    - felder: [h.v, h.rest]
+      werte:
+        - [bleibt, im Haus]
+        - [liest, drinnen ein Buch]
+        - [fährt, mit dem Bus]
+        - [zieht, eine dicke Jacke an]
+        - [spielt, heute im Zimmer]
+  ausgang: "{w.satz} {p.n} {h.v} {h.rest}."
+  auftrag: "Bau den zweiten Satz neu, mit dem passenden Verknüpfungswort. Beginne mit dem Verknüpfungswort oder mit dem Namen."
+  ziel: ["deshalb", "{h.v}", "{p.n}", "{h.rest}"]
+  auch: [["{p.n}", "{h.v}", "deshalb", "{h.rest}"]]
+  ablenker: ["trotzdem", "weil"]
+  hinweis: "Folgt der zweite Satz aus dem ersten, oder hätte man etwas anderes erwartet?"
+  klammer: ["{h.v}"]
+  fehler:
+    - { karte: "weil", meldung: "„weil“ leitet einen Nebensatz ein. Hier bleiben es zwei Hauptsätze." }
+    - { karte: "trotzdem", meldung: "„trotzdem“ sagt: Das hätte man nicht erwartet. Passt das hier?" }
+- id: neu-trotzdem
+  art: neu-verbinden
+  bausteine:
+    - felder: [p.n]
+      werte:
+        - [Ben]
+        - [Mia]
+        - [Ali]
+        - [Lina]
+        - [Tom]
+        - [Nina]
+        - [Jonas]
+        - [Ida]
+    - felder: [w.satz]
+      werte:
+        - [Es regnet stark.]
+        - [Es hagelt.]
+        - [Draußen stürmt es.]
+        - [Es schüttet wie aus Eimern.]
+    - felder: [h.v, h.rest]
+      werte:
+        - [spielt, draußen Fußball]
+        - [fährt, mit dem Rad]
+        - [geht, in den Park]
+        - [sitzt, im Garten]
+        - [läuft, ohne Jacke los]
+  ausgang: "{w.satz} {p.n} {h.v} {h.rest}."
+  auftrag: "Bau den zweiten Satz neu, mit dem passenden Verknüpfungswort. Beginne mit dem Verknüpfungswort oder mit dem Namen."
+  ziel: ["trotzdem", "{h.v}", "{p.n}", "{h.rest}"]
+  auch: [["{p.n}", "{h.v}", "trotzdem", "{h.rest}"]]
+  ablenker: ["deshalb", "weil"]
+  hinweis: "Folgt der zweite Satz aus dem ersten, oder hätte man etwas anderes erwartet?"
+  klammer: ["{h.v}"]
+  fehler:
+    - { karte: "weil", meldung: "„weil“ leitet einen Nebensatz ein. Hier bleiben es zwei Hauptsätze." }
+    - { karte: "deshalb", meldung: "„deshalb“ nennt eine Folge. Hätte man hier nicht etwas anderes erwartet?" }

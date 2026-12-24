@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Verben konjugieren, Präsens und Präteritum, wörtliche Rede."
+recap: [deutsch/verb-konjugieren, deutsch/tempus-praesens-praeteritum, deutsch/woertliche-rede-zeichensetzen]
+scope: >-
+  Die Wiederholungsseite frischt auf: Infinitiv (Grundform) und gebeugtes Verb (Personalform), Präsens und
+  Präteritum sowie die wörtliche Rede mit Anführungszeichen und Redebegleitsatz. Beispiel: Tom rief: „Ich komme!“
+blocks:
+  - type: text
+    text: |
+      Drei Dinge brauchst du in diesem Kapitel.
+
+      **Ich kann Verben konjugieren und Grundform (Infinitiv) und Personalform unterscheiden.** Der Infinitiv ist
+      „gehen“, die Personalform zum Beispiel „du gehst“.
+
+      **Ich kann Präsens und Präteritum bilden und weiß, wofür man sie verwendet.** Präsens: „er kommt“.
+      Präteritum (einfache Vergangenheit): „er kam“.
+
+      **Ich kann bei wörtlicher Rede Anführungszeichen, Doppelpunkt und Komma richtig setzen.** Die wörtliche Rede steht in
+      Anführungszeichen: Tom sagt: „Ich komme.“ Steht der Begleitsatz danach, trennt ein Komma: „Ich komme“, sagt Tom.
+  - type: single-choice
+    id: praeteritum-erkennen
+    text: "Welche Form ist Präteritum von „wir gehen“?"
+    options:
+      - text: wir gingen
+        correct: true
+        info: "„gingen“ ist die einfache Vergangenheit von „gehen“."
+      - text: wir sind gegangen
+        correct: false
+        info: "Das ist Perfekt: „sind“ und ein Partizip II. Gesucht ist die einfache Vergangenheit in einem Wort."
+      - text: wir werden gehen
+        correct: false
+        info: "„werden gehen“ spricht über die Zukunft."
+    explanation: Das Präteritum ist die Vergangenheit in einem Wort.
+  - type: single-choice
+    id: infinitiv-erkennen
+    text: "Was ist der Infinitiv zu „du weißt“?"
+    options:
+      - text: weiß
+        correct: false
+        info: "„weiß“ ist eine Personalform (ich weiß, er weiß)."
+      - text: wissen
+        correct: true
+        info: "Der Infinitiv endet hier auf -en: wissen."
+      - text: gewusst
+        correct: false
+        info: "Das ist das Partizip II, nicht die Grundform."
+    explanation: Der Infinitiv ist die Grundform, so steht das Verb im Wörterbuch.

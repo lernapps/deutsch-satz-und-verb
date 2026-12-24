@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Satzglied und Gliedsatz tauschen
+description: "Eine adverbiale Bestimmung in einen Gliedsatz umbauen und zurück."
+competencies: [adverbialsaetze]
+scope: >-
+  Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen der Hitze“ und „weil es heiß
+  ist“, „trotz“ und „obwohl“, „nach der Probe“ und „nachdem wir geprobt haben“, „bei Gewitter“ und „wenn es
+  gewittert“, „zum Schreiben“ und „damit er schreiben kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz.
+  Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den
+  Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Satzglied wird ein Satz
+    blocks:
+      - type: text
+        text: |
+          „Wegen der Hitze“ und „weil es heiß ist“ sagen fast dasselbe. Probier aus, wie man das eine in das andere
+          umbaut.
+      - type: vue-component
+        id: umform-einstieg
+        component: Umbau
+        props:
+          runde: 1
+          art: adv-einstieg
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 0, 5, 8, 7, 6, 2], seed: 1 }
+          rejected:
+            - { answer: [2, 1, 0, 5, 8, 7, 6], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Dieselbe Angabe, zwei Formen
+    blocks:
+      - type: text
+        text: |
+          Eine adverbiale Bestimmung kannst du oft als **Gliedsatz** ausdrücken. Der Gliedsatz hat ein eigenes
+          gebeugtes Verb. Bei der **Ersatzprobe** setzt du ein Satzglied an seine Stelle: Es muss auf **dieselbe Frage**
+          antworten.
+      - type: table
+        caption: Satzglied und Gliedsatz
+        header: [Satzglied, Gliedsatz, Frage]
+        rows:
+          - [wegen der Hitze, weil es heiß ist, Warum?]
+          - [trotz des Lärms, obwohl es laut ist, Trotz welcher Umstände?]
+          - [bei Gewitter, wenn es gewittert, Unter welcher Bedingung?]
+          - [nach der Probe, nachdem wir geprobt haben, Wann?]
+          - [zum Schreiben, damit er schreiben kann, Wozu?]
+      - type: text
+        text: |
+          Beispiel: „**Trotz seiner Angst** klettert Ben.“ → „**Obwohl er Angst hat**, klettert Ben.“
+
+          Gegenbeispiel: „**Wegen** seiner Angst klettert Ben.“ Das nennt einen Grund und sagt etwas anderes.
+
+          Nach „wegen“ und „trotz“ steht in der Standardsprache meist der **Genitiv** (Wessen-Fall): „wegen de**s** Lärm**s**“.
+          Zwischen Gliedsatz und Hauptsatz steht ein **Komma**.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Im Gliedsatz steht das gebeugte Verb **am Ende**. Steht der Gliedsatz vorn, folgt gleich das gebeugte Verb
+              des Hauptsatzes: „Weil es heiß ist, **bleiben** wir im Schatten.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: umform-neu
+        component: Umbau
+        props:
+          runde: 5
+          art: neu-adv
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 1, 8, 5, 3, 2, 7], seed: 1 }
+          rejected:
+            - { answer: [7, 6, 1, 8, 5, 3, 2], seed: 1 }
+      - type: vue-component
+        id: zu-satz-ueben
+        component: Umbau
+        props:
+          runde: 2
+          art: adv-satz
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [7, 0, 8, 3, 6, 4, 2, 9], seed: 1 }
+          rejected:
+            - { answer: [9, 7, 0, 8, 3, 6, 4, 2], seed: 1 }
+      - type: vue-component
+        id: zu-glied-ueben
+        component: Umbau
+        props:
+          runde: 3
+          art: adv-glied
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 5, 3, 4, 6], seed: 1 }
+          rejected:
+            - { answer: [6, 0, 5, 3, 4], seed: 1 }
+      - type: vue-component
+        id: ersatzprobe-adverbial
+        component: SatzKarten
+        props:
+          runde: 4
+          modus: gliedsatz
+          art: adverbial
+          proben: { data: gliedsaetze-ersatz }
+          texte: { data: gliedsaetze-texte }
+        examples:
+          accepted:
+            - { answer: [2], seed: 1 }
+          rejected:
+            - { answer: [3], seed: 1 }
+      - type: single-choice
+        id: umform-richtig
+        text: "Welcher Satz sagt dasselbe wie „Wegen der Kälte bleibt die Katze drin.“?"
+        options:
+          - text: Weil es kalt ist, die Katze bleibt drin.
+            correct: false
+            info: "Nach dem Gliedsatz vorn fehlt das gebeugte Verb an der richtigen Stelle."
+          - text: Die Katze bleibt drin, obwohl es kalt ist.
+            correct: false
+            info: "„obwohl“ stellt die Kälte gegen das Drinbleiben, „wegen“ nennt den Grund."
+          - text: Die Katze bleibt drin, weil es kalt ist.
+            correct: true
+            info: "Grund bleibt Grund, und „ist“ steht am Ende."
+        explanation: Der Gliedsatz muss dieselbe Frage beantworten wie das Satzglied.
+      - type: single-choice
+        id: umform-wirkung
+        text: "Eine Zeitung schreibt: „Wegen eines Stromausfalls fiel die Vorstellung aus.“ Jemand erzählt: „Weil der Strom ausgefallen ist, ist die Vorstellung ausgefallen.“ Was ist bei der Zeitung anders?"
+        options:
+          - text: Sie nennt statt eines Grundes eine Bedingung, unter der die Vorstellung ausfällt.
+            correct: false
+            info: "„wegen“ nennt wie „weil“ einen Grund."
+          - text: Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb.
+            correct: true
+            info: "Ein Satzglied braucht kein eigenes gebeugtes Verb, der Satz wird kürzer."
+          - text: Sie lässt offen, ob die Vorstellung wirklich ausfiel oder nur vielleicht.
+            correct: false
+            info: "Beide Sätze sagen, dass sie ausgefallen ist."
+        explanation: Satzglieder klingen knapp und sachlich, Gliedsätze oft wie erzählt.

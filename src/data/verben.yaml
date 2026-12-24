@@ -1,0 +1,979 @@
+# Herkunft: Kopie aus lernapps/deutsch-zeitformen, Branch work, Commit e3a76c4, src/data/verben.yaml (dort aus
+# lernapps/deutsch-wortarten). Ergänzungen dieser App (E02) sind markiert.
+# Verben des Satzbaukastens (K-15). Felder: id, inf (Infinitiv), du und er (Präsens mit Vokalwechsel, sonst
+# Regel), praesens (alle sechs Formen, nur bei unregelmäßigen Verben), valenz (Ergänzungen außer dem Subjekt:
+# akk, dat, mit ? frei; ort: eine Angabe wo oder wohin ist Pflicht), subjekt (Sachgruppen, die alltagsnah Subjekt sein können), akk und dat (Sachgruppen der
+# Objekte), lage (wo: Verb der Lage, wohin: Verb der Richtung), satz (dass, ob: Verb mit Nebensatz).
+# Ergänzt von E03 Zeitformen (lernapps/deutsch-zeitformen): praet (1. und 3. Person Singular Präteritum), partizip2,
+# hilfsverb (haben, sein, beide mit | getrennt, oder schwankt: regional verschieden, die Baupläne meiden es),
+# klasse (schwach, stark, gemischt, unregelmaessig), praeteritum (alle sechs Formen, nur wenn die Regel nicht reicht),
+# trennbar (der abtrennbare Teil, z. B. ein). Jede Form am Wörterbuch geprüft.
+# Trennbare Verben fehlen mit Absicht: der Kern stellt sie noch nicht.
+# Ergänzt von E02 Sätze bauen (lernapps/deutsch-saetze-bauen): imperativ (Befehlsform, du, für Aufforderungen),
+# partikel (Verbpartikeln, die das Verb trennbar machen, ohne seine Ergänzungen zu ändern: holen → ab: „holt … ab“;
+# SatzbaukastenTrennbar.ts). Verben ohne imperativ bilden keine Aufforderung.
+# mit Akkusativ
+- {
+    id: putzen,
+    inf: putzen,
+    imperativ: putz,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, moebel],
+    praet: putzte,
+    partizip2: geputzt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: suchen,
+    inf: suchen,
+    imperativ: such,
+    partikel: [aus],
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, tier, essen, papier, person],
+    praet: suchte,
+    partizip2: gesucht,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: malen,
+    inf: malen,
+    imperativ: mal,
+    partikel: [an],
+    valenz: [akk],
+    subjekt: [person],
+    akk: [tier, ding, pflanze, moebel, person],
+    praet: malte,
+    partizip2: gemalt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: kaufen,
+    inf: kaufen,
+    imperativ: kauf,
+    partikel: [ein],
+    valenz: ["dat?", akk],
+    subjekt: [person],
+    akk: [ding, essen, papier, pflanze],
+    dat: [person],
+    praet: kaufte,
+    partizip2: gekauft,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: waschen,
+    inf: waschen,
+    imperativ: wasch,
+    partikel: [ab],
+    du: wäschst,
+    er: wäscht,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [ding, tier],
+    praet: wusch,
+    partizip2: gewaschen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: tragen,
+    inf: tragen,
+    imperativ: trag,
+    du: trägst,
+    er: trägt,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, papier, essen],
+    praet: trug,
+    partizip2: getragen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: lesen,
+    inf: lesen,
+    imperativ: lies,
+    partikel: [vor],
+    du: liest,
+    er: liest,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [papier],
+    praet: las,
+    partizip2: gelesen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: essen,
+    inf: essen,
+    imperativ: iss,
+    partikel: [auf],
+    du: isst,
+    er: isst,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [essen],
+    praet: aß,
+    partizip2: gegessen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: kochen,
+    inf: kochen,
+    imperativ: koch,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [essen],
+    praet: kochte,
+    partizip2: gekocht,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: fuettern,
+    inf: füttern,
+    imperativ: füttere,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [tier],
+    praet: fütterte,
+    partizip2: gefüttert,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: finden,
+    inf: finden,
+    imperativ: finde,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, tier, essen, papier, person],
+    praet: fand,
+    partizip2: gefunden,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: sehen,
+    inf: sehen,
+    du: siehst,
+    er: sieht,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [tier, ding, person, pflanze],
+    praet: sah,
+    partizip2: gesehen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: holen,
+    inf: holen,
+    imperativ: hol,
+    partikel: [ab],
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, essen, papier],
+    praet: holte,
+    partizip2: geholt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: bauen,
+    inf: bauen,
+    imperativ: bau,
+    partikel: [auf],
+    valenz: [akk],
+    subjekt: [person],
+    akk: [moebel],
+    praet: baute,
+    partizip2: gebaut,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: reparieren,
+    inf: reparieren,
+    imperativ: repariere,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [ding, moebel],
+    praet: reparierte,
+    partizip2: repariert,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: streicheln,
+    inf: streicheln,
+    imperativ: streichle,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [tier],
+    praet: streichelte,
+    partizip2: gestreichelt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: fangen,
+    inf: fangen,
+    imperativ: fang,
+    du: fängst,
+    er: fängt,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding],
+    praet: fing,
+    partizip2: gefangen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: werfen,
+    inf: werfen,
+    imperativ: wirf,
+    partikel: [weg],
+    du: wirfst,
+    er: wirft,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [ding],
+    praet: warf,
+    partizip2: geworfen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: giessen,
+    inf: gießen,
+    imperativ: gieß,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [pflanze],
+    praet: goss,
+    partizip2: gegossen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+# mit Dativ und Akkusativ
+- {
+    id: schenken,
+    inf: schenken,
+    imperativ: schenk,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, essen, pflanze, papier],
+    dat: [person],
+    praet: schenkte,
+    partizip2: geschenkt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: geben,
+    inf: geben,
+    imperativ: gib,
+    partikel: [zurück],
+    du: gibst,
+    er: gibt,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, essen, papier],
+    dat: [person, tier],
+    praet: gab,
+    partizip2: gegeben,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: zeigen,
+    inf: zeigen,
+    imperativ: zeig,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, tier, papier, pflanze],
+    dat: [person],
+    praet: zeigte,
+    partizip2: gezeigt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: bringen,
+    inf: bringen,
+    imperativ: bring,
+    partikel: [mit],
+    valenz: [dat, akk],
+    subjekt: [person, tier],
+    akk: [ding, essen, papier],
+    dat: [person],
+    praet: brachte,
+    partizip2: gebracht,
+    hilfsverb: "haben",
+    klasse: gemischt,
+  }
+- {
+    id: leihen,
+    inf: leihen,
+    imperativ: leih,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, papier],
+    dat: [person],
+    praet: lieh,
+    partizip2: geliehen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: schicken,
+    inf: schicken,
+    imperativ: schick,
+    partikel: [ab],
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [papier, ding],
+    dat: [person],
+    praet: schickte,
+    partizip2: geschickt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+# mit Dativ
+- {
+    id: helfen,
+    inf: helfen,
+    imperativ: hilf,
+    du: hilfst,
+    er: hilft,
+    valenz: [dat],
+    subjekt: [person, tier],
+    dat: [person, tier],
+    praet: half,
+    partizip2: geholfen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: gehoeren,
+    inf: gehören,
+    valenz: [dat],
+    subjekt: [ding, tier, moebel, papier],
+    dat: [person],
+    praet: gehörte,
+    partizip2: gehört,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: gefallen,
+    inf: gefallen,
+    du: gefällst,
+    er: gefällt,
+    valenz: [dat],
+    subjekt: [ding, tier, pflanze, moebel, papier],
+    dat: [person],
+    praet: gefiel,
+    partizip2: gefallen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: danken,
+    inf: danken,
+    imperativ: danke,
+    valenz: [dat],
+    subjekt: [person],
+    dat: [person],
+    praet: dankte,
+    partizip2: gedankt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: winken,
+    inf: winken,
+    imperativ: wink,
+    valenz: [dat],
+    subjekt: [person],
+    dat: [person, tier],
+    praet: winkte,
+    partizip2: gewinkt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+# ohne Objekt
+- {
+    id: lachen,
+    inf: lachen,
+    imperativ: lach,
+    valenz: [],
+    subjekt: [person],
+    praet: lachte,
+    partizip2: gelacht,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: singen,
+    inf: singen,
+    imperativ: sing,
+    valenz: [],
+    subjekt: [person],
+    praet: sang,
+    partizip2: gesungen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: tanzen,
+    inf: tanzen,
+    imperativ: tanz,
+    valenz: [],
+    subjekt: [person],
+    praet: tanzte,
+    partizip2: getanzt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: laecheln,
+    inf: lächeln,
+    valenz: [],
+    subjekt: [person],
+    praet: lächelte,
+    partizip2: gelächelt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: wandern,
+    inf: wandern,
+    valenz: [],
+    subjekt: [person],
+    praet: wanderte,
+    partizip2: gewandert,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: spielen,
+    inf: spielen,
+    imperativ: spiel,
+    valenz: [],
+    subjekt: [person, tier],
+    praet: spielte,
+    partizip2: gespielt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: schwimmen,
+    inf: schwimmen,
+    imperativ: schwimm,
+    valenz: [],
+    subjekt: [person, tier],
+    praet: schwamm,
+    partizip2: geschwommen,
+    hilfsverb: "sein|haben",
+    klasse: stark,
+  }
+- {
+    id: traeumen,
+    inf: träumen,
+    valenz: [],
+    subjekt: [person, tier],
+    praet: träumte,
+    partizip2: geträumt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+# Lage (wo?) und Richtung (wohin?)
+- {
+    id: schlafen,
+    inf: schlafen,
+    imperativ: schlaf,
+    du: schläfst,
+    er: schläft,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wo,
+    praet: schlief,
+    partizip2: geschlafen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: warten,
+    inf: warten,
+    imperativ: warte,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wo,
+    praet: wartete,
+    partizip2: gewartet,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: wohnen,
+    inf: wohnen,
+    valenz: [ort],
+    subjekt: [person, tier],
+    lage: wo,
+    praet: wohnte,
+    partizip2: gewohnt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: liegen,
+    inf: liegen,
+    valenz: [ort],
+    subjekt: [ding, tier, papier, essen],
+    lage: wo,
+    praet: lag,
+    partizip2: gelegen,
+    hilfsverb: "schwankt",
+    klasse: stark,
+  }
+- {
+    id: stehen,
+    inf: stehen,
+    valenz: [ort],
+    subjekt: [ding, moebel, pflanze],
+    lage: wo,
+    praet: stand,
+    partizip2: gestanden,
+    hilfsverb: "schwankt",
+    klasse: stark,
+  }
+- {
+    id: sitzen,
+    inf: sitzen,
+    valenz: [ort],
+    subjekt: [person, tier],
+    lage: wo,
+    praet: saß,
+    partizip2: gesessen,
+    hilfsverb: "schwankt",
+    klasse: stark,
+  }
+- {
+    id: legen,
+    inf: legen,
+    valenz: [akk, ort],
+    subjekt: [person],
+    akk: [ding, essen, papier],
+    lage: wohin,
+    praet: legte,
+    partizip2: gelegt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: stellen,
+    inf: stellen,
+    valenz: [akk, ort],
+    subjekt: [person],
+    akk: [ding, pflanze],
+    lage: wohin,
+    praet: stellte,
+    partizip2: gestellt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: springen,
+    inf: springen,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: sprang,
+    partizip2: gesprungen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: klettern,
+    inf: klettern,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: kletterte,
+    partizip2: geklettert,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: laufen,
+    inf: laufen,
+    du: läufst,
+    er: läuft,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: lief,
+    partizip2: gelaufen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: gehen,
+    inf: gehen,
+    valenz: [ort],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: ging,
+    partizip2: gegangen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+# mit Nebensatz (Kapitel Konjunktionen)
+- {
+    id: glauben,
+    inf: glauben,
+    valenz: [],
+    subjekt: [person],
+    satz: dass,
+    praet: glaubte,
+    partizip2: geglaubt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: hoffen,
+    inf: hoffen,
+    valenz: [],
+    subjekt: [person],
+    satz: dass,
+    praet: hoffte,
+    partizip2: gehofft,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- {
+    id: sagen,
+    inf: sagen,
+    valenz: [],
+    subjekt: [person],
+    satz: dass,
+    praet: sagte,
+    partizip2: gesagt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+- id: wissen
+  inf: wissen
+  praet: wusste
+  partizip2: gewusst
+  hilfsverb: "haben"
+  klasse: gemischt
+  praesens: [weiß, weißt, weiß, wissen, wisst, wissen]
+  valenz: []
+  subjekt: [person]
+  satz: ob
+- {
+    id: fragen,
+    inf: fragen,
+    valenz: [],
+    subjekt: [person],
+    satz: ob,
+    praet: fragte,
+    partizip2: gefragt,
+    hilfsverb: "haben",
+    klasse: schwach,
+  }
+# sein (Adjektiv nach „sein“)
+- id: sein
+  inf: sein
+  praet: war
+  partizip2: gewesen
+  hilfsverb: "sein"
+  klasse: unregelmaessig
+  praesens: [bin, bist, ist, sind, seid, sind]
+  valenz: []
+  subjekt: [person, tier, ding, essen, pflanze, moebel, papier, ort, wetter]
+  satz: kopula
+# Bewegung und Zustandsänderung (E03): Perfekt mit „sein“
+- {
+    id: fliegen,
+    inf: fliegen,
+    valenz: [],
+    subjekt: [tier, person],
+    lage: wohin,
+    praet: flog,
+    partizip2: geflogen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: rennen,
+    inf: rennen,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: rannte,
+    partizip2: gerannt,
+    hilfsverb: "sein",
+    klasse: gemischt,
+  }
+- {
+    id: fallen,
+    inf: fallen,
+    du: fällst,
+    er: fällt,
+    valenz: [],
+    subjekt: [ding, essen, papier],
+    lage: wohin,
+    praet: fiel,
+    partizip2: gefallen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: huepfen,
+    inf: hüpfen,
+    valenz: [],
+    subjekt: [tier, person],
+    lage: wohin,
+    praet: hüpfte,
+    partizip2: gehüpft,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: rollen,
+    inf: rollen,
+    valenz: [],
+    subjekt: [ding, essen],
+    lage: wohin,
+    praet: rollte,
+    partizip2: gerollt,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: kommen,
+    inf: kommen,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wohin,
+    praet: kam,
+    partizip2: gekommen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: fahren,
+    inf: fahren,
+    du: fährst,
+    er: fährt,
+    valenz: [],
+    subjekt: [person],
+    lage: wohin,
+    praet: fuhr,
+    partizip2: gefahren,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: bleiben,
+    inf: bleiben,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wo,
+    praet: blieb,
+    partizip2: geblieben,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: wachsen,
+    inf: wachsen,
+    du: wächst,
+    er: wächst,
+    valenz: [],
+    subjekt: [pflanze],
+    praet: wuchs,
+    partizip2: gewachsen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: schmelzen,
+    inf: schmelzen,
+    du: schmilzt,
+    er: schmilzt,
+    valenz: [],
+    subjekt: [eis],
+    praet: schmolz,
+    partizip2: geschmolzen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: verschwinden,
+    inf: verschwinden,
+    valenz: [],
+    subjekt: [ding, tier, essen, papier],
+    praet: verschwand,
+    partizip2: verschwunden,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: erwachen,
+    inf: erwachen,
+    valenz: [],
+    subjekt: [person, tier],
+    praet: erwachte,
+    partizip2: erwacht,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: verwelken,
+    inf: verwelken,
+    valenz: [],
+    subjekt: [pflanze],
+    praet: verwelkte,
+    partizip2: verwelkt,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+- {
+    id: platzen,
+    inf: platzen,
+    valenz: [],
+    subjekt: [ding],
+    praet: platzte,
+    partizip2: geplatzt,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+# weitere häufige starke Verben (E03)
+- {
+    id: trinken,
+    inf: trinken,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [essen],
+    praet: trank,
+    partizip2: getrunken,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: schreiben,
+    inf: schreiben,
+    valenz: ["dat?", akk],
+    subjekt: [person],
+    akk: [papier],
+    dat: [person],
+    praet: schrieb,
+    partizip2: geschrieben,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: rufen,
+    inf: rufen,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [person, tier],
+    praet: rief,
+    partizip2: gerufen,
+    hilfsverb: "haben",
+    klasse: stark,
+  }
+- {
+    id: backen,
+    inf: backen,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [essen],
+    praet: backte,
+    partizip2: gebacken,
+    hilfsverb: "haben",
+    klasse: gemischt,
+  }
+- {
+    id: denken,
+    inf: denken,
+    valenz: [],
+    subjekt: [person],
+    satz: dass,
+    praet: dachte,
+    partizip2: gedacht,
+    hilfsverb: "haben",
+    klasse: gemischt,
+  }
+- {
+    id: erschrecken,
+    inf: erschrecken,
+    du: erschrickst,
+    er: erschrickt,
+    valenz: [],
+    subjekt: [person, tier],
+    praet: erschrak,
+    partizip2: erschrocken,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: zerbrechen,
+    inf: zerbrechen,
+    du: zerbrichst,
+    er: zerbricht,
+    valenz: [],
+    subjekt: [ding],
+    praet: zerbrach,
+    partizip2: zerbrochen,
+    hilfsverb: "sein",
+    klasse: stark,
+  }
+- {
+    id: erbluehen,
+    inf: erblühen,
+    valenz: [],
+    subjekt: [pflanze],
+    praet: erblühte,
+    partizip2: erblüht,
+    hilfsverb: "sein",
+    klasse: schwach,
+  }
+# E02 Sätze bauen: Verben mit Genitivobjekt (die Sachgruppen des Genitivobjekts stehen unter akk, weil der Kern dort
+# nachschaut). Nur für Erkennen-Aufgaben; an Wiktionary geprüft.
+- {
+    id: beduerfen,
+    inf: bedürfen,
+    praesens: [bedarf, bedarfst, bedarf, bedürfen, bedürft, bedürfen],
+    valenz: [gen],
+    subjekt: [pflanze, tier],
+    akk: [bedarf],
+    praet: bedurfte,
+    partizip2: bedurft,
+    hilfsverb: haben,
+    klasse: unregelmaessig,
+  }
+- {
+    id: gedenken,
+    inf: gedenken,
+    valenz: [gen],
+    subjekt: [person],
+    akk: [zeit],
+    praet: gedachte,
+    partizip2: gedacht,
+    hilfsverb: haben,
+    klasse: gemischt,
+  }

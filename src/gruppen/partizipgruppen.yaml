@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Partizipgruppen
+description: "Partizipgruppen erkennen, auf das richtige Wort beziehen und in Nebensätze umbauen."
+competencies: [infinitiv-und-partizipgruppen]
+scope: >-
+  Die Seite zeigt Partizipgruppen: ein Partizip I (lachend) oder Partizip II (geweckt) und was zu ihm gehört. Sie
+  haben kein gebeugtes Verb und kein eigenes Subjekt, stehen vorn oder hinten im Satz und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben:
+  gebeugte Verben zählen; fragen, wer etwas tut; in einen Nebensatz umbauen und zurück. Beispiel: „Laut lachend,
+  kommt Mia herein.“ = „Mia kommt herein, während sie laut lacht.“ Typische Fehler: die Gruppe auf das nächste Nomen
+  beziehen; die Gruppe für einen Nebensatz halten; nach der Gruppe im Vorfeld das Subjekt vor das Verb stellen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine neue Verbform
+    blocks:
+      - type: text
+        text: |
+          Vom Verb „lachen“ gibt es das **Partizip I** „lachend“ (Infinitiv plus „d“) und das **Partizip II**
+          „gelacht“. Ordne zuerst die Verbformen ein.
+      - type: vue-component
+        id: partizip-einstieg
+        component: Einordnen
+        props:
+          saetze: { data: gruppen-einordnen }
+          kategorien: ["gebeugtes Verb", "Partizip I", "Partizip II"]
+          frage: Welches Verb steckt im markierten Teil?
+          art: einstieg-part
+          runde: 4
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Partizip I", seed: 1 }
+          rejected:
+            - { answer: "gebeugtes Verb", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Die Partizipgruppe
+    blocks:
+      - type: definition
+        term: Partizipgruppe
+        explanation: "Ein Partizip und alles, was zu ihm gehört: „laut lachend“, „vom Regen überrascht“."
+      - type: table
+        caption: Zwei Partizipien, zwei Bedeutungen
+        header: [Beispiel, das Partizip sagt]
+        rows:
+          - ["**Laut lachend**, kommt Mia herein.", "Das passiert gleichzeitig: Mia lacht dabei."]
+          - [
+              "**Vom Regen überrascht**, laufen wir ins Haus.",
+              "Das ist mit uns geschehen: Der Regen hat uns überrascht.",
+            ]
+      - type: text
+        text: |
+          Wie die Infinitivgruppe ist die Partizipgruppe **kein Nebensatz**: Sie hat keine Konjunktion, kein eigenes
+          Subjekt und kein gebeugtes Verb. Wen sie meint, sagt der Hauptsatz. Meistens ist es das **Subjekt**.
+
+          **Probe: Frag „Wer?“ und bau um.** „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia kommt herein,
+          während **sie** laut **lacht**.“ Im Nebensatz sind das Subjekt und das gebeugte Verb wieder da.
+
+          Zurück geht es nur bei **gleichem Subjekt**. Aus „Mia kommt herein, während **Tom** lacht“ wird keine
+          Gruppe: Sonst würde Mia lachen.
+
+          **Partizip II:** Ist etwas mit dem Subjekt geschehen, baust du einen Nebensatz mit „weil“ und „ist“: „Von der
+          Reise erschöpft, schläft Ali.“ = „Ali schläft, weil er von der Reise erschöpft **ist**.“
+
+          Steht die Gruppe vorn, füllt sie das Vorfeld: Danach kommt sofort das gebeugte Verb. Sie kann auch **hinten**
+          stehen: „Mia kommt herein, laut lachend.“ Nicht jedes Partizip bildet eine Gruppe: In „Mia hat laut gelacht“
+          gehört „gelacht“ mit „hat“ zum Prädikat.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Gruppe meint meist das **Subjekt**, auch wenn ein anderes Wort näher steht. In „Am Fenster sitzend,
+              sieht Nina den Kater“ sitzt **Nina** am Fenster, nicht der Kater.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: wer-liegt
+        text: "„In eine Decke gewickelt, reicht Oma dem Baby die Flasche.“ Wer ist nach dem Bau des Satzes in die Decke gewickelt?"
+        options:
+          - text: das Baby
+            correct: false
+            info: "Vielleicht erwartest du das. Aber auf welches Satzglied bezieht sich die Gruppe?"
+          - text: Oma
+            correct: true
+            info: Oma ist das Subjekt. Ist das Baby gemeint, muss man den Satz anders bauen.
+          - text: die Flasche
+            correct: false
+            info: "Die Flasche wird gereicht. Frag: Wer reicht?"
+        explanation: "Frag: Wer reicht? Diese Person ist auch gewickelt, auch wenn man es anders erwartet."
+      - type: single-choice
+        id: ecke
+        text: "„Um die Ecke biegend, steht plötzlich ein Bus vor mir.“ Wer biegt nach dem Bau des Satzes um die Ecke?"
+        options:
+          - text: der Bus
+            correct: true
+            info: "Er ist das Subjekt. Wer „ich biege um die Ecke“ meint, muss das sagen."
+          - text: die Person, die erzählt
+            correct: false
+            info: "Vielleicht ist das gemeint, aber der Satz sagt es nicht: „mir“ ist nicht das Subjekt."
+          - text: die Ecke
+            correct: false
+            info: Die Ecke ist der Ort, um den jemand biegt.
+        explanation: "Klarer wäre: „Als ich um die Ecke biege, steht plötzlich ein Bus vor mir.“"
+      - type: vue-component
+        id: gruppe-finden
+        component: Finden
+        props:
+          runde: 8
+          saetze: { data: gruppen-finden }
+          art: finden-part
+          keine: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 6, 7], seed: 1 }
+          rejected:
+            - { answer: [0, 4, 5, 6, 7], seed: 1 }
+      - type: vue-component
+        id: gruppe-bauen
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: part-bauen
+          runde: 3
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 9, 6, 3, 8, 5], seed: 1 }
+          rejected:
+            - { answer: [5, 0, 1, 9, 6, 3, 8], seed: 1 }
+      - type: vue-component
+        id: nebensatz-bauen
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          art: part-ns
+          runde: 4
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 8, 6, 1, 10, 3, 0, 5, 9], seed: 2 }
+          rejected:
+            - { answer: [9, 2, 8, 6, 1, 10, 3, 0, 5], seed: 2 }
+      - type: vue-component
+        id: gruppe-felder
+        component: SatzKarten
+        props:
+          runde: 9
+          modus: felder
+          variante: fest
+          feste: { data: gruppen-felder }
+          art: felder-part
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 2], seed: 1 }
+      - type: single-choice
+        id: strahlend
+        text: "„Vor Freude strahlend, erzählt Ida von ihrem Sieg.“ Was bewirkt die Gruppe am Anfang?"
+        options:
+          - text: Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich.
+            correct: true
+            info: Das Partizip I packt beides in einen Satz und stellt die Stimmung voran.
+          - text: Du erfährst, dass Ida zuerst strahlt und erst lange danach von ihrem Sieg erzählt.
+            correct: false
+            info: "Das Partizip I zeigt, was gleichzeitig passiert."
+          - text: Du erfährst, unter welcher Bedingung Ida überhaupt von ihrem Sieg erzählen darf.
+            correct: false
+            info: "Eine Bedingung würde man mit „wenn“ sagen."
+        explanation: Die Gruppe macht den Satz knapp und zeigt das Bild gleich am Anfang.
+      - type: vue-component
+        id: drei-gemischt
+        component: Einordnen
+        props:
+          saetze: { data: gruppen-einordnen }
+          kategorien: ["Nebensatz", "Infinitivgruppe", "Partizipgruppe"]
+          frage: Was ist der markierte Teil?
+          art: drei
+          runde: 5
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Infinitivgruppe", seed: 1 }
+          rejected:
+            - { answer: "Nebensatz", seed: 1 }
+      - type: vue-component
+        id: alles-umbauen
+        component: Umbau
+        props:
+          saetze: { data: gruppen-umbau }
+          runde: 5
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [9, 2, 0, 7, 5, 8, 4, 3], seed: 1 }
+          rejected:
+            - { answer: [3, 9, 2, 0, 7, 5, 8, 4], seed: 1 }
+      - type: open-task
+        id: eigene-gruppen
+        task: "Schreib zwei eigene Sätze: einen mit einer Infinitivgruppe und einen mit einer Partizipgruppe. Schreib zu jedem den passenden Nebensatz dazu und erkläre in einem Satz, wer in der Gruppe etwas tut."
+        points:
+          - {
+              text: "Keine der beiden Gruppen hat ein gebeugtes Verb oder ein eigenes Subjekt.",
+              source: /gruppen/infinitivgruppen/#erklaerung,
+            }
+          - {
+              text: "Im Nebensatz und im Hauptsatz handelt dieselbe Person oder Sache wie in der Gruppe.",
+              source: /gruppen/infinitivgruppen/#subjekt,
+            }
+          - {
+              text: "Die Partizipgruppe enthält ein Partizip und meint das Subjekt des Hauptsatzes.",
+              source: /gruppen/partizipgruppen/#erklaerung,
+            }
+          - { text: "Im Nebensatz steht das gebeugte Verb am Ende.", source: /felder/nebensatz/#erklaerung }
+        solution: "Zum Beispiel: „Ida übt jeden Tag, um sicher zu spielen.“ Nebensatz: „…, damit sie sicher spielt.“ Ida spielt. Und: „Leise summend, deckt Ben den Tisch.“ Nebensatz: „Ben deckt den Tisch, während er leise summt.“ Ben summt."
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du erkennst jetzt Infinitiv- und Partizipgruppen, prüfst, wer darin etwas tut, und baust sie in Nebensätze um
+          und zurück. Im nächsten Kapitel geht es darum, wie Sätze zu einem **Text** zusammenhängen.
