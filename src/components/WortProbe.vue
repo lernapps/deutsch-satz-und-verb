@@ -5,7 +5,7 @@
 // Oben der Satz mit dem befragten Wort (Rahmen und fett), darunter erst die Probe, dann der Schluss. Die Logik ist
 // in WortProbe.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
 import { computed, ref, useId, watch } from "vue";
-import { generate, type Answer, type Props } from "./WortProbe.ts";
+import { generate, mitErsatz, type Answer, type Props } from "./WortProbe.ts";
 
 const props = defineProps<{
   /** Die Probe: artikel, konjugation, steigerung, beugen, fall, konjunktiv. @verbatim */
@@ -22,9 +22,14 @@ const props = defineProps<{
     person: string;
     vergleich: string;
     konj: string;
+    gilt: string[];
     ablenker: string[];
     ersatz: string;
+    kii: string;
+    praesens: string;
   }[];
+  /** Nur konjunktiv: die Form selbst schreiben. */
+  eingabe?: boolean;
   /** Nur konjunktiv: k1 oder k2. @verbatim */
   art?: string;
   /** Eine eigene Folge für diesen Block. */
@@ -110,6 +115,7 @@ const emit = defineEmits<{ answer: [Answer | undefined] }>();
 const task = computed(() => generate(props.seed, props as Props));
 const ergebnis = ref("");
 const schluss = ref("");
+const ersatz = ref("");
 const id = useId();
 const t = (key: string) => props.texte.find((x) => x.id === key)?.text ?? key;
 const zeige = (s: string) => (props.klein ? s.toLowerCase() : s);
@@ -118,13 +124,17 @@ watch(
   () => {
     ergebnis.value = "";
     schluss.value = "";
+    ersatz.value = "";
     emit("answer", undefined);
   },
 );
 const nach = computed(() => new Map(task.value.satz.luecken.map((l) => [l.nach, l.muss])));
 
 function melde(): void {
-  emit("answer", ergebnis.value || schluss.value ? { ergebnis: ergebnis.value, schluss: schluss.value } : undefined);
+  if (!ergebnis.value.trim() && !schluss.value) return emit("answer", undefined);
+  const antwort: Answer = { ergebnis: ergebnis.value.trim(), schluss: schluss.value };
+  if (mitErsatz(schluss.value) && ersatz.value) antwort.ersatz = ersatz.value;
+  emit("answer", antwort);
 }
 </script>
 
@@ -143,7 +153,18 @@ function melde(): void {
       <fieldset class="wortprobe-feld">
         <legend>{{ t("probe.titel") }}</legend>
         <p class="wortprobe-frage">{{ task.frage }}</p>
-        <div class="wortprobe-wahl">
+        <label v-if="task.eingabe" class="wortprobe-eingabe">
+          <span>{{ t("eingabe.name") }}</span>
+          <input
+            v-model="ergebnis"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            @input="melde"
+          />
+        </label>
+        <div v-else class="wortprobe-wahl">
           <label v-for="o in task.ergebnisse" :key="o.id" class="wortprobe-option">
             <input v-model="ergebnis" type="radio" :name="`${id}-e`" :value="o.id" @change="melde" />
             <span>{{ o.text }}</span>
@@ -155,6 +176,15 @@ function melde(): void {
         <div class="wortprobe-wahl">
           <label v-for="o in task.schluesse" :key="o.id" class="wortprobe-option">
             <input v-model="schluss" type="radio" :name="`${id}-s`" :value="o.id" @change="melde" />
+            <span>{{ o.text }}</span>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset v-if="task.ersatzformen && mitErsatz(schluss)" class="wortprobe-feld">
+        <legend>{{ t("ersatz.titel") }}</legend>
+        <div class="wortprobe-wahl">
+          <label v-for="o in task.ersatzformen" :key="o.id" class="wortprobe-option">
+            <input v-model="ersatz" type="radio" :name="`${id}-x`" :value="o.id" @change="melde" />
             <span>{{ o.text }}</span>
           </label>
         </div>
@@ -205,6 +235,23 @@ function melde(): void {
 }
 .wortprobe-frage {
   margin: 0 0 0.5rem;
+}
+.wortprobe-eingabe {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.wortprobe-eingabe input {
+  min-height: 44px;
+  font: inherit;
+  padding: 0 0.5rem;
+  border: 2px solid var(--page-border);
+  border-radius: 0.4rem;
+  min-width: 0;
+}
+.wortprobe-eingabe input:focus-visible {
+  outline: 3px solid var(--page-text);
+  outline-offset: 2px;
 }
 .wortprobe-wahl {
   display: flex;

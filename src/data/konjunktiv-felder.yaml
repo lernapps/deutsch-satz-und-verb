@@ -1,0 +1,183 @@
+# Feste Sätze für die Felder-Runden (SatzKarten, variante fest). art: modal, wuerde. feld: 0 Vorfeld … 4 Nachfeld.
+- id: fm0
+  art: modal
+  teile:
+    - { text: "Tom", feld: 0 }
+    - { text: "soll", feld: 1, finit: true }
+    - { text: "sein Zimmer", feld: 2 }
+    - { text: "aufräumen", feld: 3, verb: true }
+- id: fm1
+  art: modal
+  teile:
+    - { text: "Mira", feld: 0 }
+    - { text: "kann", feld: 1, finit: true }
+    - { text: "gut", feld: 2 }
+    - { text: "schwimmen", feld: 3, verb: true }
+- id: fm2
+  art: modal
+  teile:
+    - { text: "heute", feld: 0 }
+    - { text: "darf", feld: 1, finit: true }
+    - { text: "Ben", feld: 2 }
+    - { text: "länger", feld: 2 }
+    - { text: "aufbleiben", feld: 3, verb: true }
+- id: fm3
+  art: modal
+  teile:
+    - { text: "wir", feld: 0 }
+    - { text: "müssen", feld: 1, finit: true }
+    - { text: "den Hund", feld: 2 }
+    - { text: "füttern", feld: 3, verb: true }
+- id: fm4
+  art: modal
+  teile:
+    - { text: "am Samstag", feld: 0 }
+    - { text: "will", feld: 1, finit: true }
+    - { text: "Lina", feld: 2 }
+    - { text: "einen Kuchen", feld: 2 }
+    - { text: "backen", feld: 3, verb: true }
+- id: fm5
+  art: modal
+  teile:
+    - { text: "nach dem Essen", feld: 0 }
+    - { text: "dürft", feld: 1, finit: true }
+    - { text: "ihr", feld: 2 }
+    - { text: "draußen", feld: 2 }
+    - { text: "spielen", feld: 3, verb: true }
+- id: fm6
+  art: modal
+  teile:
+    - { text: "kannst", feld: 1, finit: true }
+    - { text: "du", feld: 2 }
+    - { text: "mir", feld: 2 }
+    - { text: "helfen", feld: 3, verb: true }
+  ende: "?"
+- id: fm7
+  art: modal
+  teile:
+    - { text: "Jonas", feld: 0 }
+    - { text: "möchte", feld: 1, finit: true }
+    - { text: "in den Ferien", feld: 2 }
+    - { text: "zelten", feld: 3, verb: true }
+- id: fm8
+  art: modal
+  teile:
+    - { text: "morgen", feld: 0 }
+    - { text: "muss", feld: 1, finit: true }
+    - { text: "Oma", feld: 2 }
+    - { text: "zum Arzt", feld: 2 }
+    - { text: "gehen", feld: 3, verb: true }
+- id: fm9
+  art: modal
+  teile:
+    - { text: "die Kinder", feld: 0 }
+    - { text: "sollen", feld: 1, finit: true }
+    - { text: "ihre Hefte", feld: 2 }
+    - { text: "abgeben", feld: 3, verb: true }
+- id: fm10
+  art: modal
+  teile:
+    - { text: "im Sommer", feld: 0 }
+    - { text: "kann", feld: 1, finit: true }
+    - { text: "man", feld: 2 }
+    - { text: "hier", feld: 2 }
+    - { text: "baden", feld: 3, verb: true }
+- id: fm11
+  art: modal
+  teile:
+    - { text: "darf", feld: 1, finit: true }
+    - { text: "ich", feld: 2 }
+    - { text: "das Fenster", feld: 2 }
+    - { text: "öffnen", feld: 3, verb: true }
+  ende: "?"
+- id: fw0
+  art: wuerde
+  teile:
+    - { text: "wenn ich Zeit hätte,", feld: 0 }
+    - { text: "würde", feld: 1, finit: true }
+    - { text: "ich", feld: 2 }
+    - { text: "kommen", feld: 3, verb: true }
+- id: fw1
+  art: wuerde
+  teile:
+    - { text: "ich", feld: 0 }
+    - { text: "würde", feld: 1, finit: true }
+    - { text: "gern", feld: 2 }
+    - { text: "mitfahren", feld: 3, verb: true }
+- id: fw2
+  art: wuerde
+  teile:
+    - { text: "wenn es warm wäre,", feld: 0 }
+    - { text: "würden", feld: 1, finit: true }
+    - { text: "wir", feld: 2 }
+    - { text: "baden gehen", feld: 3, verb: true }
+- id: fw3
+  art: wuerde
+  teile:
+    - { text: "würdest", feld: 1, finit: true }
+    - { text: "du", feld: 2 }
+    - { text: "mir", feld: 2 }
+    - { text: "das Buch", feld: 2 }
+    - { text: "leihen", feld: 3, verb: true }
+  ende: "?"
+- id: fw4
+  art: wuerde
+  teile:
+    - { text: "Tom", feld: 0 }
+    - { text: "hätte", feld: 1, finit: true }
+    - { text: "den Bus", feld: 2 }
+    - { text: "erreicht", feld: 3, verb: true }
+- id: fw5
+  art: wuerde
+  teile:
+    - { text: "wenn er früher käme,", feld: 0 }
+    - { text: "könnten", feld: 1, finit: true }
+    - { text: "wir", feld: 2 }
+    - { text: "zusammen", feld: 2 }
+    - { text: "üben", feld: 3, verb: true }
+- id: fw6
+  art: wuerde
+  teile:
+    - { text: "Oma", feld: 0 }
+    - { text: "würde", feld: 1, finit: true }
+    - { text: "uns", feld: 2 }
+    - { text: "gern", feld: 2 }
+    - { text: "besuchen", feld: 3, verb: true }
+- id: fw7
+  art: wuerde
+  teile:
+    - { text: "wir", feld: 0 }
+    - { text: "wären", feld: 1, finit: true }
+    - { text: "gestern", feld: 2 }
+    - { text: "gern", feld: 2 }
+    - { text: "gekommen", feld: 3, verb: true }
+- id: fw8
+  art: wuerde
+  teile:
+    - { text: "würden", feld: 1, finit: true }
+    - { text: "Sie", feld: 2 }
+    - { text: "kurz", feld: 2 }
+    - { text: "warten", feld: 3, verb: true }
+  ende: "?"
+- id: fw9
+  art: wuerde
+  teile:
+    - { text: "ich", feld: 0 }
+    - { text: "würde", feld: 1, finit: true }
+    - { text: "lachen,", feld: 3, verb: true }
+    - { text: "wenn das passiert wäre", feld: 4 }
+- id: fw10
+  art: wuerde
+  teile:
+    - { text: "an deiner Stelle", feld: 0 }
+    - { text: "würde", feld: 1, finit: true }
+    - { text: "ich", feld: 2 }
+    - { text: "noch", feld: 2 }
+    - { text: "warten", feld: 3, verb: true }
+- id: fw11
+  art: wuerde
+  teile:
+    - { text: "Lina", feld: 0 }
+    - { text: "hätte", feld: 1, finit: true }
+    - { text: "gern", feld: 2 }
+    - { text: "einen Hund", feld: 2 }

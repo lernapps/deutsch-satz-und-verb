@@ -23,15 +23,15 @@ blocks:
         component: WortProbe
         props:
           probe: konjunktiv
-          art: k1
+          art: k1-start
           runde: 7
           formen: { data: konjunktiv-formen }
           texte: { data: konjunktiv-texte }
         examples:
           accepted:
-            - { answer: { "ergebnis": "sie könne", "schluss": "eindeutig" }, seed: 1 }
+            - { answer: { ergebnis: "ich habe", schluss: "gleich", ersatz: "ich hätte" }, seed: 1 }
           rejected:
-            - { answer: { "ergebnis": "sie könne", "schluss": "gleich" }, seed: 1 }
+            - { answer: { ergebnis: "ich habe", schluss: "eindeutig" }, seed: 1 }
   - type: section
     id: erklaerung
     title: Ersatzformen, Pronomen und Zeit
@@ -135,9 +135,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 1, 5, 4], seed: 3 }
+            - { answer: [2, 1, 5, 4, 6], seed: 3 }
           rejected:
-            - { answer: [4, 2, 1, 5], seed: 3 }
+            - { answer: [6, 2, 1, 5, 4], seed: 3 }
       - type: open-task
         id: interview-wiedergeben
         task: "Denk dir ein kurzes Gespräch aus, in dem zwei Personen etwas sagen (zum Beispiel über ein Fest). Schreib drei Aussagen in wörtlicher Rede. Gib sie dann in indirekter Rede wieder, als würdest du eine Woche später berichten. Schreib am Ende einen Wunsch oder eine gedachte Bedingung im Konjunktiv II dazu."

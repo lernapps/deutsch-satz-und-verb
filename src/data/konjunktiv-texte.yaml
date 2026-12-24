@@ -30,3 +30,11 @@
 - { id: schluss.eindeutig, text: "Anders als der Indikativ: eindeutig, ich nehme diese Form." }
 - { id: schluss.gleich, text: "Gleich dem Indikativ: also nehme ich eine Ersatzform." }
 - { id: schluss.doppelt, text: "Anders als der Indikativ: trotzdem nehme ich eine Ersatzform." }
+- { id: auftrag.eingabe, text: "Schreib die Form selbst. Vergleich sie dann mit dem Indikativ." }
+- { id: eingabe.name, text: Deine Form }
+- { id: ersatz.titel, text: "3. Die Ersatzform" }
+- { id: ersatz.fehlt, text: "Wähle noch die Ersatzform." }
+- {
+    id: ersatz.falsch,
+    text: "Die Ersatzform passt noch nicht. Nimm den Konjunktiv II. Sieht er wie das Präteritum aus, nimm „würde“ mit dem Infinitiv.",
+  }

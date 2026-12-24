@@ -4,7 +4,7 @@ description: "Aus dem Präteritum den Konjunktiv II bilden und entscheiden, wann
 competencies: [konjunktiv-zwei]
 scope: >-
   Die Seite zeigt den Weg zum Konjunktiv II: Man nimmt das Präteritum, hängt ein „e“ an, wenn die Form noch keines
-  hat, und bei a, o, u starker Verben sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der
+  hat, und bei a, o, u starker Verben (sie ändern im Präteritum den Vokal) sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der
   Umlaut dazu: ich kam – ich käme, ich hatte – ich hätte. sollen und wollen bekommen keinen Umlaut. Ist die Form
   gleich dem Präteritum (ich spielte), nimmt man „würde“ und den Infinitiv. haben, sein und die Modalverben stehen
   meist in der eigenen Form. Typischer Fehler: „spielte“ als Konjunktiv verwenden, wenn es wie die Vergangenheit klingt.
@@ -17,21 +17,22 @@ blocks:
         text: |
           Mit dem **Konjunktiv II** sprichst du über etwas, das nur gedacht ist: „Ich **hätte** gern Ferien.“ Du
           baust ihn aus dem Präteritum. Probier zuerst: Wie heißt die Form, und ist sie vom Präteritum zu
-          unterscheiden?
+          unterscheiden? Sieht sie gleich aus, merkt man nicht, dass etwas nur gedacht ist. Dann wählst du eine
+          **Ersatzform**, also eine andere Form, an der man es erkennt.
       - type: vue-component
         id: k2-einstieg
         component: WortProbe
         props:
           probe: konjunktiv
-          art: k2
+          art: k2-start
           runde: 1
           formen: { data: konjunktiv-formen }
           texte: { data: konjunktiv-texte }
         examples:
           accepted:
-            - { answer: { "ergebnis": "ich wäre", "schluss": "eindeutig" }, seed: 1 }
+            - { answer: { ergebnis: "wir gäben", schluss: "eindeutig" }, seed: 1 }
           rejected:
-            - { answer: { "ergebnis": "ich wäre", "schluss": "gleich" }, seed: 1 }
+            - { answer: { ergebnis: "wir gäben", schluss: "gleich" }, seed: 1 }
   - type: section
     id: erklaerung
     title: Der Weg zur Form
@@ -41,6 +42,9 @@ blocks:
         explanation: Eine Verbform für Gedachtes, Gewünschtes und höflich Gefragtes. Man bildet sie aus dem Präteritum.
       - type: text
         text: |
+          Ein **starkes Verb** wechselt im Präteritum den Vokal und bekommt kein „-te“: kommen – kam, geben – gab.
+          Ein **schwaches Verb** bekommt „-te“: spielen – spielte.
+
           **Drei Schritte:** Nimm das Präteritum. Häng ein **e** an, wenn die Form noch keines hat. Setz einen
           **Umlaut**, wenn ein starkes Verb a, o oder u hat. Auch bei **haben, sein, werden, wissen, können, dürfen,
           müssen, mögen, bringen, denken** kommt er dazu. „sollen“ und „wollen“ bekommen keinen.
@@ -57,8 +61,10 @@ blocks:
       - type: text
         text: |
           Die letzte Zeile ist das Problem: „er spielte“ sieht genauso aus wie die Vergangenheit. Dann nimmt man die
-          **Ersatzform** „würde“ mit dem Infinitiv: „er **würde spielen**“. Dasselbe gilt für „wir gingen“:
-          „wir **würden gehen**“. Bei haben, sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“,
+          **Ersatzform** „würde“ mit dem Infinitiv: „er **würde spielen**“.
+
+          Achte auf die **Person** (ich, du, er, wir, sie): „ich ging“ wird zu „ich **ginge**“, das ist anders. Aber
+          „wir gingen“ bleibt „wir gingen“. Bei „wir“ und „sie“ (mehrere) nimmst du dann „wir **würden gehen**“. Bei haben, sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“,
           „könnte“, auch „sollte“).
   - type: section
     id: merke
@@ -86,9 +92,24 @@ blocks:
           texte: { data: konjunktiv-texte }
         examples:
           accepted:
-            - { answer: { "ergebnis": "sie kauften", "schluss": "gleich" }, seed: 2 }
+            - { answer: { ergebnis: "sie kauften", schluss: "gleich", ersatz: "sie würden kaufen" }, seed: 2 }
           rejected:
-            - { answer: { "ergebnis": "sie kauften", "schluss": "eindeutig" }, seed: 2 }
+            - { answer: { ergebnis: "sie kauften", schluss: "eindeutig" }, seed: 2 }
+      - type: vue-component
+        id: k2-eigen
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k2
+          runde: 3
+          eingabe: true
+          formen: { data: konjunktiv-formen }
+          texte: { data: konjunktiv-texte }
+        examples:
+          accepted:
+            - { answer: { ergebnis: "er lachte", schluss: "gleich", ersatz: "er würde lachen" }, seed: 3 }
+          rejected:
+            - { answer: { ergebnis: "er lachte", schluss: "eindeutig" }, seed: 3 }
       - type: single-choice
         id: welche-wuerde
         text: "Welcher Satz braucht „würde“, damit man den Gedanken erkennt?"
@@ -101,7 +122,7 @@ blocks:
             info: "„spielten“ ist gleich dem Präteritum: „wir würden spielen“."
           - text: "Wenn ich frei hätte, … ich lange. (schlafen)"
             correct: false
-            info: "Bilde die Form aus „ich schlief“ mit Umlaut und e: Sieht sie wie die Vergangenheit aus?"
+            info: "Bilde die Form aus „ich schlief“ und häng ein e an. Sieht sie wie die Vergangenheit aus?"
         explanation: "Ersatz ist nötig, wenn die Form wie das Präteritum aussieht."
       - type: single-choice
         id: wuerde-wirkung

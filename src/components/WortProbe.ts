@@ -4,7 +4,8 @@
 // lernapps/app-templates. Kopien nennen diese Herkunft. Neue Proben kommen als neuer Zweig in `probeBauen` dazu;
 // Props `probe`, `plaene`, `woerter`, die Antwort { ergebnis, schluss } und die Kernproben bleiben.
 // Erweiterung E04 (Konjunktiv): probe „konjunktiv“ nimmt keine Baupläne, sondern Datensätze (`formen`): Form wählen,
-// Schluss „eindeutig“ oder „gleich dem Indikativ, also Ersatzform“.
+// Schluss „eindeutig“ oder „gleich dem Indikativ, also Ersatzform“. Bei „gleich“ wählt das Kind danach die Ersatzform;
+// mit `eingabe` schreibt es die Form selbst, statt sie zu wählen.
 //
 // Ein Wort in seinem Satz (aus dem Satzbaukasten, K-15) und eine Probe. Das Kind führt die Probe aus (ergebnis)
 // und zieht den Schluss (schluss). check vergleicht mit dem Satz, reason zeigt die richtig ausgeführte Probe.
@@ -31,6 +32,8 @@ export interface Props extends Daten {
   formen?: KonjForm[] | undefined;
   art?: string | undefined;
   runde?: number | undefined;
+  /** Nur konjunktiv: die Form selbst schreiben statt wählen. */
+  eingabe?: boolean | undefined;
   /** Welche Wortarten befragt werden dürfen; ohne: je nach Probe. */
   woerter?: string[] | undefined;
   /** Die Schlüsse zur Wahl (Wortarten); ohne: je nach Probe. */
@@ -51,9 +54,14 @@ export interface KonjForm {
   /** Die Indikativform derselben Person: Präsens (k1) oder Präteritum (k2). */
   vergleich: string;
   konj: string;
+  /** Alle richtigen Schreibungen beim Selberschreiben („du kämest“, „du kämst“). */
+  gilt: string[];
   ablenker: string[];
-  /** Nur bedeutsam, wenn `konj` gleich `vergleich` ist. */
+  /** Die Ersatzform; nur bedeutsam, wenn `konj` gleich `vergleich` ist. */
   ersatz: string;
+  /** Konjunktiv II und Indikativ Präsens: Angebote bei der Wahl der Ersatzform. */
+  kii: string;
+  praesens: string;
 }
 export interface Task {
   probe: string;
@@ -73,13 +81,24 @@ export interface Task {
   hinweis: string;
   /** Der Satz wird klein geschrieben gezeigt. */
   klein?: boolean;
+  /** Konjunktiv: Die Form wird geschrieben; `gilt` sind die richtigen Schreibungen ohne Pronomen. */
+  eingabe?: boolean;
+  gilt?: string[];
+  pronomen?: string;
+  /** Konjunktiv: die Angebote für die Ersatzform und die richtige (nur beim Schluss „gleich“). */
+  ersatzformen?: Option[];
+  ersatz?: string;
   /** Sonderfall: Die Steigerungsprobe gelingt, das Wort ist trotzdem ein Adverb. */
   adverbSteigerbar?: boolean;
 }
 export interface Answer {
   ergebnis: string;
   schluss: string;
+  /** Nur konjunktiv, bei „gleich“ oder „trotzdem Ersatzform“. */
+  ersatz?: string;
 }
+/** Die Schlüsse, nach denen noch die Ersatzform gefragt wird. */
+export const mitErsatz = (schluss: string) => schluss === "gleich" || schluss === "doppelt";
 
 const STANDARD: Record<string, { woerter: string[]; schluesse: string[] }> = {
   artikel: { woerter: ["nomen", "verb", "adjektiv", "adverb"], schluesse: ["nomen", "verb", "adjektiv", "adverb"] },
@@ -150,6 +169,29 @@ export function generate(seed: number, d: Props): Task {
   throw new Error(`WortProbe: kein Wort für die Probe ${d.probe}`);
 }
 
+const WUERDE: Record<string, string> = { ich: "würde", du: "würdest", wir: "würden" };
+const WERDEN: Record<string, string> = { ich: "werde", du: "wirst", er: "wird", wir: "werden" };
+
+/** „würde“-Form und Futur zu Person und Infinitiv. */
+function umschreibungen(f: KonjForm): { pronomen: string; wuerde: string; futur: string } {
+  const pronomen = f.person.split(" ")[0] ?? "";
+  const mehrere = f.person.includes("mehrere");
+  const wuerde = mehrere ? "würden" : (WUERDE[pronomen] ?? "würde");
+  const werden = mehrere ? "werden" : (WERDEN[pronomen] ?? "wird");
+  return { pronomen, wuerde: `${pronomen} ${wuerde} ${f.inf}`, futur: `${pronomen} ${werden} ${f.inf}` };
+}
+
+/** Eine geschriebene Form ohne Satzzeichen, Großschreibung und das richtige Pronomen davor. */
+export function nurVerb(eingabe: string, pronomen: string): string {
+  const woerter = eingabe
+    .toLowerCase()
+    .replace(/[„“".!?,]/g, " ")
+    .trim()
+    .split(/\s+/);
+  if (woerter.length > 1 && woerter[0] === pronomen) woerter.shift();
+  return woerter.join(" ");
+}
+
 /** Erst „gleich“ oder „eindeutig“ wählen, dann die Form: So kommen beide Schlüsse oft genug dran. */
 function konjunktivAufgabe(seed: number, d: Props): Task {
   const t = (id: string, werte: Record<string, string> = {}) => text(d, id, werte);
@@ -170,20 +212,30 @@ function konjunktivAufgabe(seed: number, d: Props): Task {
     if (markiert.length === 0 && wort.replace(/^„/, "") === f.stelle) markiert = [i];
   });
   const werte = { inf: f.inf, person: f.person, konj: f.konj, vergleich: f.vergleich, ersatz: f.ersatz };
-  const ergebnisse = [f.konj, ...f.ablenker].map((x) => ({ id: x, text: x }));
+  const kind = f.art.startsWith("k2") ? "k2" : "k1";
+  const { pronomen, wuerde, futur } = umschreibungen(f);
+  const optionen = (formen: string[]) => [...new Set(formen)].slice(0, 4).map((x) => ({ id: x, text: x }));
+  // Immer dabei: die richtige Form, der Indikativ und die „würde“-Form.
+  const ergebnisse = optionen([f.konj, f.vergleich, wuerde, ...f.ablenker]);
+  const ersatzformen = optionen(
+    kind === "k1" ? [f.vergleich, f.kii, wuerde, futur] : [f.vergleich, f.praesens, wuerde, futur],
+  );
   return {
     probe: d.probe,
     satz: { woerter, luecken } as unknown as Satz,
     wort: markiert[0] ?? 0,
     markiert,
-    auftrag: t("auftrag.probe.konjunktiv"),
-    frage: t(`frage.probe.${f.art}`, werte),
-    ergebnisse: mische(ergebnisse, seed),
+    auftrag: t(d.eingabe ? "auftrag.eingabe" : "auftrag.probe.konjunktiv"),
+    frage: t(`frage.probe.${kind}`, werte),
+    ergebnisse: d.eingabe ? [] : mische(ergebnisse, seed),
     schluesse: ["eindeutig", "gleich", "doppelt"].map((s) => ({ id: s, text: t(`schluss.${s}`) })),
     ergebnis: f.konj,
     schluss: gleich(f) ? "gleich" : "eindeutig",
     erklaerung: t(`ergebnis.konjunktiv.${gleich(f) ? "gleich" : "eindeutig"}`, werte),
-    hinweis: t(`hinweis.probe.${f.art}`, werte),
+    hinweis: t(`hinweis.probe.${kind}`, werte),
+    ersatzformen: mische(ersatzformen, seed + 1),
+    ...(gleich(f) ? { ersatz: f.ersatz } : {}),
+    ...(d.eingabe ? { eingabe: true, pronomen, gilt: f.gilt.map((g) => nurVerb(g, pronomen)) } : {}),
   };
 }
 
@@ -313,12 +365,20 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
   };
 }
 
+const formStimmt = (task: Task, ergebnis: string) =>
+  task.eingabe ? (task.gilt ?? []).includes(nurVerb(ergebnis, task.pronomen ?? "")) : ergebnis === task.ergebnis;
+
 export function check(task: Task, answer: Answer | undefined): boolean {
-  return !!answer && answer.ergebnis === task.ergebnis && answer.schluss === task.schluss;
+  if (!answer?.ergebnis) return false;
+  return (
+    formStimmt(task, answer.ergebnis) &&
+    answer.schluss === task.schluss &&
+    (task.ersatz === undefined || answer.ersatz === task.ersatz)
+  );
 }
 
 export function solution(task: Task): Answer {
-  return { ergebnis: task.ergebnis, schluss: task.schluss };
+  return { ergebnis: task.ergebnis, schluss: task.schluss, ...(task.ersatz ? { ersatz: task.ersatz } : {}) };
 }
 
 /** Eine falsche Antwort: richtige Probe, falscher Schluss. */
@@ -334,11 +394,13 @@ export function wrong(task: Task): Answer {
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props, "probe.fehlt");
   if (!answer.schluss) return text(props, "schluss.fehlt");
-  if (answer.ergebnis !== task.ergebnis) return task.hinweis;
+  if (!formStimmt(task, answer.ergebnis)) return task.hinweis;
   if (answer.schluss !== task.schluss) {
     if (task.adverbSteigerbar && answer.schluss === "adjektiv") return text(props, "hinweis.steigerung.adverb");
     return text(props, "schluss.falsch");
   }
+  if (task.ersatz !== undefined && answer.ersatz !== task.ersatz)
+    return text(props, answer.ersatz ? "ersatz.falsch" : "ersatz.fehlt");
   return undefined;
 }
 
@@ -361,17 +423,19 @@ export function satzMitMarke(task: Task): string {
 export function describe(task: Task, _props: Props, _lang: string): { task: string; solution: string } {
   const angebote = task.ergebnisse.map((o) => o.text).join(" · ");
   const schluesse = task.schluesse.map((o) => o.text).join(" · ");
-  const richtig = task.ergebnisse.find((o) => o.id === task.ergebnis)?.text ?? "";
+  const richtig = task.ergebnisse.find((o) => o.id === task.ergebnis)?.text ?? task.ergebnis;
   const schluss = task.schluesse.find((o) => o.id === task.schluss)?.text ?? "";
+  const ersatz = task.ersatzformen?.map((o) => o.text).join(" · ");
+  const nach = ersatz ? `\n\nBei „gleich“, Ersatzform: ${ersatz}` : "";
   return {
-    task: `${task.auftrag}\n\n${satzMitMarke(task)}\n\n${task.frage} (${angebote})\n\nSchluss: ${schluesse}`,
+    task: `${task.auftrag}\n\n${satzMitMarke(task)}\n\n${task.frage}${angebote ? ` (${angebote})` : ""}\n\nSchluss: ${schluesse}${nach}`,
     solution: `Probe: ${richtig}${/[?!.]$/.test(richtig) ? "" : "."} Schluss: ${schluss.replace(/\.$/, "")}. ${task.erklaerung}`,
   };
 }
 
 export const about = {
-  task: "Ein Satz mit einem markierten Wort. Das Kind macht eine Probe (Artikel davor, „ich“ davor, steigern, zwischen Artikel und Nomen beugen, nach dem Fall fragen oder den Konjunktiv bilden), wählt das Ergebnis der Probe und zieht dann den Schluss: die Wortart, den Fall oder ob die Konjunktivform eindeutig ist. Danach drückt es „Prüfen“.",
-  answer: "Zwei Wahlen: das Ergebnis der Probe und den Schluss daraus.",
+  task: "Ein Satz mit einem markierten Wort. Das Kind macht eine Probe (Artikel davor, „ich“ davor, steigern, zwischen Artikel und Nomen beugen, nach dem Fall fragen oder den Konjunktiv bilden), wählt das Ergebnis der Probe (eine Konjunktivform je nach Aufgabe auch selbst geschrieben) und zieht dann den Schluss: die Wortart, den Fall oder ob die Konjunktivform eindeutig ist. Ist sie gleich dem Indikativ, wählt es noch die Ersatzform. Danach drückt es „Prüfen“.",
+  answer: "Das Ergebnis der Probe, der Schluss daraus und beim Konjunktiv gegebenenfalls die Ersatzform.",
   correct: "Richtig, wenn das Ergebnis der Probe und der Schluss zum Wort im Satz passen.",
   mistakes: [
     "Die Probe falsch ausgeführt, zum Beispiel einen Artikel vor ein Verb gesetzt.",
