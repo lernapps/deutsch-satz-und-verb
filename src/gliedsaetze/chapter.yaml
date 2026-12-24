@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gliedsätze
+summary: |
+  Ein Nebensatz kann wie ein Satzglied arbeiten: als Angabe von Zeit oder Grund, als Subjekt oder als Objekt.
+pages: [wiederholung, adverbialsaetze, adverbiale-umformen, subjekt-objektsatz, satzglied-umformen]

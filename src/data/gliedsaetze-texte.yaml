@@ -1,0 +1,22 @@
+# Texte des SatzKarten-Modus `gliedsatz` (Kapitel Gliedsätze). Platzhalter in geschweiften Klammern füllt die Komponente.
+- { id: sk.unanswered.gliedsatz, text: Wähl zuerst ein Satzglied aus. }
+- {
+    id: sk.auftrag.gliedsatz,
+    text: "Welches Satzglied kann an die Stelle des markierten Gliedsatzes treten? Es muss auf dieselbe Frage antworten.",
+  }
+- { id: sk.gliedsatz.angebote, text: Satzglieder zur Wahl }
+- { id: sk.gliedsatz.satz, text: "Satz: „{satz}“" }
+- { id: sk.gliedsatz.loesung, text: "{satz}" }
+- { id: sk.ansage, text: "Der Satz heißt jetzt: {satz}" }
+- {
+    id: sk.gliedsatz.r.frage,
+    text: "„{angebot}“ antwortet auf eine andere Frage als der Gliedsatz. Stell zuerst die Frage zum Gliedsatz: Wer oder was? Wen oder was? Warum? Wann? Trotz welcher Umstände?",
+  }
+- {
+    id: sk.gliedsatz.r.fall,
+    text: "„{angebot}“ hat nicht den Fall, den die Stelle braucht. Frag: Wer oder was? Wen oder was? Wem? Achte auf den Artikel oder die Endung.",
+  }
+- {
+    id: sk.gliedsatz.r.sinn,
+    text: "„{angebot}“ passt in den Bau, sagt aber etwas anderes als der Gliedsatz. Lies den Gliedsatz noch einmal.",
+  }

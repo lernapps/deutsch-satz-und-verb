@@ -10,6 +10,7 @@ import * as attribut from "./SatzKartenAttribut.ts";
 import * as bauen from "./SatzKartenBauen.ts";
 import * as erweitern from "./SatzKartenErweitern.ts";
 import * as felder from "./SatzKartenFelder.ts";
+import * as gliedsatz from "./SatzKartenGliedsatz.ts";
 import * as pfosten from "./SatzKartenPfosten.ts";
 import * as rolle from "./SatzKartenRolle.ts";
 import * as satzart from "./SatzKartenSatzart.ts";
@@ -41,6 +42,10 @@ export interface Props extends KernProps {
   stelle?: string | undefined;
   /** felder: die Satzteile (src/data/saetze.yaml). */
   saetze?: felder.Satzteile[] | undefined;
+  /** gliedsatz: die Ersatzproben (src/data/gliedsaetze-ersatz.yaml). */
+  proben?: gliedsatz.Ersatzprobe[] | undefined;
+  /** gliedsatz: nur Datensätze dieser Art (adverbial, subjekt, objekt). */
+  art?: string | undefined;
   /** rolle, satzart: verdeckt zeigt den Pfosten erst nach „Prüfen“ (nur Anzeige). */
   pfosten?: string | undefined;
 }
@@ -55,7 +60,8 @@ export type Task =
   | pfosten.Aufgabe
   | bauen.Aufgabe
   | attribut.Aufgabe
-  | felder.Aufgabe;
+  | felder.Aufgabe
+  | gliedsatz.Aufgabe;
 export type Answer = number[];
 
 interface Modus {
@@ -83,6 +89,7 @@ const MODI: Record<string, Modus> = {
   bauen: bauen as unknown as Modus,
   attribut: attribut as unknown as Modus,
   felder: felder as unknown as Modus,
+  gliedsatz: gliedsatz as unknown as Modus,
 };
 
 function modus(name: string): Modus {
@@ -111,11 +118,11 @@ export const mistakes = (task: Task, _props: Props) => {
 };
 
 export const about = {
-  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe). Danach drückt es „Prüfen“.",
+  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe) oder wählt das Satzglied, das an die Stelle eines Gliedsatzes treten kann. Danach drückt es „Prüfen“.",
   answer:
-    "Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte.",
+    "Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte. Gliedsatz: ein Satzglied zur Wahl.",
   correct:
-    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten.",
+    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten. Gliedsatz: das Satzglied mit derselben Rolle, das auf dieselbe Frage antwortet.",
   mistakes: [
     "Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).",
     "Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.",
@@ -131,5 +138,6 @@ export const about = {
     "Feldermodell: das Partizip oder den Infinitiv nicht in die rechte Klammer gelegt oder die Klammerteile vertauscht.",
     "Feldermodell: zwei Karten ins Vorfeld gelegt; vor dem gebeugten Verb hat nur eine Karte Platz.",
     "Feldermodell: im Nebensatz das gebeugte Verb an die linke Stelle gelegt; dort steht die Konjunktion.",
+    "Ersatzprobe am Gliedsatz: ein Satzglied gewählt, das auf eine andere Frage antwortet, den falschen Fall hat oder etwas anderes sagt.",
   ],
 };

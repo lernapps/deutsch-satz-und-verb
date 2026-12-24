@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Subjekt und Objekt umformen
+description: "Aus einem Subjekt- oder Objektsatz ein Satzglied machen und umgekehrt."
+competencies: [subjektsatz-und-objektsatz]
+scope: >-
+  Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia
+  gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht
+  den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Vom Satzglied zum Gliedsatz
+    blocks:
+      - type: text
+        text: |
+          Ein Nomen kann oft einen ganzen Gliedsatz ersetzen. Probier es aus: Bau um.
+      - type: vue-component
+        id: so-einstieg
+        component: Umbau
+        props:
+          runde: 1
+          art: so-satz
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 3, 6, 5, 4], seed: 1 }
+          rejected:
+            - { answer: [4, 0, 3, 6, 5], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Beide Richtungen
+    blocks:
+      - type: text
+        text: |
+          **Vom Gliedsatz zum Satzglied:** Such das Verb oder Adjektiv im Gliedsatz und mach daraus ein **Nomen**.
+          „Dass Jonas **ankommt**, freut uns.“ → „**Jonas’ Ankunft** freut uns.“ Die Rolle bleibt: Subjekt.
+
+          **Vom Satzglied zum Gliedsatz:** Aus dem Nomen wird wieder ein gebeugtes Verb, das am Ende steht. Du
+          brauchst ein **Einleitungswort**: „dass“, „ob“ (ja oder nein ist offen), „wer“ (eine Person) oder „wann“
+          (ein Zeitpunkt).
+
+          Beispiel: „Ich sehe **den Fehler**.“ → „Ich sehe, **was falsch ist**.“
+
+          Gegenbeispiel: „Ich sehe den Fehler, **weil ich suche**.“ Dieser Gliedsatz nennt einen Grund. Er lässt sich nicht
+          in ein Objekt umbauen.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort.“ (Wen oder
+              was?), „Ich helfe **deinem** Freund.“ (Wem?)
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: so-glied-ueben
+        component: Umbau
+        props:
+          runde: 2
+          art: so-glied
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 3, 0], seed: 1 }
+          rejected:
+            - { answer: [0, 4, 5, 3], seed: 1 }
+      - type: vue-component
+        id: so-satz-ueben
+        component: Umbau
+        props:
+          runde: 3
+          art: so-satz
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 4, 3, 5], seed: 1 }
+          rejected:
+            - { answer: [5, 1, 4, 3], seed: 1 }
+      - type: single-choice
+        id: wann-ob
+        text: "Welcher Gliedsatz passt für „Ich frage nach Lenas Ankunftszeit.“, wenn du wissen willst, um wie viel Uhr sie ankommt?"
+        options:
+          - text: Ich frage, ob Lena ankommt.
+            correct: false
+            info: "„ob“ fragt nach Ja oder Nein, nicht nach der Uhrzeit."
+          - text: Ich frage, dass Lena ankommt.
+            correct: false
+            info: "Mit „dass“ fragt man nicht nach etwas Unbekanntem."
+          - text: Ich frage, wann Lena ankommt.
+            correct: true
+            info: "„wann“ fragt nach dem Zeitpunkt."
+        explanation: Das Einleitungswort zeigt, was du wissen willst.
+      - type: single-choice
+        id: fall-pruefen
+        text: "„Die Jury bewundert, wie mutig Sofia ist.“ Welcher Satz mit Satzglied ist richtig?"
+        options:
+          - text: Die Jury bewundert Sofias Mut.
+            correct: true
+            info: "„Wen oder was bewundert die Jury?“ Sofias Mut."
+          - text: Die Jury bewundert Sofia ist mutig.
+            correct: false
+            info: "Hier steht noch ein gebeugtes Verb, es ist kein Satzglied."
+          - text: Die Jury bewundert von Sofias Mut.
+            correct: false
+            info: "„bewundern“ verlangt ein Akkusativobjekt ohne „von“."
+        explanation: Das Satzglied übernimmt die Rolle des Gliedsatzes.
+      - type: single-choice
+        id: umform-wirkung-so
+        text: "In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat die Miete.“?"
+        options:
+          - text: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
+            correct: true
+            info: "Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar."
+          - text: Die zweite Fassung nennt einen Grund für die Miete.
+            correct: false
+            info: "Ein Grund wird in keiner Fassung genannt."
+          - text: Die zweite Fassung lässt offen, ob gezahlt wird.
+            correct: false
+            info: "Beide sagen, dass gezahlt wird."
+        explanation: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.
+      - type: vue-component
+        id: ersatzprobe-gemischt
+        component: SatzKarten
+        props:
+          runde: 5
+          modus: gliedsatz
+          proben: { data: gliedsaetze-ersatz }
+          texte: { data: gliedsaetze-texte }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: open-task
+        id: eigener-gliedsatz
+        task: "Schreib einen eigenen Satz mit einem Adverbialsatz (Grund, Zeit, Bedingung, Einräumung oder Zweck) und einen mit einem Subjekt- oder Objektsatz. Schreib zu jedem die Frage, die der Gliedsatz beantwortet. Bau dann einen der beiden so um, dass an der Stelle des Gliedsatzes ein Satzglied steht."
+        points:
+          - {
+              text: "Die Frage passt zur Bedeutung oder Rolle des Gliedsatzes.",
+              source: /gliedsaetze/adverbialsaetze/#erklaerung,
+            }
+          - {
+              text: "Subjekt- und Objektsatz beantworten „Wer oder was?“ oder „Wen oder was?“ und „Wem?“.",
+              source: /gliedsaetze/subjekt-objektsatz/#erklaerung,
+            }
+          - { text: "Im Gliedsatz steht das gebeugte Verb am Ende.", source: /gliedsaetze/adverbiale-umformen/#merke }
+          - {
+              text: "Das neue Satzglied antwortet auf dieselbe Frage.",
+              source: /gliedsaetze/adverbiale-umformen/#erklaerung,
+            }
+          - { text: "Zwischen Gliedsatz und Hauptsatz steht ein Komma.", kind: form }
+        solution: "Zum Beispiel: „Weil der Schnee so tief ist, gehen wir zu Fuß.“ (Warum?) und „Ich hoffe, dass du kommst.“ (Wen oder was?) Umbau: „Wegen des tiefen Schnees gehen wir zu Fuß.“"
+  - type: section
+    id: rueckblick
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du kannst ihn gegen ein Satzglied
+          tauschen. Im nächsten Kapitel werden Sätze noch kürzer: mit Infinitiv- und Partizipgruppen.

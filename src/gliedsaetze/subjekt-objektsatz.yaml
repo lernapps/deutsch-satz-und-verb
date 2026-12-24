@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Subjektsatz und Objektsatz
+description: "Erkennen, ob ein Gliedsatz als Subjekt oder als Objekt arbeitet, mit der Ersatzprobe."
+competencies: [subjektsatz-und-objektsatz]
+scope: >-
+  Die Seite zeigt Subjektsatz (Frage: Wer oder was?) und Objektsatz (Wen oder was? Wem?). Gliedsätze können mit dass, ob,
+  wer, was, wann, wie beginnen. Ersatzprobe: Ein Satzglied mit derselben Rolle tritt an die Stelle des Gliedsatzes. Das
+  Wort „es“ kann als Platzhalter für den nachgestellten Subjektsatz stehen. Beispiel: „Dass Mia hilft, freut alle.“ →
+  „Mias Hilfe freut alle.“ Typischer Fehler: jeden dass-Satz für einen Objektsatz halten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist der Nebensatz im Satz?
+    blocks:
+      - type: text
+        text: |
+          Ein Nebensatz kann auch die Aufgabe des **Subjekts** (wer oder was etwas tut oder ist) oder eines **Objekts**
+          (wen, was oder wem es betrifft) übernehmen. Probier zuerst: Ist es ein **Subjektsatz**, ein **Objektsatz**
+          oder ein **Adverbialsatz** wie auf der Seite davor?
+      - type: vue-component
+        id: rolle-einstieg
+        component: Einordnen
+        props:
+          runde: 1
+          art: rolle
+          saetze: { data: gliedsaetze-einordnen }
+          frage: Was ist der markierte Nebensatz?
+          kategorien: [Subjektsatz, Objektsatz, Adverbialsatz]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Adverbialsatz", seed: 1 }
+          rejected:
+            - { answer: "Subjektsatz", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Die Ersatzprobe
+    blocks:
+      - type: text
+        text: |
+          Ein **Subjektsatz** ist ein Gliedsatz, nach dem du mit „**Wer oder was?**“ fragst. Ein **Objektsatz** ist ein
+          Gliedsatz, nach dem du mit „**Wen oder was?**“ oder „**Wem?**“ fragst.
+
+          **Ersatzprobe:** Setz an die Stelle des Gliedsatzes ein Satzglied, das auf dieselbe Frage antwortet.
+      - type: table
+        caption: Ein Gliedsatz und sein Ersatz
+        header: [Satz mit Gliedsatz, mit Satzglied, Frage]
+        rows:
+          - ["Dass Mia hilft, freut alle.", "**Mias Hilfe** freut alle.", Wer oder was?]
+          - ["Ich höre, **dass Tom pfeift**.", "Ich höre **Toms Pfeifen**.", Wen oder was?]
+      - type: text
+        text: |
+          Oft steht der Subjektsatz **hinten**, und vorn steht der Platzhalter „**es**“: „**Es** ärgert Emma, **dass ihr
+          Rad fehlt**.“ Frag: „Wer oder was ärgert Emma?“ – „Dass ihr Rad fehlt.“ Beim Ersatz fällt „es“ weg: „Das
+          Fehlen ihres Rades ärgert Emma.“
+
+          Gegenbeispiel: „Emma sieht, **dass ihr Rad fehlt**.“ Wer oder was sieht? Emma. Der Gliedsatz antwortet auf
+          „Wen oder was sieht Emma?“: Er ist ein Objektsatz.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Satz mit „dass“ ist **nicht automatisch** ein Objektsatz. Frag mit dem Hauptsatz, und prüf, ob schon
+              ein Subjekt da ist.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: dass-rolle
+        text: "In welchem Satz ist der dass-Satz das Subjekt?"
+        options:
+          - text: Ben merkt, dass er friert.
+            correct: false
+            info: "„Ben“ ist schon Subjekt. Der dass-Satz antwortet auf „Wen oder was merkt Ben?“."
+          - text: Mich freut, dass Lina mitkommt.
+            correct: true
+            info: "„Wer oder was freut mich?“ Dass Lina mitkommt. „mich“ ist das Objekt."
+          - text: Oma sagt, dass der Kuchen fertig ist.
+            correct: false
+            info: "„Oma“ ist das Subjekt. Der dass-Satz ist das, was sie sagt."
+        explanation: Ein Subjektsatz antwortet auf „Wer oder was?“.
+      - type: vue-component
+        id: ersatzprobe-subjekt
+        component: SatzKarten
+        props:
+          runde: 2
+          modus: gliedsatz
+          art: subjekt
+          proben: { data: gliedsaetze-ersatz }
+          texte: { data: gliedsaetze-texte }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: vue-component
+        id: ersatzprobe-objekt
+        component: SatzKarten
+        props:
+          runde: 3
+          modus: gliedsatz
+          art: objekt
+          proben: { data: gliedsaetze-ersatz }
+          texte: { data: gliedsaetze-texte }
+        examples:
+          accepted:
+            - { answer: [1], seed: 1 }
+          rejected:
+            - { answer: [2], seed: 1 }
+      - type: vue-component
+        id: rolle-ueben
+        component: Einordnen
+        props:
+          runde: 4
+          art: rolle
+          saetze: { data: gliedsaetze-einordnen }
+          frage: Was ist der markierte Nebensatz?
+          kategorien: [Subjektsatz, Objektsatz, Adverbialsatz]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Objektsatz", seed: 1 }
+          rejected:
+            - { answer: "Subjektsatz", seed: 1 }
+      - type: matching
+        id: frage-zuordnen
+        text: "Mit welcher Frage fragst du nach dem Gliedsatz?"
+        pairs:
+          - { left: "Dass es hagelt, überrascht alle.", right: "Wer oder was überrascht alle?" }
+          - { left: "Mia ahnt, dass es hagelt.", right: "Wen oder was ahnt Mia?" }
+          - { left: "Die Trainerin gratuliert, wem ein Tor gelungen ist.", right: "Wem gratuliert die Trainerin?" }
+        explanation: "Die Frage enthält den Hauptsatz und zeigt die Rolle des Gliedsatzes."
+      - type: single-choice
+        id: es-wirkung
+        text: "„Es ist großartig, dass ihr alle gekommen seid.“ Warum wählt jemand „es“ vorn statt „Dass ihr alle gekommen seid, ist großartig.“?"
+        options:
+          - text: Die Freude steht zuerst, und der lange Gliedsatz kommt am Ende, wo man ihm gut folgen kann.
+            correct: true
+            info: "„es“ hält den Platz vorn frei, die Wertung kommt sofort."
+          - text: Mit „es“ wird aus dem Gliedsatz ein Objektsatz.
+            correct: false
+            info: "Er antwortet weiter auf „Wer oder was?“."
+          - text: Mit „es“ wird aus der Aussage eine Frage.
+            correct: false
+            info: "Beides sind Aussagen."
+        explanation: Die Stellung ändert die Betonung, nicht die Rolle des Gliedsatzes.
