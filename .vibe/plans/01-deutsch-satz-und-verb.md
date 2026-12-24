@@ -27,8 +27,12 @@ Kinder legen Sätze ins Feldermodell, bauen Sätze um und bilden Formen. So vers
 - Archetyp `explainer`, Format 2, `strand: deutsch/sprache`: Erklärseiten mit generierten Übungen; Auftrag (Issue lernapps/apps#1492).
 - Kein Alltagsanker, keine Geschichte: Die Sprache ist der Gegenstand (Issue, Überblick #488).
 - Branch `work`, nur Deutsch, keine Klassenstufe in App-Texten (Epic-Regeln).
+- `scope`: ja, in `src/app.yaml` und auf jeder Seite, weil die App offene Aufgaben hat.
+- Musterseite, Abweichung von K-04: Der Modus `felder` nimmt kuratierte Sätze (`src/data/saetze.yaml`) statt `baue`, weil Haupt- und Nebensatz zusammenpassen und die Verbformen stimmen müssen (guess).
 
 ## Notes
+
+Prüfung der Musterseite (Lernenden- und Fachprüfer, Unteragenten): behoben sind richtige Antworten, die als falsch galten, unerklärte Wörter, zu pauschale Sätze zu den Feldern, doppeldeutige und unpassende Kartensätze und zu leichte Weglassproben. Offen: Die Kartenaufgaben folgen oft demselben Muster (Ausbau mit dem Nachfeld in Kapitel 1 prüfen). Ungeprüft: grammis und Amtliches Regelwerk wurden nicht nachgeschlagen.
 
 Auftrag: lernapps/apps#1492; Regeln des Epics mit Nachträgen 1–5 (Spiegel: app-templates, Branch `konzepte/deutsch`, `docs/konzepte/epic/`). Creator-Rolle für Fachliches und Didaktik: Orchestrator-Session.
 
@@ -188,15 +192,15 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite felder/klammer: Satzbaukasten-Kopien, SatzbaukastenFelder, SatzKarten mit Modus felder, Daten, Seite mit Übungen und Tests
+- [x] Musterseite felder/klammer: Satzbaukasten-Kopien, SatzbaukastenFelder, SatzKarten mit Modus felder, Daten, Seite mit Übungen und Tests
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
