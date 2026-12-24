@@ -261,10 +261,20 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Gebaut sind alle sechs Kapitel; die Vorschau-PR nach `main` ist offen. Bestanden: Recherche, Plan, Musterseite (beantwortet von der Orchestrator-Sitzung). Veröffentlichen ist gemeldet, aber nicht freigegeben; nicht gemergt, nicht gelistet.
+Die Haken im Plan stehen nur bis Aufgabe 10. Die Aufgaben danach wurden gebaut, ohne sie einzeln abzuhaken. Das spätere Nachholen in einem Rutsch hat das Rechtesystem abgelehnt; die Freigabe dafür liegt beim Creator.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+0 Nachrichten eines Menschen in dieser Sitzung. Die Orchestrator-Sitzung antwortete an Stelle des Creators: Musterseite, Selbsteinschätzung behalten, neue Regeln prüfen, Kommaregel, Nacharbeit (Plan, generierte Runden, Abwechslung).
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Kapitel 2 bis 6 nutzen überwiegend geschriebene Sätze statt des Satzbaukastens, damit Haupt- und Nebensatz, Passiv und Konjunktiv zusammenpassen (geraten). Nachgeholt: je Kapitel eine generierte Runde aus Satzbausteinen.
+- Beim Umbau steht nur der Ausgangssatz über den Karten, nicht beide Feldermodelle (geraten).
+- Die Komponenten Einordnen, Umbau, Textfaden, Finden und Bausteine sowie die Modi `felder` und `gliedsatz` sind neu; der Modus `felder` bleibt laut Orchestrator in dieser App.
+- Prüfungen: Kind, Fachprüfer (zwei Runden) und zweimal ein Fable-Prüfer. Die letzten Korrekturen hat kein Prüfer mehr gelesen.
