@@ -204,7 +204,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Für alle Seiten: absurde Sätze nur ab und zu (etwa einer von sieben, Erklärbeispiele alltäglich); Kartenaufgaben abwechseln (Satzart, Länge des Vorfelds, rechte Klammer; letzte Runde mischt alles); auf jeder Seite eine Aufgabe zum Deuten; grammis und Regelwerk beim Bau nachprüfen.
-- [ ] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
+- [x] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
 - [ ] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
 - [ ] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
 - [ ] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)

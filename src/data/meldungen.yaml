@@ -665,3 +665,14 @@
 - { id: sk.felder.r.nachfeld, text: "„{karte}“: Schau, was hinter der rechten Klammer kommt. Dort steht das Nachfeld." }
 - { id: sk.felder.r.fehlt, text: "Leg alle Karten, die gefragt sind, in ein Feld." }
 - { id: sk.felder.loesung, text: "{liste}" }
+
+# Einordnen und Umbau
+- { id: ein.unanswered, text: Wähle zuerst eine Antwort. }
+- { id: ein.loesung, text: "{loesung}" }
+- { id: um.unanswered, text: Leg zuerst Karten in die Satzzeile. }
+- { id: um.ausgang, text: "Ausgangssatz: „{satz}“" }
+- { id: um.karten, text: "Karten: {karten}" }
+- { id: um.vorrat, text: Karten }
+- { id: um.reihe, text: Dein Satz }
+- { id: um.zurueck, text: Zurücksetzen }
+- { id: um.loesung, text: "{satz}" }
