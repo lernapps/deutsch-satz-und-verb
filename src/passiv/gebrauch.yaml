@@ -3,7 +3,7 @@ title: Wann Passiv?
 description: "Das Passiv verwenden, wenn der Täter unbekannt oder unwichtig ist, und merken, was es verschweigt."
 competencies: [aktiv-und-passiv]
 scope: >-
-  Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder
+  Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer handelt, wenn es nicht wichtig ist, oder
   wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv
   besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv
   sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft
@@ -23,17 +23,17 @@ blocks:
           art: gebrauch-start
           runde: 1
           kategorien:
-            - Man weiß nicht, wer es war
-            - Es ist nicht wichtig, wer es war
-            - Jemand will nicht sagen, wer es war
-          frage: Warum steht hier nicht, wer es war?
+            - Man weiß nicht, wer handelt
+            - Es ist nicht wichtig, wer handelt
+            - Jemand will nicht sagen, wer handelt
+          frage: Warum steht hier nicht, wer handelt?
           saetze: { data: passiv }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "Jemand will nicht sagen, wer es war", seed: 1 }
+            - { answer: "Jemand will nicht sagen, wer handelt", seed: 1 }
           rejected:
-            - { answer: "Man weiß nicht, wer es war", seed: 1 }
+            - { answer: "Man weiß nicht, wer handelt", seed: 1 }
   - type: section
     id: erklaerung
     title: Was das Passiv weglassen kann
@@ -43,7 +43,7 @@ blocks:
           Im Passiv muss nicht stehen, wer etwas tut. Mit „**von**“ kannst du es sagen: „Das Lied wird von unserer
           Klasse gesungen.“ Oft lässt man es weg:
 
-          - **Unbekannt:** „Im Park wurde eine Bank beschädigt.“ Niemand weiß, wer es war.
+          - **Unbekannt:** „Im Park wurde eine Bank beschädigt.“ Niemand weiß, wer handelt.
           - **Unwichtig:** „Die Pakete werden am Vormittag zugestellt.“ Es zählt, dass und wann sie kommen.
           - **Verschwiegen:** „Leider wurde deine Tasse zerbrochen.“ So klingt es, als wäre niemand schuld.
 
@@ -81,17 +81,17 @@ blocks:
           art: gebrauch
           runde: 2
           kategorien:
-            - Man weiß nicht, wer es war
-            - Es ist nicht wichtig, wer es war
-            - Jemand will nicht sagen, wer es war
-          frage: Warum steht hier nicht, wer es war?
+            - Man weiß nicht, wer handelt
+            - Es ist nicht wichtig, wer handelt
+            - Jemand will nicht sagen, wer handelt
+          frage: Warum steht hier nicht, wer handelt?
           saetze: { data: passiv }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "Jemand will nicht sagen, wer es war", seed: 1 }
+            - { answer: "Jemand will nicht sagen, wer handelt", seed: 1 }
           rejected:
-            - { answer: "Man weiß nicht, wer es war", seed: 1 }
+            - { answer: "Man weiß nicht, wer handelt", seed: 1 }
       - type: single-choice
         id: anleitung-anrede
         text: "In einer Anleitung wird aus „Zuerst faltest du den Karton.“ der Satz „Zuerst wird der Karton gefaltet.“ Was ändert sich für die Leserin?"
@@ -110,7 +110,7 @@ blocks:
         id: bericht-spielplatz
         text: "In einem Bericht steht: „Am Samstag wurde der neue Spielplatz eröffnet. Als Erste rutschte die Bürgermeisterin.“ Warum passt nur beim ersten Satz das Passiv so gut?"
         options:
-          - text: Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer es war.
+          - text: Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer handelt.
             correct: true
             info: "Im zweiten Satz ist die Person die eigentliche Nachricht."
           - text: Beim ersten Satz ist nicht sicher, ob der Spielplatz wirklich eröffnet wurde.
@@ -175,7 +175,7 @@ blocks:
             source: /passiv/umbauen/#erklaerung
           - text: Der Aktivsatz steht in derselben Zeit wie der Passivsatz (Präteritum).
             source: /passiv/zeitformen/#erklaerung
-          - text: Das Passiv lässt weg, wer es war. So klingt es, als wäre niemand verantwortlich.
+          - text: Das Passiv lässt weg, wer handelt. So klingt es, als wäre niemand verantwortlich.
             source: /passiv/gebrauch/#erklaerung
           - text: Ganze Sätze mit einer Begründung (weil …, damit …).
             kind: form

@@ -508,114 +508,158 @@
       },
     ]
   hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
-- id: "hund-zurueck"
-  art: "zurueck"
-  ausgang: "Der Hund wird von Lina gefüttert."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Lina", "füttert", "den Hund"]
-  ablenker: ["der Hund", "füttern", "wird"]
-  auch: [["den Hund", "füttert", "Lina"]]
-  klammer: ["füttert"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "ball"
-  art: "zurueck"
-  ausgang: "Der Ball wird von Emil geworfen."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Emil", "wirft", "den Ball"]
-  ablenker: ["der Ball", "werfen", "geworfen"]
-  auch: [["den Ball", "wirft", "Emil"]]
-  klammer: ["wirft"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "suppe"
-  art: "zurueck"
-  ausgang: "Die Suppe wird vom Koch gewürzt."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["der Koch", "würzt", "die Suppe"]
-  ablenker: ["den Koch", "würzen", "wird"]
-  auch: [["die Suppe", "würzt", "der Koch"]]
-  klammer: ["würzt"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "brief"
-  art: "zurueck"
-  ausgang: "Der Brief wird von Frau Weber geschrieben."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Frau Weber", "schreibt", "den Brief"]
-  ablenker: ["der Brief", "schreiben", "wird"]
-  auch: [["den Brief", "schreibt", "Frau Weber"]]
-  klammer: ["schreibt"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "karten"
-  art: "zurueck"
-  ausgang: "Die Fahrkarten werden vom Schaffner geprüft."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["der Schaffner", "prüft", "die Fahrkarten"]
-  ablenker: ["den Schaffner", "prüfen", "werden"]
-  auch: [["die Fahrkarten", "prüft", "der Schaffner"]]
-  klammer: ["prüft"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "rasen"
-  art: "zurueck"
-  ausgang: "Der Rasen wird von Herrn Yilmaz gemäht."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Herr Yilmaz", "mäht", "den Rasen"]
-  ablenker: ["Herrn Yilmaz", "der Rasen", "gemäht"]
-  auch: [["den Rasen", "mäht", "Herr Yilmaz"]]
-  klammer: ["mäht"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "turm"
-  art: "zurueck"
-  ausgang: "Der Turm wird von den Kindern gebaut."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["die Kinder", "bauen", "den Turm"]
-  ablenker: ["der Turm", "baut", "den Kindern"]
-  auch: [["den Turm", "bauen", "die Kinder"]]
-  klammer: ["bauen"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "apfel"
-  art: "zurueck"
-  ausgang: "Der Apfel wird von Mia geschält."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Mia", "schält", "den Apfel"]
-  ablenker: ["der Apfel", "schälen", "geschält"]
-  auch: [["den Apfel", "schält", "Mia"]]
-  klammer: ["schält"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "garten"
-  art: "zurueck"
-  ausgang: "Der Garten wird von unseren Nachbarn gepflegt."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["unsere Nachbarn", "pflegen", "den Garten"]
-  ablenker: ["der Garten", "pflegt", "unseren Nachbarn"]
-  auch: [["den Garten", "pflegen", "unsere Nachbarn"]]
-  klammer: ["pflegen"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "torte"
-  art: "zurueck"
-  ausgang: "Die Torte wird vom Bäcker verziert."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["der Bäcker", "verziert", "die Torte"]
-  ablenker: ["den Bäcker", "verzieren", "wird"]
-  auch: [["die Torte", "verziert", "der Bäcker"]]
-  klammer: ["verziert"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "koffer"
-  art: "zurueck"
-  ausgang: "Die Koffer werden vom Fahrer verladen."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["der Fahrer", "verlädt", "die Koffer"]
-  ablenker: ["den Fahrer", "verladen", "werden"]
-  auch: [["die Koffer", "verlädt", "der Fahrer"]]
-  klammer: ["verlädt"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
-- id: "teppich"
-  art: "zurueck"
-  ausgang: "Der Teppich wird von Tante Ida gesaugt."
-  auftrag: "Bau den Satz ins Aktiv um."
-  ziel: ["Tante Ida", "saugt", "den Teppich"]
-  ablenker: ["der Teppich", "saugen", "wird"]
-  auch: [["den Teppich", "saugt", "Tante Ida"]]
-  klammer: ["saugt"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: hund-zurueck
+  art: zurueck
+  ausgang: Der Hund wird von Lina gefüttert.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Lina, füttert, den Hund]
+  ablenker: [der Hund, füttern, wird]
+  auch:
+    - [den Hund, füttert, Lina]
+  klammer: [füttert]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - { karte: wird, meldung: "Mit „wird“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?" }
+- id: ball
+  art: zurueck
+  ausgang: Der Ball wird von Emil geworfen.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Emil, wirft, den Ball]
+  ablenker: [der Ball, werfen, geworfen]
+  auch:
+    - [den Ball, wirft, Emil]
+  klammer: [wirft]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+- id: suppe
+  art: zurueck
+  ausgang: Die Suppe wird vom Koch gewürzt.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Koch, würzt, die Suppe]
+  ablenker: [den Koch, würzen, wird]
+  auch:
+    - [die Suppe, würzt, der Koch]
+  klammer: [würzt]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - { karte: wird, meldung: "Mit „wird“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?" }
+- id: brief
+  art: zurueck
+  ausgang: Der Brief wird von Frau Weber geschrieben.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Frau Weber, schreibt, den Brief]
+  ablenker: [der Brief, schreiben, wird]
+  auch:
+    - [den Brief, schreibt, Frau Weber]
+  klammer: [schreibt]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - { karte: wird, meldung: "Mit „wird“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?" }
+- id: karten
+  art: zurueck
+  ausgang: Die Fahrkarten werden vom Schaffner geprüft.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Schaffner, prüft, die Fahrkarten]
+  ablenker: [den Schaffner, prüfen, werden]
+  auch:
+    - [die Fahrkarten, prüft, der Schaffner]
+  klammer: [prüft]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - {
+        karte: werden,
+        meldung: "Mit „werden“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?",
+      }
+- id: rasen
+  art: zurueck
+  ausgang: Der Rasen wird von Herrn Yilmaz gemäht.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Herr Yilmaz, mäht, den Rasen]
+  ablenker: [Herrn Yilmaz, der Rasen, gemäht]
+  auch:
+    - [den Rasen, mäht, Herr Yilmaz]
+  klammer: [mäht]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+- id: turm
+  art: zurueck
+  ausgang: Der Turm wird von den Kindern gebaut.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [die Kinder, bauen, den Turm]
+  ablenker: [der Turm, baut, den Kindern]
+  auch:
+    - [den Turm, bauen, die Kinder]
+  klammer: [bauen]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+- id: apfel
+  art: zurueck
+  ausgang: Der Apfel wird von Mia geschält.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Mia, schält, den Apfel]
+  ablenker: [der Apfel, schälen, geschält]
+  auch:
+    - [den Apfel, schält, Mia]
+  klammer: [schält]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+- id: garten
+  art: zurueck
+  ausgang: Der Garten wird von unseren Nachbarn gepflegt.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [unsere Nachbarn, pflegen, den Garten]
+  ablenker: [der Garten, pflegt, unseren Nachbarn]
+  auch:
+    - [den Garten, pflegen, unsere Nachbarn]
+  klammer: [pflegen]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+- id: torte
+  art: zurueck
+  ausgang: Die Torte wird vom Bäcker verziert.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Bäcker, verziert, die Torte]
+  ablenker: [den Bäcker, verzieren, wird]
+  auch:
+    - [die Torte, verziert, der Bäcker]
+  klammer: [verziert]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - { karte: wird, meldung: "Mit „wird“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?" }
+- id: koffer
+  art: zurueck
+  ausgang: Die Koffer werden vom Fahrer verladen.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Fahrer, verlädt, die Koffer]
+  ablenker: [den Fahrer, verladen, werden]
+  auch:
+    - [die Koffer, verlädt, der Fahrer]
+  klammer: [verlädt]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - {
+        karte: werden,
+        meldung: "Mit „werden“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?",
+      }
+- id: teppich
+  art: zurueck
+  ausgang: Der Teppich wird von Tante Ida gesaugt.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Tante Ida, saugt, den Teppich]
+  ablenker: [der Teppich, saugen, wird]
+  auch:
+    - [den Teppich, saugt, Tante Ida]
+  klammer: [saugt]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb
+    dazu passt."
+  fehler:
+    - { karte: wird, meldung: "Mit „wird“ und der Grundform wäre das Futur. In welcher Zeit steht der Ausgangssatz?" }
 - id: "s-mauer"
   art: "zeit-start"
   ausgang: "Der Maurer baute die Mauer."
@@ -1274,57 +1318,69 @@
       },
     ]
   hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
-- id: "a-hof"
-  art: "alles"
-  ausgang: "Der Hof ist von der Klasse gefegt worden."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["die Klasse", "hat", "den Hof", "gefegt"]
-  ablenker: ["der Hof", "ist", "haben"]
-  auch: [["den Hof", "hat", "die Klasse", "gefegt"]]
-  klammer: ["hat", "gefegt"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
-- id: "a-daecher"
-  art: "alles"
-  ausgang: "Die Dächer wurden vom Sturm beschädigt."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["der Sturm", "beschädigte", "die Dächer"]
-  ablenker: ["den Sturm", "beschädigten", "beschädigt"]
-  auch: [["die Dächer", "beschädigte", "der Sturm"]]
-  klammer: ["beschädigte"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
-- id: "a-suppe"
-  art: "alles"
-  ausgang: "Die Suppe war von Jonas gekocht worden."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["Jonas", "hatte", "die Suppe", "gekocht"]
-  ablenker: ["war", "hat", "worden"]
-  auch: [["die Suppe", "hatte", "Jonas", "gekocht"]]
-  klammer: ["hatte", "gekocht"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
-- id: "a-brief"
-  art: "alles"
-  ausgang: "Der Brief wird von den Eltern unterschrieben."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["die Eltern", "unterschreiben", "den Brief"]
-  ablenker: ["der Brief", "unterschreibt", "den Eltern"]
-  auch: [["den Brief", "unterschreiben", "die Eltern"]]
-  klammer: ["unterschreiben"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
-- id: "a-zaun"
-  art: "alles"
-  ausgang: "Der Zaun wurde von Opa repariert."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["Opa", "reparierte", "den Zaun"]
-  ablenker: ["der Zaun", "repariert", "wurde"]
-  auch: [["den Zaun", "reparierte", "Opa"]]
-  klammer: ["reparierte"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
-- id: "a-kisten"
-  art: "alles"
-  ausgang: "Die Kisten sind vom Fahrer gebracht worden."
-  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
-  ziel: ["der Fahrer", "hat", "die Kisten", "gebracht"]
-  ablenker: ["den Fahrer", "haben", "ist"]
-  auch: [["die Kisten", "hat", "der Fahrer", "gebracht"]]
-  klammer: ["hat", "gebracht"]
-  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: a-hof
+  art: alles
+  ausgang: Der Hof ist von der Klasse gefegt worden.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [die Klasse, hat, den Hof, gefegt]
+  ablenker: [der Hof, ist, haben]
+  auch:
+    - [den Hof, hat, die Klasse, gefegt]
+  klammer: [hat, gefegt]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.
+- id: a-daecher
+  art: alles
+  ausgang: Die Dächer wurden vom Sturm beschädigt.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Sturm, beschädigte, die Dächer]
+  ablenker: [den Sturm, beschädigten, beschädigt]
+  auch:
+    - [die Dächer, beschädigte, der Sturm]
+  klammer: [beschädigte]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.
+- id: a-suppe
+  art: alles
+  ausgang: Die Suppe war von Jonas gekocht worden.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Jonas, hatte, die Suppe, gekocht]
+  ablenker: [war, hat, worden]
+  auch:
+    - [die Suppe, hatte, Jonas, gekocht]
+  klammer: [hatte, gekocht]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.
+- id: a-brief
+  art: alles
+  ausgang: Der Brief wird von den Eltern unterschrieben.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [die Eltern, unterschreiben, den Brief]
+  ablenker: [der Brief, unterschreibt, den Eltern]
+  auch:
+    - [den Brief, unterschreiben, die Eltern]
+  klammer: [unterschreiben]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.
+- id: a-zaun
+  art: alles
+  ausgang: Der Zaun wurde von Opa repariert.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [Opa, reparierte, den Zaun]
+  ablenker: [der Zaun, repariert, wurde]
+  auch:
+    - [den Zaun, reparierte, Opa]
+  klammer: [reparierte]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.
+- id: a-kisten
+  art: alles
+  ausgang: Die Kisten sind vom Fahrer gebracht worden.
+  auftrag: Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich.
+  ziel: [der Fahrer, hat, die Kisten, gebracht]
+  ablenker: [den Fahrer, haben, ist]
+  auch:
+    - [die Kisten, hat, der Fahrer, gebracht]
+  klammer: [hat, gebracht]
+  hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
+    Verb zum Subjekt passt.

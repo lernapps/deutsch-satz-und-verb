@@ -562,6 +562,7 @@
   kii: "sie bliebe"
   praesens: "sie bleibt"
 - id: er-spielen2
+  schwach: true
   art: k2
   satz: "Jonas spielte jeden Tag Gitarre."
   stelle: "spielte"
@@ -575,6 +576,7 @@
   kii: "er spielte"
   praesens: "er spielt"
 - id: pl-kaufen2
+  schwach: true
   art: k2
   satz: "Die Eltern kauften ein Zelt."
   stelle: "kauften"
@@ -614,6 +616,7 @@
   kii: "wir blieben"
   praesens: "wir bleiben"
 - id: er-lachen2
+  schwach: true
   art: k2
   satz: "Opa lachte laut."
   stelle: "lachte"
@@ -887,6 +890,7 @@
   kii: "ich flöge"
   praesens: "ich fliege"
 - id: t-spielen
+  schwach: true
   art: k2-start
   satz: "Er spielte im Orchester."
   stelle: "spielte"
@@ -900,6 +904,7 @@
   kii: "er spielte"
   praesens: "er spielt"
 - id: t-malen
+  schwach: true
   art: k2-start
   satz: "Mira malte ein Schiff."
   stelle: "malte"
@@ -926,6 +931,7 @@
   kii: "wir gingen"
   praesens: "wir gehen"
 - id: t-lachen
+  schwach: true
   art: k2-start
   satz: "Wir lachten viel."
   stelle: "lachten"

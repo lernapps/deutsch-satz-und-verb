@@ -41,6 +41,7 @@ blocks:
           ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen. Stellst du die Karten um und
           prüfst, was zusammen vor das gebeugte Verb wandert, machst du die **Umstellprobe**. Das gebeugte Verb bleibt
           dabei an seinem Platz wie ein **Pfosten**.
+          Bei einer Frage mit Fragewort („Wann kommt Ben?“) steht das Fragewort im Vorfeld.
       - type: table
         caption: Derselbe Satz mit zwei verschiedenen Karten im Vorfeld
         header: [Vorfeld, links, Mittelfeld, rechts]

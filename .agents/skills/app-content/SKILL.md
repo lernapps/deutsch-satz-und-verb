@@ -147,3 +147,11 @@ Textdateien; Datensätze für `Einordnen`, `Umbau`, `Finden` und `fest` sorgfäl
 - Einstieg und Übung brauchen getrennte Datensätze, und die Vorräte groß genug, damit sich Sätze nicht schnell
   wiederholen.
 - Kommas, die nach dem Amtlichen Regelwerk freigestellt sind, muss `Umbau` in beiden Fassungen annehmen (`auch`).
+
+## Feinheiten bei Rückmeldungen
+
+- Einordnen: je Kategorie eine Meldung `ein.k.<Kategorie>` in `src/data/meldungen.yaml`; eine neue Kategorie braucht eine.
+- Finden mit Fehlersuche: Prop `suche: fehler` (Hilfe und Meldung sprechen dann von „falsch“).
+- Konjunktivformen regelmäßiger Verben: `schwach: true` (eigener Hinweis beim Konjunktiv II).
+- Umbau: Braucht eine Reihenfolge in `auch` mehr Kommas als `ziel`, legt die Komponente weitere Kommakarten dazu.
+- Finden-Daten: Ein Test prüft, dass `gesucht` und `fehler.teil` auf vorhandene Teile zeigen.

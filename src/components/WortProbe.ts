@@ -44,6 +44,8 @@ export interface Props extends Daten {
 export type Option = { id: string; text: string };
 /** Eine Verbform für die Konjunktivprobe (src/data/konjunktiv-formen.yaml). */
 export interface KonjForm {
+  /** Regelmäßiges Verb: eigener Hinweis beim Konjunktiv II. */
+  schwach?: boolean | undefined;
   id: string;
   art: string;
   satz: string;
@@ -232,7 +234,7 @@ function konjunktivAufgabe(seed: number, d: Props): Task {
     ergebnis: f.konj,
     schluss: gleich(f) ? "gleich" : "eindeutig",
     erklaerung: t(`ergebnis.konjunktiv.${gleich(f) ? "gleich" : "eindeutig"}`, werte),
-    hinweis: t(`hinweis.probe.${kind}`, werte),
+    hinweis: t(`hinweis.probe.${kind}${f.schwach && kind === "k2" ? "-schwach" : ""}`, werte),
     ersatzformen: mische(ersatzformen, seed + 1),
     ...(gleich(f) ? { ersatz: f.ersatz } : {}),
     ...(d.eingabe ? { eingabe: true, pronomen, gilt: f.gilt.map((g) => nurVerb(g, pronomen)) } : {}),
@@ -394,9 +396,15 @@ export function wrong(task: Task): Answer {
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props, "probe.fehlt");
   if (!answer.schluss) return text(props, "schluss.fehlt");
-  if (!formStimmt(task, answer.ergebnis)) return task.hinweis;
+  if (!formStimmt(task, answer.ergebnis)) {
+    const ohne = (s: string) => s.replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue");
+    const getippt = nurVerb(answer.ergebnis, task.pronomen ?? "");
+    const umlaut = task.eingabe && (task.gilt ?? []).some((g) => g !== getippt && ohne(g) === getippt);
+    return umlaut ? text(props, "eingabe.umlaut") : task.hinweis;
+  }
   if (answer.schluss !== task.schluss) {
     if (task.adverbSteigerbar && answer.schluss === "adjektiv") return text(props, "hinweis.steigerung.adverb");
+    if (answer.schluss === "doppelt" && task.schluss === "eindeutig") return text(props, "schluss.doppelt-falsch");
     return text(props, "schluss.falsch");
   }
   if (task.ersatz !== undefined && answer.ersatz !== task.ersatz)

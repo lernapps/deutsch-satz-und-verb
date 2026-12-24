@@ -130,6 +130,7 @@ blocks:
         props:
           saetze: { data: felder-finden }
           art: fehler
+          suche: fehler
           keine: true
           texte: { data: meldungen }
         examples:

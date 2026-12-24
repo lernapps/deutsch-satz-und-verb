@@ -25,6 +25,8 @@ export interface Props {
   runde?: number | undefined;
   /** Zeigt den Knopf „Nichts davon“. */
   keine?: boolean | undefined;
+  /** „fehler“: Gesucht ist, was falsch steht; Hilfe und Meldung sprechen dann davon. */
+  suche?: "fehler" | undefined;
   texte: { id: string; text: string }[];
 }
 export interface Aufgabe {
@@ -73,7 +75,10 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props, _la
   const zuviel = answer.filter((i) => !task.gesucht.includes(i));
   if (zuviel.length === 0) return mit("fi.r.fehlt");
   const eigene = task.fehler.find((f) => zuviel.includes(f.teil));
-  return eigene?.meldung ?? mit("fi.r.zuviel", { teil: task.teile[zuviel[0] as number] ?? "" });
+  return (
+    eigene?.meldung ??
+    mit(d.suche === "fehler" ? "fi.r.richtig-so" : "fi.r.zuviel", { teil: task.teile[zuviel[0] as number] ?? "" })
+  );
 }
 export const unanswered = (d: Props, _lang?: string) => t(d, "fi.unanswered");
 

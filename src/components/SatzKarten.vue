@@ -398,7 +398,9 @@ const zeigeKlammer = (k: number) => {
     tk.modus === "felder" &&
     tk.variante !== "klammer" &&
     tk.variante !== "nebensatz" &&
-    tk.verbteile.includes(k)
+    tk.verbteile.includes(k) &&
+    // Nur bei richtig liegenden Karten: Sonst wäre die Klammer nach dem ersten Prüfen verraten.
+    felderWahl.value[k] === tk.soll[k]
   );
 };
 
@@ -777,7 +779,9 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 
     <template v-else-if="task.modus === 'felder'">
       <p class="sk-satz">{{ t("sk.felder.satz", { satz: task.satz }) }}</p>
-      <p class="sk-hilfe">{{ t("sk.hilfe.felder") }}</p>
+      <p class="sk-hilfe">
+        {{ t("sk.hilfe.felder") }} <span class="sk-tasten">{{ t("sk.hilfe.felder.tasten") }}</span>
+      </p>
       <p class="sk-feld-name">{{ t("sk.felder.vorrat") }}</p>
       <ul class="sk-reihe sk-vorrat" :aria-label="t('sk.felder.vorrat')">
         <template v-for="(_, k) in task.karten" :key="k">
@@ -796,7 +800,15 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           </li>
         </template>
       </ul>
-      <div class="sk-felder">
+      <button
+        v-if="feldKarte !== undefined && (felderWahl[feldKarte] ?? -1) >= 0"
+        type="button"
+        class="sk-ablage sk-hierher"
+        @click="legeInFeld(feldKarte, -1)"
+      >
+        {{ t("sk.felder.hierher", { feld: t("sk.felder.vorrat") }) }}
+      </button>
+      <div class="sk-felder" :style="{ '--sk-spalten': felderSicht.length }">
         <section
           v-for="fi in felderSicht"
           :key="fi"
@@ -1136,7 +1148,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 }
 .sk-felder {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  grid-template-columns: repeat(var(--sk-spalten, 5), minmax(0, 1fr));
   gap: 0.4rem;
   margin: 0.5rem 0;
 }
@@ -1163,6 +1175,14 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 }
 .sk-klammer {
   border: 4px double var(--page-text);
+}
+.sk-gewaehlt .sk-etikett {
+  color: inherit;
+}
+@media (pointer: coarse) {
+  .sk-tasten {
+    display: none;
+  }
 }
 .sk-sr {
   position: absolute;

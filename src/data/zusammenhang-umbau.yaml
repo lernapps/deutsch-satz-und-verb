@@ -395,44 +395,33 @@
       ],
     hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
   }
-- {
-    id: "w8",
-    art: "anderes",
-    ausgang: "Nina füttert mit ihrer kleinen Schwester Enten. Sie jauchzt vor Freude.",
-    auftrag: "Gemeint ist die Schwester von Nina. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
-    ziel: ["die Kleine", "jauchzt", "vor Freude"],
-    ablenker: ["sie", "Nina", "die Große"],
-    auch: [["vor Freude", "jauchzt", "die Kleine"]],
-    klammer: ["jauchzt"],
-    fehler:
-      [
-        {
-          "karte": "Nina",
-          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
-        },
-        { "karte": "sie", "meldung": "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." },
-      ],
-    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
-  }
-- {
-    id: "w9",
-    art: "anderes",
-    ausgang: "Der Vater geht mit Emil ins Schwimmbad. Er bezahlt den Eintritt.",
-    auftrag: "Gemeint ist der Vater. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint.",
-    ziel: ["der Erwachsene", "bezahlt", "den Eintritt"],
-    ablenker: ["er", "Emil", "das Kind"],
-    auch: [["den Eintritt", "bezahlt", "der Erwachsene"]],
-    klammer: ["bezahlt"],
-    fehler:
-      [
-        {
-          "karte": "Emil",
-          "meldung": "Den Namen sollst du diesmal nicht nehmen. Such ein anderes Wort für diese Person.",
-        },
-        { "karte": "er", "meldung": "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." },
-      ],
-    hinweis: "Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?",
-  }
+- id: w8
+  art: anderes
+  ausgang: Nina füttert mit ihrer kleinen Schwester Enten. Sie jauchzt vor Freude.
+  auftrag: "Gemeint ist die Schwester von Nina. Sag das ohne „sie“ und ohne den Namen: Nimm ein Wort, das nur diese
+    Person meint."
+  ziel: [die Kleine, jauchzt, vor Freude]
+  ablenker: [sie, Nina, die Große]
+  auch:
+    - [vor Freude, jauchzt, die Kleine]
+  klammer: [jauchzt]
+  fehler:
+    - { karte: Nina, meldung: "Nina ist hier nicht gemeint. Wer ist es?" }
+    - { karte: sie, meldung: "„sie“ passt auf beide. Such ein Wort, das nur eine Person meint." }
+  hinweis: Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?
+- id: w9
+  art: anderes
+  ausgang: Der Vater geht mit Emil ins Schwimmbad. Er bezahlt den Eintritt.
+  auftrag: "Gemeint ist der Vater. Sag das ohne „er“ und ohne den Namen: Nimm ein Wort, das nur diese Person meint."
+  ziel: [der Erwachsene, bezahlt, den Eintritt]
+  ablenker: [er, Emil, das Kind]
+  auch:
+    - [den Eintritt, bezahlt, der Erwachsene]
+  klammer: [bezahlt]
+  fehler:
+    - { karte: Emil, meldung: "Emil ist hier nicht gemeint. Wer ist es?" }
+    - { karte: er, meldung: "„er“ passt auf beide. Such ein Wort, das nur eine Person meint." }
+  hinweis: Wer ist gemeint? Welches Wort sagt, was diese Person für die andere ist oder wie sie ist?
 - {
     id: "w10",
     art: "anderes",
@@ -500,16 +489,16 @@
     klammer: ["ruft", "an", "ist"],
     hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz sagt etwas über eine Person: Stell ihn nah an sie heran. Wo steht in ihm das Verb?",
   }
-- {
-    id: "r2",
-    art: "umstellen",
-    ausgang: "Lina trifft Sara. Sie hat einen Hund.",
-    auftrag: "Gemeint ist: Sara hat einen Hund. Mach aus beiden Sätzen einen, in dem das klar ist.",
-    ziel: ["Lina", "trifft", "Sara,", "die", "einen Hund", "hat"],
-    ablenker: ["sie", "der"],
-    klammer: ["trifft", "hat"],
-    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
-  }
+- id: r2
+  art: umstellen
+  ausgang: Lina trifft Sara. Sie hat einen Hund.
+  auftrag: "Gemeint ist: Sara hat einen Hund. Mach aus beiden Sätzen einen, in dem das klar ist."
+  ziel: [Lina, trifft, "Sara,", die, einen Hund, hat]
+  ablenker: [sie, der]
+  klammer: [trifft, hat]
+  hinweis: Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?
+  auch:
+    - ["Sara,", die, einen Hund, "hat,", trifft, Lina]
 - {
     id: "r3",
     art: "umstellen",

@@ -1,22 +1,30 @@
 # Umbauten des Kapitels Gliedsätze (Umbau). auch: alle weiteren richtigen Reihenfolgen.
-- id: "adv-einstieg-1"
-  art: "adv-einstieg"
-  ausgang: "Wegen des Regens fällt das Fest aus."
-  auftrag: "Mach aus „wegen des Regens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["das Fest", "fällt", "aus,", "weil", "es", "regnet"]
-  ablenker: ["denn", "regnen"]
+- id: adv-einstieg-1
+  art: adv-einstieg
+  ausgang: Wegen des Regens fällt das Fest aus.
+  auftrag: Mach aus „wegen des Regens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes.
+  ziel: [das Fest, fällt, "aus,", weil, es, regnet]
+  ablenker: [denn, regnen]
   auch: []
-  klammer: ["fällt", "aus", "regnet"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
-- id: "adv-einstieg-2"
-  art: "adv-einstieg"
-  ausgang: "Wegen des Windes wackelt das Zelt."
-  auftrag: "Mach aus „wegen des Windes“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["das Zelt", "wackelt,", "weil", "es", "windig", "ist"]
-  ablenker: ["denn", "sein"]
+  klammer: [fällt, aus, regnet]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
+  fehler:
+    - { karte: denn, meldung: Mit „denn“ wäre der Satz auch richtig. Nach „denn“ kommt aber ein Hauptsatz. Gesucht
+          ist ein Gliedsatz. }
+- id: adv-einstieg-2
+  art: adv-einstieg
+  ausgang: Wegen des Windes wackelt das Zelt.
+  auftrag: Mach aus „wegen des Windes“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes.
+  ziel: [das Zelt, "wackelt,", weil, es, windig, ist]
+  ablenker: [denn, sein]
   auch: []
-  klammer: ["wackelt", "ist"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
+  klammer: [wackelt, ist]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
+  fehler:
+    - { karte: denn, meldung: Mit „denn“ wäre der Satz auch richtig. Nach „denn“ kommt aber ein Hauptsatz. Gesucht
+          ist ein Gliedsatz. }
 - id: "adv-einstieg-3"
   art: "adv-einstieg"
   ausgang: "Trotz des Nebels fährt Papa los."
@@ -53,15 +61,17 @@
   auch: []
   klammer: ["schneit", "tragen"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
-- id: "adv-einstieg-7"
-  art: "adv-einstieg"
-  ausgang: "Wegen seines Hustens bleibt Ben im Bett."
-  auftrag: "Mach aus „wegen seines Hustens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["Ben", "bleibt", "im Bett,", "weil", "er", "hustet"]
-  ablenker: ["wegen", "husten"]
-  auch: [["er", "bleibt", "im Bett,", "weil", "Ben", "hustet"], ["im Bett", "bleibt", "Ben,", "weil", "er", "hustet"]]
-  klammer: ["bleibt", "hustet"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
+- id: adv-einstieg-7
+  art: adv-einstieg
+  ausgang: Wegen seines Hustens bleibt Ben im Bett.
+  auftrag: Mach aus „wegen seines Hustens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes.
+  ziel: [Ben, bleibt, "im Bett,", weil, er, hustet]
+  ablenker: [wegen, husten]
+  auch:
+    - [im Bett, bleibt, "Ben,", weil, er, hustet]
+  klammer: [bleibt, hustet]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
 - id: "adv-einstieg-8"
   art: "adv-einstieg"
   ausgang: "Trotz der Kälte badet Oma im See."
@@ -134,19 +144,17 @@
   auch: []
   klammer: ["friert", "streut"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
-- id: "adv-satz-4"
-  art: "adv-satz"
-  ausgang: "Mia geht zum Trainieren in die Halle."
-  auftrag: "Mach aus „zum Trainieren“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["Mia", "geht", "in die Halle,", "damit", "sie", "trainieren", "kann"]
-  ablenker: ["um", "können"]
+- id: adv-satz-4
+  art: adv-satz
+  ausgang: Mia geht zum Trainieren in die Halle.
+  auftrag: Mach aus „zum Trainieren“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes.
+  ziel: [Mia, geht, "in die Halle,", damit, sie, trainieren, kann]
+  ablenker: [um, können]
   auch:
-    [
-      ["sie", "geht", "in die Halle,", "damit", "Mia", "trainieren", "kann"],
-      ["in die Halle", "geht", "Mia,", "damit", "sie", "trainieren", "kann"],
-    ]
-  klammer: ["geht", "trainieren", "kann"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
+    - [in die Halle, geht, "Mia,", damit, sie, trainieren, kann]
+  klammer: [geht, trainieren, kann]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
 - id: "adv-satz-5"
   art: "adv-satz"
   ausgang: "Vor dem Schlafen liest Oma ein Buch."
@@ -156,15 +164,20 @@
   auch: [["bevor", "sie", "schläft,", "liest", "Oma", "ein Buch"]]
   klammer: ["schläft", "liest"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
-- id: "adv-satz-6"
-  art: "adv-satz"
-  ausgang: "Wegen seiner Angst klettert Ben nicht."
-  auftrag: "Mach aus „wegen seiner Angst“ einen Gliedsatz. Er steht vorn."
-  ziel: ["weil", "er", "Angst", "hat,", "klettert", "Ben", "nicht"]
-  ablenker: ["denn", "haben"]
-  auch: [["weil", "Ben", "Angst", "hat,", "klettert", "er", "nicht"]]
-  klammer: ["hat", "klettert"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
+- id: adv-satz-6
+  art: adv-satz
+  ausgang: Wegen seiner Angst klettert Ben nicht.
+  auftrag: Mach aus „wegen seiner Angst“ einen Gliedsatz. Er steht vorn.
+  ziel: [weil, er, Angst, "hat,", klettert, Ben, nicht]
+  ablenker: [denn, haben]
+  auch:
+    - [weil, Ben, Angst, "hat,", klettert, er, nicht]
+  klammer: [hat, klettert]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
+  fehler:
+    - { karte: denn, meldung: Mit „denn“ wäre der Satz auch richtig. Nach „denn“ kommt aber ein Hauptsatz. Gesucht
+          ist ein Gliedsatz. }
 - id: "adv-satz-7"
   art: "adv-satz"
   ausgang: "Trotz ihrer Erkältung singt Sofia."
@@ -201,19 +214,17 @@
   auch: [["seit", "Lina", "umgezogen", "ist,", "fährt", "sie", "mit dem Bus"]]
   klammer: ["umgezogen", "ist", "fährt"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
-- id: "adv-satz-11"
-  art: "adv-satz"
-  ausgang: "Zum Wachwerden trinkt Papa Kaffee."
-  auftrag: "Mach aus „zum Wachwerden“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["Papa", "trinkt", "Kaffee,", "damit", "er", "wach", "wird"]
-  ablenker: ["um", "werden"]
+- id: adv-satz-11
+  art: adv-satz
+  ausgang: Zum Wachwerden trinkt Papa Kaffee.
+  auftrag: Mach aus „zum Wachwerden“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes.
+  ziel: [Papa, trinkt, "Kaffee,", damit, er, wach, wird]
+  ablenker: [um, werden]
   auch:
-    [
-      ["er", "trinkt", "Kaffee,", "damit", "Papa", "wach", "wird"],
-      ["Kaffee", "trinkt", "Papa,", "damit", "er", "wach", "wird"],
-    ]
-  klammer: ["trinkt", "wird"]
-  hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
+    - [Kaffee, trinkt, "Papa,", damit, er, wach, wird]
+  klammer: [trinkt, wird]
+  hinweis: Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn,
+    kommt danach sofort das gebeugte Verb des Hauptsatzes.
 - id: "adv-satz-12"
   art: "adv-satz"
   ausgang: "Trotz seines Hungers wartet der Hund."

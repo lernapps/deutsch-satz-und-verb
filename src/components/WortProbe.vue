@@ -27,6 +27,7 @@ const props = defineProps<{
     ersatz: string;
     kii: string;
     praesens: string;
+    schwach?: boolean;
   }[];
   /** Nur konjunktiv: die Form selbst schreiben. */
   eingabe?: boolean;

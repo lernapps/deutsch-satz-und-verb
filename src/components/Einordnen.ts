@@ -60,8 +60,12 @@ export function generate(seed: number, d: Props): Aufgabe {
 export const check = (task: Aufgabe, answer: Antwort | undefined): boolean => answer === task.loesung;
 export const solution = (task: Aufgabe): Antwort => task.loesung;
 export const wrong = (task: Aufgabe): Antwort => task.kategorien.find((k) => k !== task.loesung) ?? "";
-export const reason = (task: Aufgabe, answer: Antwort | undefined, _d: Props, _lang?: string): string | undefined =>
-  answer === undefined || check(task, answer) ? undefined : task.hinweis;
+// Je gewählter Kategorie eine eigene Frage (`ein.k.<Kategorie>`), davor die Probe des Satzes.
+export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props, _lang?: string): string | undefined {
+  if (answer === undefined || check(task, answer)) return undefined;
+  const eigene = d.texte.find((x) => x.id === `ein.k.${answer}`)?.text;
+  return eigene ? `${eigene} ${task.hinweis}` : task.hinweis;
+}
 export const unanswered = (d: Props, _lang?: string) => t(d, "ein.unanswered");
 
 const markiert = (task: Aufgabe) => `${task.vor}**${task.stelle}**${task.nach}`;

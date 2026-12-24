@@ -19,6 +19,7 @@ const props = defineProps<{
   art?: string;
   runde?: number;
   keine?: boolean;
+  suche?: "fehler";
   texte: { id: string; text: string }[];
   checked?: boolean;
 }>();
@@ -46,7 +47,7 @@ const istKeine = computed(() => wahl.value?.length === 0);
 <template>
   <div class="finden">
     <p class="fi-auftrag">{{ task.auftrag }}</p>
-    <p class="fi-hilfe">{{ t(props, "fi.hilfe") }}</p>
+    <p class="fi-hilfe">{{ t(props, props.suche === "fehler" ? "fi.hilfe.fehler" : "fi.hilfe") }}</p>
     <div class="fi-teile" role="group" :aria-label="t(props, 'fi.name')">
       <button
         v-for="(teil, i) in task.teile"

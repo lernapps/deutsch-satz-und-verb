@@ -251,15 +251,19 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
   const text = (i: number) => task.einheiten[i]?.text ?? "";
   // Ein Nebensatz: als Variante, oder ein fester Satz mit dem gebeugten Verb in der rechten Klammer.
   const nebensatz = task.variante === "nebensatz" || (task.variante === "fest" && task.soll[task.finit] === RK);
+  // Im Nebensatz spricht die Meldung nur den ersten Fehler an: Die ganze Regel wäre schon die Lösung.
+  if (nebensatz) {
+    const i = falsch.findIndex((f) => f);
+    const id = i === task.finit ? "finit" : task.verbteile.includes(i) ? "verb" : task.soll[i] === LK ? "konj" : "rest";
+    return t(d, `sk.felder.r.neben-${id}`, { karte: text(i) });
+  }
   if (task.verbteile.some((i) => falsch[i])) {
-    if (nebensatz) return t(d, "sk.felder.r.neben-klammer");
     const infinit = task.verbteile.find((i) => i !== task.finit && answer[i] === LK);
     return infinit !== undefined
       ? t(d, "sk.felder.r.klammer-infinit", { wort: text(infinit) })
       : t(d, "sk.felder.r.klammer-finite");
   }
   const zuviel = falsch.findIndex((f, i) => f && !task.verbteile.includes(i) && (answer[i] === LK || answer[i] === RK));
-  if (nebensatz) return t(d, "sk.felder.r.neben-klammer");
   if (zuviel >= 0) return t(d, "sk.felder.r.klammer-zuviel", { karte: text(zuviel) });
   if (task.variante === "klammer" && !task.verbteile.some((i) => falsch[i])) {
     const i = falsch.findIndex((f) => f);

@@ -83,6 +83,13 @@ export function zerlege(text: string): Wort[] {
     });
 }
 
+// Am Satzanfang sind auch diese Wörter groß, aber keine Nomen.
+const KEINE_NOMEN = new Set(
+  "am an auf aus bei da dann das dem den der des die ein eine einen einem einer er es im in ins mit nach sie um und vom von vor zu zum zur".split(
+    " ",
+  ),
+);
+
 const modusVon = (a: Faden): Props["modus"] => (a.luecken ? "luecken" : a.angebote ? "wahl" : "bezug");
 export const passende = (d: Props): Faden[] =>
   d.aufgaben.filter((a) => modusVon(a) === d.modus && (d.art === undefined || a.art === d.art));
@@ -182,7 +189,8 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props, _la
   }
   const getippt = task.woerter[Number(answer)]?.wort ?? "";
   const satzanfang = Number(answer) === 0 || /[.!?]/.test(task.woerter[Number(answer) - 1]?.nach ?? "");
-  const id = !satzanfang && /^[a-zäöü]/.test(getippt) ? "tf.r.kein-nomen" : "tf.r.bezug";
+  const keinNomen = (!satzanfang && /^[a-zäöü]/.test(getippt)) || KEINE_NOMEN.has(getippt.toLowerCase());
+  const id = keinNomen ? "tf.r.kein-nomen" : "tf.r.bezug";
   return `${t(d, id, { getippt, wort: task.marke })} ${task.hinweis}`;
 }
 export const unanswered = (d: Props, _lang?: string) => t(d, `tf.unanswered.${d.modus}`);

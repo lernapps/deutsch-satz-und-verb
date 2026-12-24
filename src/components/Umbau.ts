@@ -60,6 +60,10 @@ export function generate(seed: number, d: Props): Aufgabe {
   const s = z.wahl(pool);
   const ziel = teile(s.ziel);
   const karten = [...ziel, ...teile(s.ablenker)];
+  // Braucht eine weitere richtige Reihenfolge mehr Kommas, liegen auch die Karten dafür da.
+  const kommas = (l: string[]) => l.filter((k) => k === ",").length;
+  const loesungen = [ziel, ...(s.auch ?? []).map(teile)];
+  for (let i = kommas(karten); i < Math.max(...loesungen.map(kommas)); i++) karten.push(",");
   for (let i = karten.length - 1; i > 0; i--) {
     const j = z.ganz(i + 1);
     [karten[i], karten[j]] = [karten[j] as string, karten[i] as string];
@@ -70,7 +74,7 @@ export function generate(seed: number, d: Props): Aufgabe {
     ausgang: s.ausgang,
     auftrag: s.auftrag,
     karten,
-    loesungen: [ziel, ...(s.auch ?? []).map(teile)],
+    loesungen,
     ende: s.ende ?? ".",
     hinweis: s.hinweis,
     klammer: (s.klammer ?? []).map(ohneKomma),

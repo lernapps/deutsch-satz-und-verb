@@ -112,9 +112,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 3, 4, 5, 6, 7, 8], seed: 1 }
+            - { answer: [2, 3, 4, 5, 6, 7], seed: 1 }
           rejected:
-            - { answer: [0, 2, 3, 4, 5, 6, 7, 8], seed: 1 }
+            - { answer: [0, 2, 3, 4, 5, 6, 7], seed: 1 }
       - type: vue-component
         id: bedeutung-ueben
         component: Einordnen

@@ -433,7 +433,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  absurd: 0.05
+  absurd: 0
   glieder:
     - {
         rolle: adverbiale,

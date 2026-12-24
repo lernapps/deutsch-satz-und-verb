@@ -141,9 +141,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 0, 5, 8, 7, 6, 2], seed: 1 }
+            - { answer: [2, 0, 1, 6, 4, 8, 7], seed: 1 }
           rejected:
-            - { answer: [2, 1, 0, 5, 8, 7, 6], seed: 1 }
+            - { answer: [7, 2, 0, 1, 6, 4, 8], seed: 1 }
       - type: single-choice
         id: dessen-wirkung
         text: "„Ben ruft Jan und seinen Bruder an.“ wird zu „Ben ruft Jan und dessen Bruder an.“ Was ändert sich für die Leserin?"

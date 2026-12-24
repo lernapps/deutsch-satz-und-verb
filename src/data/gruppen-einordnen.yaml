@@ -18,8 +18,8 @@
 - {
     id: "gruppe-3",
     art: "gruppe",
-    satz: "Sofia spart, damit sie ein Rad kaufen kann.",
-    stelle: "damit sie ein Rad kaufen kann",
+    satz: "Sofia spart, damit sie ins Kino gehen kann.",
+    stelle: "damit sie ins Kino gehen kann",
     loesung: "Nebensatz",
     hinweis: "Steht im markierten Teil ein gebeugtes Verb? Wenn nicht: Gehört er fest zu „will“, „muss“, „braucht“ oder „scheint“?",
   }
@@ -114,8 +114,8 @@
 - {
     id: "umbaubar-3",
     art: "umbaubar",
-    satz: "Sofia spart, damit sie ein Rad kaufen kann.",
-    stelle: "damit sie ein Rad kaufen kann",
+    satz: "Sofia spart, damit sie ins Kino gehen kann.",
+    stelle: "damit sie ins Kino gehen kann",
     loesung: "ja, mit „um … zu“",
     hinweis: "Vergleiche: Wer handelt im Hauptsatz, wer im Nebensatz? Und womit beginnt der Nebensatz?",
   }

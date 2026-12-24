@@ -30,6 +30,15 @@
 - { id: schluss.eindeutig, text: "Anders als der Indikativ: eindeutig, ich nehme diese Form." }
 - { id: schluss.gleich, text: "Gleich dem Indikativ: also nehme ich eine Ersatzform." }
 - { id: schluss.doppelt, text: "Anders als der Indikativ: trotzdem nehme ich eine Ersatzform." }
+- {
+    id: hinweis.probe.k2-schwach,
+    text: "„{inf}“ ist ein regelmäßiges Verb: Sein Konjunktiv II sieht genauso aus wie das Präteritum. Ein Umlaut kommt nicht dazu.",
+  }
+- {
+    id: schluss.doppelt-falsch,
+    text: "Stimmt, die Form ist anders als der Indikativ. Brauchst du dann noch eine Ersatzform?",
+  }
+- { id: eingabe.umlaut, text: "Schreib den Umlaut: ä, ö oder ü, nicht „ae“, „oe“, „ue“." }
 - { id: auftrag.eingabe, text: "Schreib die Form selbst. Vergleich sie dann mit dem Indikativ." }
 - { id: eingabe.name, text: Deine Form }
 - { id: ersatz.titel, text: "3. Die Ersatzform" }

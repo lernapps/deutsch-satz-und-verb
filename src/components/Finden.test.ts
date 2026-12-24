@@ -74,3 +74,15 @@ test("Meldungen je Fehler", () => {
   expect(reason(task, [], props)).toContain("gehört etwas dazu");
   expect(check(task, undefined)).toBe(false);
 });
+
+test("Finden-Daten: jede gesuchte oder gemeldete Nummer zeigt auf ein Teil", () => {
+  const dateien = import.meta.glob("../data/*-finden.yaml", { query: "?raw", import: "default", eager: true });
+  expect(Object.keys(dateien).length).toBeGreaterThanOrEqual(4);
+  for (const [datei, roh] of Object.entries(dateien)) {
+    for (const s of parse(roh as string) as Props["saetze"]) {
+      for (const i of [...s.gesucht, ...(s.fehler ?? []).map((f) => f.teil)]) {
+        expect(s.teile[i], `${datei} ${s.id}: ${i}`).toBeDefined();
+      }
+    }
+  }
+});

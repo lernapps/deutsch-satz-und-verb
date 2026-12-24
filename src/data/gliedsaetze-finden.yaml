@@ -52,12 +52,12 @@
   gesucht: [0, 1, 2]
   auftrag: "Tippe alle Wörter des Adverbialsatzes an."
   hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
-- id: "adv-9"
-  art: "adv"
-  teile: ["Jonas", "spart,", "damit", "er", "ein", "Rad", "kaufen", "kann."]
-  gesucht: [2, 3, 4, 5, 6, 7, 8]
-  auftrag: "Tippe alle Wörter des Adverbialsatzes an."
-  hinweis: "Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor."
+- id: adv-9
+  art: adv
+  teile: [Jonas, "spart,", damit, er, ein, Rad, kaufen, kann.]
+  gesucht: [2, 3, 4, 5, 6, 7]
+  auftrag: Tippe alle Wörter des Adverbialsatzes an.
+  hinweis: Such ein gebeugtes Verb, das am Ende eines Teilsatzes steht, und das Einleitungswort davor.
 - id: "adv-10"
   art: "adv"
   teile: ["Sofia", "lacht", "laut,", "und", "alle", "lachen", "mit."]
