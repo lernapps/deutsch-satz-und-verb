@@ -24,7 +24,7 @@ const props = defineProps<{
   rollen?: string[];
   /** ersetzen: pronomen (Standard) oder fragewort. @verbatim */
   ersatz?: string;
-  /** satzart: erkennen (Standard) oder umbauen; felder: klammer, alle, leer, nebensatz, gefuege, gemischt. @verbatim */
+  /** satzart: erkennen (Standard) oder umbauen; felder: klammer, alle, leer, nebensatz, gefuege, gemischt, fest. @verbatim */
   variante?: string;
   /** gliedsatz: die Ersatzproben (src/data/gliedsaetze-ersatz.yaml). */
   proben?: {
@@ -37,8 +37,16 @@ const props = defineProps<{
     falsch: string[];
     grund: string[];
   }[];
-  /** gliedsatz: nur Datensätze dieser Art (adverbial, subjekt, objekt). @verbatim */
+  /** gliedsatz, felder „fest“: nur Datensätze dieser Art. @verbatim */
   art?: string;
+  /** felder „fest“: fest vorgegebene Sätze, jede Karte mit ihrem Feld. */
+  feste?: {
+    id: string;
+    art?: string;
+    teile: { text: string; feld: number; verb?: boolean; finit?: boolean }[];
+    ende?: string;
+    auftrag?: string;
+  }[];
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];
   /** rolle, erweitern: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */

@@ -16,6 +16,8 @@ const props = defineProps<{
     auch?: string[][];
     ende?: string;
     hinweis: string;
+    klammer?: string[];
+    fehler?: { karte: string; meldung: string }[];
   }[];
   art?: string;
   runde?: number;

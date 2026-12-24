@@ -1,6 +1,6 @@
 // Umbau (neu in lernapps/deutsch-satz-und-verb, lernapps/apps#1492): einen Satz nach Auftrag neu aus Karten bauen.
 // Aufgaben als Datensätze in src/data/: Zielkarten in richtiger Reihenfolge, Ablenker, die übrig bleiben, und weitere
-// richtige Reihenfolgen. `check` nimmt jede davon; die Meldung zeigt nur den Ausgangssatz, nie das Ziel.
+// richtige Reihenfolgen. `check` nimmt jede davon; die Meldung nennt den Fehlertyp, nie das Ziel.
 import { zufall } from "./Satzbaukasten.ts";
 import { t } from "./SatzKartenKern.ts";
 
@@ -19,6 +19,10 @@ export interface Umbauten {
   ende?: string | undefined;
   /** Wohin schauen? Verrät die Lösung nicht. */
   hinweis: string;
+  /** Die Verbkarten des Zielsatzes (ohne Komma): Steht eine davon falsch, nennt die Meldung die Satzklammer. */
+  klammer?: string[] | undefined;
+  /** Eigene Meldungen zu Ablenkern (statt „… brauchst du nicht“). */
+  fehler?: { karte: string; meldung: string }[] | undefined;
 }
 export interface Props {
   seed?: number | undefined;
@@ -35,6 +39,8 @@ export interface Aufgabe {
   loesungen: string[][];
   ende: string;
   hinweis: string;
+  klammer: string[];
+  fehler: { karte: string; meldung: string }[];
 }
 /** Die gelegten Karten als Indizes in `karten`. */
 export type Antwort = number[];
@@ -42,6 +48,8 @@ export type Antwort = number[];
 // Ein Komma an einer Karte verriete, womit ein Teilsatz endet: Es wird eine eigene Karte, die das Kind legt.
 const teile = (folge: string[]) =>
   folge.flatMap((k) => (k.length > 1 && k.endsWith(",") ? [k.slice(0, -1), ","] : [k]));
+
+const ohneKomma = (k: string) => (k.length > 1 && k.endsWith(",") ? k.slice(0, -1) : k);
 
 const gross = (s: string) => (s ? (s[0] ?? "").toUpperCase() + s.slice(1) : s);
 export const alsSatz = (karten: string[], ende: string) => gross(karten.join(" ").replaceAll(" ,", ",")) + ende;
@@ -65,6 +73,8 @@ export function generate(seed: number, d: Props): Aufgabe {
     loesungen: [ziel, ...(s.auch ?? []).map(teile)],
     ende: s.ende ?? ".",
     hinweis: s.hinweis,
+    klammer: (s.klammer ?? []).map(ohneKomma),
+    fehler: (s.fehler ?? []).map((f) => ({ karte: ohneKomma(f.karte), meldung: f.meldung })),
   };
 }
 
@@ -93,11 +103,46 @@ export function wrong(task: Aufgabe): Antwort {
   return check(task, w) ? l.slice(1) : w;
 }
 
+/** Die Karten aus `a`, die `b` nicht (oder nicht so oft) enthält. */
+function uebrig(a: string[], b: string[]): string[] {
+  const rest = [...b];
+  return a.filter((k) => {
+    const i = rest.indexOf(k);
+    if (i < 0) return true;
+    rest.splice(i, 1);
+    return false;
+  });
+}
+/** Die erste Stelle, an der sich zwei Folgen unterscheiden. */
+const abweichung = (a: string[], b: string[]) => {
+  const i = a.findIndex((k, j) => k !== b[j]);
+  return i < 0 ? a.length : i;
+};
+
+// Die Meldung richtet sich nach dem Fehler: Komma, Ablenker, fehlende Karte, Reihenfolge (mit Klammer beim Verb). Sie
+// nennt nur Karten, die das Kind selbst gelegt hat, nie die richtige.
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props, _lang?: string): string | undefined {
   if (!Array.isArray(answer) || check(task, answer)) return undefined;
-  const ohne = (folge: string[]) => folge.filter((k) => k !== ",").join("|");
-  if (task.loesungen.some((l) => ohne(l) === ohne(gelegt(task, answer)))) return t(d, "um.komma-fehlt");
-  return `${task.hinweis} ${t(d, "um.ausgang", { satz: task.ausgang })}`;
+  const ohne = (folge: string[]) => folge.filter((k) => k !== ",");
+  const meine = ohne(gelegt(task, answer));
+  const loesungen = task.loesungen.map(ohne);
+  if (loesungen.some((l) => l.join("|") === meine.join("|"))) return t(d, "um.komma-fehlt");
+  // Verglichen wird mit der richtigen Reihenfolge, die der Antwort am nächsten ist.
+  const naehe = (l: string[]) => [uebrig(meine, l).length, uebrig(l, meine).length, -abweichung(meine, l)];
+  const beste = [...loesungen].sort((a, b) => {
+    const [x, y] = [naehe(a), naehe(b)];
+    return x.map((v, i) => v - (y[i] ?? 0)).find((v) => v !== 0) ?? 0;
+  })[0] as string[];
+  const zuviel = uebrig(meine, beste);
+  if (zuviel.length > 0) {
+    const eigene = task.fehler.find((f) => zuviel.includes(f.karte));
+    return eigene?.meldung ?? `${t(d, "um.r.ablenker", { karte: zuviel[0] as string })} ${task.hinweis}`;
+  }
+  if (uebrig(beste, meine).length > 0) return `${t(d, "um.r.fehlt")} ${task.hinweis}`;
+  const i = abweichung(meine, beste);
+  const karte = meine[i] as string;
+  const verb = task.klammer.includes(karte) || task.klammer.includes(beste[i] as string);
+  return `${t(d, verb ? "um.r.klammer" : "um.r.reihenfolge", { karte })} ${task.hinweis}`;
 }
 export const unanswered = (d: Props, _lang?: string) => t(d, "um.unanswered");
 export const describe = (task: Aufgabe, d: Props, _lang?: string) => ({

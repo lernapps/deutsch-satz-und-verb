@@ -1,6 +1,10 @@
 # Texte der Komponente Textfaden (Kapitel Textzusammenhang). tf.w.<wort>: Meldung, wenn dieses Wort falsch gewählt ist.
 - { id: tf.auftrag.bezug, text: "Worauf bezieht sich das markierte Wort „{wort}“? Tippe das Bezugswort im Text an." }
 - { id: tf.auftrag.wahl, text: Was passt in die Lücke? }
+- { id: tf.auftrag.luecken, text: Was passt in jede Lücke? }
+- { id: tf.name.luecke, text: "Lücke {nr}" }
+- { id: tf.unanswered.luecken, text: Füll zuerst jede Lücke. }
+- { id: tf.r.luecke, text: "Lücke {nr} passt noch nicht." }
 - { id: tf.name.text, text: Text zum Antippen }
 - { id: tf.name.angebote, text: Angebote }
 - { id: tf.unanswered.bezug, text: Tippe zuerst ein Wort im Text an. }

@@ -676,6 +676,26 @@
 - { id: um.komma, text: "Komma ," }
 - { id: um.komma-hinweis, text: "Setz auch das Komma: Es ist eine eigene Karte." }
 - { id: um.komma-fehlt, text: "Die Wörter stehen richtig. Ein Komma fehlt oder steht falsch: Wo endet ein Teilsatz?" }
+- { id: um.r.ablenker, text: "„{karte}“ brauchst du in diesem Satz nicht." }
+- { id: um.r.fehlt, text: "Es fehlt noch mindestens eine Karte. Lies den Auftrag noch einmal." }
+- { id: um.r.reihenfolge, text: "„{karte}“ ist die erste Karte, die noch nicht an der richtigen Stelle steht." }
+- {
+    id: um.r.klammer,
+    text: "„{karte}“ ist die erste Karte, die noch nicht an der richtigen Stelle steht. Denk an die Satzklammer: Wo steht das gebeugte Verb, wo stehen die anderen Verbteile? Im Nebensatz stehen alle am Ende.",
+  }
 - { id: um.reihe, text: Dein Satz }
 - { id: um.zurueck, text: Zurücksetzen }
 - { id: um.loesung, text: "{satz}" }
+
+# Finden (Teile antippen)
+- { id: fi.hilfe, text: "Tippe jedes Teil an, das dazugehört. Noch einmal antippen nimmt die Markierung weg." }
+- { id: fi.hilfe.keine, text: "Gehört nichts dazu, wähle „Nichts davon“." }
+- { id: fi.name, text: Teile }
+- { id: fi.keine, text: Nichts davon }
+- { id: fi.zurueck, text: Zurücksetzen }
+- { id: fi.teile, text: "Teile: {teile}" }
+- { id: fi.unanswered, text: Tippe zuerst etwas an. }
+- { id: fi.r.keine, text: "Schau noch einmal: Hier gehört etwas dazu." }
+- { id: fi.r.zuviel, text: "„{teil}“ gehört nicht dazu." }
+- { id: fi.r.fehlt, text: "Was du angetippt hast, stimmt. Es fehlt noch etwas." }
+- { id: fi.loesung, text: "Gesucht: {loesung}" }

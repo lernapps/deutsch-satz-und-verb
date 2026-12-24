@@ -7,6 +7,7 @@
     ziel: ["Emma", "joggt,", "um", "fit", "zu bleiben"],
     ablenker: ["damit", "sie", "bleibt"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["joggt"],
   }
 - {
     id: "inf-bauen-2",
@@ -16,6 +17,7 @@
     ziel: ["Lina", "hofft,", "das Spiel", "zu gewinnen"],
     ablenker: ["dass", "sie", "gewinnt"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["hofft"],
   }
 - {
     id: "inf-bauen-3",
@@ -25,6 +27,7 @@
     ziel: ["Ben", "geht,", "ohne", "sich", "zu verabschieden"],
     ablenker: ["dass", "er", "verabschiedet"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["geht"],
   }
 - {
     id: "inf-bauen-4",
@@ -34,6 +37,7 @@
     ziel: ["Mia", "spielt", "draußen,", "anstatt", "zu lernen"],
     ablenker: ["dass", "sie", "lernt"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["spielt"],
   }
 - {
     id: "inf-bauen-5",
@@ -43,6 +47,7 @@
     ziel: ["Noah", "verspricht,", "pünktlich", "zu kommen"],
     ablenker: ["dass", "er", "kommt"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["verspricht"],
   }
 - {
     id: "inf-bauen-6",
@@ -52,6 +57,7 @@
     ziel: ["Sofia", "spart,", "um", "ein Rad", "zu kaufen"],
     ablenker: ["damit", "sie", "kann"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["spart"],
   }
 - {
     id: "inf-bauen-7",
@@ -61,6 +67,7 @@
     ziel: ["der Pinguin", "übt,", "um", "besser", "zu tanzen"],
     ablenker: ["damit", "er", "tanzt"],
     hinweis: "Die Gruppe hat kein Subjekt und kein gebeugtes Verb. Welche Wörter des Nebensatzes fallen weg, und wo steht „zu“?",
+    klammer: ["übt"],
   }
 - {
     id: "inf-ns-1",
@@ -70,6 +77,7 @@
     ziel: ["Tom", "übt,", "damit", "er", "besser", "wird"],
     ablenker: ["um", "zu werden", "werden"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["übt", "wird"],
   }
 - {
     id: "inf-ns-2",
@@ -79,6 +87,7 @@
     ziel: ["Jana", "rennt,", "damit", "sie", "den Bus", "erwischt"],
     ablenker: ["um", "zu erwischen", "erwischen"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["rennt", "erwischt"],
   }
 - {
     id: "inf-ns-3",
@@ -88,6 +97,7 @@
     ziel: ["Emma", "stellt", "den Wecker,", "damit", "sie", "pünktlich", "aufsteht"],
     ablenker: ["um", "aufzustehen", "steht"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["stellt", "aufsteht"],
   }
 - {
     id: "inf-ns-4",
@@ -97,6 +107,7 @@
     ziel: ["Paul", "schleicht", "in die Küche,", "ohne", "dass", "er", "das Licht", "anmacht"],
     ablenker: ["anzumachen", "macht"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["schleicht", "anmacht"],
   }
 - {
     id: "inf-ns-5",
@@ -106,6 +117,7 @@
     ziel: ["Finn", "sieht", "fern,", "anstatt", "dass", "er", "schläft"],
     ablenker: ["zu schlafen", "damit"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["sieht", "fern", "schläft"],
   }
 - {
     id: "inf-ns-6",
@@ -115,6 +127,7 @@
     ziel: ["Nele", "hofft,", "dass", "sie", "bald", "wieder", "tanzt"],
     ablenker: ["zu tanzen", "damit"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["hofft", "tanzt"],
   }
 - {
     id: "inf-ns-7",
@@ -124,6 +137,7 @@
     ziel: ["Ali", "freut", "sich,", "dass", "er", "Oma", "besucht"],
     ablenker: ["zu besuchen", "damit"],
     hinweis: "Der Nebensatz braucht eine Konjunktion, ein eigenes Subjekt und ein gebeugtes Verb. Wo steht das gebeugte Verb im Nebensatz?",
+    klammer: ["freut", "besucht"],
   }
 - {
     id: "part-bauen-1",
@@ -133,6 +147,7 @@
     ziel: ["laut", "singend,", "räumt", "Ole", "sein Zimmer", "auf"],
     ablenker: ["während", "er", "singt"],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["räumt", "auf"],
   }
 - {
     id: "part-bauen-2",
@@ -142,6 +157,7 @@
     ziel: ["vor Freude", "strahlend,", "erzählt", "Ida", "vom Sieg"],
     ablenker: ["während", "sie", "strahlt"],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["erzählt"],
   }
 - {
     id: "part-bauen-3",
@@ -151,6 +167,7 @@
     ziel: ["nichts Böses", "ahnend,", "öffnete", "Paul", "die Tür"],
     ablenker: ["weil", "er", "ahnte"],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["öffnete"],
   }
 - {
     id: "part-bauen-4",
@@ -160,6 +177,7 @@
     ziel: ["am Fenster", "sitzend,", "liest", "Nina", "ein Buch"],
     ablenker: ["während", "sie", "sitzt"],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["liest"],
   }
 - {
     id: "part-bauen-5",
@@ -169,6 +187,7 @@
     ziel: ["fröhlich", "pfeifend,", "kocht", "Opa", "eine Suppe"],
     ablenker: ["während", "er", "pfeift"],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["kocht"],
   }
 - {
     id: "part-bauen-6",
@@ -179,6 +198,7 @@
     ablenker: ["während", "sie", "kichern"],
     auch: [["leise", "kichernd,", "verstecken", "die Kinder", "sich", "hinter dem Sofa"]],
     hinweis: "Die Partizipgruppe hat keine Konjunktion, kein Subjekt und ein Partizip I. Sie füllt das Vorfeld: Was kommt direkt danach?",
+    klammer: ["verstecken"],
   }
 - {
     id: "part-ns-1",
@@ -188,6 +208,7 @@
     ziel: ["Mia", "kommt", "herein,", "während", "sie", "laut", "lacht"],
     ablenker: ["lachend", "lachen"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["kommt", "herein", "lacht"],
   }
 - {
     id: "part-ns-2",
@@ -197,6 +218,7 @@
     ziel: ["Oma", "gießt", "die Blumen,", "während", "sie", "vor sich hin", "summt"],
     ablenker: ["summend", "summen"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["gießt", "summt"],
   }
 - {
     id: "part-ns-3",
@@ -206,6 +228,7 @@
     ziel: ["Ben", "fährt", "zur Schule,", "während", "er", "ein Lied", "pfeift"],
     ablenker: ["pfeifend", "pfeifen"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["fährt", "pfeift"],
   }
 - {
     id: "part-ns-4",
@@ -215,6 +238,7 @@
     ziel: ["Lia", "holt", "die Zeitung,", "während", "sie", "auf einem Bein", "hüpft"],
     ablenker: ["hüpfend", "hüpfen"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["holt", "hüpft"],
   }
 - {
     id: "part-ns-5",
@@ -224,6 +248,7 @@
     ziel: ["Tim", "hört", "Musik,", "während", "er", "im Sessel", "liegt"],
     ablenker: ["liegend", "liegen"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["hört", "liegt"],
   }
 - {
     id: "part-ns-6",
@@ -233,4 +258,5 @@
     ziel: ["Tante Jo", "steigt", "in den Zug,", "während", "sie", "freundlich", "winkt"],
     ablenker: ["winkend", "winken"],
     hinweis: "Wer tut, was in der Gruppe steht? Der Nebensatz braucht dafür ein Pronomen, und sein gebeugtes Verb steht am Ende.",
+    klammer: ["steigt", "winkt"],
   }

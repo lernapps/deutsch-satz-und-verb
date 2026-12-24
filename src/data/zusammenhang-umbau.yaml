@@ -7,6 +7,7 @@
   ablenker: ["sie", "Lina"]
   auch:
     - ["einen neuen Hund", "hat", "Sara"]
+  klammer: ["hat"]
   hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
 - id: u2
   art: unklar
@@ -16,6 +17,7 @@
   ablenker: ["er", "der Vater"]
   auch:
     - ["gerade in Köln", "ist", "der Onkel"]
+  klammer: ["ist"]
   hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
 - id: u3
   art: unklar
@@ -25,6 +27,7 @@
   ablenker: ["er", "der Hund"]
   auch:
     - ["große Angst", "hat", "der Briefträger"]
+  klammer: ["hat"]
   hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
 - id: u4
   art: unklar
@@ -34,6 +37,7 @@
   ablenker: ["sie", "die Trainerin"]
   auch:
     - ["heute gut gehalten", "hat", "die Torhüterin"]
+  klammer: ["hat"]
   hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
 - id: u5
   art: unklar
@@ -43,6 +47,7 @@
   ablenker: ["es", "das Buch"]
   auch:
     - ["ganz neu", "ist", "das Tablet"]
+  klammer: ["ist"]
   hinweis: "Was ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt."
 - id: u6
   art: unklar
@@ -52,6 +57,7 @@
   ablenker: ["sie", "Mia"]
   auch:
     - ["vom Teig", "nascht", "die Mutter"]
+  klammer: ["nascht"]
   hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
 - id: u7
   art: unklar
@@ -61,6 +67,7 @@
   ablenker: ["er", "Tim"]
   auch:
     - ["Ole", "lacht", "dann", "laut"]
+  klammer: ["lacht"]
   hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
 - id: j1
   art: verbinden
@@ -68,6 +75,7 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["deshalb", "setzt", "Ben", "eine Mütze", "auf"]
   ablenker: ["trotzdem"]
+  klammer: ["setzt", "auf"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j2
   art: verbinden
@@ -75,6 +83,7 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["trotzdem", "geht", "Lea", "ohne Schirm", "los"]
   ablenker: ["deshalb"]
+  klammer: ["geht", "los"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j3
   art: verbinden
@@ -84,6 +93,7 @@
   ablenker: ["trotzdem"]
   auch:
     - ["deshalb", "spielt", "er", "ohne Fehler", "das Lied"]
+  klammer: ["spielt"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j4
   art: verbinden
@@ -91,6 +101,7 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["deshalb", "laufen", "wir", "zur Schule"]
   ablenker: ["trotzdem"]
+  klammer: ["laufen"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j5
   art: verbinden
@@ -98,6 +109,7 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["trotzdem", "liest", "sie", "noch ein Kapitel"]
   ablenker: ["deshalb"]
+  klammer: ["liest"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j6
   art: verbinden
@@ -105,6 +117,7 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["deshalb", "wartet", "Paul", "noch kurz"]
   ablenker: ["trotzdem"]
+  klammer: ["wartet"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
 - id: j7
   art: verbinden
@@ -112,4 +125,5 @@
   auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
   ziel: ["trotzdem", "hilft", "er", "seinem Nachbarn"]
   ablenker: ["deshalb"]
+  klammer: ["hilft"]
   hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"

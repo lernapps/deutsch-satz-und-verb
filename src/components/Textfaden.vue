@@ -7,13 +7,14 @@ import { t } from "./SatzKartenKern.ts";
 
 const props = defineProps<{
   seed: number;
-  modus: "bezug" | "wahl";
+  modus: "bezug" | "wahl" | "luecken";
   aufgaben: {
     id: string;
     art?: string;
     text: string;
     angebote?: string[];
     loesung?: string;
+    luecken?: { angebote: string[]; loesung: string; hinweis?: string }[];
     hinweis: string;
   }[];
   art?: string;
@@ -21,20 +22,29 @@ const props = defineProps<{
   texte: { id: string; text: string }[];
   checked?: boolean;
 }>();
-const emit = defineEmits<{ answer: [number | string | undefined] }>();
+const emit = defineEmits<{ answer: [number | string | string[] | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const wahl = ref<Antwort | undefined>(undefined);
+/** Modus luecken: je Lücke das gewählte Wort, "" ohne Wahl. */
+const gefuellt = ref<string[]>([]);
 watch(
   () => props.seed,
   () => {
     wahl.value = undefined;
+    gefuellt.value = [];
     emit("answer", undefined);
   },
 );
 function waehle(a: Antwort): void {
   wahl.value = a;
   emit("answer", a);
+}
+function fuelle(i: number, a: string): void {
+  const neu = task.value.luecken.map((_, n) => (n === i ? a : (gefuellt.value[n] ?? "")));
+  gefuellt.value = neu;
+  // Gemeldet wird erst, wenn jede Lücke gefüllt ist.
+  emit("answer", neu.every(Boolean) ? [...neu] : undefined);
 }
 </script>
 
@@ -49,6 +59,30 @@ function waehle(a: Antwort): void {
         >{{ w.nach }}
       </span>
     </div>
+    <template v-else-if="task.modus === 'luecken'">
+      <p class="tf-luecktext">
+        <template v-for="(s, i) in task.stuecke" :key="i"
+          ><template v-if="i > 0"
+            >({{ i }}) <span class="tf-luecke">{{ gefuellt[i - 1] || LUECKE }}</span></template
+          >{{ s }}</template
+        >
+      </p>
+      <fieldset v-for="(l, i) in task.luecken" :key="i" class="tf-gruppe">
+        <legend>{{ t(props, "tf.name.luecke", { nr: String(i + 1) }) }}</legend>
+        <div class="tf-wahl">
+          <button
+            v-for="a in l.angebote"
+            :key="a"
+            type="button"
+            class="tf-angebot"
+            :aria-pressed="gefuellt[i] === a"
+            @click="fuelle(i, a)"
+          >
+            <span v-if="gefuellt[i] === a" aria-hidden="true">➜ </span>{{ a }}
+          </button>
+        </div>
+      </fieldset>
+    </template>
     <template v-else>
       <p class="tf-luecktext">
         {{ task.vor }}<span class="tf-luecke">{{ wahl ?? LUECKE }}</span
@@ -129,6 +163,12 @@ function waehle(a: Antwort): void {
   border-bottom: 3px solid var(--page-text);
   text-align: center;
   font-weight: 700;
+}
+.tf-gruppe {
+  min-width: 0;
+  margin: 0 0 0.5rem;
+  border: 2px solid var(--page-border);
+  border-radius: 0.4rem;
 }
 .tf-wahl {
   display: flex;

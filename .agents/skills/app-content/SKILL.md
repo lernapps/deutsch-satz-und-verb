@@ -54,8 +54,11 @@ Klammer, Mittelfeld, rechte Klammer, Nachfeld. Rechtschreibung nach dem Amtliche
 - Ersatzprobe: `SatzKarten` `modus: gliedsatz`. Daten `src/data/gliedsaetze-ersatz.yaml`.
 - Einordnen (markierte Stelle, feste Kategorien): `Einordnen`; Daten `*-einordnen.yaml`, `passiv.yaml`.
 - Umbau (Karten in eine Zeile legen, Ablenker bleiben übrig): `Umbau`; Daten `*-umbau.yaml`; alle richtigen
-  Reihenfolgen stehen in `auch`.
-- Textzusammenhang: `Textfaden`; Daten `zusammenhang.yaml`.
+  Reihenfolgen stehen in `auch`. `klammer` nennt die Verbkarten (Meldung zur Satzklammer), `fehler` eigene Meldungen
+  zu Ablenkern.
+- Teile antippen: `Finden` (`teile`, `gesucht`, Knopf „Nichts davon“ mit `keine: true`).
+- Eigene Sätze in Felder legen: `SatzKarten` `modus: felder`, `variante: fest`, Prop `feste`.
+- Textzusammenhang: `Textfaden` (`modus` bezug, wahl, luecken mit 3–4 Lücken); Daten `zusammenhang.yaml`.
 - Konjunktivprobe: `WortProbe` `probe: konjunktiv`; Daten `konjunktiv-formen.yaml`.
 - Fragen: jede mit `info` je Option und `explanation`; jede Seite hat eine Frage nach der Wirkung (Deuten).
 - Regeln: Ohne die Seite nicht lösbar; gleich viele Optionen; Ablenker sind echte Fehler aus demselben Satz; keine

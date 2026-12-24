@@ -22,10 +22,25 @@ export interface Satzteile {
   ns: { konj: string; karten: string[]; praesens: string[]; perfekt: string[] };
 }
 
+/** Ein fest vorgegebener Satz (variante „fest“): jede Karte mit ihrem Feld. */
+export interface FesterSatz {
+  id: string;
+  art?: string | undefined;
+  /** In Satzreihenfolge. feld: 0 Vorfeld … 4 Nachfeld. Genau ein Teil hat finit (das gebeugte Verb). */
+  teile: { text: string; feld: number; verb?: boolean | undefined; finit?: boolean | undefined }[];
+  /** Satzzeichen am Ende, sonst „.“. */
+  ende?: string | undefined;
+  auftrag?: string | undefined;
+}
+
 export interface FelderProps extends Props {
   saetze?: Satzteile[] | undefined;
-  /** klammer, alle, leer, nebensatz, gefuege, gemischt. */
+  /** klammer, alle, leer, nebensatz, gefuege, gemischt, fest. */
   variante?: string | undefined;
+  /** variante „fest“: die Sätze. */
+  feste?: FesterSatz[] | undefined;
+  /** variante „fest“: nur Sätze dieser Art. */
+  art?: string | undefined;
 }
 
 export interface Aufgabe extends Grundaufgabe {
@@ -85,7 +100,27 @@ interface Gebaut {
   absurd: boolean;
 }
 
+// Ein Komma am Ende eines Teils steht im Satz, nicht auf der Karte: Es verriete, wo ein Teilsatz endet.
+function baueFest(seed: number, d: FelderProps): Gebaut {
+  const pool = (d.feste ?? []).filter((s) => d.art === undefined || s.art === d.art);
+  if (pool.length === 0) throw new Error("keine festen Sätze");
+  const s = zufall(seed * 7727 + 3).wahl(pool);
+  const ende = s.ende ?? ".";
+  const satz = s.teile.map((x, i) => (i === 0 ? gross(x.text) : x.text)).join(" ") + ende;
+  const teile = s.teile.map((x) => ({
+    text: x.text.replace(/,$/, ""),
+    feld: x.feld,
+    verb: !!(x.verb || x.finit),
+    finit: !!x.finit,
+    // Ein Teil im Nachfeld bekommt bei einem Fehler die Meldung zum Nachfeld.
+    neben: x.feld === NF,
+  }));
+  const auftrag = s.auftrag ?? t(d, "sk.auftrag.felder.alle");
+  return { variante: "fest", teile, ende, satz, auftrag, absurd: false };
+}
+
 function baue(seed: number, d: FelderProps): Gebaut {
+  if (d.variante === "fest") return baueFest(seed, d);
   const z = zufall(seed * 7727 + 3);
   // „gemischt“: die letzte Runde, jede Aufgabe aus einer anderen Variante.
   const variante =
@@ -214,15 +249,17 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
   const falsch = task.soll.map((_, i) => !passt(task, i, answer[i]));
   const text = (i: number) => task.einheiten[i]?.text ?? "";
+  // Ein Nebensatz: als Variante, oder ein fester Satz mit dem gebeugten Verb in der rechten Klammer.
+  const nebensatz = task.variante === "nebensatz" || (task.variante === "fest" && task.soll[task.finit] === RK);
   if (task.verbteile.some((i) => falsch[i])) {
-    if (task.variante === "nebensatz") return t(d, "sk.felder.r.neben-klammer");
+    if (nebensatz) return t(d, "sk.felder.r.neben-klammer");
     const infinit = task.verbteile.find((i) => i !== task.finit && answer[i] === LK);
     return infinit !== undefined
       ? t(d, "sk.felder.r.klammer-infinit", { wort: text(infinit) })
       : t(d, "sk.felder.r.klammer-finite");
   }
   const zuviel = falsch.findIndex((f, i) => f && !task.verbteile.includes(i) && (answer[i] === LK || answer[i] === RK));
-  if (task.variante === "nebensatz") return t(d, "sk.felder.r.neben-klammer");
+  if (nebensatz) return t(d, "sk.felder.r.neben-klammer");
   if (zuviel >= 0) return t(d, "sk.felder.r.klammer-zuviel", { karte: text(zuviel) });
   if (task.variante === "klammer" && !task.verbteile.some((i) => falsch[i])) {
     const i = falsch.findIndex((f) => f);
@@ -251,7 +288,12 @@ export const params = (task: Aufgabe) => ({ Auftrag: task.auftrag, Satz: task.sa
 export function mistakes(task: Aufgabe): (Antwort | undefined)[] {
   const out: (Antwort | undefined)[] = Array.from({ length: 11 }, () => undefined);
   const klammer = task.variante === "klammer" || task.variante === "nebensatz" ? wrong(task) : undefined;
-  const vorfeld = task.variante === "alle" || task.variante === "leer" ? wrong(task) : undefined;
+  // Bei festen Sätzen nur, wenn wirklich eine zweite Karte ins Vorfeld kommt.
+  const zweiVorn = task.soll.includes(VF) && task.soll.includes(MF);
+  const vorfeld =
+    task.variante === "alle" || task.variante === "leer" || (task.variante === "fest" && zweiVorn)
+      ? wrong(task)
+      : undefined;
   const neben = task.variante === "nebensatz" ? wrong(task) : undefined;
   return [...out, klammer, vorfeld, neben];
 }

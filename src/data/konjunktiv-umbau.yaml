@@ -6,6 +6,7 @@
   auftrag: "Sag: Jemand anderes will das von Tom. Beginne mit „Tom“."
   ziel: ["Tom", "soll", "sein Zimmer", "aufräumen"]
   ablenker: ["muss", "räumt", "will"]
+  klammer: ["soll", "aufräumen"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u2
   art: modal
@@ -13,6 +14,7 @@
   auftrag: "Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“."
   ziel: ["Mira", "darf", "schwimmen"]
   ablenker: ["kann", "muss", "schwimmt"]
+  klammer: ["darf", "schwimmen"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u3
   art: modal
@@ -20,6 +22,7 @@
   auftrag: "Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“."
   ziel: ["wir", "müssen", "heute", "drinnen", "bleiben"]
   ablenker: ["dürfen", "wollen"]
+  klammer: ["müssen", "bleiben"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u4
   art: modal
@@ -27,6 +30,7 @@
   auftrag: "Sag: Er versteht, wie man das macht. Beginne mit „Ben“."
   ziel: ["Ben", "kann", "sein Fahrrad", "reparieren"]
   ablenker: ["darf", "soll", "repariert"]
+  klammer: ["kann", "reparieren"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u5
   art: modal
@@ -34,6 +38,7 @@
   auftrag: "Sag: Das ist ihr eigener Plan. Beginne mit „Lina“."
   ziel: ["Lina", "will", "Gitarre", "lernen"]
   ablenker: ["soll", "muss", "lernt"]
+  klammer: ["will", "lernen"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: u6
   art: modal
@@ -41,6 +46,7 @@
   auftrag: "Sag: Die Eltern haben das verlangt. Beginne mit „Die Kinder“."
   ziel: ["die Kinder", "sollen", "früh", "ins Bett", "gehen"]
   ablenker: ["dürfen", "wollen"]
+  klammer: ["sollen", "gehen"]
   hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
 - id: b1
   art: bedingung
@@ -48,6 +54,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "ich", "Zeit", "hätte,", "käme", "ich"]
   ablenker: ["habe", "komme"]
+  klammer: ["hätte", "käme"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b2
   art: bedingung
@@ -55,6 +62,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "es", "warm", "wäre,", "würden", "wir", "baden", "gehen"]
   ablenker: ["ist", "geht"]
+  klammer: ["wäre", "würden", "baden", "gehen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b3
   art: bedingung
@@ -62,6 +70,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "dir", "das Buch"]
   ablenker: ["ist", "gibt"]
+  klammer: ["wäre", "gäbe"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b4
   art: bedingung
@@ -69,6 +78,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "ich", "die Antwort", "wüsste,", "würde", "ich", "mich", "melden"]
   ablenker: ["weiß", "werde"]
+  klammer: ["wüsste", "würde", "melden"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b5
   art: bedingung
@@ -76,6 +86,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "wir", "einen Hund", "hätten,", "würden", "wir", "oft", "spazieren", "gehen"]
   ablenker: ["haben", "geht"]
+  klammer: ["hätten", "würden", "spazieren", "gehen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b6
   art: bedingung
@@ -85,6 +96,7 @@
   ablenker: ["kann", "wird"]
   auch:
     - ["wenn", "sie", "tanzen", "könnte,", "würde", "Lina", "mitmachen"]
+  klammer: ["tanzen", "könnte", "würde", "mitmachen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: w1
   art: wunsch
@@ -93,6 +105,7 @@
   ziel: ["hätte", "ich", "doch", "Ferien"]
   ablenker: ["habe", "hatte", "wenn"]
   ende: "!"
+  klammer: ["hätte"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w2
   art: wunsch
@@ -101,6 +114,7 @@
   ziel: ["wäre", "es", "doch", "Freitag"]
   ablenker: ["ist", "war", "wenn"]
   ende: "!"
+  klammer: ["wäre"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w3
   art: wunsch
@@ -109,6 +123,7 @@
   ziel: ["könnte", "ich", "doch", "fliegen"]
   ablenker: ["kann", "konnte", "wenn"]
   ende: "!"
+  klammer: ["könnte", "fliegen"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w4
   art: wunsch
@@ -117,6 +132,7 @@
   ziel: ["kämst", "du", "doch", "mit"]
   ablenker: ["kommst", "kamst", "wenn"]
   ende: "!"
+  klammer: ["kämst", "mit"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w5
   art: wunsch
@@ -127,6 +143,7 @@
   auch:
     - ["wüssten", "wir", "das Ergebnis", "doch"]
   ende: "!"
+  klammer: ["wüssten"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: w6
   art: wunsch
@@ -137,6 +154,7 @@
   auch:
     - ["würde", "doch", "Oma", "näher", "wohnen"]
   ende: "!"
+  klammer: ["würde", "wohnen"]
   hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
 - id: h1
   art: bitte
@@ -145,6 +163,7 @@
   ziel: ["könntest", "du", "das Fenster", "zumachen"]
   ablenker: ["kannst", "mach"]
   ende: "?"
+  klammer: ["könntest", "zumachen"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h2
   art: bitte
@@ -153,6 +172,7 @@
   ziel: ["würdet", "ihr", "mir", "beim Tragen", "helfen"]
   ablenker: ["werdet", "helft"]
   ende: "?"
+  klammer: ["würdet", "helfen"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h3
   art: bitte
@@ -161,6 +181,7 @@
   ziel: ["könntest", "du", "mir", "deinen Stift", "geben"]
   ablenker: ["kannst", "gib"]
   ende: "?"
+  klammer: ["könntest", "geben"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h4
   art: bitte
@@ -169,6 +190,7 @@
   ziel: ["würden", "Sie", "mir", "den Weg", "zeigen"]
   ablenker: ["werden", "zeigt"]
   ende: "?"
+  klammer: ["würden", "zeigen"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h5
   art: bitte
@@ -179,6 +201,7 @@
   auch:
     - ["würdest", "du", "auf mich", "kurz", "warten"]
   ende: "?"
+  klammer: ["würdest", "warten"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: h6
   art: bitte
@@ -189,6 +212,7 @@
   auch:
     - ["dürfte", "ich", "dein Buch", "bitte", "ausleihen"]
   ende: "?"
+  klammer: ["dürfte", "ausleihen"]
   hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
 - id: r1
   art: rede
@@ -196,6 +220,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Tom sagt, er“."
   ziel: ["Tom", "sagt,", "er", "habe", "Hunger"]
   ablenker: ["ich", "hat"]
+  klammer: ["sagt", "habe"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: r2
   art: rede
@@ -203,6 +228,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emma sagt, sie“."
   ziel: ["Emma", "sagt,", "sie", "sei", "krank"]
   ablenker: ["ich", "ist"]
+  klammer: ["sagt", "sei"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: r3
   art: rede
@@ -210,6 +236,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Jonas sagt, er“."
   ziel: ["Jonas", "sagt,", "er", "komme", "später"]
   ablenker: ["ich", "kommt"]
+  klammer: ["sagt", "komme"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: r4
   art: rede
@@ -217,6 +244,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Lina sagt, sie“."
   ziel: ["Lina", "sagt,", "sie", "könne", "gut", "kochen"]
   ablenker: ["ich", "kann"]
+  klammer: ["sagt", "könne", "kochen"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: r5
   art: rede
@@ -224,6 +252,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Onur sagt, er“."
   ziel: ["Onur", "sagt,", "er", "fahre", "gern", "Rad"]
   ablenker: ["ich", "fährt"]
+  klammer: ["sagt", "fahre"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: r6
   art: rede
@@ -231,6 +260,7 @@
   auftrag: "Gib die Rede indirekt wieder. Beginne mit „Sofia sagt, sie“."
   ziel: ["Sofia", "sagt,", "sie", "wisse", "den Weg"]
   ablenker: ["ich", "weiß"]
+  klammer: ["sagt", "wisse"]
   hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
 - id: a1
   art: anpassen
@@ -240,6 +270,7 @@
   ablenker: ["wir", "haben", "heute"]
   auch:
     - ["die Nachbarn", "sagten,", "sie", "hätten", "keine Zeit", "an diesem Tag"]
+  klammer: ["sagten", "hätten"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a2
   art: anpassen
@@ -247,6 +278,7 @@
   auftrag: "Später erzählst du davon. Beginne mit „Ben sagte, er“."
   ziel: ["Ben", "sagte,", "er", "helfe", "mir", "am nächsten Tag"]
   ablenker: ["ich", "dir", "morgen"]
+  klammer: ["sagte", "helfe"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a3
   art: anpassen
@@ -254,6 +286,7 @@
   auftrag: "Später erzählst du davon. Beginne mit „Die Gäste sagten, sie“."
   ziel: ["die Gäste", "sagten,", "sie", "würden", "dort", "bleiben"]
   ablenker: ["wir", "blieben", "hier"]
+  klammer: ["sagten", "würden", "bleiben"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a4
   art: anpassen
@@ -261,6 +294,7 @@
   auftrag: "Später erzählst du davon. Beginne mit „Mira sagte, ihr Fahrrad“."
   ziel: ["Mira", "sagte,", "ihr Fahrrad", "sei", "kaputt"]
   ablenker: ["mein Fahrrad", "ist"]
+  klammer: ["sagte", "sei"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a5
   art: anpassen
@@ -268,6 +302,7 @@
   auftrag: "Später erzählst du davon. Beginne mit „Die Jungen sagten, sie“."
   ziel: ["die Jungen", "sagten,", "sie", "müssten", "an diesem Tag", "üben"]
   ablenker: ["wir", "müssen", "heute"]
+  klammer: ["sagten", "müssten", "üben"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a6
   art: anpassen
@@ -277,4 +312,5 @@
   ablenker: ["ich", "war", "gestern"]
   auch:
     - ["Ole", "sagte,", "er", "sei", "krank", "gewesen", "am Tag davor"]
+  klammer: ["sagte", "sei", "gewesen"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
