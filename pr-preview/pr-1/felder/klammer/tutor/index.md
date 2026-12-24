@@ -57,7 +57,7 @@ Frage steht das gebeugte Verb in der linken Klammer.
 Das Prädikat besteht manchmal aus zwei Teilen. Im Aussagesatz (er endet mit einem Punkt) steht das
 **gebeugte Verb** (es richtet sich nach dem Subjekt) an zweiter Stelle. Davor steht genau ein Satzglied, das
 auch aus mehreren Wörtern bestehen kann. Die Stelle des gebeugten Verbs ist die **linke Klammer**. Der zweite Teil steht am Satzende: die
-**rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du beim Nebensatz.) Zusammen halten sie den Satz wie zwei Klammern.
+**rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du auf der nächsten Seite.) Zusammen halten sie den Satz wie zwei Klammern.
 
 Die Klammer in vier Sätzen:
 - Satz | linke Klammer | rechte Klammer
@@ -72,16 +72,26 @@ Die Klammer in vier Sätzen:
 „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
 Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
 
+**Gegenbeispiele:** Nicht alles, was wie ein Verbteil aussieht, gehört in die Klammer.
+
+- „Ben **wartet** auf den Bus.“ Hier ist „auf“ eine **Präposition** (ein Verhältniswort): Es steht vor seinem
+  Nomen. Anders in „Ben **steht** um sieben **auf**.“: Dort steht „auf“ allein am Satzende. Es ist der
+  abgetrennte Teil von „aufstehen“ (**Verbzusatz**).
+- „Das Tanzen **macht** Sofia Freude.“ „Tanzen“ ist hier ein Nomen (mit „das“, großgeschrieben), kein
+  Verbteil.
+
 ### Worauf du achten musst
 
 **Merke: Merke**
 
-Das Partizip („gelesen“), der Infinitiv („kochen“) und der abgetrennte Teil eines trennbaren
+Das **Partizip II** („gelesen“), der **Infinitiv** (die Grundform, „kochen“) und der abgetrennte Teil eines trennbaren
 Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte Verb als Prädikat zählt, legt sie fälschlich ins Mittelfeld.
 
 ### Übung
 
 - Aufgabe `nur-gebeugt` (unten)
+
+- Aufgabe `verbteil-art` (unten)
 
 - Aufgabe `weg-warten` (unten)
 
@@ -90,6 +100,9 @@ Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte 
 - Aufgabe `weg-leer` (unten)
 
 - Aufgabe `warten-aufs-ende` (unten)
+
+Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wörter sehen nur wie Verbteile
+aus.
 
 - Aufgabe `klammer-ueben` (unten)
 
@@ -191,11 +204,23 @@ Nr. | Auftrag | Satz | Lösung | F12
 
 ### Aufgabe nur-gebeugt
 
-- Aufgabe: In „Tom gibt am Samstag nicht auf.“ ist „gibt“ das ganze Prädikat.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Verb heißt „aufgeben“. „auf“ steht in der rechten Klammer und gehört zum Prädikat.
+- Aufgabe: Tom gibt am Samstag beim Lauf nicht auf. Was ist das ganze Prädikat?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ gibt – Am Satzende steht noch ein Wort, das zum Verb gehört. Welches Verb ist gemeint?
+  - ✓ gibt … auf – Das Verb heißt „aufgeben“.
+  - ✗ gibt … beim … auf – „beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen.
+- Lösung: gibt … auf
+- Erklärung: „auf“ steht in der rechten Klammer und gehört zum Prädikat.
 - Link: [../?via=tutor#nur-gebeugt](../?via=tutor#nur-gebeugt)
+
+### Aufgabe verbteil-art
+
+- Aufgabe: Was steht in der rechten Klammer? Ordne jedem Satz die Art des Verbteils zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Mia steht heute früh auf. – abgetrennter Teil eines trennbaren Verbs; Ben soll am Abend leise spielen. – Infinitiv; Tom ist gestern spät gekommen. – Partizip II
+- Erklärung: In der rechten Klammer kann ein Verbzusatz, ein Infinitiv oder ein Partizip II stehen.
+- Link: [../?via=tutor#verbteil-art](../?via=tutor#verbteil-art)
 
 ### Aufgabe weg-warten
 
@@ -239,104 +264,37 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird. – Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn.
-  - ✗ Das Subjekt fehlt noch. Erst es sagt, wer die neue Spielerin dem Team zeigt. – Das Subjekt ist schon da: „Die Trainerin“.
-  - ✗ Die Zeitangabe fehlt noch. Erst sie sagt, ob es schon passiert ist oder erst kommt. – „am Montag nach dem Training“ sagt schon, wann.
+  - ✗ „stellt“ ist das ganze Prädikat. Es fehlt nur noch die Angabe, wohin die Spielerin gestellt wird. – Ein Verbteil in der rechten Klammer kann noch kommen. Was würde er am Sinn ändern?
+  - ✗ Die Zeitform ist noch offen. Erst am Satzende wird „stellt“ richtig gebeugt. – „stellt“ ist schon gebeugt und steht an seinem Platz.
 - Lösung: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
 - Erklärung: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
 - Link: [../?via=tutor#warten-aufs-ende](../?via=tutor#warten-aufs-ende)
 
 ### Aufgabe klammer-ueben
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe) oder wählt das Satzglied, das an die Stelle eines Gliedsatzes treten kann. Danach drückt es „Prüfen“.
-- Aufgabe: „{Auftrag} Satz: „{Satz}““
-- Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte. Gliedsatz: ein Satzglied zur Wahl.
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten. Gliedsatz: das Satzglied mit derselben Rolle, das auf dieselbe Frage antwortet.
+- Was zu tun ist: Ein Satz oder Text ist in Teile zerlegt. Das Kind tippt alle gesuchten Teile an und drückt „Prüfen“.
+- Aufgabe: „{Auftrag} Teile: {Teile}“
+- Antwortformat: Die angetippten Teile, oder „Nichts davon“.
+- Was als richtig zählt: Genau die gesuchten Teile: keines zu viel, keines zu wenig.
 - Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
-  - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
-  - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
-  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
-  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
-  - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
-  - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
-  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
-  - F12: Feldermodell: das Partizip oder den Infinitiv nicht in die rechte Klammer gelegt oder die Klammerteile vertauscht.
-  - F13: Feldermodell: zwei Karten ins Vorfeld gelegt; vor dem gebeugten Verb hat nur eine Karte Platz.
-  - F14: Feldermodell: im Nebensatz das gebeugte Verb an die linke Stelle gelegt; dort steht die Konjunktion.
-  - F15: Ersatzprobe am Gliedsatz: ein Satzglied gewählt, das auf eine andere Frage antwortet, den falschen Fall hat oder etwas anderes sagt.
+  - F1: Ein Teil zu viel angetippt oder einen Teil des Gesuchten vergessen.
 - Link zu Nummer n: `../?klammer-ueben=n&via=tutor#klammer-ueben`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | Auftrag | Satz | Lösung | F12
-1 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Sofia heute im Garten getanzt? | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
-2 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Mia am Mittag ihren Bruder von der Kita abholen? | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
-3 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Mit dem Rad ist Emil am Nachmittag zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-4 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofia hat heute im Garten getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
-5 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ruft Lina nach der Schule ihren Opa an? | ruft: linke Klammer; an: rechte Klammer | ruft: rechte Klammer; an: linke Klammer
-6 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Garten übt Noah jeden Tag Trompete. | übt: linke Klammer | übt: rechte Klammer
-7 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sein Zimmer räumt Tom am Samstag auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
-8 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kühlschrank will am Abend im Chor singen. | will: linke Klammer; singen: rechte Klammer | will: rechte Klammer; singen: linke Klammer
-9 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche kocht Jonas am Abend eine Suppe. | kocht: linke Klammer | kocht: rechte Klammer
-10 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will die Giraffe im Keller eine Wolke bügeln. | will: linke Klammer; bügeln: rechte Klammer | will: rechte Klammer; bügeln: linke Klammer
-11 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Herr Yilmaz hat am Freitag im Dorfladen Brot eingekauft. | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
-12 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Dorfladen kauft Herr Yilmaz am Freitag Brot ein. | kauft: linke Klammer; ein: rechte Klammer | kauft: rechte Klammer; ein: linke Klammer
-13 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa ruft Lina nach der Schule an. | ruft: linke Klammer; an: rechte Klammer | ruft: rechte Klammer; an: linke Klammer
-14 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Gießt der Nachbar am Morgen die Blumen? | gießt: linke Klammer | gießt: rechte Klammer
-15 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Fährt Emil am Nachmittag mit dem Rad zum Schwimmbad? | fährt: linke Klammer | fährt: rechte Klammer
-16 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Bruder hat Mia am Mittag von der Kita abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-17 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe kocht Jonas am Abend in der Küche. | kocht: linke Klammer | kocht: rechte Klammer
-18 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend will der Kühlschrank im Chor singen. | will: linke Klammer; singen: rechte Klammer | will: rechte Klammer; singen: linke Klammer
-19 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Sofia heute im Garten tanzen? | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
-20 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofort will das Baby nach dem Essen einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
-21 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag hat Mia ihren Bruder von der Kita abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-22 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe bügelt heute im Keller eine Wolke. | bügelt: linke Klammer | bügelt: rechte Klammer
-23 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby will nach dem Essen sofort einschlafen. | will: linke Klammer; einschlafen: rechte Klammer | will: rechte Klammer; einschlafen: linke Klammer
-24 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita muss Mia am Mittag ihren Bruder abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
-25 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Jonas am Abend in der Küche eine Suppe gekocht? | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
-26 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Der Kaktus malt in der Pause ein Bild. | malt: linke Klammer | malt: rechte Klammer
-27 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Blumen soll der Nachbar am Morgen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
-28 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Jonas hat am Abend in der Küche eine Suppe gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
-29 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Morgen soll der Nachbar die Blumen gießen. | soll: linke Klammer; gießen: rechte Klammer | soll: rechte Klammer; gießen: linke Klammer
-30 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Das Baby ist nach dem Essen sofort eingeschlafen. | ist: linke Klammer; eingeschlafen: rechte Klammer | ist: rechte Klammer; eingeschlafen: linke Klammer
-31 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber möchte am Abend einen Brief schreiben. | möchte: linke Klammer; schreiben: rechte Klammer | möchte: rechte Klammer; schreiben: linke Klammer
-32 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Brot kauft Herr Yilmaz am Freitag im Dorfladen ein. | kauft: linke Klammer; ein: rechte Klammer | kauft: rechte Klammer; ein: linke Klammer
-33 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Samstag muss Tom sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-34 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Muss Tom am Samstag sein Zimmer aufräumen? | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-35 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom räumt am Samstag sein Zimmer auf. | räumt: linke Klammer; auf: rechte Klammer | räumt: rechte Klammer; auf: linke Klammer
-36 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend will Jonas in der Küche eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-37 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Nach dem Essen schläft das Baby sofort ein. | schläft: linke Klammer; ein: rechte Klammer | schläft: rechte Klammer; ein: linke Klammer
-38 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Mia am Mittag ihren Bruder von der Kita abgeholt? | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-39 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute hat Sofia im Garten getanzt. | hat: linke Klammer; getanzt: rechte Klammer | hat: rechte Klammer; getanzt: linke Klammer
-40 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad ist Emil am Nachmittag mit dem Rad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-41 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Tom muss am Samstag sein Zimmer aufräumen. | muss: linke Klammer; aufräumen: rechte Klammer | muss: rechte Klammer; aufräumen: linke Klammer
-42 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Zum Schwimmbad fährt Emil am Nachmittag mit dem Rad. | fährt: linke Klammer | fährt: rechte Klammer
-43 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | In der Küche will Jonas am Abend eine Suppe kochen. | will: linke Klammer; kochen: rechte Klammer | will: rechte Klammer; kochen: linke Klammer
-44 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute will Sofia im Garten tanzen. | will: linke Klammer; tanzen: rechte Klammer | will: rechte Klammer; tanzen: linke Klammer
-45 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ihren Opa möchte Lina nach der Schule anrufen. | möchte: linke Klammer; anrufen: rechte Klammer | möchte: rechte Klammer; anrufen: linke Klammer
-46 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ist Emil am Nachmittag mit dem Rad zum Schwimmbad gefahren? | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-47 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Lina nach der Schule ihren Opa angerufen? | hat: linke Klammer; angerufen: rechte Klammer | hat: rechte Klammer; angerufen: linke Klammer
-48 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Noah jeden Tag im Garten Trompete geübt? | hat: linke Klammer; geübt: rechte Klammer | hat: rechte Klammer; geübt: linke Klammer
-49 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Die Giraffe will heute im Keller eine Wolke bügeln. | will: linke Klammer; bügeln: rechte Klammer | will: rechte Klammer; bügeln: linke Klammer
-50 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Hat Herr Yilmaz am Freitag im Dorfladen Brot eingekauft? | hat: linke Klammer; eingekauft: rechte Klammer | hat: rechte Klammer; eingekauft: linke Klammer
-51 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Mittag muss Mia ihren Bruder von der Kita abholen. | muss: linke Klammer; abholen: rechte Klammer | muss: rechte Klammer; abholen: linke Klammer
-52 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend schreibt Frau Weber einen Brief. | schreibt: linke Klammer | schreibt: rechte Klammer
-53 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Von der Kita hat Mia am Mittag ihren Bruder abgeholt. | hat: linke Klammer; abgeholt: rechte Klammer | hat: rechte Klammer; abgeholt: linke Klammer
-54 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Im Bett darf Emma ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
-55 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Will Emil am Nachmittag mit dem Rad zum Schwimmbad fahren? | will: linke Klammer; fahren: rechte Klammer | will: rechte Klammer; fahren: linke Klammer
-56 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Abend hat Frau Weber einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-57 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emil ist am Nachmittag mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-58 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sofia tanzt heute im Garten. | tanzt: linke Klammer | tanzt: rechte Klammer
-59 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Heute tanzt Sofia im Garten. | tanzt: linke Klammer | tanzt: rechte Klammer
-60 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Ein spannendes Buch hat Emma im Bett gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
-61 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Sonntag backt meine Schwester einen Kuchen. | backt: linke Klammer | backt: rechte Klammer
-62 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag ist Emil mit dem Rad zum Schwimmbad gefahren. | ist: linke Klammer; gefahren: rechte Klammer | ist: rechte Klammer; gefahren: linke Klammer
-63 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma darf im Bett ein spannendes Buch lesen. | darf: linke Klammer; lesen: rechte Klammer | darf: rechte Klammer; lesen: linke Klammer
-64 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Frau Weber hat am Abend einen Brief geschrieben. | hat: linke Klammer; geschrieben: rechte Klammer | hat: rechte Klammer; geschrieben: linke Klammer
-65 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Emma hat im Bett ein spannendes Buch gelesen. | hat: linke Klammer; gelesen: rechte Klammer | hat: rechte Klammer; gelesen: linke Klammer
-66 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Sein Zimmer hat Tom am Samstag aufgeräumt. | hat: linke Klammer; aufgeräumt: rechte Klammer | hat: rechte Klammer; aufgeräumt: linke Klammer
-67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Am Nachmittag fährt Emil mit dem Rad zum Schwimmbad. | fährt: linke Klammer | fährt: rechte Klammer
+Nr. | Auftrag | Teile | Lösung | F1
+1 | Tippe alle Teile des Prädikats an. | Emma · friert · beim · Warten · ein · bisschen. | friert | Emma · friert
+2 | Tippe alle Teile des Prädikats an. | Kommst · du · am · Freitag · mit? | Kommst · mit? | Kommst · du · mit?
+3 | Tippe alle Teile des Prädikats an. | Die · Kinder · steigen · am · Markt · in · den · Bus · ein. | steigen · ein. | Die · steigen · ein.
+4 | Tippe alle Teile des Prädikats an. | Lina · kommt · mit · dem · Bus · an. | kommt · an. | Lina · kommt · an.
+5 | Tippe alle Teile des Prädikats an. | Das · Schwimmen · gefällt · Ali · sehr. | gefällt | Das · gefällt
+6 | Tippe alle Teile des Prädikats an. | Tom · denkt · oft · an · die · Ferien. | denkt | Tom · denkt
+7 | Tippe alle Teile des Prädikats an. | Mia · will · nach · dem · Essen · noch · schwimmen · gehen. | will · schwimmen · gehen. | Mia · will · schwimmen · gehen.
+8 | Tippe alle Teile des Prädikats an. | Nora · ist · mit · ihrem · Rad · zum · Training · gefahren. | ist · gefahren. | Nora · ist · gefahren.
+9 | Tippe alle Teile des Prädikats an. | Ben · zieht · vor · dem · Spiel · seine · Schuhe · an. | zieht · an. | Ben · zieht · an.
+10 | Tippe alle Teile des Prädikats an. | Hast · du · heute · schon · an · der · Tür · geklingelt? | Hast · geklingelt? | Hast · du · geklingelt?
+11 | Tippe alle Teile des Prädikats an. | Oma · hat · den · Kuchen · schon · gestern · gebacken. | hat · gebacken. | Oma · hat · gebacken.
+12 | Tippe alle Teile des Prädikats an. | Paul · steht · am · Morgen · nicht · gern · auf. | steht · auf. | Paul · steht · auf.
+13 | Tippe alle Teile des Prädikats an. | Jonas · sitzt · auf · dem · Balkon. | sitzt | Jonas · sitzt
+14 | Tippe alle Teile des Prädikats an. | Der · Zug · hält · an · der · Ampel · an. | hält · an. | Der · hält · an.
 ```

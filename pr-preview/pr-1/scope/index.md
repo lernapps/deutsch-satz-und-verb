@@ -14,7 +14,7 @@ Die Seite zeigt, wie die Teile des Prädikats eine Klammer bilden: Im Aussagesat
 
 ### Vorfeld, Mittelfeld, Nachfeld
 
-Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte Klammer leer. Beispiel: „Heute | will | Jonas in der Küche eine Suppe | kochen.“ Was vorn steht, wird betont oder knüpft an den Satz davor an. Typischer Fehler: zwei Karten ins Vorfeld legen.
+Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. Im Nachfeld steht zum Beispiel ein Vergleich mit „als“ oder „wie“ („Ben ist schneller gerannt als ich.“); er kann auch im Mittelfeld stehen. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte Klammer leer. Beispiel: „Heute | will | Jonas in der Küche eine Suppe | kochen.“ Was vorn steht, wird betont oder knüpft an den Satz davor an. Typischer Fehler: zwei Karten ins Vorfeld legen.
 
 ### Der Nebensatz im Feldermodell
 
@@ -28,11 +28,11 @@ Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art
 
 ### Adverbialsätze
 
-Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Fünf Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
+Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Sechs Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit), Gegensatz, adversativ (während). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. „während“ kann Zeit oder Gegensatz sein. „da“ nennt als Konjunktion einen Grund. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
 
 ### Satzglied und Gliedsatz tauschen
 
-Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen des Regens“ und „weil es regnet“, „trotz“ und „obwohl“, „nach dem Essen“ und „nachdem wir gegessen haben“, „bei Regen“ und „wenn es regnet“, „zum Lesen“ und „damit sie lesen kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz. Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
+Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen der Hitze“ und „weil es heiß ist“, „trotz“ und „obwohl“, „nach der Probe“ und „nachdem wir geprobt haben“, „bei Gewitter“ und „wenn es gewittert“, „zum Schreiben“ und „damit er schreiben kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz. Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
 
 ### Subjektsatz und Objektsatz
 
@@ -40,7 +40,7 @@ Die Seite zeigt Subjektsatz (Frage: Wer oder was?) und Objektsatz (Wen oder was?
 
 ### Subjekt und Objekt umformen
 
-Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
 
 ## Infinitiv- und Partizipgruppen
 
@@ -54,7 +54,7 @@ Die Seite zeigt Infinitivgruppen: ein Infinitiv mit „zu“ und was zu ihm geh�
 
 ### Partizipgruppen
 
-Die Seite zeigt Partizipgruppen: ein Partizip I (lachend) oder Partizip II (geweckt) und was zu ihm gehört. Sie haben kein gebeugtes Verb und kein eigenes Subjekt und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben: gebeugte Verben zählen; fragen, wer etwas tut; in einen Nebensatz umbauen und zurück. Beispiel: „Laut lachend, kommt Mia herein.“ = „Mia kommt herein, während sie laut lacht.“ Typische Fehler: die Gruppe auf das nächste Nomen beziehen; die Gruppe für einen Nebensatz halten; nach der Gruppe im Vorfeld das Subjekt vor das Verb stellen.
+Die Seite zeigt Partizipgruppen: ein Partizip I (lachend) oder Partizip II (geweckt) und was zu ihm gehört. Sie haben kein gebeugtes Verb und kein eigenes Subjekt, stehen vorn oder hinten im Satz und beziehen sich meist auf das Subjekt des Hauptsatzes. Proben: gebeugte Verben zählen; fragen, wer etwas tut; in einen Nebensatz umbauen und zurück. Beispiel: „Laut lachend, kommt Mia herein.“ = „Mia kommt herein, während sie laut lacht.“ Typische Fehler: die Gruppe auf das nächste Nomen beziehen; die Gruppe für einen Nebensatz halten; nach der Gruppe im Vorfeld das Subjekt vor das Verb stellen.
 
 ## Textzusammenhang
 
@@ -72,7 +72,7 @@ Die Seite zeigt Verknüpfungswörter: Verbindungsadverbien (deshalb, darum, trot
 
 ### Klarer Bezug
 
-Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist. Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen oder den Satz umstellen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss überarbeitet das Kind einen kurzen Text mit unklarem Bezug und falschem Verknüpfungswort.
+Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist. Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen, mit einem Relativsatz umstellen oder bei Besitz „dessen“ und „deren“ nehmen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss füllt das Kind Lückentexte mit Verweis- und Verknüpfungswörtern und verbindet selbst vier einzelne Sätze zu einem Text.
 
 ## Aktiv und Passiv
 
@@ -82,7 +82,7 @@ Die Wiederholungsseite frischt auf: Das Subjekt antwortet auf „Wer oder was?�
 
 ### Vom Aktiv zum Passiv
 
-Die Seite zeigt Aktiv und Vorgangspassiv im Präsens. Im Aktiv sagt das Subjekt, wer etwas tut. Im Passiv wird das Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Typische Fehler: das neue Subjekt bleibt im Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
+Die Seite zeigt Aktiv und Vorgangspassiv im Präsens. Im Aktiv sagt das Subjekt, wer etwas tut. Im Passiv wird das Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Geübt wird auch, die Verbteile des Passivs in einem Text zu finden, und der Weg zurück ins Aktiv. Typische Fehler: das neue Subjekt bleibt im Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
 
 ### Passiv in allen Zeiten
 
@@ -90,7 +90,7 @@ Die Seite zeigt das Vorgangspassiv in vier Zeiten: Präsens „wird gewaschen“
 
 ### Wann Passiv?
 
-Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich.
+Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft vorkommt.
 
 ## Modalverben und Konjunktiv
 
@@ -100,15 +100,15 @@ Die Wiederholungsseite frischt auf: Infinitiv (Grundform) und gebeugtes Verb (Pe
 
 ### Modalverben
 
-Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und „möchte“ (eine Form von mögen): Sie stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht. Sie zeigen auch, wie sicher etwas ist: „er muss zu Hause sein“ (fast sicher), „er kann zu Hause sein“ (möglich), „er soll zu Hause sein“ (vom Hörensagen). „nicht müssen“ heißt: es ist nicht nötig. „nicht dürfen“ heißt: es ist verboten. Typischer Fehler: „muss“ und „soll“ gleich behandeln.
+Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und mögen mit der Form „möchte“: Sie stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis (dürfen, auch können), Zwang oder Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht, Vermutung (muss). Sie zeigen auch, wie sicher etwas ist: „er muss zu Hause sein“ (fast sicher), „er kann zu Hause sein“ (möglich), „er soll zu Hause sein“ (vom Hörensagen). „nicht müssen“ heißt: es ist nicht nötig. „nicht dürfen“ heißt: es ist verboten. Typischer Fehler: „muss“ und „soll“ gleich behandeln.
 
 ### Den Konjunktiv II bilden
 
-Die Seite zeigt den Weg zum Konjunktiv II: Man nimmt das Präteritum, hängt ein „e“ an, wenn die Form noch keines hat, und bei a, o, u starker Verben sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der Umlaut dazu: ich kam – ich käme, ich hatte – ich hätte. sollen und wollen bekommen keinen Umlaut. Ist die Form gleich dem Präteritum (ich spielte), nimmt man „würde“ und den Infinitiv. haben, sein und die Modalverben stehen meist in der eigenen Form. Typischer Fehler: „spielte“ als Konjunktiv verwenden, wenn es wie die Vergangenheit klingt.
+Die Seite zeigt den Weg zum Konjunktiv II: Man nimmt das Präteritum, hängt ein „e“ an, wenn die Form noch keines hat, und bei a, o, u starker Verben (sie ändern im Präteritum den Vokal) sowie bei haben, sein, werden, wissen, können, dürfen, müssen und mögen kommt der Umlaut dazu: ich kam – ich käme, ich hatte – ich hätte. sollen und wollen bekommen keinen Umlaut. Ist die Form gleich dem Präteritum (ich spielte), nimmt man „würde“ und den Infinitiv. haben, sein und die Modalverben stehen meist in der eigenen Form. Typischer Fehler: „spielte“ als Konjunktiv verwenden, wenn es wie die Vergangenheit klingt.
 
 ### Wunsch, Bedingung, Bitte
 
-Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit hätte!“), die gedachte (irreale) Bedingung mit „wenn“ („Wenn ich Zeit hätte, käme ich.“) und die höfliche Bitte („Könntest du mir helfen?“). Bei der irrealen Bedingung stehen beide Verben im Konjunktiv II oder mit „würde“. Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
+Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit hätte!“), die gedachte (irreale) Bedingung mit „wenn“ („Wenn ich Zeit hätte, käme ich.“) und die höfliche Bitte („Könntest du mir helfen?“). Bei der irrealen Bedingung stehen beide Verben im Konjunktiv II oder mit „würde“. Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II: „Wenn ich geübt hätte, hätte ich gewonnen.“ Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
 
 ### Indirekte Rede
 

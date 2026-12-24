@@ -45,8 +45,8 @@ Jede Karte hat ihr Feld: eine ins Vorfeld, die anderen ins Mittelfeld. Was tun, 
 
 ### Was passt vor das gebeugte Verb?
 
-Du kennst die Klammer. Jetzt geht es um den Platz davor. Probier: Hol die genannte Karte vor das gebeugte
-Verb. Es steht fest wie ein Pfosten, deshalb heißt es in der Aufgabe **Pfosten**.
+Du kennst die Klammer. Jetzt geht es um den Platz davor. Dieser Satz ist falsch gebaut. Repariere ihn.
+Es gibt mehr als eine richtige Lösung.
 
 - Aufgabe `vorfeld-einstieg` (unten)
 
@@ -54,12 +54,28 @@ Verb. Es steht fest wie ein Pfosten, deshalb heißt es in der Aufgabe **Pfosten*
 
 Die Klammer teilt den Satz in Felder. Vor der linken Klammer liegt das **Vorfeld**, zwischen den Klammern
 das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Ins Vorfeld passt genau **eine** Karte,
-ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen: Das ist die **Umstellprobe**.
+ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen. Stellst du die Karten um und
+prüfst, was zusammen vor das gebeugte Verb wandert, machst du die **Umstellprobe**. Das gebeugte Verb bleibt
+dabei an seinem Platz wie ein **Pfosten**.
 
 Derselbe Satz mit zwei verschiedenen Karten im Vorfeld:
 - Vorfeld | links | Mittelfeld | rechts
 - Heute | will | Jonas in der Küche eine Suppe | kochen
 - Eine Suppe | will | Jonas heute in der Küche | kochen
+
+Das **Nachfeld** ist meist leer. Dort steht zum Beispiel ein Vergleich mit „als“ oder „wie“, der hinter den
+zweiten Verbteil rückt.
+
+Ein Vergleich im Nachfeld und einer im Mittelfeld:
+- Feld | Satz 1 | Satz 2
+- Vorfeld | Ben | Ben
+- linke Klammer | ist | ist
+- Mittelfeld | schneller | schneller als ich
+- rechte Klammer | gerannt | gerannt
+- Nachfeld | als ich | –
+
+Beide Sätze sind richtig. Entscheidend ist, wo der Vergleich im Satz steht: vor oder hinter dem zweiten
+Verbteil.
 
 - **Feldermodell**: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
 
@@ -78,17 +94,113 @@ gehabt.“
 
 ### Übung
 
+- Aufgabe `felder-zuordnen` (unten)
+
+Mach jetzt die Umstellprobe.
+
+- Aufgabe `umstellprobe-ueben` (unten)
+
 - Aufgabe `alle-ueben` (unten)
 
 - Aufgabe `leer-ueben` (unten)
+
+- Aufgabe `nachfeld-ueben` (unten)
 
 - Aufgabe `vorfeld-zwei` (unten)
 
 - Aufgabe `vorfeld-wirkung` (unten)
 
-- Aufgabe `felder-zuordnen` (unten)
-
 ### Aufgabe vorfeld-einstieg
+
+- Was zu tun ist: Das Kind baut einen Satz nach Auftrag neu: Es legt Karten in eine Zeile, manche bleiben übrig, und drückt „Prüfen“.
+- Aufgabe: „{Auftrag} Satz: „{Satz}“ Karten: {Karten}“
+- Antwortformat: Die gelegten Karten in ihrer Reihenfolge.
+- Was als richtig zählt: Eine der richtigen Reihenfolgen mit genau den nötigen Karten.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Karten in falscher Reihenfolge, zum Beispiel das gebeugte Verb an falscher Stelle.
+- Link zu Nummer n: `../?vorfeld-einstieg=n&via=tutor#vorfeld-einstieg`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Auftrag | Satz | Karten | Lösung | F1
+1 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Abend Jonas will eine Suppe kochen. | kochen · eine Suppe · am Abend · will · Jonas | Jonas will am Abend eine Suppe kochen. | Kochen Jonas will am Abend eine Suppe.
+2 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | an · ihren Opa · nach der Schule · Lina · ruft | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+3 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | am Abend · Oma · schläft · auf dem Sofa | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+4 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | joggt · Ben · am Morgen · im Park | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+5 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | im Garten · Sofia · heute · tanzt | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+6 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Nachmittag Noah hat sein Rad geputzt. | Noah · am Nachmittag · sein Rad · geputzt · hat | Noah hat am Nachmittag sein Rad geputzt. | Geputzt Noah hat am Nachmittag sein Rad.
+7 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | auf dem Sofa · am Abend · schläft · Oma | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+8 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Bett Emma hat ein Buch gelesen. | gelesen · ein Buch · im Bett · Emma · hat | Emma hat im Bett ein Buch gelesen. | Gelesen Emma hat im Bett ein Buch.
+9 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | im Park · joggt · am Morgen · Ben | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+10 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | nach der Schule · an · ihren Opa · Lina · ruft | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+11 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | im Garten · Sofia · tanzt · heute | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+12 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | joggt · im Park · am Morgen · Ben | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+13 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | heute · am Bahnhof · hält · der Zug | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+14 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | In der Pause Ali isst einen Apfel. | isst · einen Apfel · Ali · in der Pause | Ali isst in der Pause einen Apfel. | Einen Apfel Ali isst in der Pause.
+15 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | in der Halle · am Montag · Mia · turnt | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+16 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Nachmittag Noah hat sein Rad geputzt. | sein Rad · am Nachmittag · Noah · hat · geputzt | Noah hat am Nachmittag sein Rad geputzt. | Geputzt Noah hat am Nachmittag sein Rad.
+17 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | im Garten · tanzt · Sofia · heute | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+18 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | In der Pause Ali isst einen Apfel. | Ali · isst · einen Apfel · in der Pause | Ali isst in der Pause einen Apfel. | Einen Apfel Ali isst in der Pause.
+19 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | heute · im Garten · Sofia · tanzt | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+20 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | ruft · Lina · ihren Opa · an · nach der Schule | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+21 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | im Park · joggt · Ben · am Morgen | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+22 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | tanzt · Sofia · heute · im Garten | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+23 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | schläft · am Abend · auf dem Sofa · Oma | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+24 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | Oma · schläft · auf dem Sofa · am Abend | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+25 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | am Montag · in der Halle · turnt · Mia | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+26 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | Ben · am Morgen · im Park · joggt | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+27 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | turnt · am Montag · Mia · in der Halle | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+28 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Flur Paul übt jeden Tag. | im Flur · jeden Tag · übt · Paul | Paul übt jeden Tag im Flur. | Im Flur Paul übt jeden Tag.
+29 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute Sofia tanzt im Garten. | Sofia · im Garten · tanzt · heute | Sofia tanzt heute im Garten. | Im Garten Sofia tanzt heute.
+30 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | am Samstag · aufräumen · Tom · sein Zimmer · muss | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+31 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | Oma · auf dem Sofa · am Abend · schläft | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+32 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | am Bahnhof · heute · hält · der Zug | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+33 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | in der Halle · Mia · am Montag · turnt | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+34 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Bett Emma hat ein Buch gelesen. | Emma · hat · im Bett · gelesen · ein Buch | Emma hat im Bett ein Buch gelesen. | Gelesen Emma hat im Bett ein Buch.
+35 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Nachmittag Noah hat sein Rad geputzt. | geputzt · hat · Noah · sein Rad · am Nachmittag | Noah hat am Nachmittag sein Rad geputzt. | Geputzt Noah hat am Nachmittag sein Rad.
+36 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | am Bahnhof · der Zug · heute · hält | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+37 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | heute · der Zug · hält · am Bahnhof | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+38 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Abend Jonas will eine Suppe kochen. | eine Suppe · am Abend · kochen · will · Jonas | Jonas will am Abend eine Suppe kochen. | Kochen Jonas will am Abend eine Suppe.
+39 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | an · ihren Opa · nach der Schule · ruft · Lina | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+40 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | hält · heute · am Bahnhof · der Zug | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+41 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | Tom · sein Zimmer · am Samstag · muss · aufräumen | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+42 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | In der Pause Ali isst einen Apfel. | Ali · einen Apfel · isst · in der Pause | Ali isst in der Pause einen Apfel. | Einen Apfel Ali isst in der Pause.
+43 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | am Morgen · Ben · joggt · im Park | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+44 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | aufräumen · sein Zimmer · am Samstag · muss · Tom | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+45 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | Oma · auf dem Sofa · schläft · am Abend | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+46 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Nachmittag Noah hat sein Rad geputzt. | Noah · geputzt · am Nachmittag · hat · sein Rad | Noah hat am Nachmittag sein Rad geputzt. | Geputzt Noah hat am Nachmittag sein Rad.
+47 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Bett Emma hat ein Buch gelesen. | im Bett · gelesen · hat · Emma · ein Buch | Emma hat im Bett ein Buch gelesen. | Gelesen Emma hat im Bett ein Buch.
+48 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | Oma · am Abend · schläft · auf dem Sofa | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+49 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | am Montag · in der Halle · Mia · turnt | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+50 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | hält · am Bahnhof · der Zug · heute | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+51 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | Tom · muss · sein Zimmer · aufräumen · am Samstag | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+52 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | schläft · Oma · am Abend · auf dem Sofa | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+53 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | im Park · am Morgen · joggt · Ben | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+54 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Auf dem Sofa Oma schläft am Abend. | auf dem Sofa · Oma · am Abend · schläft | Oma schläft am Abend auf dem Sofa. | Auf dem Sofa Oma schläft am Abend.
+55 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | an · nach der Schule · ruft · ihren Opa · Lina | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+56 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | muss · aufräumen · am Samstag · sein Zimmer · Tom | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+57 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Bett Emma hat ein Buch gelesen. | ein Buch · Emma · gelesen · im Bett · hat | Emma hat im Bett ein Buch gelesen. | Gelesen Emma hat im Bett ein Buch.
+58 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Im Flur Paul übt jeden Tag. | im Flur · Paul · jeden Tag · übt | Paul übt jeden Tag im Flur. | Im Flur Paul übt jeden Tag.
+59 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Montag in der Halle turnt Mia. | Mia · in der Halle · turnt · am Montag | Mia turnt am Montag in der Halle. | In der Halle Mia turnt am Montag.
+60 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Heute der Zug hält am Bahnhof. | am Bahnhof · hält · heute · der Zug | Der Zug hält heute am Bahnhof. | Am Bahnhof der Zug hält heute.
+61 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | sein Zimmer · aufräumen · am Samstag · Tom · muss | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+62 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Abend Jonas will eine Suppe kochen. | Jonas · kochen · am Abend · eine Suppe · will | Jonas will am Abend eine Suppe kochen. | Kochen Jonas will am Abend eine Suppe.
+63 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | ruft · nach der Schule · Lina · ihren Opa · an | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+64 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Samstag Tom muss sein Zimmer aufräumen. | sein Zimmer · aufräumen · Tom · am Samstag · muss | Tom muss am Samstag sein Zimmer aufräumen. | Aufräumen Tom muss am Samstag sein Zimmer.
+65 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Nach der Schule Lina ruft ihren Opa an. | Lina · an · ihren Opa · nach der Schule · ruft | Lina ruft nach der Schule ihren Opa an. | An Lina ruft nach der Schule ihren Opa.
+66 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Morgen Ben joggt im Park. | am Morgen · Ben · im Park · joggt | Ben joggt am Morgen im Park. | Im Park Ben joggt am Morgen.
+67 | So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. | Am Abend Jonas will eine Suppe kochen. | am Abend · eine Suppe · Jonas · kochen · will | Jonas will am Abend eine Suppe kochen. | Kochen Jonas will am Abend eine Suppe.
+```
+
+### Aufgabe felder-zuordnen
+
+- Aufgabe: „Heute hat Ben die Aufgabe schneller gelöst als gestern.“ Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Heute – Vorfeld; hat – linke Klammer; Ben die Aufgabe schneller – Mittelfeld; gelöst – rechte Klammer; als gestern – Nachfeld
+- Erklärung: Die Klammer „hat … gelöst“ teilt den Satz. Was hinter ihr steht, ist das Nachfeld.
+- Link: [../?via=tutor#felder-zuordnen](../?via=tutor#felder-zuordnen)
+
+### Aufgabe umstellprobe-ueben
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe) oder wählt das Satzglied, das an die Stelle eines Gliedsatzes treten kann. Danach drückt es „Prüfen“.
 - Aufgabe: „Satz: „{Satz}“. Stell „{Ziel}“ an den Anfang. Der Pfosten „{Pfosten}“ bleibt an zweiter Stelle.“
@@ -110,7 +222,7 @@ gehabt.“
   - F13: Feldermodell: zwei Karten ins Vorfeld gelegt; vor dem gebeugten Verb hat nur eine Karte Platz.
   - F14: Feldermodell: im Nebensatz das gebeugte Verb an die linke Stelle gelegt; dort steht die Konjunktion.
   - F15: Ersatzprobe am Gliedsatz: ein Satzglied gewählt, das auf eine andere Frage antwortet, den falschen Fall hat oder etwas anderes sagt.
-- Link zu Nummer n: `../?vorfeld-einstieg=n&via=tutor#vorfeld-einstieg`
+- Link zu Nummer n: `../?umstellprobe-ueben=n&via=tutor#umstellprobe-ueben`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
@@ -376,16 +488,58 @@ Nr. | Auftrag | Satz | Lösung | F13
 67 | Leg jede Karte in ihr Feld. Manche Felder bleiben leer. | Am Samstag muss Tom sein Zimmer aufräumen. | am Samstag: Vorfeld; muss: linke Klammer; Tom: Mittelfeld; sein Zimmer: Mittelfeld; aufräumen: rechte Klammer | am Samstag: Vorfeld; muss: linke Klammer; Tom: Vorfeld; sein Zimmer: Mittelfeld; aufräumen: rechte Klammer
 ```
 
+### Aufgabe nachfeld-ueben
+
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe) oder wählt das Satzglied, das an die Stelle eines Gliedsatzes treten kann. Danach drückt es „Prüfen“.
+- Aufgabe: „{Auftrag} Satz: „{Satz}““
+- Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte. Gliedsatz: ein Satzglied zur Wahl.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten. Gliedsatz: das Satzglied mit derselben Rolle, das auf dieselbe Frage antwortet.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
+  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
+  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
+  - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
+  - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
+  - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
+  - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
+  - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
+  - F12: Feldermodell: das Partizip oder den Infinitiv nicht in die rechte Klammer gelegt oder die Klammerteile vertauscht.
+  - F13: Feldermodell: zwei Karten ins Vorfeld gelegt; vor dem gebeugten Verb hat nur eine Karte Platz.
+  - F14: Feldermodell: im Nebensatz das gebeugte Verb an die linke Stelle gelegt; dort steht die Konjunktion.
+  - F15: Ersatzprobe am Gliedsatz: ein Satzglied gewählt, das auf eine andere Frage antwortet, den falschen Fall hat oder etwas anderes sagt.
+- Link zu Nummer n: `../?nachfeld-ueben=n&via=tutor#nachfeld-ueben`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Auftrag | Satz | Lösung | F13
+1 | Leg jede Karte in ihr Feld. | Sofia hat das Bild so schön gemalt wie ihre Schwester. | Sofia: Vorfeld; hat: linke Klammer; das Bild: Mittelfeld; so schön: Mittelfeld; gemalt: rechte Klammer; wie ihre Schwester: Nachfeld | Sofia: Vorfeld; hat: linke Klammer; das Bild: Vorfeld; so schön: Mittelfeld; gemalt: rechte Klammer; wie ihre Schwester: Nachfeld
+2 | Leg jede Karte in ihr Feld. | Lina ist heute schneller gelaufen als ihr Bruder. | Lina: Vorfeld; ist: linke Klammer; heute: Mittelfeld; schneller: Mittelfeld; gelaufen: rechte Klammer; als ihr Bruder: Nachfeld | Lina: Vorfeld; ist: linke Klammer; heute: Vorfeld; schneller: Mittelfeld; gelaufen: rechte Klammer; als ihr Bruder: Nachfeld
+3 | Leg jede Karte in ihr Feld. | Heute hat Noah besser als gestern geschlafen. | Heute: Vorfeld; hat: linke Klammer; Noah: Mittelfeld; besser als gestern: Mittelfeld; geschlafen: rechte Klammer | Heute: Vorfeld; hat: linke Klammer; Noah: Vorfeld; besser als gestern: Mittelfeld; geschlafen: rechte Klammer
+4 | Leg jede Karte in ihr Feld. | Ben hat gestern mehr gegessen als ich. | Ben: Vorfeld; hat: linke Klammer; gestern: Mittelfeld; mehr: Mittelfeld; gegessen: rechte Klammer; als ich: Nachfeld | Ben: Vorfeld; hat: linke Klammer; gestern: Vorfeld; mehr: Mittelfeld; gegessen: rechte Klammer; als ich: Nachfeld
+5 | Leg jede Karte in ihr Feld. | Am Sonntag will Jonas weiter werfen als sein Freund. | Am Sonntag: Vorfeld; will: linke Klammer; Jonas: Mittelfeld; weiter: Mittelfeld; werfen: rechte Klammer; als sein Freund: Nachfeld | Am Sonntag: Vorfeld; will: linke Klammer; Jonas: Vorfeld; weiter: Mittelfeld; werfen: rechte Klammer; als sein Freund: Nachfeld
+6 | Leg jede Karte in ihr Feld. | Gestern hat Emma wie ein Profi gespielt. | Gestern: Vorfeld; hat: linke Klammer; Emma: Mittelfeld; wie ein Profi: Mittelfeld; gespielt: rechte Klammer | Gestern: Vorfeld; hat: linke Klammer; Emma: Vorfeld; wie ein Profi: Mittelfeld; gespielt: rechte Klammer
+7 | Leg jede Karte in ihr Feld. | Ben ist als Erster angekommen. | Ben: Vorfeld; ist: linke Klammer; als Erster: Mittelfeld; angekommen: rechte Klammer | Ben: Vorfeld; ist: linke Klammer; als Erster: Vorfeld; angekommen: rechte Klammer
+8 | Leg jede Karte in ihr Feld. | Paul steht heute früher auf als sonst. | Paul: Vorfeld; steht: linke Klammer; heute: Mittelfeld; früher: Mittelfeld; auf: rechte Klammer; als sonst: Nachfeld | Paul: Vorfeld; steht: linke Klammer; heute: Vorfeld; früher: Mittelfeld; auf: rechte Klammer; als sonst: Nachfeld
+9 | Leg jede Karte in ihr Feld. | Die Katze ist höher geklettert als der Hund. | Die Katze: Vorfeld; ist: linke Klammer; höher: Mittelfeld; geklettert: rechte Klammer; als der Hund: Nachfeld | Die Katze: Vorfeld; ist: linke Klammer; höher: Vorfeld; geklettert: rechte Klammer; als der Hund: Nachfeld
+10 | Leg jede Karte in ihr Feld. | Mia hat so laut gesungen wie noch nie. | Mia: Vorfeld; hat: linke Klammer; so laut: Mittelfeld; gesungen: rechte Klammer; wie noch nie: Nachfeld | Mia: Vorfeld; hat: linke Klammer; so laut: Vorfeld; gesungen: rechte Klammer; wie noch nie: Nachfeld
+11 | Leg jede Karte in ihr Feld. | Heute ist der Zug später angekommen als gestern. | Heute: Vorfeld; ist: linke Klammer; der Zug: Mittelfeld; später: Mittelfeld; angekommen: rechte Klammer; als gestern: Nachfeld | Heute: Vorfeld; ist: linke Klammer; der Zug: Vorfeld; später: Mittelfeld; angekommen: rechte Klammer; als gestern: Nachfeld
+12 | Leg jede Karte in ihr Feld. | Oma kann viel besser kochen als ich. | Oma: Vorfeld; kann: linke Klammer; viel besser: Mittelfeld; kochen: rechte Klammer; als ich: Nachfeld | Oma: Vorfeld; kann: linke Klammer; viel besser: Vorfeld; kochen: rechte Klammer; als ich: Nachfeld
+13 | Leg jede Karte in ihr Feld. | Als Torwart will Ali heute spielen. | Als Torwart: Vorfeld; will: linke Klammer; Ali: Mittelfeld; heute: Mittelfeld; spielen: rechte Klammer | Als Torwart: Vorfeld; will: linke Klammer; Ali: Vorfeld; heute: Mittelfeld; spielen: rechte Klammer
+```
+
 ### Aufgabe vorfeld-zwei
 
-- Aufgabe: Welcher Satz ist falsch gebaut, weil zwei Karten im Vorfeld stehen?
+- Aufgabe: „Die Freundin meiner Schwester hat gestern angerufen.“ Was steht im Vorfeld?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Am Abend kocht Jonas eine Suppe. – „Am Abend“ ist eine Karte aus zwei Wörtern. Frag: Was wandert beim Umstellen zusammen?
-  - ✓ In der Küche Jonas kocht eine Suppe. – Vor „kocht“ stehen „In der Küche“ und „Jonas“, also zwei Karten.
-  - ✗ Eine Suppe kocht Jonas am Abend. – „Eine Suppe“ ist eine Karte im Vorfeld, „Jonas“ steht im Mittelfeld.
-- Lösung: In der Küche Jonas kocht eine Suppe.
-- Erklärung: Vor der linken Klammer hat genau eine Karte Platz.
+  - ✗ Die – Das Vorfeld ist kein Platz für nur ein Wort. Frag: Was wandert beim Umstellen zusammen?
+  - ✗ Die Freundin – Stell um: „Gestern hat … angerufen.“ Was muss dann zusammenbleiben?
+  - ✓ Die Freundin meiner Schwester – Alle vier Wörter wandern zusammen. Sie sind eine Karte.
+- Lösung: Die Freundin meiner Schwester
+- Erklärung: Vor der linken Klammer steht genau eine Karte. Sie kann aus vielen Wörtern bestehen.
 - Link: [../?via=tutor#vorfeld-zwei](../?via=tutor#vorfeld-zwei)
 
 ### Aufgabe vorfeld-wirkung
@@ -399,11 +553,3 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Lösung: Sie hebt hervor, dass es um genau diesen Film geht.
 - Erklärung: Die Umstellung ändert nicht, was passiert. Sie ändert, was auffällt.
 - Link: [../?via=tutor#vorfeld-wirkung](../?via=tutor#vorfeld-wirkung)
-
-### Aufgabe felder-zuordnen
-
-- Aufgabe: „Gestern hat Lina ihre Oma angerufen.“ Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Gestern – Vorfeld; hat – linke Klammer; Lina ihre Oma – Mittelfeld; angerufen – rechte Klammer
-- Erklärung: Die Klammer „hat … angerufen“ teilt den Satz. Davor steht eine Karte, dazwischen mehrere.
-- Link: [../?via=tutor#felder-zuordnen](../?via=tutor#felder-zuordnen)

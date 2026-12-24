@@ -1,6 +1,6 @@
 # Subjekt und Objekt umformen
 
-Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
 
 ## Gehört nicht dazu
 

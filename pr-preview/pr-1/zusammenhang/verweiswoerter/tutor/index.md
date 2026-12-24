@@ -55,7 +55,7 @@ das sicher prüfst.
 
 - **Verweiswort**: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
 
-- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor.
+- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal nicht im ersten, sondern in einem späteren Satz.
 
 **Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches
 Geschlecht: der, die, das) und denselben **Numerus** (Einzahl oder Mehrzahl).
@@ -109,27 +109,31 @@ Ersatzprobe.
 
 ```
 Nr. | Wort | Text | Lösung | F1
-1 | sie | In der Küche brennt eine Lampe. Der Vater will den Tisch decken. Doch sie flackert, und er muss zuerst die Birne wechseln. | Lampe | Doch
-2 | sie | Tim backt am Nachmittag Kekse. Der Ofen ist schon heiß. Nach zwanzig Minuten sind sie fertig und duften. | Kekse | Minuten
-3 | Sie | Am Samstag gehen wir in den Park. Dort wartet schon die Nachbarin mit ihrer Katze. Sie faucht laut und sträubt das Fell. | Katze | Nachbarin
-4 | er | Unsere Klasse plant einen Ausflug. Die Lehrerin fragt nach Ideen. Am Ende entscheiden wir, dass er in den Wald führt. | Ausflug | Wald
-5 | er | Der Gärtner pflanzt im Frühling eine Rose. Jeden Abend gießt er die Erde. Bald blüht die Rose. | Gärtner | Abend
-6 | sie | Lina sucht ihre Schlüssel. Die Tasche und das Sofa hat sie schon abgesucht. Schließlich findet sie sie im Kühlschrank. | Schlüssel | Kühlschrank
-7 | es | Jonas leiht sich in der Bücherei ein Buch. Die Frau am Tisch stempelt eine Karte. Zu Hause liest er es bis zum Abend. | Buch | Hause
-8 | Er | Mia hat einen neuen Rucksack. Sie trägt ihre Bücher jeden Tag zur Schule. Er hat zwei große Taschen. | Rucksack | Schule
-9 | es | Herr Kaya repariert das Fahrrad von Ben. Die Kette war gerissen. Jetzt fährt es wieder. | Fahrrad | Jetzt
+1 | Sie | Im Teich schwimmen zwei Enten. Sie tauchen nach Futter. Das Wasser spritzt. | Enten | Futter
+2 | Sie | Der Vater kocht eine Suppe. Sie riecht nach Kräutern. Alle haben Hunger. | Suppe | Kräutern
+3 | Sie | Ben sucht seine Mütze. Sie liegt unter dem Bett. Der Hund schnüffelt daran. | Mütze | Ben
+4 | Es | Lea liest ein Buch. Es hat viele Bilder. Die Mutter hört zu. | Buch | Bilder
+5 | Es | Pia hat ein Fahrrad. Es steht im Keller. Die Klingel ist kaputt. | Fahrrad | Keller
+6 | Er | Die Klasse bastelt einen Drachen. Er hat eine lange Schnur. Die Schere liegt bereit. | Drachen | Klasse
+7 | Es | Vor dem Haus parkt ein Auto. Es ist blau. Die Tür steht offen. | Auto | Die
+8 | Sie | Im Garten steht eine Bank. Sie ist aus Holz. Der Opa ruht sich aus. | Bank | Holz
+9 | Er | Auf dem Tisch liegt ein Brief. Er ist von der Oma. Ali öffnet ihn sofort. | Brief | Tisch
+10 | Er | Tom hat einen Ball. Er ist rot und ganz neu. Die Kinder spielen damit im Hof. | Ball | Tom
+11 | Er | Neben der Schule wächst ein Baum. Er trägt viele Äpfel. Die Kinder staunen. | Baum | Äpfel
+12 | Sie | Jan kauft eine Melone. Sie ist sehr schwer. Der Korb wackelt. | Melone | Jan
 ```
 
 ### Aufgabe ersatz-probe
 
-- Aufgabe: „Die Lehrerin hängt ein Plakat auf. Es ist bunt.“ Welcher Satz zeigt, wofür „Es“ steht?
+- Aufgabe: „Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die richtige Ersatzprobe für „Sie“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Lehrerin ist bunt. – „Die Lehrerin“ ist weiblich. Zu ihr passt „sie“, nicht „es“.
-  - ✓ Das Plakat ist bunt. – „das Plakat“ und „es“ sind beide sächlich, und der Satz ergibt Sinn.
-  - ✗ Das Aufhängen ist bunt. – Ein Tun kann nicht bunt sein. Such ein Nomen im Satz davor.
-- Lösung: Das Plakat ist bunt.
-- Erklärung: Die Ersatzprobe zeigt, ob das Nomen zum Verweiswort passt.
+  - ✓ Die Mauer ist frisch gestrichen. – „die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn.
+  - ✗ Das Tor ist frisch gestrichen. – „das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“.
+  - ✗ Der Roller ist frisch gestrichen. – Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“.
+  - ✗ Der Roller und das Tor sind frisch gestrichen. – „Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
+- Lösung: Die Mauer ist frisch gestrichen.
+- Erklärung: Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand.
 - Link: [../?via=tutor#ersatz-probe](../?via=tutor#ersatz-probe)
 
 ### Aufgabe bezug-pronomen
@@ -145,15 +149,18 @@ Nr. | Wort | Text | Lösung | F1
 
 ```
 Nr. | Wort | Text | Lösung | F1
-1 | er | Unsere Klasse plant einen Ausflug. Die Lehrerin fragt nach Ideen. Am Ende entscheiden wir, dass er in den Wald führt. | Ausflug | Wald
-2 | Er | Mia hat einen neuen Rucksack. Sie trägt ihre Bücher jeden Tag zur Schule. Er hat zwei große Taschen. | Rucksack | Schule
-3 | sie | Lina sucht ihre Schlüssel. Die Tasche und das Sofa hat sie schon abgesucht. Schließlich findet sie sie im Kühlschrank. | Schlüssel | Kühlschrank
-4 | er | Der Gärtner pflanzt im Frühling eine Rose. Jeden Abend gießt er die Erde. Bald blüht die Rose. | Gärtner | Abend
-5 | sie | In der Küche brennt eine Lampe. Der Vater will den Tisch decken. Doch sie flackert, und er muss zuerst die Birne wechseln. | Lampe | Doch
-6 | es | Herr Kaya repariert das Fahrrad von Ben. Die Kette war gerissen. Jetzt fährt es wieder. | Fahrrad | Jetzt
+1 | sie | Lina sucht ihre Schlüssel. Die Tasche und das Sofa hat sie schon abgesucht. Schließlich findet sie sie im Kühlschrank. | Schlüssel | Kühlschrank
+2 | Sie | Am Samstag gehen wir in den Park. Dort wartet schon die Nachbarin mit ihrer Katze. Sie faucht laut und sträubt das Fell. | Katze | Nachbarin
+3 | es | Herr Kaya hat heute frei. Er repariert das Fahrrad von Ben vor der Garage. Am Abend fährt es wieder. | Fahrrad | Abend
+4 | Er | Nora besucht den Zoo. Vor dem Zaun steht sie lange bei einem Affen. Er schält geschickt eine Banane. | Affen | Banane
+5 | sie | Heute ist Markt. Die Mutter legt die Eier vorsichtig in den Korb neben die Birnen. Am Abend schlägt der Vater sie in die Pfanne. | Eier | Vater
+6 | er | Der Gärtner pflanzt im Frühling eine Rose. Jeden Abend gießt er den Boden. Bald blüht die Rose. | Gärtner | Abend
 7 | es | Jonas leiht sich in der Bücherei ein Buch. Die Frau am Tisch stempelt eine Karte. Zu Hause liest er es bis zum Abend. | Buch | Hause
-8 | Sie | Am Samstag gehen wir in den Park. Dort wartet schon die Nachbarin mit ihrer Katze. Sie faucht laut und sträubt das Fell. | Katze | Nachbarin
-9 | sie | Tim backt am Nachmittag Kekse. Der Ofen ist schon heiß. Nach zwanzig Minuten sind sie fertig und duften. | Kekse | Minuten
+8 | es | Die Familie fährt ans Meer. Im Kofferraum liegt das Zelt neben der Kiste. Am Strand stellen alle es auf. | Zelt | Strand
+9 | er | Unsere Klasse hat Pläne. Wir wollen einen Ausflug machen. Am Ende entscheiden wir, dass er in den Wald führt. | Ausflug | Wald
+10 | sie | Tim will etwas Süßes. Er backt am Nachmittag Kekse in der Küche. Nach zwanzig Minuten sind sie fertig und duften. | Kekse | Minuten
+11 | sie | Es ist Abend. In der Küche brennt eine Lampe über der Spüle. Doch sie flackert, und der Vater muss die Birne wechseln. | Lampe | Doch
+12 | Er | Mia hat einen neuen Rucksack. Sie trägt ihre Bücher jeden Tag zur Schule. Er hat zwei große Taschen. | Rucksack | Schule
 ```
 
 ### Aufgabe ihr-besitzer
@@ -163,7 +170,8 @@ Nr. | Wort | Text | Lösung | F1
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ dem Bruder – „Seine“ passt zu „er“, also zum Bruder.
   - ✗ Lina – Zu „sie“ passt „ihre“, nicht „seine“.
-  - ✗ beiden – Zu mehreren passt „ihre“. „Seine“ meint nur eine männliche oder sächliche Person oder Sache.
+  - ✗ beiden Kindern – Zu mehreren passt „ihre“. „Seine“ meint nur eine männliche oder sächliche Person oder Sache.
+  - ✗ dem Zimmer – „das Zimmer“ passt zum Genus, aber ein Zimmer besitzt keine Sachen.
 - Lösung: dem Bruder
 - Erklärung: „sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“.
 - Link: [../?via=tutor#ihr-besitzer](../?via=tutor#ihr-besitzer)
@@ -181,13 +189,18 @@ Nr. | Wort | Text | Lösung | F1
 
 ```
 Nr. | Wort | Text | Lösung | F1
-1 | Diese | Herr Sommer hat zwei Söhne und eine Tochter. Diese spielt Schach, die Jungen spielen Fußball. So hat jedes Kind sein Hobby. | Tochter | Schach
-2 | damit | Die Klasse sammelt Spenden. Sie will damit neue Bäume kaufen. Die Bäume kommen auf den Schulhof. | Spenden | Sie
-3 | sie | Auf dem Dachboden steht eine alte Kiste. Der Deckel klemmt. Erst mit viel Mühe öffnen wir sie und finden Fotos. | Kiste | Mühe
-4 | Darin | Ali schreibt seiner Oma einen Brief. Darin erzählt er von der neuen Schule. Die Oma antwortet noch in derselben Woche. | Brief | Oma
-5 | Ihr | Paul hat eine Schwester. Ihr Zimmer liegt neben seinem. Abends hören die beiden dort Musik. | Schwester | Zimmer
-6 | Seine | Der Zug hat Verspätung. Viele Leute stehen am Bahnsteig. Seine Ankunft ist erst in zehn Minuten. | Zug | Bahnsteig
-7 | Dort | Am Rand der Stadt liegt ein See. Dort kann man im Sommer baden. Im Winter laufen die Kinder auf dem Eis Schlittschuh. | See | Stadt
+1 | Darin | Ali hat viel zu berichten. Er schreibt seiner Oma einen Brief. Darin erzählt er von der neuen Schule. | Brief | Oma
+2 | Seine | Die Leute warten am Bahnsteig. Der Zug hat Verspätung. Seine Ankunft ist erst in zehn Minuten. | Zug | Verspätung
+3 | Dort | Die Fahrt mit dem Bus dauert lange. Endlich sehen wir die Burg. Dort lebte früher ein Ritter. | Burg | Ritter
+4 | Damit | Opa schenkt Leo ein Taschenmesser mit Lupe. Leo freut sich riesig. Damit schnitzt er sofort einen Stock. | Taschenmesser | Leo
+5 | Dort | Die Familie wandert früh los. Hinter dem Wald liegt ein See. Dort kann man im Sommer baden. | See | Wald
+6 | sie | Auf dem Dachboden steht eine alte Kiste. Der Deckel klemmt. Erst mit viel Mühe öffnen wir sie und finden Fotos. | Kiste | Mühe
+7 | Dieses | Jule hat Durst. Sie holt ein Glas und eine Flasche aus dem Schrank. Dieses füllt sie bis zum Rand. | Glas | Schrank
+8 | Darin | Am Ende der Straße steht ein Museum. Darin sieht man alte Kutschen. Der Eintritt kostet wenig. | Museum | Straße
+9 | Ihr | Der Sturm war stark. Am Morgen sieht Emma die Vögel im Garten. Ihr Nest liegt auf dem Boden. | Vögel | Garten
+10 | damit | Die Klasse sammelt Spenden. Sie will damit neue Bäume kaufen. Die Bäume kommen auf den Schulhof. | Spenden | Sie
+11 | Ihr | Paul hat eine Schwester. Ihr Zimmer liegt neben seinem. Abends hören die beiden dort Musik. | Schwester | Zimmer
+12 | Diese | Herr Sommer hat zwei Söhne und eine Tochter. Diese spielt Schach, die Jungen spielen Fußball. So hat jedes Kind sein Hobby. | Tochter | Schach
 ```
 
 ### Aufgabe satzfolge
@@ -206,6 +219,7 @@ Nr. | Wort | Text | Lösung | F1
   - ✓ „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen. – Die Leserin merkt: Es geht weiter um denselben Ort.
   - ✗ „Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt. – „baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz.
   - ✗ „Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt. – Ein Verweiswort zeigt auf etwas, das schon genannt wurde.
+  - ✗ „Dort“ kündigt einen Ort an, den erst der nächste Satz mit seinem Namen nennt. – Schau, was vor „Dort“ steht: Der Ort ist schon genannt.
 - Lösung: „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen.
 - Erklärung: Verweiswörter vermeiden Wiederholungen und halten den Text zusammen.
 - Link: [../?via=tutor#warum-dort](../?via=tutor#warum-dort)

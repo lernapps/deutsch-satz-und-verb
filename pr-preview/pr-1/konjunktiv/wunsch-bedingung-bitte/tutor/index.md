@@ -61,14 +61,18 @@ Die **gedachte Bedingung** hat zwei Teile: den „wenn“-Satz und den Hauptsatz
 (oder „würde“). Das Verb des „wenn“-Satzes steht am Ende, danach folgt sofort das Verb des Hauptsatzes:
 „**Wenn** ich Zeit **hätte**, **käme** ich.“
 
+Denkst du an **Vergangenes**, nimmst du „**hätte**“ oder „**wäre**“ und das Partizip II: „Wenn Ben **geübt
+hätte**, **hätte** er **gewonnen**.“ Das heißt: Er hat nicht geübt. „Wenn Ida früher **gekommen wäre**, …“
+heißt: Ida kam nicht früher.
+
 Beim **Wunsch** ohne „wenn“ steht das Verb vorn: „**Wäre** doch Freitag!“
 
 ### Worauf du achten musst
 
 **Merke: Merke**
 
-Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. Fremde Rede gibst du eigentlich mit
-dem Konjunktiv I wieder. Der Konjunktiv II hilft dort nur als Ersatz. Das lernst du auf den nächsten Seiten.
+Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. „Wenn ich Zeit habe, komme
+ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe keine.
 
 ### Übung
 
@@ -77,6 +81,8 @@ dem Konjunktiv I wieder. Der Konjunktiv II hilft dort nur als Ersatz. Das lernst
 - Aufgabe `bitte-bauen` (unten)
 
 - Aufgabe `bedingung-bauen` (unten)
+
+- Aufgabe `wuerde-felder` (unten)
 
 - Aufgabe `wirklich-oder-nicht` (unten)
 
@@ -95,18 +101,18 @@ dem Konjunktiv I wieder. Der Konjunktiv II hilft dort nur als Ersatz. Das lernst
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Wozu steht das markierte Verb hier? | Dürfte ich kurz dein Lineal benutzen? | Dürfte | höfliche Bitte | Wunsch
-2 | Wozu steht das markierte Verb hier? | Hätten Sie vielleicht ein Glas Wasser für mich? | Hätten | höfliche Bitte | Wunsch
-3 | Wozu steht das markierte Verb hier? | Ach, käme der Schnee doch endlich! | käme | Wunsch | Bedingung (nur gedacht)
-4 | Wozu steht das markierte Verb hier? | Wenn ich Flügel hätte, flöge ich zu dir. | hätte | Bedingung (nur gedacht) | Wunsch
+1 | Wozu steht das markierte Verb hier? | Hätten Sie vielleicht ein Glas Wasser für mich? | Hätten | höfliche Bitte | Wunsch
+2 | Wozu steht das markierte Verb hier? | Es wäre schön, wenn ihr leiser sprecht. | wäre | höfliche Bitte | Wunsch
+3 | Wozu steht das markierte Verb hier? | Dürfte ich doch länger aufbleiben! | Dürfte | Wunsch | Bedingung (nur gedacht)
+4 | Wozu steht das markierte Verb hier? | Wenn es wärmer wäre, würden wir schwimmen gehen. | wäre | Bedingung (nur gedacht) | Wunsch
 5 | Wozu steht das markierte Verb hier? | Würden Sie uns den Weg zum Bahnhof zeigen? | Würden | höfliche Bitte | Wunsch
-6 | Wozu steht das markierte Verb hier? | Wenn ich nur besser zeichnen könnte! | könnte | Wunsch | Bedingung (nur gedacht)
-7 | Wozu steht das markierte Verb hier? | Wenn du mitkämst, würde die Fahrt lustiger. | mitkämst | Bedingung (nur gedacht) | Wunsch
-8 | Wozu steht das markierte Verb hier? | Könntest du mir bitte das Salz geben? | Könntest | höfliche Bitte | Wunsch
-9 | Wozu steht das markierte Verb hier? | Wenn es wärmer wäre, würden wir schwimmen gehen. | wäre | Bedingung (nur gedacht) | Wunsch
-10 | Wozu steht das markierte Verb hier? | Ich hätte mehr Zeit, wenn der Bus früher käme. | käme | Bedingung (nur gedacht) | Wunsch
-11 | Wozu steht das markierte Verb hier? | Wäre doch schon Freitag! | Wäre | Wunsch | Bedingung (nur gedacht)
-12 | Wozu steht das markierte Verb hier? | Hätte ich doch einen Hund! | Hätte | Wunsch | Bedingung (nur gedacht)
+6 | Wozu steht das markierte Verb hier? | Ich hätte so gern ein Baumhaus. | hätte | Wunsch | Bedingung (nur gedacht)
+7 | Wozu steht das markierte Verb hier? | Was wäre, wenn Tiere sprechen könnten? | könnten | Bedingung (nur gedacht) | Wunsch
+8 | Wozu steht das markierte Verb hier? | Dürfte ich kurz dein Lineal benutzen? | Dürfte | höfliche Bitte | Wunsch
+9 | Wozu steht das markierte Verb hier? | Ich käme mit, wenn ich nicht krank wäre. | wäre | Bedingung (nur gedacht) | Wunsch
+10 | Wozu steht das markierte Verb hier? | Hättest du gefragt, wäre ich mitgegangen. | Hättest | Bedingung (nur gedacht) | Wunsch
+11 | Wozu steht das markierte Verb hier? | Wenn die Ferien nur länger wären. | wären | Wunsch | Bedingung (nur gedacht)
+12 | Wozu steht das markierte Verb hier? | Wäre doch schon Freitag! | Wäre | Wunsch | Bedingung (nur gedacht)
 ```
 
 ### Aufgabe wunsch-bauen
@@ -122,73 +128,73 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Auftrag | Satz | Karten | Lösung | F1
-1 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | fliegen · wenn · konnte · doch · könnte · ich · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-2 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | es · wenn · ist · doch · wäre · war · Freitag | Wäre es doch Freitag! | Freitag wäre es doch!
-3 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | konnte · ich · doch · kann · könnte · wenn · fliegen | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-4 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wissen · wüssten · wussten · wir · doch · das Ergebnis · wenn | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-5 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | wäre · Freitag · wenn · ist · war · doch · es | Wäre es doch Freitag! | Freitag wäre es doch!
-6 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kommst · doch · kämst · wenn · du · mit · kamst | Kämst du doch mit! | Mit kämst du doch!
+1 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wenn · wurde · wohnen · Oma · näher · würde · doch · wird | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+2 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · wenn · kann · doch · könnte · konnte · fliegen | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+3 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wussten · wir · doch · wissen · wüssten · wenn · das Ergebnis | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+4 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | bin · wäre · war · ich · doch · groß · wenn | Wäre ich doch groß! | Groß wäre ich doch!
+5 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | könnte · fliegen · wenn · kann · konnte · doch · ich | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+6 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | wird · doch · würde · wenn · es · schneien · wurde | Würde es doch schneien! | Schneien würde es doch!
 7 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | doch · Ferien · hatte · wenn · hätte · ich · habe | Hätte ich doch Ferien! | Ferien hätte ich doch!
-8 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · konnte · kann · wenn · fliegen · doch · könnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-9 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | wenn · es · war · Freitag · doch · wäre · ist | Wäre es doch Freitag! | Freitag wäre es doch!
-10 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wohnen · näher · wird · Oma · wenn · wurde · würde · doch | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-11 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wüssten · doch · wir · wissen · das Ergebnis · wussten · wenn | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-12 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | doch · wäre · es · wenn · war · ist · Freitag | Wäre es doch Freitag! | Freitag wäre es doch!
-13 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | doch · ist · es · wäre · wenn · Freitag · war | Wäre es doch Freitag! | Freitag wäre es doch!
-14 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kamst · kämst · kommst · mit · doch · du · wenn | Kämst du doch mit! | Mit kämst du doch!
-15 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | würde · näher · doch · wohnen · wenn · wird · wurde · Oma | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-16 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | wenn · kommst · mit · du · kamst · doch · kämst | Kämst du doch mit! | Mit kämst du doch!
-17 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | wenn · konnte · fliegen · könnte · kann · ich · doch | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-18 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wir · das Ergebnis · wussten · wenn · wüssten · doch · wissen | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-19 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kamst · du · kommst · mit · wenn · kämst · doch | Kämst du doch mit! | Mit kämst du doch!
-20 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | mit · doch · kommst · kämst · kamst · wenn · du | Kämst du doch mit! | Mit kämst du doch!
-21 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | doch · war · wäre · es · Freitag · wenn · ist | Wäre es doch Freitag! | Freitag wäre es doch!
-22 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | du · doch · kämst · kommst · mit · kamst · wenn | Kämst du doch mit! | Mit kämst du doch!
-23 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | fliegen · wenn · doch · konnte · könnte · ich · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-24 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wir · doch · das Ergebnis · wenn · wüssten · wissen · wussten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-25 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | könnte · fliegen · ich · doch · konnte · wenn · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-26 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kommst · wenn · du · mit · doch · kamst · kämst | Kämst du doch mit! | Mit kämst du doch!
-27 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wird · doch · näher · wurde · Oma · würde · wenn · wohnen | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-28 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | das Ergebnis · wüssten · wir · doch · wissen · wussten · wenn | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+8 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | Oma · doch · wurde · wird · wenn · wohnen · näher · würde | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+9 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | wenn · du · kamst · mit · doch · kämst · kommst | Kämst du doch mit! | Mit kämst du doch!
+10 | Mach daraus einen Wunsch, ohne „wenn“. | Oma kommt nicht. | wenn · kommt · Oma · kam · käme · doch | Käme Oma doch! | Doch käme Oma!
+11 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | wäre · doch · ich · bin · groß · war · wenn | Wäre ich doch groß! | Groß wäre ich doch!
+12 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · könnte · ich · wenn · konnte · kann · fliegen | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+13 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · kann · ich · könnte · wenn · fliegen · konnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+14 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | hatte · hätte · habe · einen Bruder · doch · ich · wenn | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+15 | Mach daraus einen Wunsch, ohne „wenn“. | Ich sehe das Meer nicht. | doch · das Meer · sähe · wenn · sehe · sah · ich | Sähe ich doch das Meer! | Das Meer sähe ich doch!
+16 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | wenn · wird · schneien · es · wurde · doch · würde | Würde es doch schneien! | Schneien würde es doch!
+17 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wenn · wussten · das Ergebnis · wüssten · wissen · wir · doch | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+18 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | wir · doch · wenn · durften · dürfen · dürften · länger · aufbleiben | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
+19 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | wurde · es · wird · schneien · wenn · würde · doch | Würde es doch schneien! | Schneien würde es doch!
+20 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | einen Bruder · doch · habe · hätte · hatte · wenn · ich | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+21 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · konnte · könnte · ich · fliegen · wenn · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+22 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | es · doch · würde · wird · schneien · wurde · wenn | Würde es doch schneien! | Schneien würde es doch!
+23 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | das Ergebnis · wenn · doch · wussten · wüssten · wir · wissen | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+24 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | ich · doch · groß · wenn · wäre · bin · war | Wäre ich doch groß! | Groß wäre ich doch!
+25 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | würde · wenn · näher · Oma · doch · wurde · wird · wohnen | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+26 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | habe · wenn · ich · einen Bruder · doch · hatte · hätte | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+27 | Mach daraus einen Wunsch, ohne „wenn“. | Oma kommt nicht. | Oma · doch · kam · käme · wenn · kommt | Käme Oma doch! | Doch käme Oma!
+28 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | groß · wäre · ich · doch · bin · war · wenn | Wäre ich doch groß! | Groß wäre ich doch!
 29 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | hatte · ich · doch · wenn · habe · hätte · Ferien | Hätte ich doch Ferien! | Ferien hätte ich doch!
-30 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | es · ist · Freitag · wenn · doch · war · wäre | Wäre es doch Freitag! | Freitag wäre es doch!
-31 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | fliegen · konnte · ich · kann · wenn · könnte · doch | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-32 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kamst · kämst · wenn · du · doch · mit · kommst | Kämst du doch mit! | Mit kämst du doch!
-33 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | wenn · doch · Freitag · war · es · wäre · ist | Wäre es doch Freitag! | Freitag wäre es doch!
-34 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wussten · wir · das Ergebnis · wissen · wenn · wüssten · doch | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+30 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · kann · fliegen · wenn · doch · konnte · könnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+31 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | das Ergebnis · wussten · wir · wissen · wenn · wüssten · doch | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+32 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | hatte · hätte · wenn · ich · doch · einen Bruder · habe | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+33 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | wenn · doch · mit · kamst · du · kämst · kommst | Kämst du doch mit! | Mit kämst du doch!
+34 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | durften · wir · dürfen · aufbleiben · wenn · doch · dürften · länger | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
 35 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | wenn · doch · hätte · Ferien · habe · hatte · ich | Hätte ich doch Ferien! | Ferien hätte ich doch!
-36 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kamst · kämst · mit · du · wenn · doch · kommst | Kämst du doch mit! | Mit kämst du doch!
-37 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wüssten · wenn · das Ergebnis · doch · wissen · wir · wussten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-38 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | ich · hätte · habe · hatte · Ferien · doch · wenn | Hätte ich doch Ferien! | Ferien hätte ich doch!
-39 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | Oma · würde · näher · wohnen · wird · wenn · wurde · doch | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-40 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | Freitag · es · ist · wenn · wäre · war · doch | Wäre es doch Freitag! | Freitag wäre es doch!
-41 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wissen · das Ergebnis · wüssten · wenn · doch · wir · wussten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-42 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · doch · konnte · kann · wenn · könnte · fliegen | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-43 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wüssten · doch · das Ergebnis · wir · wussten · wenn · wissen | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-44 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | näher · würde · wird · wurde · doch · wohnen · wenn · Oma | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-45 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | es · Freitag · ist · wenn · wäre · doch · war | Wäre es doch Freitag! | Freitag wäre es doch!
-46 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | doch · wäre · wenn · Freitag · es · war · ist | Wäre es doch Freitag! | Freitag wäre es doch!
-47 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wussten · wenn · wir · wissen · das Ergebnis · doch · wüssten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-48 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wussten · das Ergebnis · wissen · wenn · doch · wir · wüssten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+36 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | hatte · hätte · einen Bruder · ich · wenn · doch · habe | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+37 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | wenn · dürften · doch · aufbleiben · länger · dürfen · wir · durften | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
+38 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | es · wäre · ist · war · Freitag · doch · wenn | Wäre es doch Freitag! | Freitag wäre es doch!
+39 | Mach daraus einen Wunsch, ohne „wenn“. | Ich sehe das Meer nicht. | sähe · das Meer · sehe · wenn · doch · sah · ich | Sähe ich doch das Meer! | Das Meer sähe ich doch!
+40 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | mit · du · kommst · wenn · kämst · kamst · doch | Kämst du doch mit! | Mit kämst du doch!
+41 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | wenn · dürften · aufbleiben · durften · doch · länger · wir · dürfen | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
+42 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wir · doch · wussten · wissen · wenn · wüssten · das Ergebnis | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+43 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | durften · dürften · länger · doch · wir · wenn · aufbleiben · dürfen | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
+44 | Mach daraus einen Wunsch, ohne „wenn“. | Oma kommt nicht. | doch · wenn · kam · kommt · Oma · käme | Käme Oma doch! | Doch käme Oma!
+45 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · fliegen · kann · wenn · könnte · doch · konnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+46 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · könnte · wenn · fliegen · ich · konnte · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+47 | Mach daraus einen Wunsch, ohne „wenn“. | Wir dürfen nicht länger aufbleiben. | länger · durften · wenn · wir · dürfen · aufbleiben · doch · dürften | Dürften wir doch länger aufbleiben! | Aufbleiben dürften wir doch länger!
+48 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | war · groß · bin · wenn · doch · ich · wäre | Wäre ich doch groß! | Groß wäre ich doch!
 49 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | Ferien · wenn · habe · hatte · hätte · ich · doch | Hätte ich doch Ferien! | Ferien hätte ich doch!
-50 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | Oma · wurde · wird · näher · würde · doch · wenn · wohnen | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-51 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | kamst · du · mit · doch · wenn · kämst · kommst | Kämst du doch mit! | Mit kämst du doch!
-52 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · ich · konnte · wenn · könnte · fliegen · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-53 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · doch · kann · wenn · konnte · könnte · fliegen | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-54 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | es · wäre · war · Freitag · doch · wenn · ist | Wäre es doch Freitag! | Freitag wäre es doch!
-55 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | doch · kämst · mit · du · kamst · wenn · kommst | Kämst du doch mit! | Mit kämst du doch!
-56 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · wenn · fliegen · könnte · doch · kann · konnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-57 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | würde · näher · doch · Oma · wurde · wenn · wird · wohnen | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
-58 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · doch · könnte · fliegen · wenn · konnte · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-59 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | doch · fliegen · könnte · konnte · wenn · ich · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
-60 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | doch · war · wenn · es · Freitag · ist · wäre | Wäre es doch Freitag! | Freitag wäre es doch!
-61 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keine Ferien. | hatte · habe · wenn · ich · hätte · doch · Ferien | Hätte ich doch Ferien! | Ferien hätte ich doch!
-62 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | mit · kämst · kommst · du · doch · wenn · kamst | Kämst du doch mit! | Mit kämst du doch!
-63 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wüssten · doch · das Ergebnis · wir · wenn · wissen · wussten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
-64 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | ist · wäre · Freitag · wenn · doch · es · war | Wäre es doch Freitag! | Freitag wäre es doch!
-65 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | doch · kommst · mit · wenn · du · kämst · kamst | Kämst du doch mit! | Mit kämst du doch!
-66 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | doch · kommst · kämst · wenn · mit · du · kamst | Kämst du doch mit! | Mit kämst du doch!
-67 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wussten · wüssten · das Ergebnis · wir · doch · wenn · wissen | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+50 | Mach daraus einen Wunsch, ohne „wenn“. | Oma kommt nicht. | doch · kam · käme · Oma · wenn · kommt | Käme Oma doch! | Doch käme Oma!
+51 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | hatte · ich · einen Bruder · doch · wenn · hätte · habe | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+52 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wohnen · wurde · doch · wenn · würde · Oma · näher · wird | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+53 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wir · doch · wissen · wenn · wussten · wüssten · das Ergebnis | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+54 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | ich · könnte · konnte · fliegen · doch · wenn · kann | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+55 | Mach daraus einen Wunsch, ohne „wenn“. | Ich habe keinen Bruder. | doch · hätte · einen Bruder · ich · hatte · wenn · habe | Hätte ich doch einen Bruder! | Einen Bruder hätte ich doch!
+56 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wird · Oma · näher · wenn · würde · doch · wohnen · wurde | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+57 | Mach daraus einen Wunsch, ohne „wenn“. | Oma kommt nicht. | Oma · käme · wenn · doch · kam · kommt | Käme Oma doch! | Doch käme Oma!
+58 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wir · doch · wüssten · das Ergebnis · wenn · wussten · wissen | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
+59 | Mach daraus einen Wunsch, ohne „wenn“. | Oma wohnt nicht näher. | wurde · näher · wohnen · würde · doch · wenn · Oma · wird | Würde Oma doch näher wohnen! | Wohnen würde Oma doch näher!
+60 | Mach daraus einen Wunsch, ohne „wenn“. | Du kommst nicht mit. | doch · kamst · wenn · du · mit · kommst · kämst | Kämst du doch mit! | Mit kämst du doch!
+61 | Mach daraus einen Wunsch, ohne „wenn“. | Es ist nicht Freitag. | war · ist · wenn · es · wäre · doch · Freitag | Wäre es doch Freitag! | Freitag wäre es doch!
+62 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | schneien · würde · wird · es · doch · wenn · wurde | Würde es doch schneien! | Schneien würde es doch!
+63 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | wäre · doch · groß · ich · wenn · bin · war | Wäre ich doch groß! | Groß wäre ich doch!
+64 | Mach daraus einen Wunsch, ohne „wenn“. | Ich bin nicht groß. | wäre · wenn · groß · doch · bin · ich · war | Wäre ich doch groß! | Groß wäre ich doch!
+65 | Mach daraus einen Wunsch, ohne „wenn“. | Ich kann nicht fliegen. | kann · könnte · fliegen · wenn · doch · ich · konnte | Könnte ich doch fliegen! | Fliegen könnte ich doch!
+66 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | doch · wird · schneien · wenn · es · würde · wurde | Würde es doch schneien! | Schneien würde es doch!
+67 | Mach daraus einen Wunsch, ohne „wenn“. | Es schneit nicht. | doch · wird · würde · wenn · schneien · es · wurde | Würde es doch schneien! | Schneien würde es doch!
 ```
 
 ### Aufgabe bitte-bauen
@@ -204,73 +210,73 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 
 ```
 Nr. | Auftrag | Satz | Karten | Lösung | F1
-1 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | du · gib · deinen Stift · mir · kannst · geben · könntest | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-2 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warten · auf mich · du · warte · würdest · wirst · kurz | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-3 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | gib · kannst · geben · könntest · mir · deinen Stift · du | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-4 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | werden · den Weg · zeigt · Sie · mir · würden · zeigen | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-5 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | du · könntest · deinen Stift · mir · kannst · gib · geben | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-6 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | mach · das Fenster · kannst · du · zumachen · könntest | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-7 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | du · wirst · kurz · warte · warten · würdest · auf mich | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-8 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigt · den Weg · würden · werden · mir · Sie · zeigen | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-9 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | auf mich · wirst · würdest · warten · warte · du · kurz | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-10 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · gib · kannst · deinen Stift · mir · du · könntest | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-11 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | kurz · würdest · auf mich · wirst · warte · du · warten | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+1 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | du · warte · auf mich · kurz · wirst · warten · würdest | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+2 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | bringen · den Ball · ihr · bringt · würdet · werdet · mir | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+3 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warte · wirst · warten · würdest · kurz · auf mich · du | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+4 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | kannst · das Brot · reich · du · mir · könntest · reichen | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+5 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | du · würdest · auf mich · kurz · wirst · warte · warten | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+6 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | beim Tragen · helft · mir · werdet · ihr · helfen · würdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
+7 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | ihr · werdet · mir · bringt · bringen · würdet · den Ball | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+8 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | öffnet · die Tür · würden · werden · bitte · Sie · öffnen | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+9 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | den Ball · werdet · würdet · bringen · bringt · ihr · mir | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+10 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | ausleihen · leih · darf · dein Buch · bitte · ich · dürfte | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+11 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | mir · könntest · die Aufgabe · kannst · erklär · du · erklären | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
 12 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | zumachen · das Fenster · kannst · mach · du · könntest | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-13 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | auf mich · würdest · warten · warte · du · wirst · kurz | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-14 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | mach · du · könntest · das Fenster · zumachen · kannst | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-15 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helfen · helft · mir · werdet · ihr · beim Tragen · würdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-16 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | Sie · den Weg · zeigen · zeigt · würden · mir · werden | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-17 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigt · mir · den Weg · zeigen · werden · würden · Sie | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-18 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | könntest · gib · kannst · du · geben · deinen Stift · mir | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-19 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | beim Tragen · ihr · würdet · helft · helfen · mir · werdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-20 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | den Weg · mir · Sie · zeigt · würden · zeigen · werden | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-21 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | auf mich · kurz · würdest · du · warte · warten · wirst | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-22 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | werden · würden · zeigt · Sie · den Weg · zeigen · mir | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-23 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · könntest · kannst · gib · deinen Stift · du · mir | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-24 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | mir · ihr · würdet · werdet · helfen · helft · beim Tragen | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-25 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helft · ihr · würdet · beim Tragen · helfen · werdet · mir | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-26 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | wirst · du · auf mich · würdest · warten · kurz · warte | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-27 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigt · würden · zeigen · werden · Sie · mir · den Weg | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-28 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | auf mich · wirst · du · warten · warte · kurz · würdest | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-29 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helft · beim Tragen · mir · würdet · ihr · werdet · helfen | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-30 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | darf · ausleihen · bitte · dein Buch · leih · dürfte · ich | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
-31 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | kurz · du · auf mich · warten · wirst · warte · würdest | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-32 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | gib · könntest · mir · du · geben · kannst · deinen Stift | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-33 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | könntest · kannst · geben · deinen Stift · gib · mir · du | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-34 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | kurz · warten · warte · auf mich · wirst · du · würdest | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-35 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · du · könntest · deinen Stift · kannst · mir · gib | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-36 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | werden · würden · zeigen · zeigt · mir · den Weg · Sie | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-37 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | das Fenster · mach · du · zumachen · kannst · könntest | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-38 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helfen · helft · ihr · beim Tragen · werdet · mir · würdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-39 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | kannst · mir · könntest · geben · gib · deinen Stift · du | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-40 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | mir · gib · könntest · geben · kannst · du · deinen Stift | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-41 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | dürfte · dein Buch · ausleihen · bitte · darf · leih · ich | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
-42 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | würdest · kurz · wirst · warte · warten · auf mich · du | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-43 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigt · den Weg · zeigen · Sie · würden · mir · werden | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-44 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | könntest · mir · deinen Stift · kannst · du · gib · geben | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-45 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | deinen Stift · gib · du · kannst · könntest · mir · geben | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-46 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | Sie · werden · mir · würden · zeigt · zeigen · den Weg | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-47 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | ihr · beim Tragen · helft · mir · werdet · würdet · helfen | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-48 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | werden · zeigt · mir · würden · Sie · den Weg · zeigen | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-49 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · könntest · du · kannst · gib · mir · deinen Stift | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-50 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · kannst · mir · deinen Stift · gib · könntest · du | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-51 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warten · kurz · warte · auf mich · würdest · du · wirst | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-52 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | könntest · gib · du · geben · mir · deinen Stift · kannst | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-53 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | leih · dürfte · ausleihen · bitte · dein Buch · ich · darf | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
-54 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | zumachen · du · könntest · kannst · mach · das Fenster | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
+13 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | den Ball · würdet · bringen · bringt · ihr · werdet · mir | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+14 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | ihr · helft · mir · würdet · beim Tragen · helfen · werdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
+15 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | geben · gib · mir · kannst · du · deinen Stift · könntest | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+16 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | du · das Brot · reichen · reich · könntest · mir · kannst | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+17 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | reich · mir · das Brot · reichen · kannst · könntest · du | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+18 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | würdest · warte · wirst · du · warten · auf mich · kurz | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+19 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | deinen Stift · du · könntest · gib · geben · mir · kannst | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+20 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | das Brot · mir · du · reich · könntest · reichen · kannst | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+21 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | die Aufgabe · mir · könntest · du · erklär · erklären · kannst | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
+22 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | werden · würden · öffnet · Sie · die Tür · öffnen · bitte | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+23 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warten · würdest · wirst · warte · auf mich · du · kurz | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+24 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | mir · du · könntest · kannst · geben · gib · deinen Stift | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+25 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | gib · du · könntest · deinen Stift · geben · kannst · mir | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+26 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | werdet · ihr · den Ball · würdet · bringen · mir · bringt | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+27 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | öffnet · würden · öffnen · werden · Sie · bitte · die Tür | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+28 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | den Ball · werdet · ihr · bringen · bringt · mir · würdet | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+29 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigt · den Weg · mir · würden · Sie · werden · zeigen | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
+30 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Ruft mich an. | könnt · anrufen · mich · ruft · könntet · ihr | Könntet ihr mich anrufen? | Anrufen könntet ihr mich?
+31 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | mir · ihr · den Ball · bringen · werdet · bringt · würdet | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+32 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warte · würdest · kurz · du · warten · wirst · auf mich | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+33 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | dürfte · darf · ausleihen · dein Buch · leih · bitte · ich | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+34 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | mir · erklären · erklär · die Aufgabe · kannst · du · könntest | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
+35 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warten · du · würdest · auf mich · wirst · kurz · warte | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+36 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | kannst · könntest · reichen · reich · mir · das Brot · du | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+37 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helft · beim Tragen · ihr · mir · helfen · werdet · würdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
+38 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | zeigen · zeigt · Sie · den Weg · werden · mir · würden | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
+39 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | darf · bitte · dürfte · ausleihen · leih · dein Buch · ich | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+40 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | kurz · warte · würdest · warten · wirst · du · auf mich | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+41 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Sprich bitte lauter. | würdest · lauter · sprechen · bitte · wirst · sprich · du | Würdest du bitte lauter sprechen? | Sprechen würdest du bitte lauter?
+42 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | könntest · mir · kannst · erklär · erklären · die Aufgabe · du | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
+43 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | öffnet · die Tür · öffnen · Sie · würden · bitte · werden | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+44 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | dürfte · bitte · dein Buch · darf · ich · leih · ausleihen | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+45 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | dein Buch · leih · ich · darf · dürfte · bitte · ausleihen | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+46 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | Sie · werden · bitte · würden · öffnet · öffnen · die Tür | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+47 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | Sie · den Weg · zeigt · mir · werden · würden · zeigen | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
+48 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | kannst · reich · mir · könntest · du · das Brot · reichen | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+49 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | ausleihen · dürfte · ich · darf · leih · bitte · dein Buch | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+50 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | ausleihen · darf · bitte · dein Buch · leih · dürfte · ich | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+51 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | erklären · mir · erklär · die Aufgabe · könntest · du · kannst | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
+52 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | dürfte · leih · ich · ausleihen · bitte · dein Buch · darf | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+53 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Ruft mich an. | ruft · mich · ihr · anrufen · könntet · könnt | Könntet ihr mich anrufen? | Anrufen könntet ihr mich?
+54 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helfen · werdet · ihr · würdet · beim Tragen · helft · mir | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
 55 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | zumachen · das Fenster · kannst · mach · könntest · du | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-56 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | helft · werdet · würdet · beim Tragen · mir · helfen · ihr | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-57 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | würden · werden · zeigt · Sie · den Weg · zeigen · mir | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-58 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warten · warte · kurz · auf mich · wirst · du · würdest | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-59 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | gib · deinen Stift · geben · könntest · mir · du · kannst | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
-60 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | den Weg · werden · mir · zeigt · würden · zeigen · Sie | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
-61 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Helft mir beim Tragen. | beim Tragen · ihr · helfen · würdet · mir · helft · werdet | Würdet ihr mir beim Tragen helfen? | Helfen würdet ihr mir beim Tragen?
-62 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | würdest · warten · wirst · kurz · warte · auf mich · du | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
-63 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Leih mir bitte dein Buch. | bitte · ausleihen · dürfte · leih · ich · darf · dein Buch | Dürfte ich bitte dein Buch ausleihen? | Ausleihen dürfte ich bitte dein Buch?
+56 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | gib · kannst · könntest · deinen Stift · mir · geben · du | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+57 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | würden · werden · öffnet · Sie · die Tür · öffnen · bitte | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
+58 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Erklär mir die Aufgabe. | erklären · erklär · mir · die Aufgabe · kannst · du · könntest | Könntest du mir die Aufgabe erklären? | Erklären könntest du mir die Aufgabe?
+59 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | warte · auf mich · warten · würdest · kurz · du · wirst | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+60 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Reich mir das Brot. | das Brot · kannst · mir · reich · könntest · reichen · du | Könntest du mir das Brot reichen? | Reichen könntest du mir das Brot?
+61 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Gib mir deinen Stift. | deinen Stift · du · geben · könntest · mir · gib · kannst | Könntest du mir deinen Stift geben? | Geben könntest du mir deinen Stift?
+62 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | würdet · bringen · werdet · mir · bringt · den Ball · ihr | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
+63 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Sprich bitte lauter. | bitte · sprechen · würdest · sprich · du · wirst · lauter | Würdest du bitte lauter sprechen? | Sprechen würdest du bitte lauter?
 64 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | kannst · du · mach · das Fenster · könntest · zumachen | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-65 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Warte kurz auf mich. | wirst · würdest · auf mich · kurz · du · warte · warten | Würdest du kurz auf mich warten? | Warten würdest du kurz auf mich?
+65 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Bringt mir den Ball. | werdet · würdet · den Ball · mir · ihr · bringt · bringen | Würdet ihr mir den Ball bringen? | Bringen würdet ihr mir den Ball?
 66 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Mach das Fenster zu. | du · könntest · mach · das Fenster · zumachen · kannst | Könntest du das Fenster zumachen? | Zumachen könntest du das Fenster?
-67 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Zeigen Sie mir den Weg. | mir · zeigen · Sie · den Weg · würden · werden · zeigt | Würden Sie mir den Weg zeigen? | Zeigen würden Sie mir den Weg?
+67 | Mach daraus eine höfliche Bitte im Konjunktiv II. | Öffnen Sie bitte die Tür. | bitte · öffnen · Sie · die Tür · würden · werden · öffnet | Würden Sie bitte die Tür öffnen? | Öffnen würden Sie bitte die Tür?
 ```
 
 ### Aufgabe bedingung-bauen
@@ -286,73 +292,114 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 
 ```
 Nr. | Auftrag | Satz | Karten | Lösung | F1
-1 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | spazieren · wenn · wir · würden · geht · einen Hund · , · haben · gehen · wir · hätten · oft | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-2 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | , · wird · würde · tanzen · sie · wenn · kann · mitmachen · Lina · könnte | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-3 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | hätte · habe · Zeit · , · wenn · käme · komme · ich · ich | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-4 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | könnte · Lina · , · würde · tanzen · kann · wenn · wird · mitmachen · sie | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-5 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | werde · , · wenn · mich · würde · ich · ich · die Antwort · weiß · melden · wüsste | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
-6 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | haben · spazieren · würden · wir · gehen · geht · wir · hätten · einen Hund · oft · wenn · , | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-7 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | , · mich · ich · ich · weiß · würde · die Antwort · werde · wenn · wüsste · melden | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
-8 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | kann · würde · wenn · sie · Lina · wird · tanzen · mitmachen · , · könnte | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
+1 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | wenn · Mira · hatte · , · hat · sie · hätte · kaufen · würde · Geld · ein Eis | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+2 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keine Ferien. Darum verreisen wir nicht. | , · hatten · würden · Ferien · wir · wenn · haben · verreisen · wir · hätten | Wenn wir Ferien hätten, würden wir verreisen. | Verreisen wenn wir Ferien hätten, würden wir.
+3 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | wäre · es · würden · ist · , · geht · wenn · wir · gehen · warm · baden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+4 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keine Ferien. Darum verreisen wir nicht. | hätten · wir · , · würden · Ferien · haben · wenn · hatten · verreisen · wir | Wenn wir Ferien hätten, würden wir verreisen. | Verreisen wenn wir Ferien hätten, würden wir.
+5 | Stell dir das Gegenteil für damals vor. Beginne mit „wenn“. | Ich habe nicht geübt. Darum habe ich nicht gewonnen. | würde · hätte · ich · , · ich · wenn · geübt · habe · gewonnen · hätte | Wenn ich geübt hätte, hätte ich gewonnen. | Gewonnen wenn ich geübt hätte, hätte ich.
+6 | Stell dir das Gegenteil für damals vor. Beginne mit „wenn“. | Es hat geregnet. Darum sind wir nicht geradelt. | sind · geradelt · , · es · hat · würden · wären · geregnet · nicht · wir · wenn · hätte | Wenn es nicht geregnet hätte, wären wir geradelt. | Geradelt wenn es nicht geregnet hätte, wären wir.
+7 | Stell dir das Gegenteil für damals vor. Beginne mit „wenn“. | Ich habe nicht geübt. Darum habe ich nicht gewonnen. | ich · hätte · hätte · habe · , · ich · würde · wenn · geübt · gewonnen | Wenn ich geübt hätte, hätte ich gewonnen. | Gewonnen wenn ich geübt hätte, hätte ich.
+8 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keine Ferien. Darum verreisen wir nicht. | haben · würden · wenn · wir · wir · hatten · Ferien · verreisen · , · hätten | Wenn wir Ferien hätten, würden wir verreisen. | Verreisen wenn wir Ferien hätten, würden wir.
 9 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | ich · habe · komme · ich · Zeit · wenn · , · käme · hätte | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-10 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | wird · könnte · tanzen · Lina · , · mitmachen · würde · wenn · sie · kann | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-11 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | mich · ich · melden · die Antwort · wenn · wüsste · , · würde · werde · weiß · ich | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
-12 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | käme · , · hätte · habe · wenn · ich · komme · ich · Zeit | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
+10 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | hat · Oma · , · hätte · einen Garten · würde · habe · sie · wenn · Blumen · pflanzen | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+11 | Stell dir das Gegenteil für damals vor: pünktlich statt zu spät. Beginne mit „wenn“. | Lina hat den Wecker nicht gehört. Darum ist sie zu spät gekommen. | Lina · hat · , · den Wecker · pünktlich · gehört · wenn · hätte · gekommen · wäre · würde · ist · sie | Wenn Lina den Wecker gehört hätte, wäre sie pünktlich gekommen. | Gekommen wenn Lina den Wecker gehört hätte, wäre sie pünktlich.
+12 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | wenn · baden · ist · wir · würden · , · es · warm · geht · gehen · wäre | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
 13 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | habe · komme · ich · wenn · käme · hätte · ich · Zeit · , | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-14 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | gehen · warm · geht · baden · , · wir · wäre · wenn · ist · es · würden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-15 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | wir · , · hätten · wir · geht · oft · wenn · haben · einen Hund · spazieren · gehen · würden | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-16 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | gehen · wir · es · , · baden · ist · wenn · geht · wäre · würden · warm | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-17 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | hätten · , · haben · gehen · oft · wir · wenn · geht · wir · würden · einen Hund · spazieren | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-18 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | spazieren · wenn · geht · einen Hund · wir · gehen · , · wir · würden · haben · oft · hätten | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-19 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | da · gäbe · wenn · wäre · ist · dir · das Buch · er · Tom · , · gibt | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
-20 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | baden · ist · wenn · geht · wir · gehen · , · es · würden · warm · wäre | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-21 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | , · geht · baden · ist · warm · wir · würden · es · gehen · wenn · wäre | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-22 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | würden · hätten · einen Hund · haben · gehen · spazieren · wenn · geht · oft · , · wir · wir | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-23 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | habe · hätte · käme · ich · komme · wenn · , · Zeit · ich | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-24 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | geht · warm · wenn · , · baden · ist · gehen · es · wäre · wir · würden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+14 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | das Buch · da · gibt · dir · , · er · wäre · wenn · ist · Tom · gäbe | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+15 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | hätte · Mira · hatte · , · sie · wenn · hat · Geld · ein Eis · kaufen · würde | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+16 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | melden · ich · ich · , · mich · weiß · wenn · werde · wüsste · würde · die Antwort | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+17 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | hat · kaufen · hätte · würde · Mira · wenn · hatte · sie · , · Geld · ein Eis | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+18 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | wenn · Geld · , · ein Eis · kaufen · hatte · Mira · würde · hat · sie · hätte | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+19 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | kann · wenn · tanzen · könnte · sie · mitmachen · würde · Lina · , · wird | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
+20 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | dir · ist · wenn · gibt · er · das Buch · , · Tom · gäbe · da · wäre | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+21 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | , · werde · mich · weiß · die Antwort · ich · würde · ich · melden · wenn · wüsste | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+22 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | Geld · , · hat · kaufen · ein Eis · wenn · hatte · sie · hätte · würde · Mira | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+23 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | es · , · würden · ist · baden · warm · geht · wenn · wir · wäre · gehen | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+24 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | werde · die Antwort · wenn · , · mich · weiß · melden · ich · wüsste · ich · würde | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
 25 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | hätte · habe · käme · komme · ich · Zeit · , · ich · wenn | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-26 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | es · warm · geht · wir · gehen · wenn · , · würden · ist · baden · wäre | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-27 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | mitmachen · wird · würde · tanzen · kann · könnte · Lina · wenn · , · sie | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-28 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | wenn · Zeit · käme · , · ich · ich · habe · komme · hätte | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-29 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | Lina · wird · sie · kann · , · wenn · könnte · mitmachen · tanzen · würde | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-30 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | hätten · wenn · , · gehen · einen Hund · wir · oft · geht · haben · würden · wir · spazieren | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-31 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | Tom · er · da · wenn · gäbe · das Buch · ist · gibt · dir · , · wäre | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
-32 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | wüsste · würde · weiß · melden · die Antwort · , · werde · wenn · mich · ich · ich | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+26 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | Tom · da · gibt · er · das Buch · wenn · , · gäbe · ist · dir · wäre | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+27 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | Blumen · pflanzen · einen Garten · hat · habe · würde · hätte · Oma · wenn · , · sie | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+28 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | gehen · wenn · baden · wir · wäre · es · warm · würden · ist · geht · , | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+29 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | Oma · Blumen · habe · hat · hätte · würde · wenn · , · pflanzen · einen Garten · sie | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+30 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | Geld · hätte · wenn · , · kaufen · sie · hatte · hat · würde · Mira · ein Eis | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+31 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | wir · einen Hund · wir · oft · wenn · geht · gehen · haben · , · spazieren · würden · hätten | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
+32 | Stell dir das Gegenteil für damals vor: pünktlich statt zu spät. Beginne mit „wenn“. | Lina hat den Wecker nicht gehört. Darum ist sie zu spät gekommen. | wäre · gekommen · hätte · den Wecker · ist · hat · gehört · , · würde · wenn · pünktlich · sie · Lina | Wenn Lina den Wecker gehört hätte, wäre sie pünktlich gekommen. | Gekommen wenn Lina den Wecker gehört hätte, wäre sie pünktlich.
 33 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | ich · ich · , · habe · komme · käme · hätte · Zeit · wenn | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
 34 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | komme · käme · hätte · Zeit · wenn · , · ich · ich · habe | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-35 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | baden · , · es · wenn · wir · würden · ist · gehen · wäre · geht · warm | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-36 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | wenn · geht · warm · ist · gehen · , · würden · es · wir · wäre · baden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-37 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | wenn · Lina · sie · könnte · mitmachen · würde · kann · tanzen · , · wird | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-38 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | ich · hätte · ich · komme · , · käme · Zeit · wenn · habe | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-39 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | wir · es · , · wenn · geht · warm · baden · ist · wäre · gehen · würden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-40 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | er · gibt · wenn · da · wäre · ist · gäbe · , · Tom · das Buch · dir | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
-41 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | Lina · würde · mitmachen · könnte · wird · wenn · kann · tanzen · sie · , | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
+35 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | mich · , · ich · wenn · ich · würde · weiß · melden · wüsste · werde · die Antwort | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+36 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | wenn · werde · die Antwort · weiß · melden · , · würde · ich · ich · wüsste · mich | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+37 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | wenn · pflanzen · Oma · Blumen · hat · hätte · sie · würde · einen Garten · , · habe | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+38 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | , · es · geht · würden · wäre · ist · wir · baden · warm · wenn · gehen | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+39 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | er · Tom · , · wenn · gibt · da · dir · ist · wäre · das Buch · gäbe | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+40 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | einen Hund · oft · haben · wenn · würden · hätten · gehen · wir · , · wir · geht · spazieren | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
+41 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keine Ferien. Darum verreisen wir nicht. | wir · würden · verreisen · hätten · hatten · wenn · haben · Ferien · wir · , | Wenn wir Ferien hätten, würden wir verreisen. | Verreisen wenn wir Ferien hätten, würden wir.
 42 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | ich · habe · käme · wenn · ich · hätte · , · komme · Zeit | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-43 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | spazieren · wenn · wir · gehen · einen Hund · würden · , · geht · haben · wir · hätten · oft | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
+43 | Stell dir das Gegenteil für damals vor. Beginne mit „wenn“. | Es hat geregnet. Darum sind wir nicht geradelt. | geradelt · wenn · wären · hat · nicht · , · hätte · würden · sind · es · geregnet · wir | Wenn es nicht geregnet hätte, wären wir geradelt. | Geradelt wenn es nicht geregnet hätte, wären wir.
 44 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | hätte · wenn · Zeit · habe · komme · ich · , · ich · käme | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-45 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | die Antwort · wüsste · werde · ich · melden · weiß · , · ich · mich · wenn · würde | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+45 | Stell dir das Gegenteil für damals vor: pünktlich statt zu spät. Beginne mit „wenn“. | Lina hat den Wecker nicht gehört. Darum ist sie zu spät gekommen. | hätte · gehört · Lina · , · hat · den Wecker · pünktlich · ist · würde · sie · gekommen · wenn · wäre | Wenn Lina den Wecker gehört hätte, wäre sie pünktlich gekommen. | Gekommen wenn Lina den Wecker gehört hätte, wäre sie pünktlich.
 46 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | komme · ich · käme · habe · , · wenn · hätte · Zeit · ich | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-47 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | es · warm · wenn · würden · ist · , · geht · wäre · baden · gehen · wir | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-48 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | , · haben · würden · wir · geht · einen Hund · wenn · spazieren · hätten · gehen · wir · oft | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-49 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | hätten · oft · geht · würden · haben · , · wir · wir · einen Hund · spazieren · wenn · gehen | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-50 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | mitmachen · tanzen · Lina · , · wird · würde · sie · könnte · wenn · kann | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-51 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | käme · Zeit · wenn · , · habe · ich · ich · hätte · komme | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-52 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | komme · wenn · Zeit · , · ich · habe · käme · hätte · ich | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-53 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | ich · ich · Zeit · , · habe · komme · hätte · käme · wenn | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-54 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | wird · könnte · wenn · sie · tanzen · Lina · kann · würde · , · mitmachen | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-55 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | gehen · wir · hätten · spazieren · , · oft · würden · haben · wir · wenn · einen Hund · geht | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-56 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | es · wäre · warm · , · würden · wir · baden · geht · gehen · wenn · ist | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-57 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | wir · baden · wäre · , · es · geht · gehen · ist · warm · würden · wenn | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-58 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | wir · wenn · oft · einen Hund · spazieren · hätten · geht · wir · haben · würden · , · gehen | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
-59 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | das Buch · , · da · wäre · gibt · ist · wenn · Tom · gäbe · er · dir | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
-60 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | ist · baden · würden · wenn · wäre · gehen · es · wir · warm · , · geht | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-61 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keinen Hund. Darum gehen wir selten spazieren. | oft · wenn · wir · geht · gehen · spazieren · , · wir · hätten · würden · einen Hund · haben | Wenn wir einen Hund hätten, würden wir oft spazieren gehen. | Gehen wenn wir einen Hund hätten, würden wir oft spazieren.
+47 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | Tom · da · wenn · gäbe · ist · , · gibt · wäre · dir · das Buch · er | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+48 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | hat · hatte · , · sie · Mira · wenn · Geld · hätte · kaufen · würde · ein Eis | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+49 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | hatte · sie · , · hat · hätte · würde · Mira · Geld · ein Eis · wenn · kaufen | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+50 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | pflanzen · , · einen Garten · Oma · würde · habe · sie · Blumen · hätte · wenn · hat | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+51 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | ist · baden · wir · gehen · wenn · , · würden · warm · es · wäre · geht | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+52 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | geht · würden · es · wenn · wäre · wir · warm · ist · baden · , · gehen | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+53 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | ist · wäre · würden · warm · gehen · wir · geht · es · , · baden · wenn | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
+54 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | habe · Blumen · , · wenn · hätte · einen Garten · Oma · hat · sie · würde · pflanzen | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+55 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | kaufen · , · Mira · hätte · sie · ein Eis · hat · würde · wenn · Geld · hatte | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
+56 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | ich · wüsste · die Antwort · , · würde · ich · mich · werde · melden · wenn · weiß | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+57 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | er · dir · wäre · , · Tom · gibt · das Buch · ist · da · gäbe · wenn | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+58 | Stell dir das Gegenteil für damals vor. Beginne mit „wenn“. | Es hat geregnet. Darum sind wir nicht geradelt. | wären · wenn · wir · nicht · geradelt · geregnet · würden · es · sind · , · hätte · hat | Wenn es nicht geregnet hätte, wären wir geradelt. | Geradelt wenn es nicht geregnet hätte, wären wir.
+59 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | könnte · kann · tanzen · , · mitmachen · wenn · Lina · würde · wird · sie | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
+60 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich weiß die Antwort nicht. Darum melde ich mich nicht. | weiß · mich · würde · wenn · wüsste · melden · ich · ich · die Antwort · , · werde | Wenn ich die Antwort wüsste, würde ich mich melden. | Melden wenn ich die Antwort wüsste, würde ich mich.
+61 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Mira hat kein Geld. Darum kauft sie kein Eis. | wenn · würde · sie · hätte · ein Eis · kaufen · Mira · hatte · , · Geld · hat | Wenn Mira Geld hätte, würde sie ein Eis kaufen. | Kaufen wenn Mira Geld hätte, würde sie ein Eis.
 62 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | hätte · komme · ich · , · habe · Zeit · käme · ich · wenn | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
-63 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | könnte · sie · kann · mitmachen · Lina · wird · wenn · , · tanzen · würde | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-64 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Es ist kalt. Darum gehen wir nicht baden. | baden · ist · wenn · es · warm · gehen · geht · , · wäre · wir · würden | Wenn es warm wäre, würden wir baden gehen. | Gehen wenn es warm wäre, würden wir baden.
-65 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | wenn · mitmachen · sie · , · könnte · kann · Lina · würde · tanzen · wird | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
-66 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Lina kann nicht tanzen. Darum macht sie nicht mit. | wird · kann · wenn · könnte · , · tanzen · mitmachen · würde · Lina · sie | Wenn Lina tanzen könnte, würde sie mitmachen. | Mitmachen wenn Lina tanzen könnte, würde sie.
+63 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Wir haben keine Ferien. Darum verreisen wir nicht. | hätten · wir · haben · verreisen · wir · hatten · wenn · , · Ferien · würden | Wenn wir Ferien hätten, würden wir verreisen. | Verreisen wenn wir Ferien hätten, würden wir.
+64 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Tom ist nicht da. Darum gibt er dir das Buch nicht. | dir · ist · wenn · Tom · da · das Buch · gibt · , · wäre · er · gäbe | Wenn Tom da wäre, gäbe er dir das Buch. | Das Buch wenn Tom da wäre, gäbe er dir.
+65 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | wenn · sie · pflanzen · Blumen · hätte · , · hat · Oma · würde · einen Garten · habe | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
+66 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Oma hat keinen Garten. Darum pflanzt sie keine Blumen. | hätte · Blumen · hat · wenn · , · pflanzen · einen Garten · habe · würde · Oma · sie | Wenn Oma einen Garten hätte, würde sie Blumen pflanzen. | Pflanzen wenn Oma einen Garten hätte, würde sie Blumen.
 67 | Stell dir das Gegenteil vor. Beginne mit „wenn“. | Ich habe keine Zeit. Darum komme ich nicht. | habe · käme · Zeit · ich · , · komme · wenn · ich · hätte | Wenn ich Zeit hätte, käme ich. | Ich wenn ich Zeit hätte, käme.
+```
+
+### Aufgabe wuerde-felder
+
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen zwischen die Satzglieder, ersetzt eine Karte durch ein Pronomen oder Fragewort (Ersatzprobe), lässt Karten weg (Weglassprobe) oder legt eine neue Karte an eine Stelle (Erweiterungsprobe) oder wählt das Satzglied, das an die Stelle eines Gliedsatzes treten kann. Danach drückt es „Prüfen“.
+- Aufgabe: „{Auftrag} Satz: „{Satz}““
+- Antwortformat: Umstellen: die neue Reihenfolge. Schneiden: die gesetzten Grenzen. Ersetzen: ein Angebot. Weglassen: die weggelassenen Karten. Erweitern: die Stelle der neuen Karte. Gliedsatz: ein Satzglied zur Wahl.
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz; die übrigen Karten sind nicht zerrissen. Schneiden: genau die Grenzen der Satzglieder. Ersetzen: Das Angebot passt in Fall, Genus und Numerus. Weglassen: Alle freien Angaben sind weg, keine Karte, die das Verb braucht (ein freies Objekt darf bleiben oder weg). Erweitern: Die neue Karte steht irgendwo hinter dem Pfosten. Gliedsatz: das Satzglied mit derselben Rolle, das auf dieselbe Frage antwortet.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
+  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
+  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
+  - F4: Beim Ersetzen den Fall verwechselt, zum Beispiel „ihn“ statt „ihm“ oder „wen“ statt „wem“.
+  - F5: Eine Karte weggelassen, die das Verb braucht: Der Satz ist dann nicht mehr vollständig.
+  - F6: Eine freie Angabe (Zeit, Ort) stehen gelassen, obwohl der Satz ohne sie vollständig ist.
+  - F7: Die Satzart nach dem Sinn oder nach dem Satzzeichen bestimmt, nicht nach der Stellung des Pfostens.
+  - F8: Die erste Karte für das Subjekt gehalten, statt mit „Wer oder was?“ zu fragen.
+  - F9: Nur einen Pfosten gefunden, obwohl der Satz zwei Teilsätze hat.
+  - F10: Im Nebensatz den Pfosten an die zweite Stelle gelegt wie im Hauptsatz; er gehört ans Ende.
+  - F11: Ein Attribut für ein eigenes Satzglied gehalten oder übersehen; es wandert immer mit seinem Nomen.
+  - F12: Feldermodell: das Partizip oder den Infinitiv nicht in die rechte Klammer gelegt oder die Klammerteile vertauscht.
+  - F13: Feldermodell: zwei Karten ins Vorfeld gelegt; vor dem gebeugten Verb hat nur eine Karte Platz.
+  - F14: Feldermodell: im Nebensatz das gebeugte Verb an die linke Stelle gelegt; dort steht die Konjunktion.
+  - F15: Ersatzprobe am Gliedsatz: ein Satzglied gewählt, das auf eine andere Frage antwortet, den falschen Fall hat oder etwas anderes sagt.
+- Link zu Nummer n: `../?wuerde-felder=n&via=tutor#wuerde-felder`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Auftrag | Satz | Lösung | F13
+1 | Leg jede Karte in ihr Feld. | Ich würde gern mitfahren. | ich: Vorfeld; würde: linke Klammer; gern: Mittelfeld; mitfahren: rechte Klammer | ich: Vorfeld; würde: linke Klammer; gern: Vorfeld; mitfahren: rechte Klammer
+2 | Leg jede Karte in ihr Feld. | Würden Sie kurz warten? | würden: linke Klammer; Sie: Mittelfeld; kurz: Mittelfeld; warten: rechte Klammer | –
+3 | Leg jede Karte in ihr Feld. | Oma würde uns gern besuchen. | Oma: Vorfeld; würde: linke Klammer; uns: Mittelfeld; gern: Mittelfeld; besuchen: rechte Klammer | Oma: Vorfeld; würde: linke Klammer; uns: Vorfeld; gern: Mittelfeld; besuchen: rechte Klammer
+4 | Leg jede Karte in ihr Feld. | Wenn er früher käme, könnten wir zusammen üben. | wenn er früher käme: Vorfeld; könnten: linke Klammer; wir: Mittelfeld; zusammen: Mittelfeld; üben: rechte Klammer | wenn er früher käme: Vorfeld; könnten: linke Klammer; wir: Vorfeld; zusammen: Mittelfeld; üben: rechte Klammer
+5 | Leg jede Karte in ihr Feld. | Würdest du mir das Buch leihen? | würdest: linke Klammer; du: Mittelfeld; mir: Mittelfeld; das Buch: Mittelfeld; leihen: rechte Klammer | –
+6 | Leg jede Karte in ihr Feld. | An deiner Stelle würde ich noch warten. | an deiner Stelle: Vorfeld; würde: linke Klammer; ich: Mittelfeld; noch: Mittelfeld; warten: rechte Klammer | an deiner Stelle: Vorfeld; würde: linke Klammer; ich: Vorfeld; noch: Mittelfeld; warten: rechte Klammer
+7 | Leg jede Karte in ihr Feld. | Wenn ich Zeit hätte, würde ich kommen. | wenn ich Zeit hätte: Vorfeld; würde: linke Klammer; ich: Mittelfeld; kommen: rechte Klammer | wenn ich Zeit hätte: Vorfeld; würde: linke Klammer; ich: Vorfeld; kommen: rechte Klammer
+8 | Leg jede Karte in ihr Feld. | Lina hätte gern einen Hund. | Lina: Vorfeld; hätte: linke Klammer; gern: Mittelfeld; einen Hund: Mittelfeld | Lina: Vorfeld; hätte: linke Klammer; gern: Vorfeld; einen Hund: Mittelfeld
+9 | Leg jede Karte in ihr Feld. | Tom hätte den Bus erreicht. | Tom: Vorfeld; hätte: linke Klammer; den Bus: Mittelfeld; erreicht: rechte Klammer | Tom: Vorfeld; hätte: linke Klammer; den Bus: Vorfeld; erreicht: rechte Klammer
+10 | Leg jede Karte in ihr Feld. | Wir wären gestern gern gekommen. | wir: Vorfeld; wären: linke Klammer; gestern: Mittelfeld; gern: Mittelfeld; gekommen: rechte Klammer | wir: Vorfeld; wären: linke Klammer; gestern: Vorfeld; gern: Mittelfeld; gekommen: rechte Klammer
+11 | Leg jede Karte in ihr Feld. | Wenn es warm wäre, würden wir baden gehen. | wenn es warm wäre: Vorfeld; würden: linke Klammer; wir: Mittelfeld; baden gehen: rechte Klammer | wenn es warm wäre: Vorfeld; würden: linke Klammer; wir: Vorfeld; baden gehen: rechte Klammer
+12 | Leg jede Karte in ihr Feld. | Ich würde lachen, wenn das passiert wäre. | ich: Vorfeld; würde: linke Klammer; lachen: rechte Klammer; wenn das passiert wäre: Nachfeld | –
 ```
 
 ### Aufgabe wirklich-oder-nicht
@@ -372,9 +419,9 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Aufgabe: „Würden Sie das Fenster schließen?“ Was ändert sich für die angesprochene Person, verglichen mit „Schließen Sie das Fenster!“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bitte klingt wie eine Frage, nicht wie ein Befehl. – Der Konjunktiv II macht aus dem Befehl eine vorsichtige Frage.
-  - ✗ Sie weiß, dass das Fenster schon geschlossen ist. – „würden … schließen“ fragt nach etwas, das erst noch geschehen soll.
-  - ✗ Sie darf das Fenster auf keinen Fall schließen. – Die Frage bittet um das Schließen, sie verbietet nichts.
-- Lösung: Die Bitte klingt wie eine Frage, nicht wie ein Befehl.
+  - ✓ Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen. – Der Konjunktiv II macht aus der Aufforderung eine vorsichtige Frage.
+  - ✗ Sie soll sich das Schließen nur vorstellen, das Fenster kann offen bleiben. – Der Konjunktiv II steht nicht nur für Gedachtes. Überleg, welche der drei Aufgaben hier passt.
+  - ✗ Sie erfährt, dass eine andere Person um das Schließen gebeten hat. – Hier wird keine fremde Rede weitergegeben. Die Person wird direkt angesprochen.
+- Lösung: Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen.
 - Erklärung: Höflichkeit entsteht, weil die Bitte offenlässt, ob sie erfüllt wird.
 - Link: [../?via=tutor#bitte-wirkung](../?via=tutor#bitte-wirkung)

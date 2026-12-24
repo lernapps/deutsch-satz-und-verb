@@ -6,7 +6,7 @@ Die Wiederholungsseite frischt auf: Das Subjekt antwortet auf „Wer oder was?�
 
 ## Vom Aktiv zum Passiv
 
-Die Seite zeigt Aktiv und Vorgangspassiv im Präsens. Im Aktiv sagt das Subjekt, wer etwas tut. Im Passiv wird das Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Typische Fehler: das neue Subjekt bleibt im Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
+Die Seite zeigt Aktiv und Vorgangspassiv im Präsens. Im Aktiv sagt das Subjekt, wer etwas tut. Im Passiv wird das Akkusativobjekt des Aktivsatzes zum Subjekt, eine Form von „werden“ steht in der linken Klammer und richtet sich nach dem neuen Subjekt, das Partizip II steht in der rechten Klammer. Wer es tut, kann mit „von“ dazukommen oder wegbleiben. Beispiel: „Der Koch wäscht den Salat.“ wird zu „Der Salat wird vom Koch gewaschen.“ Nicht mit Futur („wird waschen“, Infinitiv) und nicht mit Vergangenheit verwechseln. Geübt wird auch, die Verbteile des Passivs in einem Text zu finden, und der Weg zurück ins Aktiv. Typische Fehler: das neue Subjekt bleibt im Akkusativ, oder „werden“ passt nicht zur Zahl des neuen Subjekts.
 
 ## Passiv in allen Zeiten
 
@@ -14,7 +14,7 @@ Die Seite zeigt das Vorgangspassiv in vier Zeiten: Präsens „wird gewaschen“
 
 ## Wann Passiv?
 
-Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich.
+Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft vorkommt.
 
 ## Gehört nicht dazu
 

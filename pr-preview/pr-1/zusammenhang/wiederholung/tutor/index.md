@@ -68,6 +68,7 @@ sein gebeugtes Verb (es richtet sich nach dem Subjekt) steht am Ende.
   - ✓ Sein – „Sein“ zeigt, wem das Rad gehört. Es ist ein Possessivpronomen.
   - ✗ Rad – „Rad“ ist ein Nomen. Ein Pronomen steht für ein Nomen oder begleitet es.
   - ✗ Hof – „Hof“ ist ein Nomen mit Artikel davor („im“ = „in dem“).
+  - ✗ steht – „steht“ ist ein Verb: Es sagt, was das Rad tut.
 - Lösung: Sein
 - Erklärung: Ein Possessivpronomen begleitet ein Nomen und zeigt, wem es gehört.
 - Link: [../?via=tutor#pronomen-erkennen](../?via=tutor#pronomen-erkennen)
@@ -80,6 +81,7 @@ sein gebeugtes Verb (es richtet sich nach dem Subjekt) steht am Ende.
   - ✗ Ich bleibe hier, weil ich warte. – Schau, wo „warte“ steht: am Ende. Das ist ein Nebensatz.
   - ✓ Ich bleibe hier, denn ich warte. – Nach „denn“ steht „warte“ an zweiter Stelle: ein Hauptsatz.
   - ✗ Ich bleibe hier, obwohl ich friere. – Schau, wo „friere“ steht: am Ende. Das ist ein Nebensatz.
+  - ✗ Ich bleibe hier, damit du mich findest. – Schau, wo „findest“ steht: am Ende. Das ist ein Nebensatz.
 - Lösung: Ich bleibe hier, denn ich warte.
 - Erklärung: „denn“ ist nebenordnend. „weil“ und „obwohl“ sind unterordnend.
 - Link: [../?via=tutor#konjunktion-art](../?via=tutor#konjunktion-art)

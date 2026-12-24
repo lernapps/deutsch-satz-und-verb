@@ -55,11 +55,12 @@ Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Emma **übt** heu
 
 ### Aufgabe nebensatz-erkennen
 
-- Aufgabe: Welcher Teil ist der Nebensatz? „Weil es regnet, bleibt Tom zu Hause.“
+- Aufgabe: „Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem Komma ein Nebensatz steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ bleibt Tom zu Hause – Wo steht hier das gebeugte Verb „bleibt“? Nicht am Ende.
-  - ✓ Weil es regnet – „regnet“ steht am Ende, und „weil“ leitet den Nebensatz ein.
-- Lösung: Weil es regnet
+  - ✗ bleibt – „bleibt“ steht an zweiter Stelle. Das ist der Platz im Hauptsatz.
+  - ✗ den – „den“ begleitet nur „Tag“. Such das gebeugte Verb nach dem Komma.
+  - ✓ regnet – Das gebeugte Verb steht am Ende.
+- Lösung: regnet
 - Erklärung: Im Nebensatz steht das gebeugte Verb am Ende.
 - Link: [../?via=tutor#nebensatz-erkennen](../?via=tutor#nebensatz-erkennen)

@@ -6,11 +6,11 @@ Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art
 
 ## Adverbialsätze
 
-Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Fünf Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
+Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Sechs Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit), Gegensatz, adversativ (während). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. „während“ kann Zeit oder Gegensatz sein. „da“ nennt als Konjunktion einen Grund. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
 
 ## Satzglied und Gliedsatz tauschen
 
-Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen des Regens“ und „weil es regnet“, „trotz“ und „obwohl“, „nach dem Essen“ und „nachdem wir gegessen haben“, „bei Regen“ und „wenn es regnet“, „zum Lesen“ und „damit sie lesen kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz. Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
+Die Seite zeigt, wie dieselbe Angabe als Satzglied oder als Adverbialsatz steht: „wegen der Hitze“ und „weil es heiß ist“, „trotz“ und „obwohl“, „nach der Probe“ und „nachdem wir geprobt haben“, „bei Gewitter“ und „wenn es gewittert“, „zum Schreiben“ und „damit er schreiben kann“. Ersatzprobe: Das Satzglied antwortet auf dieselbe Frage wie der Gliedsatz. Regeln: Im Gliedsatz steht das gebeugte Verb am Ende, „wegen“ und „trotz“ verlangen in der Standardsprache den Genitiv, vor dem Gliedsatz oder danach steht ein Komma. Typischer Fehler: Verb im Gliedsatz an zweiter Stelle.
 
 ## Subjektsatz und Objektsatz
 
@@ -18,7 +18,7 @@ Die Seite zeigt Subjektsatz (Frage: Wer oder was?) und Objektsatz (Wen oder was?
 
 ## Subjekt und Objekt umformen
 
-Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wann. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
 
 ## Gehört nicht dazu
 

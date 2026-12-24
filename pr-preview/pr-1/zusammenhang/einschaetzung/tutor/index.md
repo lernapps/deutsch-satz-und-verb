@@ -92,4 +92,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe bezug-pronomen der Seite „Verweiswörter“
 - A2: Aufgabe wahl-adverb der Seite „Sätze verknüpfen“
-- A3: Aufgabe misch-umbau der Seite „Klarer Bezug“
+- A3: Aufgabe misch-text der Seite „Klarer Bezug“

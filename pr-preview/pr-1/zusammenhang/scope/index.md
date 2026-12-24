@@ -14,7 +14,7 @@ Die Seite zeigt Verknüpfungswörter: Verbindungsadverbien (deshalb, darum, trot
 
 ## Klarer Bezug
 
-Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist. Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen oder den Satz umstellen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss überarbeitet das Kind einen kurzen Text mit unklarem Bezug und falschem Verknüpfungswort.
+Die Seite zeigt unklare Bezüge: Passen zwei Nomen oder Namen zu einem Verweiswort, weiß man nicht, wer gemeint ist. Abhilfe: das Nomen oder den Namen wiederholen, ein anderes Wort nehmen, mit einem Relativsatz umstellen oder bei Besitz „dessen“ und „deren“ nehmen. Beispiel: „Lina trifft Sara. Sie hat einen Hund.“ wird zu „Lina trifft Sara. Sara hat einen Hund.“ Zum Schluss füllt das Kind Lückentexte mit Verweis- und Verknüpfungswörtern und verbindet selbst vier einzelne Sätze zu einem Text.
 
 ## Gehört nicht dazu
 

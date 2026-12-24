@@ -61,6 +61,12 @@ Klasse gesungen.“ Oft lässt man es weg:
 **Gegenbeispiel:** „Unsere Klasse hat den ersten Preis gewonnen.“ Hier ist gerade wichtig, **wer** es war.
 Deshalb passt das Aktiv.
 
+Oft liest du das Passiv in zwei Textsorten:
+
+- In **Anleitungen** (Rezept, Bastelbogen): „Zuerst wird der Teig geknetet.“ Gemeint ist jede Person, die
+  es nachmacht. Es zählt, was zu tun ist.
+- In **Berichten** (Zeitung, Unfallbericht): „Die Straße wurde gesperrt.“ Es zählt, was passiert ist.
+
 **Probe:** Frag beim Passivsatz „**Von wem?**“. Steht die Antwort nicht da, überleg, ob du sie brauchst.
 
 ### Worauf du achten musst
@@ -74,9 +80,16 @@ Lesen lohnt sich die Frage: Wer soll hier nicht vorkommen?
 
 - Aufgabe `gebrauch-ueben` (unten)
 
+- Aufgabe `anleitung-anrede` (unten)
+
+- Aufgabe `bericht-spielplatz` (unten)
+
 - Aufgabe `bestellung-verschweigt` (unten)
 
 - Aufgabe `taeter-wichtig` (unten)
+
+Zum Schluss alles durcheinander: ins Passiv oder zurück ins Aktiv, in allen vier Zeiten. Lies zuerst den
+Auftrag.
 
 - Aufgabe `alles-gemischt` (unten)
 
@@ -100,15 +113,18 @@ passt und was es weglässt. Die Klammer hilft dir dabei: „**werden**“ links,
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Warum steht hier nicht, wer es war? | Toms Schwester sucht ihre Schokolade. Tom wischt sich den Mund ab und sagt: „Die wurde aufgegessen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
-2 | Warum steht hier nicht, wer es war? | Ein Laden hat seine Preise selbst erhöht. Auf dem Schild steht nur: „Die Preise wurden erhöht.“ | wurden | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
-3 | Warum steht hier nicht, wer es war? | In die alte Mauer wurde ein Herz geritzt. Niemand hat etwas gesehen. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
-4 | Warum steht hier nicht, wer es war? | In dieser Fabrik werden jeden Tag tausend Brötchen gebacken. | werden | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
-5 | Warum steht hier nicht, wer es war? | Max steht mit dem Ball neben der kaputten Vase und sagt leise: „Die Vase wurde umgeworfen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
-6 | Warum steht hier nicht, wer es war? | Im Flur steht plötzlich eine fremde Tasche. Sie wurde wohl aus Versehen hier abgestellt. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
-7 | Warum steht hier nicht, wer es war? | Für den Teig wird zuerst die Butter geschmolzen. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
-8 | Warum steht hier nicht, wer es war? | Der Eingang des Schwimmbads wird um acht Uhr geöffnet. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
-9 | Warum steht hier nicht, wer es war? | Über Nacht wurde mein Fahrrad aus dem Hof gestohlen. Die Polizei sucht noch. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
+1 | Warum steht hier nicht, wer es war? | Mia hat Krümel am Pulli und sagt: „Die Kekse wurden schon alle gegessen.“ | wurden | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+2 | Warum steht hier nicht, wer es war? | Ben sollte die Blume seiner Schwester gießen. Nun ist sie vertrocknet. Er sagt: „Sie wurde leider nicht gegossen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+3 | Warum steht hier nicht, wer es war? | Nach den Ferien fehlt im Schuppen eine Scheibe. Niemand war da. „Das Fenster wurde eingeworfen“, stellt Oma fest. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
+4 | Warum steht hier nicht, wer es war? | Die Gelbe Tonne wird alle zwei Wochen geleert. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+5 | Warum steht hier nicht, wer es war? | Die Trainerin hat vergessen, die Halle zu buchen. Sie sagt: „Leider wurde die Halle nicht gebucht.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+6 | Warum steht hier nicht, wer es war? | Im Bus liegt ein Heft ohne Namen. Der Fahrer meldet: „Ein Heft wurde liegen gelassen.“ | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
+7 | Warum steht hier nicht, wer es war? | Bericht: „Die neue Brücke wurde im Mai eröffnet.“ | wurde | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+8 | Warum steht hier nicht, wer es war? | Nur Lukas war in der Küche. Er ruft: „Mama, ein Glas wurde kaputt gemacht!“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+9 | Warum steht hier nicht, wer es war? | Anleitung: „Vor dem Putzen wird der Stecker gezogen.“ | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+10 | Warum steht hier nicht, wer es war? | Die Zeugnisse werden am letzten Schultag ausgegeben. | werden | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+11 | Warum steht hier nicht, wer es war? | Am Morgen liegt der Schneemann im Hof auf der Seite. „Er wurde in der Nacht umgestoßen“, rätselt Papa. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
+12 | Warum steht hier nicht, wer es war? | Ayla findet auf dem Gehweg einen Schein. Sie sagt: „Der wurde hier verloren.“ | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
 ```
 
 ### Aufgabe gebrauch-ueben
@@ -124,16 +140,43 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Warum steht hier nicht, wer es war? | Toms Schwester sucht ihre Schokolade. Tom wischt sich den Mund ab und sagt: „Die wurde aufgegessen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+1 | Warum steht hier nicht, wer es war? | Ein Laden hat seine Preise selbst erhöht. Auf dem Schild steht nur: „Die Preise wurden erhöht.“ | wurden | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
 2 | Warum steht hier nicht, wer es war? | Im Flur steht plötzlich eine fremde Tasche. Sie wurde wohl aus Versehen hier abgestellt. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
-3 | Warum steht hier nicht, wer es war? | Für den Teig wird zuerst die Butter geschmolzen. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
-4 | Warum steht hier nicht, wer es war? | Ein Laden hat seine Preise selbst erhöht. Auf dem Schild steht nur: „Die Preise wurden erhöht.“ | wurden | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+3 | Warum steht hier nicht, wer es war? | Anleitung: „Zuerst wird der Akku eingesetzt.“ | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+4 | Warum steht hier nicht, wer es war? | Tims Vater kommt zu spät zum Abholen. Er sagt nur: „Da wurde wohl die Uhrzeit verwechselt.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
 5 | Warum steht hier nicht, wer es war? | In dieser Fabrik werden jeden Tag tausend Brötchen gebacken. | werden | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
 6 | Warum steht hier nicht, wer es war? | Über Nacht wurde mein Fahrrad aus dem Hof gestohlen. Die Polizei sucht noch. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
-7 | Warum steht hier nicht, wer es war? | In die alte Mauer wurde ein Herz geritzt. Niemand hat etwas gesehen. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
-8 | Warum steht hier nicht, wer es war? | Der Eingang des Schwimmbads wird um acht Uhr geöffnet. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
-9 | Warum steht hier nicht, wer es war? | Max steht mit dem Ball neben der kaputten Vase und sagt leise: „Die Vase wurde umgeworfen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+7 | Warum steht hier nicht, wer es war? | Toms Schwester sucht ihre Schokolade. Tom wischt sich den Mund ab und sagt: „Die wurde aufgegessen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+8 | Warum steht hier nicht, wer es war? | Für den Teig wird zuerst die Butter geschmolzen. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+9 | Warum steht hier nicht, wer es war? | In die alte Mauer wurde ein Herz geritzt. Niemand hat etwas gesehen. | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
+10 | Warum steht hier nicht, wer es war? | Der Eingang des Schwimmbads wird um acht Uhr geöffnet. | wird | Es ist nicht wichtig, wer es war | Man weiß nicht, wer es war
+11 | Warum steht hier nicht, wer es war? | Max steht mit dem Ball neben der kaputten Vase und sagt leise: „Die Vase wurde umgeworfen.“ | wurde | Jemand will nicht sagen, wer es war | Man weiß nicht, wer es war
+12 | Warum steht hier nicht, wer es war? | Bericht: „In der Nacht wurde eine Bank im Park beschädigt. Zeugen werden gesucht.“ | wurde | Man weiß nicht, wer es war | Es ist nicht wichtig, wer es war
 ```
+
+### Aufgabe anleitung-anrede
+
+- Aufgabe: In einer Anleitung wird aus „Zuerst faltest du den Karton.“ der Satz „Zuerst wird der Karton gefaltet.“ Was ändert sich für die Leserin?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie wird nicht mehr direkt angesprochen. Der Arbeitsschritt steht im Vordergrund. – „du“ ist weg, der Karton ist jetzt das Subjekt.
+  - ✗ Jemand anderes faltet den Karton, und sie muss nichts mehr tun. – In einer Anleitung ist weiter die Person gemeint, die sie befolgt. Sie wird nur nicht genannt.
+  - ✗ Der Schritt ist jetzt schon erledigt, bevor sie anfängt. – Schau auf die Zeit von „wird“.
+- Lösung: Sie wird nicht mehr direkt angesprochen. Der Arbeitsschritt steht im Vordergrund.
+- Erklärung: Anleitungen nutzen das Passiv, wenn es auf den Schritt ankommt und nicht auf die Person.
+- Link: [../?via=tutor#anleitung-anrede](../?via=tutor#anleitung-anrede)
+
+### Aufgabe bericht-spielplatz
+
+- Aufgabe: In einem Bericht steht: „Am Samstag wurde der neue Spielplatz eröffnet. Als Erste rutschte die Bürgermeisterin.“ Warum passt nur beim ersten Satz das Passiv so gut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer es war. – Im zweiten Satz ist die Person die eigentliche Nachricht.
+  - ✗ Beim ersten Satz ist nicht sicher, ob der Spielplatz wirklich eröffnet wurde. – Das Passiv sagt nichts über Zweifel. Der Satz stellt fest, was geschah.
+  - ✗ Der erste Satz spielt früher, deshalb braucht er das Passiv. – Beide Sätze stehen im Präteritum. Die Zeit entscheidet nicht über Aktiv oder Passiv.
+- Lösung: Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer es war.
+- Erklärung: Ein Bericht nennt die Handelnden dort, wo sie für die Leserin wichtig sind.
+- Link: [../?via=tutor#bericht-spielplatz](../?via=tutor#bericht-spielplatz)
 
 ### Aufgabe bestellung-verschweigt
 
@@ -172,73 +215,73 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Auftrag | Satz | Karten | Lösung | F1
-1 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | war · das Schild · worden · von Mia · wurde · gemalt | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-2 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Klasse hatte den Hof gefegt. | war · hatte · gefegt · geworden · worden · der Hof · von der Klasse | Der Hof war von der Klasse gefegt worden. | Worden der Hof war von der Klasse gefegt.
-3 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Nachbarin gießt die Blumen. | gießt · die Blumen · von der Nachbarin · gegossen · werden · wird | Die Blumen werden von der Nachbarin gegossen. | Gegossen die Blumen werden von der Nachbarin.
-4 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Klasse hatte den Hof gefegt. | war · von der Klasse · gefegt · der Hof · geworden · hatte · worden | Der Hof war von der Klasse gefegt worden. | Worden der Hof war von der Klasse gefegt.
-5 | Bau den Satz ins Aktiv um. | Der Rasen wird von Herrn Yilmaz gemäht. | gemäht · Herr Yilmaz · den Rasen · Herrn Yilmaz · mäht | Herr Yilmaz mäht den Rasen. | Den Rasen Herr Yilmaz mäht.
-6 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma hat den Kuchen gebacken. | geworden · hat · worden · ist · gebacken · der Kuchen · von Oma | Der Kuchen ist von Oma gebacken worden. | Worden der Kuchen ist von Oma gebacken.
-7 | Bau den Satz ins Aktiv um. | Der Rasen wird von Herrn Yilmaz gemäht. | gemäht · den Rasen · Herr Yilmaz · mäht · Herrn Yilmaz | Herr Yilmaz mäht den Rasen. | Den Rasen Herr Yilmaz mäht.
-8 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Klasse hatte den Hof gefegt. | geworden · der Hof · gefegt · war · worden · hatte · von der Klasse | Der Hof war von der Klasse gefegt worden. | Worden der Hof war von der Klasse gefegt.
-9 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Tierarzt untersucht die Katzen. | werden · wird · die Katzen · der Tierarzt · untersucht · vom Tierarzt | Die Katzen werden vom Tierarzt untersucht. | Untersucht die Katzen werden vom Tierarzt.
-10 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | wurden · waren · vom Sturm · die Dächer · beschädigt · wurde | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-11 | Bau den Satz ins Aktiv um. | Der Brief wird von Frau Weber geschrieben. | Frau Weber · schreibt · wird · der Brief · den Brief | Frau Weber schreibt den Brief. | Den Brief Frau Weber schreibt.
-12 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Tierarzt untersucht die Katzen. | untersucht · vom Tierarzt · die Katzen · der Tierarzt · wird · werden | Die Katzen werden vom Tierarzt untersucht. | Untersucht die Katzen werden vom Tierarzt.
-13 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | der Kuchen · von Oma · den Kuchen · ist · wird · gebacken | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-14 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Nachbarin gießt die Blumen. | werden · gießt · gegossen · wird · die Blumen · von der Nachbarin | Die Blumen werden von der Nachbarin gegossen. | Gegossen die Blumen werden von der Nachbarin.
-15 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | wurde · worden · das Schild · gemalt · war · von Mia | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-16 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Jemand schließt am Abend das Tor. | geschlossen · von jemand · das Tor · ist · am Abend · wird | Das Tor wird am Abend geschlossen. | Geschlossen das Tor wird am Abend.
-17 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Gärtner hat die Hecken geschnitten. | geworden · die Hecken · haben · geschnitten · vom Gärtner · sind · worden | Die Hecken sind vom Gärtner geschnitten worden. | Worden die Hecken sind vom Gärtner geschnitten.
-18 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | war · das Schild · worden · von Mia · gemalt · wurde | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-19 | Bau den Satz ins Aktiv um. | Der Ball wird von Emil geworfen. | den Ball · der Ball · Emil · wirft · geworfen | Emil wirft den Ball. | Den Ball Emil wirft.
-20 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Trainer lobt den Torwart. | gelobt · den Torwart · der Torwart · lobt · wird · vom Trainer | Der Torwart wird vom Trainer gelobt. | Gelobt der Torwart wird vom Trainer.
-21 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Jemand schließt am Abend das Tor. | am Abend · ist · von jemand · geschlossen · das Tor · wird | Das Tor wird am Abend geschlossen. | Geschlossen das Tor wird am Abend.
-22 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | gemalt · worden · war · wurde · von Mia · das Schild | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-23 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Tierarzt untersucht die Katzen. | untersucht · der Tierarzt · die Katzen · vom Tierarzt · werden · wird | Die Katzen werden vom Tierarzt untersucht. | Untersucht die Katzen werden vom Tierarzt.
-24 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Jemand schließt am Abend das Tor. | von jemand · ist · das Tor · wird · geschlossen · am Abend | Das Tor wird am Abend geschlossen. | Geschlossen das Tor wird am Abend.
-25 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | ist · gebacken · den Kuchen · von Oma · wird · der Kuchen | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-26 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Trainer lobt den Torwart. | der Torwart · lobt · wird · den Torwart · gelobt · vom Trainer | Der Torwart wird vom Trainer gelobt. | Gelobt der Torwart wird vom Trainer.
-27 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | war · wurde · worden · das Schild · von Mia · gemalt | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-28 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas repariert den Roller. | den Roller · der Roller · repariert · wird · ist · von Jonas | Der Roller wird von Jonas repariert. | Repariert der Roller wird von Jonas.
-29 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas hatte die Suppe gekocht. | geworden · hatte · die Suppe · von Jonas · worden · war · gekocht | Die Suppe war von Jonas gekocht worden. | Worden die Suppe war von Jonas gekocht.
-30 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | wurde · gemalt · worden · von Mia · das Schild · war | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-31 | Bau den Satz ins Aktiv um. | Der Hund wird von Lina gefüttert. | der Hund · Lina · den Hund · wird · füttert | Lina füttert den Hund. | Den Hund Lina füttert.
-32 | Bau den Satz ins Aktiv um. | Der Brief wird von Frau Weber geschrieben. | schreibt · wird · der Brief · den Brief · Frau Weber | Frau Weber schreibt den Brief. | Den Brief Frau Weber schreibt.
-33 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Tierarzt untersucht die Katzen. | untersucht · der Tierarzt · vom Tierarzt · wird · werden · die Katzen | Die Katzen werden vom Tierarzt untersucht. | Untersucht die Katzen werden vom Tierarzt.
-34 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | ist · der Kuchen · von Oma · gebacken · wird · den Kuchen | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-35 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Jemand schließt am Abend das Tor. | am Abend · das Tor · geschlossen · von jemand · ist · wird | Das Tor wird am Abend geschlossen. | Geschlossen das Tor wird am Abend.
-36 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Man verkauft hier frische Eier. | verkauft · wird · frische Eier · hier · werden · von man | Frische Eier werden hier verkauft. | Verkauft frische Eier werden hier.
-37 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | die Dächer · beschädigt · wurde · wurden · vom Sturm · waren | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-38 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas repariert den Roller. | ist · repariert · von Jonas · wird · der Roller · den Roller | Der Roller wird von Jonas repariert. | Repariert der Roller wird von Jonas.
-39 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Nachbarin gießt die Blumen. | gießt · die Blumen · gegossen · werden · wird · von der Nachbarin | Die Blumen werden von der Nachbarin gegossen. | Gegossen die Blumen werden von der Nachbarin.
-40 | Bau den Satz ins Aktiv um. | Der Hund wird von Lina gefüttert. | den Hund · füttert · Lina · wird · der Hund | Lina füttert den Hund. | Den Hund Lina füttert.
-41 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Klasse hatte den Hof gefegt. | hatte · geworden · der Hof · gefegt · war · worden · von der Klasse | Der Hof war von der Klasse gefegt worden. | Worden der Hof war von der Klasse gefegt.
-42 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | gebacken · der Kuchen · den Kuchen · von Oma · ist · wird | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-43 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma hat den Kuchen gebacken. | hat · gebacken · geworden · ist · der Kuchen · von Oma · worden | Der Kuchen ist von Oma gebacken worden. | Worden der Kuchen ist von Oma gebacken.
-44 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | den Kuchen · wird · ist · von Oma · der Kuchen · gebacken | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-45 | Bau den Satz ins Aktiv um. | Der Brief wird von Frau Weber geschrieben. | der Brief · schreibt · wird · Frau Weber · den Brief | Frau Weber schreibt den Brief. | Den Brief Frau Weber schreibt.
-46 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Trainer lobt den Torwart. | der Torwart · vom Trainer · wird · lobt · den Torwart · gelobt | Der Torwart wird vom Trainer gelobt. | Gelobt der Torwart wird vom Trainer.
-47 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | war · das Schild · wurde · worden · von Mia · gemalt | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-48 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Gärtner hat die Hecken geschnitten. | vom Gärtner · geschnitten · haben · sind · worden · die Hecken · geworden | Die Hecken sind vom Gärtner geschnitten worden. | Worden die Hecken sind vom Gärtner geschnitten.
-49 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | wurde · beschädigt · vom Sturm · wurden · die Dächer · waren | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-50 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas repariert den Roller. | von Jonas · den Roller · repariert · der Roller · wird · ist | Der Roller wird von Jonas repariert. | Repariert der Roller wird von Jonas.
-51 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas repariert den Roller. | ist · der Roller · wird · repariert · von Jonas · den Roller | Der Roller wird von Jonas repariert. | Repariert der Roller wird von Jonas.
-52 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Tierarzt untersucht die Katzen. | wird · vom Tierarzt · der Tierarzt · werden · untersucht · die Katzen | Die Katzen werden vom Tierarzt untersucht. | Untersucht die Katzen werden vom Tierarzt.
-53 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | beschädigt · die Dächer · wurden · waren · vom Sturm · wurde | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-54 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Mia malte das Schild. | war · gemalt · von Mia · das Schild · wurde · worden | Das Schild wurde von Mia gemalt. | Gemalt das Schild wurde von Mia.
-55 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Man verkauft hier frische Eier. | werden · hier · wird · verkauft · frische Eier · von man | Frische Eier werden hier verkauft. | Verkauft frische Eier werden hier.
-56 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Trainer lobt den Torwart. | den Torwart · lobt · gelobt · wird · vom Trainer · der Torwart | Der Torwart wird vom Trainer gelobt. | Gelobt der Torwart wird vom Trainer.
-57 | Bau den Satz ins Aktiv um. | Der Rasen wird von Herrn Yilmaz gemäht. | den Rasen · Herr Yilmaz · Herrn Yilmaz · mäht · gemäht | Herr Yilmaz mäht den Rasen. | Den Rasen Herr Yilmaz mäht.
-58 | Bau den Satz ins Aktiv um. | Der Ball wird von Emil geworfen. | geworfen · Emil · wirft · den Ball · der Ball | Emil wirft den Ball. | Den Ball Emil wirft.
-59 | Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer. | Jemand schließt am Abend das Tor. | geschlossen · das Tor · von jemand · wird · am Abend · ist | Das Tor wird am Abend geschlossen. | Geschlossen das Tor wird am Abend.
-60 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Gärtner hat die Hecken geschnitten. | worden · geschnitten · die Hecken · geworden · vom Gärtner · sind · haben | Die Hecken sind vom Gärtner geschnitten worden. | Worden die Hecken sind vom Gärtner geschnitten.
-61 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | von Oma · ist · wird · gebacken · den Kuchen · der Kuchen | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-62 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Die Klasse hatte den Hof gefegt. | geworden · gefegt · hatte · der Hof · von der Klasse · war · worden | Der Hof war von der Klasse gefegt worden. | Worden der Hof war von der Klasse gefegt.
-63 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Trainer lobt den Torwart. | der Torwart · lobt · den Torwart · wird · gelobt · vom Trainer | Der Torwart wird vom Trainer gelobt. | Gelobt der Torwart wird vom Trainer.
-64 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | wurde · beschädigt · die Dächer · vom Sturm · wurden · waren | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-65 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Der Sturm beschädigte die Dächer. | wurden · wurde · waren · vom Sturm · die Dächer · beschädigt | Die Dächer wurden vom Sturm beschädigt. | Beschädigt die Dächer wurden vom Sturm.
-66 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Oma backt den Kuchen. | den Kuchen · ist · wird · der Kuchen · gebacken · von Oma | Der Kuchen wird von Oma gebacken. | Gebacken der Kuchen wird von Oma.
-67 | Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer. | Jonas repariert den Roller. | der Roller · ist · den Roller · wird · repariert · von Jonas | Der Roller wird von Jonas repariert. | Repariert der Roller wird von Jonas.
+1 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreibt · die Eltern · den Eltern · den Brief · unterschreiben · der Brief | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+2 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Kisten sind vom Fahrer gebracht worden. | hat · ist · gebracht · haben · den Fahrer · der Fahrer · die Kisten | Der Fahrer hat die Kisten gebracht. | Gebracht der Fahrer hat die Kisten.
+3 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | von man · die Autos · kontrolliert · wurde · wurden · waren | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+4 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Kisten sind vom Fahrer gebracht worden. | hat · die Kisten · gebracht · der Fahrer · haben · ist · den Fahrer | Der Fahrer hat die Kisten gebracht. | Gebracht der Fahrer hat die Kisten.
+5 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Dächer wurden vom Sturm beschädigt. | beschädigt · der Sturm · beschädigte · den Sturm · beschädigten · die Dächer | Der Sturm beschädigte die Dächer. | Die Dächer der Sturm beschädigte.
+6 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Suppe war von Jonas gekocht worden. | hat · worden · war · hatte · gekocht · Jonas · die Suppe | Jonas hatte die Suppe gekocht. | Gekocht Jonas hatte die Suppe.
+7 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Dächer wurden vom Sturm beschädigt. | beschädigt · die Dächer · den Sturm · der Sturm · beschädigte · beschädigten | Der Sturm beschädigte die Dächer. | Die Dächer der Sturm beschädigte.
+8 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Kisten sind vom Fahrer gebracht worden. | haben · der Fahrer · gebracht · hat · den Fahrer · ist · die Kisten | Der Fahrer hat die Kisten gebracht. | Gebracht der Fahrer hat die Kisten.
+9 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | worden · geworden · von der Schule · ist · das Turnier · war · hat · abgesagt | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+10 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | reparierte · wurde · den Zaun · Opa · der Zaun · repariert | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+11 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Hof ist von der Klasse gefegt worden. | die Klasse · hat · haben · den Hof · gefegt · ist · der Hof | Die Klasse hat den Hof gefegt. | Gefegt die Klasse hat den Hof.
+12 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | wurde · kontrolliert · die Autos · von man · waren · wurden | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+13 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | war · ist · das Turnier · geworden · abgesagt · hat · von der Schule · worden | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+14 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | worden · vom Hund · ist · hatte · der Korb · geworden · war · zerbissen | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+15 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreiben · den Eltern · die Eltern · der Brief · unterschreibt · den Brief | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+16 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | vom Verein · wurden · die Einladungen · wird · sind · verschickt · werden | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+17 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | die Eltern · den Eltern · der Brief · den Brief · unterschreiben · unterschreibt | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+18 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreibt · die Eltern · den Eltern · den Brief · der Brief · unterschreiben | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+19 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Frau Demir hat die Rechner geprüft. | von Frau Demir · haben · geworden · die Rechner · worden · sind · geprüft · ist | Die Rechner sind von Frau Demir geprüft worden. | Worden die Rechner sind von Frau Demir geprüft.
+20 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | der Korb · worden · hatte · ist · geworden · zerbissen · war · vom Hund | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+21 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | verschickt · werden · sind · wurden · wird · die Einladungen · vom Verein | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+22 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | der Brief · den Eltern · unterschreibt · unterschreiben · den Brief · die Eltern | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+23 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | wurde · von man · die Autos · kontrolliert · wurden · waren | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+24 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | wurden · wird · werden · die Einladungen · vom Verein · sind · verschickt | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+25 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | von der Schule · worden · war · hat · geworden · abgesagt · ist · das Turnier | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+26 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | war · worden · der Korb · ist · zerbissen · geworden · hatte · vom Hund | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+27 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | repariert · reparierte · wurde · Opa · den Zaun · der Zaun | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+28 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | waren · die Autos · wurde · wurden · von man · kontrolliert | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+29 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | den Zaun · Opa · repariert · wurde · reparierte · der Zaun | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+30 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreiben · der Brief · den Eltern · den Brief · die Eltern · unterschreibt | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+31 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Ein Blitz traf den Turm. | der Turm · war · getroffen · wurde · den Turm · wurden · von einem Blitz | Der Turm wurde von einem Blitz getroffen. | Getroffen der Turm wurde von einem Blitz.
+32 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Hof ist von der Klasse gefegt worden. | den Hof · hat · der Hof · haben · ist · gefegt · die Klasse | Die Klasse hat den Hof gefegt. | Gefegt die Klasse hat den Hof.
+33 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | hat · abgesagt · geworden · war · worden · von der Schule · ist · das Turnier | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+34 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | abgesagt · war · von der Schule · das Turnier · worden · hat · ist · geworden | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+35 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | die Einladungen · wird · verschickt · wurden · vom Verein · sind · werden | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+36 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | sind · wurden · vom Verein · die Einladungen · verschickt · werden · wird | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+37 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | Opa · der Zaun · repariert · reparierte · den Zaun · wurde | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+38 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | von man · wurde · kontrolliert · wurden · die Autos · waren | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+39 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | worden · der Korb · ist · war · hatte · vom Hund · geworden · zerbissen | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+40 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Ein Blitz traf den Turm. | wurde · war · getroffen · von einem Blitz · der Turm · wurden · den Turm | Der Turm wurde von einem Blitz getroffen. | Getroffen der Turm wurde von einem Blitz.
+41 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Kisten sind vom Fahrer gebracht worden. | ist · haben · der Fahrer · gebracht · hat · den Fahrer · die Kisten | Der Fahrer hat die Kisten gebracht. | Gebracht der Fahrer hat die Kisten.
+42 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | hat · worden · das Turnier · war · geworden · abgesagt · von der Schule · ist | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+43 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Suppe war von Jonas gekocht worden. | worden · gekocht · hat · hatte · Jonas · die Suppe · war | Jonas hatte die Suppe gekocht. | Gekocht Jonas hatte die Suppe.
+44 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | das Turnier · von der Schule · geworden · war · hat · abgesagt · ist · worden | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+45 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Hof ist von der Klasse gefegt worden. | hat · ist · den Hof · haben · der Hof · die Klasse · gefegt | Die Klasse hat den Hof gefegt. | Gefegt die Klasse hat den Hof.
+46 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | geworden · worden · ist · war · das Turnier · abgesagt · von der Schule · hat | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+47 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | der Korb · war · hatte · zerbissen · vom Hund · ist · geworden · worden | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+48 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreibt · die Eltern · unterschreiben · den Eltern · den Brief · der Brief | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+49 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreiben · den Brief · den Eltern · der Brief · die Eltern · unterschreibt | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+50 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | repariert · der Zaun · den Zaun · reparierte · Opa · wurde | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+51 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | kontrolliert · waren · wurde · die Autos · wurden · von man | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+52 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | von man · die Autos · wurden · wurde · kontrolliert · waren | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+53 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Man kontrollierte die Autos. | waren · kontrolliert · von man · wurden · wurde · die Autos | Die Autos wurden kontrolliert. | Kontrolliert die Autos wurden.
+54 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | der Zaun · Opa · reparierte · wurde · den Zaun · repariert | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+55 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | unterschreibt · der Brief · den Brief · die Eltern · unterschreiben · den Eltern | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+56 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | werden · vom Verein · verschickt · sind · wird · die Einladungen · wurden | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+57 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | geworden · vom Hund · ist · hatte · zerbissen · war · worden · der Korb | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+58 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Suppe war von Jonas gekocht worden. | war · gekocht · Jonas · hatte · worden · die Suppe · hat | Jonas hatte die Suppe gekocht. | Gekocht Jonas hatte die Suppe.
+59 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Frau Demir hat die Rechner geprüft. | sind · von Frau Demir · ist · geworden · die Rechner · geprüft · worden · haben | Die Rechner sind von Frau Demir geprüft worden. | Worden die Rechner sind von Frau Demir geprüft.
+60 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Verein verschickt die Einladungen. | wird · wurden · die Einladungen · verschickt · werden · vom Verein · sind | Die Einladungen werden vom Verein verschickt. | Verschickt die Einladungen werden vom Verein.
+61 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Brief wird von den Eltern unterschrieben. | der Brief · die Eltern · unterschreibt · den Brief · unterschreiben · den Eltern | Die Eltern unterschreiben den Brief. | Den Brief die Eltern unterschreiben.
+62 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | war · von der Schule · abgesagt · worden · ist · geworden · hat · das Turnier | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
+63 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Kisten sind vom Fahrer gebracht worden. | haben · gebracht · ist · der Fahrer · die Kisten · hat · den Fahrer | Der Fahrer hat die Kisten gebracht. | Gebracht der Fahrer hat die Kisten.
+64 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Der Hund hatte den Korb zerbissen. | geworden · der Korb · war · ist · hatte · vom Hund · worden · zerbissen | Der Korb war vom Hund zerbissen worden. | Worden der Korb war vom Hund zerbissen.
+65 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | repariert · der Zaun · Opa · den Zaun · reparierte · wurde | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+66 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | reparierte · repariert · wurde · den Zaun · Opa · der Zaun | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
+67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | geworden · von der Schule · ist · worden · war · das Turnier · hat · abgesagt | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
 ```
 
 ### Aufgabe paket-erklaeren

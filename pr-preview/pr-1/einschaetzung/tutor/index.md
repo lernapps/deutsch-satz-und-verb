@@ -101,7 +101,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A9: Aufgabe drei-gemischt der Seite „Partizipgruppen“
 - A10: Aufgabe bezug-pronomen der Seite „Verweiswörter“
 - A11: Aufgabe wahl-adverb der Seite „Sätze verknüpfen“
-- A12: Aufgabe misch-umbau der Seite „Klarer Bezug“
+- A12: Aufgabe misch-text der Seite „Klarer Bezug“
 - A13: Aufgabe erkennen der Seite „Vom Aktiv zum Passiv“
 - A14: Aufgabe zeit-bauen der Seite „Passiv in allen Zeiten“
 - A15: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
