@@ -1,263 +1,953 @@
 # Formen für die Konjunktivprobe (WortProbe, probe: konjunktiv). art k1: Konjunktiv I, verglichen mit dem Indikativ Präsens;
-# art k2: Konjunktiv II, verglichen mit dem Präteritum. `ersatz` nur, wenn die Form gleich dem Indikativ ist.
-# Formen am deutschen Wiktionary (Flexion:…) nachgeschlagen.
+# art k2: Konjunktiv II, verglichen mit dem Präteritum; „-start“: nur im Einstieg. `gilt`: richtige Schreibungen beim
+# Selberschreiben. `ersatz`: die Form, die man schreibt, wenn `konj` gleich `vergleich` ist. `kii`, `praesens`:
+# Angebote beim Wählen der Ersatzform. Formen am deutschen Wiktionary (Flexion:…) nachgeschlagen.
 - id: er-haben
   art: k1
   satz: "„Ich habe den Schlüssel“, sagt Tom."
-  stelle: habe
+  stelle: "habe"
   inf: haben
   person: "er"
   vergleich: "er hat"
   konj: "er habe"
+  gilt: ["er habe"]
   ablenker: ["er hat", "er hätte"]
   ersatz: "er habe"
+  kii: "er hätte"
+  praesens: "er hat"
 - id: sie-sein
   art: k1
   satz: "„Ich bin schon fertig“, sagt Emma."
-  stelle: bin
+  stelle: "bin"
   inf: sein
   person: "sie (eine Person)"
   vergleich: "sie ist"
   konj: "sie sei"
+  gilt: ["sie sei"]
   ablenker: ["sie ist", "sie wäre"]
   ersatz: "sie sei"
+  kii: "sie wäre"
+  praesens: "sie ist"
 - id: er-kommen
   art: k1
   satz: "„Ich komme später“, sagt Jonas."
-  stelle: komme
+  stelle: "komme"
   inf: kommen
   person: "er"
   vergleich: "er kommt"
   konj: "er komme"
+  gilt: ["er komme"]
   ablenker: ["er kommt", "er käme"]
   ersatz: "er komme"
+  kii: "er käme"
+  praesens: "er kommt"
 - id: sie-fahren
   art: k1
   satz: "„Ich fahre mit dem Bus“, sagt Lina."
-  stelle: fahre
+  stelle: "fahre"
   inf: fahren
   person: "sie (eine Person)"
   vergleich: "sie fährt"
   konj: "sie fahre"
+  gilt: ["sie fahre"]
   ablenker: ["sie fährt", "sie führe"]
   ersatz: "sie fahre"
+  kii: "sie führe"
+  praesens: "sie fährt"
 - id: er-geben
   art: k1
   satz: "„Ich gebe nicht auf“, sagt Onur."
-  stelle: gebe
+  stelle: "gebe"
   inf: geben
   person: "er"
   vergleich: "er gibt"
   konj: "er gebe"
+  gilt: ["er gebe"]
   ablenker: ["er gibt", "er gäbe"]
   ersatz: "er gebe"
+  kii: "er gäbe"
+  praesens: "er gibt"
 - id: sie-koennen
   art: k1
   satz: "„Ich kann nicht kommen“, sagt Sofia."
-  stelle: kann
+  stelle: "kann"
   inf: können
   person: "sie (eine Person)"
   vergleich: "sie kann"
   konj: "sie könne"
+  gilt: ["sie könne"]
   ablenker: ["sie kann", "sie könnte"]
   ersatz: "sie könne"
+  kii: "sie könnte"
+  praesens: "sie kann"
 - id: sie-wissen
   art: k1
   satz: "„Ich weiß die Antwort“, sagt Mira."
-  stelle: weiß
+  stelle: "weiß"
   inf: wissen
   person: "sie (eine Person)"
   vergleich: "sie weiß"
   konj: "sie wisse"
+  gilt: ["sie wisse"]
   ablenker: ["sie weiß", "sie wüsste"]
   ersatz: "sie wisse"
+  kii: "sie wüsste"
+  praesens: "sie weiß"
 - id: pl-sein
   art: k1
   satz: "„Wir sind müde“, sagen die Gäste."
-  stelle: sind
+  stelle: "sind"
   inf: sein
   person: "sie (mehrere)"
   vergleich: "sie sind"
   konj: "sie seien"
+  gilt: ["sie seien"]
   ablenker: ["sie sind", "sie wären"]
   ersatz: "sie seien"
+  kii: "sie wären"
+  praesens: "sie sind"
 - id: pl-haben
   art: k1
   satz: "„Wir haben Hunger“, sagen die Kinder."
-  stelle: haben
+  stelle: "haben"
   inf: haben
   person: "sie (mehrere)"
   vergleich: "sie haben"
   konj: "sie haben"
-  ablenker: ["sie habe", "sie hätten"]
+  gilt: ["sie haben"]
+  ablenker: ["sie hätten", "sie habe"]
   ersatz: "sie hätten"
+  kii: "sie hätten"
+  praesens: "sie haben"
 - id: pl-kommen
   art: k1
   satz: "„Wir kommen morgen“, sagen die Nachbarn."
-  stelle: kommen
+  stelle: "kommen"
   inf: kommen
   person: "sie (mehrere)"
   vergleich: "sie kommen"
   konj: "sie kommen"
-  ablenker: ["sie komme", "sie kämen"]
+  gilt: ["sie kommen"]
+  ablenker: ["sie kämen", "sie komme"]
   ersatz: "sie kämen"
+  kii: "sie kämen"
+  praesens: "sie kommen"
 - id: pl-muessen
   art: k1
   satz: "„Wir müssen los“, sagen die Eltern."
-  stelle: müssen
+  stelle: "müssen"
   inf: müssen
   person: "sie (mehrere)"
   vergleich: "sie müssen"
   konj: "sie müssen"
-  ablenker: ["sie müsse", "sie müssten"]
+  gilt: ["sie müssen"]
+  ablenker: ["sie müssten", "sie müsse"]
   ersatz: "sie müssten"
+  kii: "sie müssten"
+  praesens: "sie müssen"
 - id: pl-gehen
   art: k1
   satz: "„Wir gehen ins Kino“, sagen die Freunde."
-  stelle: gehen
+  stelle: "gehen"
   inf: gehen
   person: "sie (mehrere)"
   vergleich: "sie gehen"
   konj: "sie gehen"
-  ablenker: ["sie gehe", "sie gingen"]
+  gilt: ["sie gehen"]
+  ablenker: ["sie gingen", "sie gehe"]
   ersatz: "sie würden gehen"
+  kii: "sie gingen"
+  praesens: "sie gehen"
 - id: pl-spielen
   art: k1
   satz: "„Wir spielen am Samstag“, sagen die Mädchen."
-  stelle: spielen
+  stelle: "spielen"
   inf: spielen
   person: "sie (mehrere)"
   vergleich: "sie spielen"
   konj: "sie spielen"
-  ablenker: ["sie spiele", "sie spielten"]
+  gilt: ["sie spielen"]
+  ablenker: ["sie spielten", "sie spiele"]
   ersatz: "sie würden spielen"
+  kii: "sie spielten"
+  praesens: "sie spielen"
+- id: ich-haben
+  art: k1
+  satz: "„Du hast recht“, sagt Tom zu mir."
+  stelle: "hast"
+  inf: haben
+  person: "ich"
+  vergleich: "ich habe"
+  konj: "ich habe"
+  gilt: ["ich habe"]
+  ablenker: ["ich hätte", "ich hat"]
+  ersatz: "ich hätte"
+  kii: "ich hätte"
+  praesens: "ich habe"
+- id: ich-kommen
+  art: k1
+  satz: "„Du kommst zu spät“, sagt Lina zu mir."
+  stelle: "kommst"
+  inf: kommen
+  person: "ich"
+  vergleich: "ich komme"
+  konj: "ich komme"
+  gilt: ["ich komme"]
+  ablenker: ["ich käme", "ich kommt"]
+  ersatz: "ich käme"
+  kii: "ich käme"
+  praesens: "ich komme"
+- id: ich-sein
+  art: k1
+  satz: "„Du bist dran“, sagt Ben zu mir."
+  stelle: "bist"
+  inf: sein
+  person: "ich"
+  vergleich: "ich bin"
+  konj: "ich sei"
+  gilt: ["ich sei"]
+  ablenker: ["ich bin", "ich wäre"]
+  ersatz: "ich sei"
+  kii: "ich wäre"
+  praesens: "ich bin"
+- id: ich-koennen
+  art: k1
+  satz: "„Du kannst gut malen“, sagt Mira zu mir."
+  stelle: "kannst"
+  inf: können
+  person: "ich"
+  vergleich: "ich kann"
+  konj: "ich könne"
+  gilt: ["ich könne"]
+  ablenker: ["ich kann", "ich könnte"]
+  ersatz: "ich könne"
+  kii: "ich könnte"
+  praesens: "ich kann"
+- id: ich-gehen
+  art: k1
+  satz: "„Du gehst heute früher“, sagt Oma zu mir."
+  stelle: "gehst"
+  inf: gehen
+  person: "ich"
+  vergleich: "ich gehe"
+  konj: "ich gehe"
+  gilt: ["ich gehe"]
+  ablenker: ["ich ginge", "ich geht"]
+  ersatz: "ich ginge"
+  kii: "ich ginge"
+  praesens: "ich gehe"
+- id: du-kommen
+  art: k1
+  satz: "„Du kommst zu früh“, sagt Tom zu dir."
+  stelle: "kommst"
+  inf: kommen
+  person: "du"
+  vergleich: "du kommst"
+  konj: "du kommest"
+  gilt: ["du kommest"]
+  ablenker: ["du kommst", "du kämest"]
+  ersatz: "du kommest"
+  kii: "du kämest"
+  praesens: "du kommst"
+- id: du-haben
+  art: k1
+  satz: "„Du hast Glück“, sagt Mira zu dir."
+  stelle: "hast"
+  inf: haben
+  person: "du"
+  vergleich: "du hast"
+  konj: "du habest"
+  gilt: ["du habest"]
+  ablenker: ["du hast", "du hättest"]
+  ersatz: "du habest"
+  kii: "du hättest"
+  praesens: "du hast"
+- id: du-wissen
+  art: k1
+  satz: "„Du weißt viel“, sagt Opa zu dir."
+  stelle: "weißt"
+  inf: wissen
+  person: "du"
+  vergleich: "du weißt"
+  konj: "du wissest"
+  gilt: ["du wissest"]
+  ablenker: ["du weißt", "du wüsstest"]
+  ersatz: "du wissest"
+  kii: "du wüsstest"
+  praesens: "du weißt"
+- id: pl-wissen
+  art: k1
+  satz: "„Wir wissen den Weg“, sagen die Jungen."
+  stelle: "wissen"
+  inf: wissen
+  person: "sie (mehrere)"
+  vergleich: "sie wissen"
+  konj: "sie wissen"
+  gilt: ["sie wissen"]
+  ablenker: ["sie wüssten", "sie wisse"]
+  ersatz: "sie wüssten"
+  kii: "sie wüssten"
+  praesens: "sie wissen"
+- id: pl-wohnen
+  art: k1
+  satz: "„Wir wohnen am See“, sagen die Schwestern."
+  stelle: "wohnen"
+  inf: wohnen
+  person: "sie (mehrere)"
+  vergleich: "sie wohnen"
+  konj: "sie wohnen"
+  gilt: ["sie wohnen"]
+  ablenker: ["sie wohnten", "sie wohne"]
+  ersatz: "sie würden wohnen"
+  kii: "sie wohnten"
+  praesens: "sie wohnen"
+- id: s-durst
+  art: k1-start
+  satz: "„Wir haben Durst“, sagen die Wanderer."
+  stelle: "haben"
+  inf: haben
+  person: "sie (mehrere)"
+  vergleich: "sie haben"
+  konj: "sie haben"
+  gilt: ["sie haben"]
+  ablenker: ["sie hätten", "sie habe"]
+  ersatz: "sie hätten"
+  kii: "sie hätten"
+  praesens: "sie haben"
+- id: s-turnen
+  art: k1-start
+  satz: "„Wir gehen zum Turnen“, sagen die Zwillinge."
+  stelle: "gehen"
+  inf: gehen
+  person: "sie (mehrere)"
+  vergleich: "sie gehen"
+  konj: "sie gehen"
+  gilt: ["sie gehen"]
+  ablenker: ["sie gingen", "sie gehe"]
+  ersatz: "sie würden gehen"
+  kii: "sie gingen"
+  praesens: "sie gehen"
+- id: s-bleiben
+  art: k1-start
+  satz: "„Wir kommen nach dem Essen“, sagen die Tanten."
+  stelle: "kommen"
+  inf: kommen
+  person: "sie (mehrere)"
+  vergleich: "sie kommen"
+  konj: "sie kommen"
+  gilt: ["sie kommen"]
+  ablenker: ["sie kämen", "sie komme"]
+  ersatz: "sie kämen"
+  kii: "sie kämen"
+  praesens: "sie kommen"
+- id: s-malen
+  art: k1-start
+  satz: "„Wir malen ein Plakat“, sagen die Schüler."
+  stelle: "malen"
+  inf: malen
+  person: "sie (mehrere)"
+  vergleich: "sie malen"
+  konj: "sie malen"
+  gilt: ["sie malen"]
+  ablenker: ["sie malten", "sie male"]
+  ersatz: "sie würden malen"
+  kii: "sie malten"
+  praesens: "sie malen"
+- id: s-recht
+  art: k1-start
+  satz: "„Du hast Pech“, sagt Jonas zu mir."
+  stelle: "hast"
+  inf: haben
+  person: "ich"
+  vergleich: "ich habe"
+  konj: "ich habe"
+  gilt: ["ich habe"]
+  ablenker: ["ich hätte", "ich hat"]
+  ersatz: "ich hätte"
+  kii: "ich hätte"
+  praesens: "ich habe"
+- id: s-koennen
+  art: k1-start
+  satz: "„Wir können helfen“, sagen die Nachbarn."
+  stelle: "können"
+  inf: können
+  person: "sie (mehrere)"
+  vergleich: "sie können"
+  konj: "sie können"
+  gilt: ["sie können"]
+  ablenker: ["sie könnten", "sie könne"]
+  ersatz: "sie könnten"
+  kii: "sie könnten"
+  praesens: "sie können"
+- id: s-krank
+  art: k1-start
+  satz: "„Wir sind krank“, sagen die Brüder."
+  stelle: "sind"
+  inf: sein
+  person: "sie (mehrere)"
+  vergleich: "sie sind"
+  konj: "sie seien"
+  gilt: ["sie seien"]
+  ablenker: ["sie sind", "sie wären"]
+  ersatz: "sie seien"
+  kii: "sie wären"
+  praesens: "sie sind"
+- id: s-ball
+  art: k1-start
+  satz: "„Ich habe einen neuen Ball“, sagt Noah."
+  stelle: "habe"
+  inf: haben
+  person: "er"
+  vergleich: "er hat"
+  konj: "er habe"
+  gilt: ["er habe"]
+  ablenker: ["er hat", "er hätte"]
+  ersatz: "er habe"
+  kii: "er hätte"
+  praesens: "er hat"
+- id: s-tanzen
+  art: k1-start
+  satz: "„Ich kann gut tanzen“, sagt Ida."
+  stelle: "kann"
+  inf: können
+  person: "sie (eine Person)"
+  vergleich: "sie kann"
+  konj: "sie könne"
+  gilt: ["sie könne"]
+  ablenker: ["sie kann", "sie könnte"]
+  ersatz: "sie könne"
+  kii: "sie könnte"
+  praesens: "sie kann"
+- id: s-wissen
+  art: k1-start
+  satz: "„Ich weiß Bescheid“, sagt Paul."
+  stelle: "weiß"
+  inf: wissen
+  person: "er"
+  vergleich: "er weiß"
+  konj: "er wisse"
+  gilt: ["er wisse"]
+  ablenker: ["er weiß", "er wüsste"]
+  ersatz: "er wisse"
+  kii: "er wüsste"
+  praesens: "er weiß"
+- id: s-fahren
+  art: k1-start
+  satz: "„Ich fahre ans Meer“, sagt Clara."
+  stelle: "fahre"
+  inf: fahren
+  person: "sie (eine Person)"
+  vergleich: "sie fährt"
+  konj: "sie fahre"
+  gilt: ["sie fahre"]
+  ablenker: ["sie fährt", "sie führe"]
+  ersatz: "sie fahre"
+  kii: "sie führe"
+  praesens: "sie fährt"
+- id: s-nehmen
+  art: k1-start
+  satz: "„Ich nehme das rote Heft“, sagt Ali."
+  stelle: "nehme"
+  inf: nehmen
+  person: "er"
+  vergleich: "er nimmt"
+  konj: "er nehme"
+  gilt: ["er nehme"]
+  ablenker: ["er nimmt", "er nähme"]
+  ersatz: "er nehme"
+  kii: "er nähme"
+  praesens: "er nimmt"
 - id: er-kommen2
   art: k2
   satz: "Er kam pünktlich."
-  stelle: kam
+  stelle: "kam"
   inf: kommen
   person: "er"
   vergleich: "er kam"
   konj: "er käme"
-  ablenker: ["er kam", "er komme"]
+  gilt: ["er käme"]
+  ablenker: ["er kam", "er kommt"]
   ersatz: "er käme"
+  kii: "er käme"
+  praesens: "er kommt"
 - id: er-geben2
   art: k2
   satz: "Er gab mir einen Tipp."
-  stelle: gab
+  stelle: "gab"
   inf: geben
   person: "er"
   vergleich: "er gab"
   konj: "er gäbe"
-  ablenker: ["er gab", "er gebe"]
+  gilt: ["er gäbe"]
+  ablenker: ["er gab", "er gibt"]
   ersatz: "er gäbe"
+  kii: "er gäbe"
+  praesens: "er gibt"
 - id: pl-haben2
   art: k2
   satz: "Die Kinder hatten viel Zeit."
-  stelle: hatten
+  stelle: "hatten"
   inf: haben
   person: "sie (mehrere)"
   vergleich: "sie hatten"
   konj: "sie hätten"
+  gilt: ["sie hätten"]
   ablenker: ["sie hatten", "sie haben"]
   ersatz: "sie hätten"
+  kii: "sie hätten"
+  praesens: "sie haben"
 - id: ich-sein2
   art: k2
   satz: "Ich war im Urlaub."
-  stelle: war
+  stelle: "war"
   inf: sein
   person: "ich"
   vergleich: "ich war"
   konj: "ich wäre"
-  ablenker: ["ich war", "ich sei"]
+  gilt: ["ich wäre"]
+  ablenker: ["ich war", "ich bin"]
   ersatz: "ich wäre"
+  kii: "ich wäre"
+  praesens: "ich bin"
 - id: er-gehen2
   art: k2
   satz: "Tom ging früh ins Bett."
-  stelle: ging
+  stelle: "ging"
   inf: gehen
   person: "er"
   vergleich: "er ging"
   konj: "er ginge"
-  ablenker: ["er ging", "er gehe"]
+  gilt: ["er ginge"]
+  ablenker: ["er ging", "er geht"]
   ersatz: "er ginge"
+  kii: "er ginge"
+  praesens: "er geht"
 - id: pl-kommen2
   art: k2
   satz: "Wir kamen mit dem Rad."
-  stelle: kamen
+  stelle: "kamen"
   inf: kommen
   person: "wir"
   vergleich: "wir kamen"
   konj: "wir kämen"
+  gilt: ["wir kämen"]
   ablenker: ["wir kamen", "wir kommen"]
   ersatz: "wir kämen"
+  kii: "wir kämen"
+  praesens: "wir kommen"
 - id: er-koennen2
   art: k2
   satz: "Sie konnte gut schwimmen."
-  stelle: konnte
+  stelle: "konnte"
   inf: können
   person: "sie (eine Person)"
   vergleich: "sie konnte"
   konj: "sie könnte"
-  ablenker: ["sie konnte", "sie könne"]
+  gilt: ["sie könnte"]
+  ablenker: ["sie konnte", "sie kann"]
   ersatz: "sie könnte"
+  kii: "sie könnte"
+  praesens: "sie kann"
 - id: er-bleiben2
   art: k2
   satz: "Lina blieb zu Hause."
-  stelle: blieb
+  stelle: "blieb"
   inf: bleiben
   person: "sie (eine Person)"
   vergleich: "sie blieb"
   konj: "sie bliebe"
-  ablenker: ["sie blieb", "sie bleibe"]
+  gilt: ["sie bliebe"]
+  ablenker: ["sie blieb", "sie bleibt"]
   ersatz: "sie bliebe"
+  kii: "sie bliebe"
+  praesens: "sie bleibt"
 - id: er-spielen2
   art: k2
   satz: "Jonas spielte jeden Tag Gitarre."
-  stelle: spielte
+  stelle: "spielte"
   inf: spielen
   person: "er"
   vergleich: "er spielte"
   konj: "er spielte"
-  ablenker: ["er würde spielen", "er spiele"]
+  gilt: ["er spielte"]
+  ablenker: ["er spielt", "er spiele"]
   ersatz: "er würde spielen"
+  kii: "er spielte"
+  praesens: "er spielt"
 - id: pl-kaufen2
   art: k2
   satz: "Die Eltern kauften ein Zelt."
-  stelle: kauften
+  stelle: "kauften"
   inf: kaufen
   person: "sie (mehrere)"
   vergleich: "sie kauften"
   konj: "sie kauften"
-  ablenker: ["sie würden kaufen", "sie kaufen"]
+  gilt: ["sie kauften"]
+  ablenker: ["sie kaufen", "sie kaufe"]
   ersatz: "sie würden kaufen"
+  kii: "sie kauften"
+  praesens: "sie kaufen"
 - id: pl-gehen2
   art: k2
   satz: "Wir gingen zu Fuß."
-  stelle: gingen
+  stelle: "gingen"
   inf: gehen
   person: "wir"
   vergleich: "wir gingen"
   konj: "wir gingen"
-  ablenker: ["wir würden gehen", "wir gehen"]
+  gilt: ["wir gingen"]
+  ablenker: ["wir gehen", "wir gehe"]
   ersatz: "wir würden gehen"
+  kii: "wir gingen"
+  praesens: "wir gehen"
 - id: pl-bleiben2
   art: k2
   satz: "Wir blieben länger."
-  stelle: blieben
+  stelle: "blieben"
   inf: bleiben
   person: "wir"
   vergleich: "wir blieben"
   konj: "wir blieben"
-  ablenker: ["wir würden bleiben", "wir bleiben"]
+  gilt: ["wir blieben"]
+  ablenker: ["wir bleiben", "wir bleibe"]
   ersatz: "wir würden bleiben"
+  kii: "wir blieben"
+  praesens: "wir bleiben"
 - id: er-lachen2
   art: k2
   satz: "Opa lachte laut."
-  stelle: lachte
+  stelle: "lachte"
   inf: lachen
   person: "er"
   vergleich: "er lachte"
   konj: "er lachte"
-  ablenker: ["er würde lachen", "er lache"]
+  gilt: ["er lachte"]
+  ablenker: ["er lacht", "er lache"]
   ersatz: "er würde lachen"
+  kii: "er lachte"
+  praesens: "er lacht"
+- id: er-fliegen2
+  art: k2
+  satz: "Er flog nach Rom."
+  stelle: "flog"
+  inf: fliegen
+  person: "er"
+  vergleich: "er flog"
+  konj: "er flöge"
+  gilt: ["er flöge"]
+  ablenker: ["er flog", "er fliegt"]
+  ersatz: "er flöge"
+  kii: "er flöge"
+  praesens: "er fliegt"
+- id: sie-finden2
+  art: k2
+  satz: "Mira fand den Schlüssel."
+  stelle: "fand"
+  inf: finden
+  person: "sie (eine Person)"
+  vergleich: "sie fand"
+  konj: "sie fände"
+  gilt: ["sie fände"]
+  ablenker: ["sie fand", "sie findet"]
+  ersatz: "sie fände"
+  kii: "sie fände"
+  praesens: "sie findet"
+- id: ich-sehen2
+  art: k2
+  satz: "Ich sah den Film."
+  stelle: "sah"
+  inf: sehen
+  person: "ich"
+  vergleich: "ich sah"
+  konj: "ich sähe"
+  gilt: ["ich sähe"]
+  ablenker: ["ich sah", "ich sehe"]
+  ersatz: "ich sähe"
+  kii: "ich sähe"
+  praesens: "ich sehe"
+- id: er-nehmen2
+  art: k2
+  satz: "Er nahm den Bus."
+  stelle: "nahm"
+  inf: nehmen
+  person: "er"
+  vergleich: "er nahm"
+  konj: "er nähme"
+  gilt: ["er nähme"]
+  ablenker: ["er nahm", "er nimmt"]
+  ersatz: "er nähme"
+  kii: "er nähme"
+  praesens: "er nimmt"
+- id: du-fahren2
+  art: k2
+  satz: "Du fuhrst mit dem Rad."
+  stelle: "fuhrst"
+  inf: fahren
+  person: "du"
+  vergleich: "du fuhrst"
+  konj: "du führest"
+  gilt: ["du führest", "du führst"]
+  ablenker: ["du fuhrst", "du fährst"]
+  ersatz: "du führest"
+  kii: "du führest"
+  praesens: "du fährst"
+- id: sie-wissen2
+  art: k2
+  satz: "Sie wusste die Antwort."
+  stelle: "wusste"
+  inf: wissen
+  person: "sie (eine Person)"
+  vergleich: "sie wusste"
+  konj: "sie wüsste"
+  gilt: ["sie wüsste"]
+  ablenker: ["sie wusste", "sie weiß"]
+  ersatz: "sie wüsste"
+  kii: "sie wüsste"
+  praesens: "sie weiß"
+- id: pl-muessen2
+  art: k2
+  satz: "Wir mussten warten."
+  stelle: "mussten"
+  inf: müssen
+  person: "wir"
+  vergleich: "wir mussten"
+  konj: "wir müssten"
+  gilt: ["wir müssten"]
+  ablenker: ["wir mussten", "wir müssen"]
+  ersatz: "wir müssten"
+  kii: "wir müssten"
+  praesens: "wir müssen"
+- id: er-werden2
+  art: k2
+  satz: "Er wurde Arzt."
+  stelle: "wurde"
+  inf: werden
+  person: "er"
+  vergleich: "er wurde"
+  konj: "er würde"
+  gilt: ["er würde"]
+  ablenker: ["er wurde", "er wird"]
+  ersatz: "er würde"
+  kii: "er würde"
+  praesens: "er wird"
+- id: sie-bringen2
+  art: k2
+  satz: "Oma brachte Kuchen."
+  stelle: "brachte"
+  inf: bringen
+  person: "sie (eine Person)"
+  vergleich: "sie brachte"
+  konj: "sie brächte"
+  gilt: ["sie brächte"]
+  ablenker: ["sie brachte", "sie bringt"]
+  ersatz: "sie brächte"
+  kii: "sie brächte"
+  praesens: "sie bringt"
+- id: sie-lesen2
+  art: k2
+  satz: "Lina las viel."
+  stelle: "las"
+  inf: lesen
+  person: "sie (eine Person)"
+  vergleich: "sie las"
+  konj: "sie läse"
+  gilt: ["sie läse"]
+  ablenker: ["sie las", "sie liest"]
+  ersatz: "sie läse"
+  kii: "sie läse"
+  praesens: "sie liest"
+- id: er-tragen2
+  art: k2
+  satz: "Er trug die Tasche."
+  stelle: "trug"
+  inf: tragen
+  person: "er"
+  vergleich: "er trug"
+  konj: "er trüge"
+  gilt: ["er trüge"]
+  ablenker: ["er trug", "er trägt"]
+  ersatz: "er trüge"
+  kii: "er trüge"
+  praesens: "er trägt"
+- id: ich-denken2
+  art: k2
+  satz: "Ich dachte an dich."
+  stelle: "dachte"
+  inf: denken
+  person: "ich"
+  vergleich: "ich dachte"
+  konj: "ich dächte"
+  gilt: ["ich dächte"]
+  ablenker: ["ich dachte", "ich denke"]
+  ersatz: "ich dächte"
+  kii: "ich dächte"
+  praesens: "ich denke"
+- id: pl-duerfen2
+  art: k2
+  satz: "Wir durften mitkommen."
+  stelle: "durften"
+  inf: dürfen
+  person: "wir"
+  vergleich: "wir durften"
+  konj: "wir dürften"
+  gilt: ["wir dürften"]
+  ablenker: ["wir durften", "wir dürfen"]
+  ersatz: "wir dürften"
+  kii: "wir dürften"
+  praesens: "wir dürfen"
+- id: t-haben
+  art: k2-start
+  satz: "Ich hatte ein Boot."
+  stelle: "hatte"
+  inf: haben
+  person: "ich"
+  vergleich: "ich hatte"
+  konj: "ich hätte"
+  gilt: ["ich hätte"]
+  ablenker: ["ich hatte", "ich habe"]
+  ersatz: "ich hätte"
+  kii: "ich hätte"
+  praesens: "ich habe"
+- id: t-sein
+  art: k2-start
+  satz: "Er war ein Pirat."
+  stelle: "war"
+  inf: sein
+  person: "er"
+  vergleich: "er war"
+  konj: "er wäre"
+  gilt: ["er wäre"]
+  ablenker: ["er war", "er ist"]
+  ersatz: "er wäre"
+  kii: "er wäre"
+  praesens: "er ist"
+- id: t-kommen
+  art: k2-start
+  satz: "Die Freunde kamen früh."
+  stelle: "kamen"
+  inf: kommen
+  person: "sie (mehrere)"
+  vergleich: "sie kamen"
+  konj: "sie kämen"
+  gilt: ["sie kämen"]
+  ablenker: ["sie kamen", "sie kommen"]
+  ersatz: "sie kämen"
+  kii: "sie kämen"
+  praesens: "sie kommen"
+- id: t-geben
+  art: k2-start
+  satz: "Wir gaben ein Fest."
+  stelle: "gaben"
+  inf: geben
+  person: "wir"
+  vergleich: "wir gaben"
+  konj: "wir gäben"
+  gilt: ["wir gäben"]
+  ablenker: ["wir gaben", "wir geben"]
+  ersatz: "wir gäben"
+  kii: "wir gäben"
+  praesens: "wir geben"
+- id: t-koennen
+  art: k2-start
+  satz: "Du konntest zaubern."
+  stelle: "konntest"
+  inf: können
+  person: "du"
+  vergleich: "du konntest"
+  konj: "du könntest"
+  gilt: ["du könntest"]
+  ablenker: ["du konntest", "du kannst"]
+  ersatz: "du könntest"
+  kii: "du könntest"
+  praesens: "du kannst"
+- id: t-wissen
+  art: k2-start
+  satz: "Ich wusste das Ergebnis."
+  stelle: "wusste"
+  inf: wissen
+  person: "ich"
+  vergleich: "ich wusste"
+  konj: "ich wüsste"
+  gilt: ["ich wüsste"]
+  ablenker: ["ich wusste", "ich weiß"]
+  ersatz: "ich wüsste"
+  kii: "ich wüsste"
+  praesens: "ich weiß"
+- id: t-fliegen
+  art: k2-start
+  satz: "Ich flog über die Stadt."
+  stelle: "flog"
+  inf: fliegen
+  person: "ich"
+  vergleich: "ich flog"
+  konj: "ich flöge"
+  gilt: ["ich flöge"]
+  ablenker: ["ich flog", "ich fliege"]
+  ersatz: "ich flöge"
+  kii: "ich flöge"
+  praesens: "ich fliege"
+- id: t-spielen
+  art: k2-start
+  satz: "Er spielte im Orchester."
+  stelle: "spielte"
+  inf: spielen
+  person: "er"
+  vergleich: "er spielte"
+  konj: "er spielte"
+  gilt: ["er spielte"]
+  ablenker: ["er spielt", "er spiele"]
+  ersatz: "er würde spielen"
+  kii: "er spielte"
+  praesens: "er spielt"
+- id: t-malen
+  art: k2-start
+  satz: "Mira malte ein Schiff."
+  stelle: "malte"
+  inf: malen
+  person: "sie (eine Person)"
+  vergleich: "sie malte"
+  konj: "sie malte"
+  gilt: ["sie malte"]
+  ablenker: ["sie malt", "sie male"]
+  ersatz: "sie würde malen"
+  kii: "sie malte"
+  praesens: "sie malt"
+- id: t-gehen
+  art: k2-start
+  satz: "Wir gingen in den Zoo."
+  stelle: "gingen"
+  inf: gehen
+  person: "wir"
+  vergleich: "wir gingen"
+  konj: "wir gingen"
+  gilt: ["wir gingen"]
+  ablenker: ["wir gehen", "wir gehe"]
+  ersatz: "wir würden gehen"
+  kii: "wir gingen"
+  praesens: "wir gehen"
+- id: t-lachen
+  art: k2-start
+  satz: "Wir lachten viel."
+  stelle: "lachten"
+  inf: lachen
+  person: "wir"
+  vergleich: "wir lachten"
+  konj: "wir lachten"
+  gilt: ["wir lachten"]
+  ablenker: ["wir lachen", "wir lache"]
+  ersatz: "wir würden lachen"
+  kii: "wir lachten"
+  praesens: "wir lachen"
+- id: t-bleiben
+  art: k2-start
+  satz: "Die Gäste blieben über Nacht."
+  stelle: "blieben"
+  inf: bleiben
+  person: "sie (mehrere)"
+  vergleich: "sie blieben"
+  konj: "sie blieben"
+  gilt: ["sie blieben"]
+  ablenker: ["sie bleiben", "sie bleibe"]
+  ersatz: "sie würden bleiben"
+  kii: "sie blieben"
+  praesens: "sie bleiben"

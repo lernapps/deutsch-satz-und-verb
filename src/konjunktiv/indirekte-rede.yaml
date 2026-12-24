@@ -21,15 +21,15 @@ blocks:
         id: rede-einstieg
         component: Umbau
         props:
-          art: rede
+          art: rede-start
           runde: 1
           saetze: { data: konjunktiv-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [0, 1, 7, 3, 6, 2], seed: 1 }
+            - { answer: [1, 0, 5, 8, 7, 6], seed: 1 }
           rejected:
-            - { answer: [2, 0, 1, 7, 3, 6], seed: 1 }
+            - { answer: [6, 1, 0, 5, 8, 7], seed: 1 }
   - type: section
     id: erklaerung
     title: Der Konjunktiv I
@@ -57,8 +57,9 @@ blocks:
 
           Der Konjunktiv I zeigt: **Das hat jemand gesagt.** Ob es stimmt, behauptet der Sprecher nicht.
 
-          Manchmal sieht der Konjunktiv I genauso aus wie der Indikativ, zum Beispiel „sie haben“. Dann brauchst du
-          eine **Ersatzform** („sie hätten“). Wie du sie wählst, zeigt die nächste Seite genau.
+          Manchmal sieht der Konjunktiv I genauso aus wie der Indikativ, zum Beispiel „sie haben“ oder „ich komme“.
+          Dann brauchst du eine **Ersatzform**: den Konjunktiv II („sie hätten“, „ich käme“). Sieht auch der wie das
+          Präteritum aus („sie spielten“), nimmst du „würde“ und den Infinitiv („sie würden spielen“).
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -85,9 +86,9 @@ blocks:
           texte: { data: konjunktiv-texte }
         examples:
           accepted:
-            - { answer: { "ergebnis": "sie kommen", "schluss": "gleich" }, seed: 2 }
+            - { answer: { ergebnis: "sie müssen", schluss: "gleich", ersatz: "sie müssten" }, seed: 2 }
           rejected:
-            - { answer: { "ergebnis": "sie kommen", "schluss": "eindeutig" }, seed: 2 }
+            - { answer: { ergebnis: "sie müssen", schluss: "eindeutig" }, seed: 2 }
       - type: vue-component
         id: rede-bauen
         component: Umbau
@@ -98,9 +99,24 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 6, 0, 2, 4, 7], seed: 3 }
+            - { answer: [4, 7, 2, 0, 3, 5], seed: 3 }
           rejected:
-            - { answer: [7, 3, 6, 0, 2, 4], seed: 3 }
+            - { answer: [5, 4, 7, 2, 0, 3], seed: 3 }
+      - type: vue-component
+        id: k1-eigen
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k1
+          runde: 5
+          eingabe: true
+          formen: { data: konjunktiv-formen }
+          texte: { data: konjunktiv-texte }
+        examples:
+          accepted:
+            - { answer: { ergebnis: "er gebe", schluss: "eindeutig" }, seed: 5 }
+          rejected:
+            - { answer: { ergebnis: "er gebe", schluss: "gleich" }, seed: 5 }
       - type: single-choice
         id: rede-abstand
         text: "In einem Bericht steht: „Die Trainerin sagt, das Team sei bereit.“ Warum steht „sei“ und nicht „ist“?"

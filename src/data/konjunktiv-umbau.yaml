@@ -1,5 +1,5 @@
-# Kapitel Modalverben und Konjunktiv: Umbauten. art: modal, bedingung, wunsch, bitte, rede, anpassen.
-# `auch` enthält alle weiteren richtigen Reihenfolgen aus den nötigen Karten.
+# Kapitel Modalverben und Konjunktiv: Umbauten. art: modal, bedingung, wunsch, bitte, rede, anpassen; rede-start nur im
+# Einstieg. `auch` enthält alle weiteren richtigen Reihenfolgen aus den nötigen Karten.
 - id: u1
   art: modal
   ausgang: "Tom räumt sein Zimmer auf."
@@ -217,100 +217,521 @@
 - id: r1
   art: rede
   ausgang: "„Ich habe Hunger“, sagt Tom."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Tom sagt, er“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Tom sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Tom", "sagt,", "er", "habe", "Hunger"]
-  ablenker: ["ich", "hat"]
+  ablenker: ["ich", "hat", "hätte"]
   klammer: ["sagt", "habe"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: r2
   art: rede
   ausgang: "„Ich bin krank“, sagt Emma."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emma sagt, sie“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emma sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Emma", "sagt,", "sie", "sei", "krank"]
-  ablenker: ["ich", "ist"]
+  ablenker: ["ich", "ist", "wäre"]
   klammer: ["sagt", "sei"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: r3
   art: rede
   ausgang: "„Ich komme später“, sagt Jonas."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Jonas sagt, er“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Jonas sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Jonas", "sagt,", "er", "komme", "später"]
-  ablenker: ["ich", "kommt"]
+  ablenker: ["ich", "kommt", "käme"]
   klammer: ["sagt", "komme"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: r4
   art: rede
   ausgang: "„Ich kann gut kochen“, sagt Lina."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Lina sagt, sie“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Lina sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Lina", "sagt,", "sie", "könne", "gut", "kochen"]
-  ablenker: ["ich", "kann"]
+  ablenker: ["ich", "kann", "könnte"]
   klammer: ["sagt", "könne", "kochen"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: r5
   art: rede
   ausgang: "„Ich fahre gern Rad“, sagt Onur."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Onur sagt, er“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Onur sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Onur", "sagt,", "er", "fahre", "gern", "Rad"]
-  ablenker: ["ich", "fährt"]
+  ablenker: ["ich", "fährt", "führe"]
   klammer: ["sagt", "fahre"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: r6
   art: rede
   ausgang: "„Ich weiß den Weg“, sagt Sofia."
-  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Sofia sagt, sie“."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Sofia sagt“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Sofia", "sagt,", "sie", "wisse", "den Weg"]
-  ablenker: ["ich", "weiß"]
+  ablenker: ["ich", "weiß", "wüsste"]
   klammer: ["sagt", "wisse"]
-  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
 - id: a1
   art: anpassen
   ausgang: "„Wir haben heute keine Zeit“, sagten die Nachbarn."
-  auftrag: "Später erzählst du davon. Beginne mit „Die Nachbarn sagten, sie“."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Nachbarn sagten“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["die Nachbarn", "sagten,", "sie", "hätten", "an diesem Tag", "keine Zeit"]
-  ablenker: ["wir", "haben", "heute"]
+  ablenker: ["wir", "haben", "habe", "heute"]
   auch:
     - ["die Nachbarn", "sagten,", "sie", "hätten", "keine Zeit", "an diesem Tag"]
   klammer: ["sagten", "hätten"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a2
   art: anpassen
   ausgang: "„Ich helfe dir morgen“, sagte Ben zu mir."
-  auftrag: "Später erzählst du davon. Beginne mit „Ben sagte, er“."
+  auftrag: "Später erzählst du davon. Beginne mit „Ben sagte“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Ben", "sagte,", "er", "helfe", "mir", "am nächsten Tag"]
-  ablenker: ["ich", "dir", "morgen"]
+  ablenker: ["ich", "dir", "half", "morgen"]
   klammer: ["sagte", "helfe"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a3
   art: anpassen
   ausgang: "„Wir bleiben hier“, sagten die Gäste."
-  auftrag: "Später erzählst du davon. Beginne mit „Die Gäste sagten, sie“."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Gäste sagten“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["die Gäste", "sagten,", "sie", "würden", "dort", "bleiben"]
-  ablenker: ["wir", "blieben", "hier"]
+  ablenker: ["wir", "blieben", "bleiben", "hier"]
   klammer: ["sagten", "würden", "bleiben"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  fehler:
+    - {
+        karte: "blieben",
+        meldung: "„sie blieben“ sieht aus wie das Präteritum: Man denkt, die Gäste sind damals geblieben. Welche Form zeigt, dass du nur weitergibst, was sie gesagt haben?",
+      }
+    - {
+        karte: "bleiben",
+        meldung: "„sie bleiben“ sieht aus wie der Indikativ. Dann klingt es wie deine eigene Behauptung. Welche Ersatzform brauchst du?",
+      }
 - id: a4
   art: anpassen
   ausgang: "„Mein Fahrrad ist kaputt“, sagte Mira."
-  auftrag: "Später erzählst du davon. Beginne mit „Mira sagte, ihr Fahrrad“."
+  auftrag: "Später erzählst du davon. Beginne mit „Mira sagte“. Nach dem Komma kommt zuerst, worum es geht."
   ziel: ["Mira", "sagte,", "ihr Fahrrad", "sei", "kaputt"]
-  ablenker: ["mein Fahrrad", "ist"]
+  ablenker: ["mein Fahrrad", "ist", "wäre"]
   klammer: ["sagte", "sei"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a5
   art: anpassen
   ausgang: "„Wir müssen heute üben“, sagten die Jungen."
-  auftrag: "Später erzählst du davon. Beginne mit „Die Jungen sagten, sie“."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Jungen sagten“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["die Jungen", "sagten,", "sie", "müssten", "an diesem Tag", "üben"]
-  ablenker: ["wir", "müssen", "heute"]
+  ablenker: ["wir", "müssen", "müsse", "heute"]
   klammer: ["sagten", "müssten", "üben"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: a6
   art: anpassen
   ausgang: "„Ich war gestern krank“, sagte Ole."
-  auftrag: "Später erzählst du davon. Beginne mit „Ole sagte, er“."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Ole sagte“. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["Ole", "sagte,", "er", "sei", "am Tag davor", "krank", "gewesen"]
-  ablenker: ["ich", "war", "gestern"]
+  ablenker: ["ich", "war", "habe", "gestern"]
   auch:
     - ["Ole", "sagte,", "er", "sei", "krank", "gewesen", "am Tag davor"]
   klammer: ["sagte", "sei", "gewesen"]
-  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: u7
+  art: modal
+  ausgang: "Emil putzt die Fenster."
+  auftrag: "Sag: Er hat die Aufgabe von seinem Vater. Beginne mit „Emil“."
+  ziel: ["Emil", "soll", "die Fenster", "putzen"]
+  ablenker: ["darf", "putzt", "will"]
+  klammer: ["soll", "putzen"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u8
+  art: modal
+  ausgang: "Nora tanzt auf dem Fest."
+  auftrag: "Sag: Das ist ihr eigener Wunsch. Beginne mit „Nora“."
+  ziel: ["Nora", "möchte", "auf dem Fest", "tanzen"]
+  ablenker: ["muss", "tanzt", "soll"]
+  klammer: ["möchte", "tanzen"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u9
+  art: modal
+  ausgang: "Wir nehmen die Räder mit."
+  auftrag: "Sag: Die Lage zwingt uns dazu, der Bus fährt nicht. Beginne mit „Wir“."
+  ziel: ["wir", "müssen", "die Räder", "mitnehmen"]
+  ablenker: ["dürfen", "wollen", "nehmen"]
+  klammer: ["müssen", "mitnehmen"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u10
+  art: modal
+  ausgang: "Ihr benutzt den Computer."
+  auftrag: "Sag: Ihr habt die Erlaubnis. Beginne mit „Ihr“."
+  ziel: ["ihr", "dürft", "den Computer", "benutzen"]
+  ablenker: ["müsst", "sollt", "benutzt"]
+  klammer: ["dürft", "benutzen"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u11
+  art: modal
+  ausgang: "Ida jongliert mit drei Bällen."
+  auftrag: "Sag: Sie versteht, wie das geht. Beginne mit „Ida“."
+  ziel: ["Ida", "kann", "mit drei Bällen", "jonglieren"]
+  ablenker: ["darf", "soll", "jongliert"]
+  klammer: ["kann", "jonglieren"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u12
+  art: modal
+  ausgang: "Ali sammelt Muscheln."
+  auftrag: "Sag: Das ist sein eigener Plan für den Urlaub. Beginne mit „Ali“."
+  ziel: ["Ali", "will", "im Urlaub", "Muscheln", "sammeln"]
+  ablenker: ["soll", "muss", "sammelt"]
+  auch:
+    - ["Ali", "will", "Muscheln", "im Urlaub", "sammeln"]
+  klammer: ["will", "sammeln"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: b7
+  art: bedingung
+  ausgang: "Lina hat den Wecker nicht gehört. Darum ist sie zu spät gekommen."
+  auftrag: "Stell dir das Gegenteil für damals vor: pünktlich statt zu spät. Beginne mit „wenn“."
+  ziel: ["wenn", "Lina", "den Wecker", "gehört", "hätte,", "wäre", "sie", "pünktlich", "gekommen"]
+  ablenker: ["hat", "ist", "würde"]
+  klammer: ["gehört", "hätte", "wäre", "gekommen"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b8
+  art: bedingung
+  ausgang: "Ich habe nicht geübt. Darum habe ich nicht gewonnen."
+  auftrag: "Stell dir das Gegenteil für damals vor. Beginne mit „wenn“."
+  ziel: ["wenn", "ich", "geübt", "hätte,", "hätte", "ich", "gewonnen"]
+  ablenker: ["habe", "würde"]
+  klammer: ["geübt", "hätte", "gewonnen"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b9
+  art: bedingung
+  ausgang: "Es hat geregnet. Darum sind wir nicht geradelt."
+  auftrag: "Stell dir das Gegenteil für damals vor. Beginne mit „wenn“."
+  ziel: ["wenn", "es", "nicht", "geregnet", "hätte,", "wären", "wir", "geradelt"]
+  ablenker: ["hat", "sind", "würden"]
+  klammer: ["geregnet", "hätte", "wären", "geradelt"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b10
+  art: bedingung
+  ausgang: "Mira hat kein Geld. Darum kauft sie kein Eis."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "Mira", "Geld", "hätte,", "würde", "sie", "ein Eis", "kaufen"]
+  ablenker: ["hat", "hatte"]
+  auch:
+    - ["wenn", "sie", "Geld", "hätte,", "würde", "Mira", "ein Eis", "kaufen"]
+  klammer: ["hätte", "würde", "kaufen"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b11
+  art: bedingung
+  ausgang: "Oma hat keinen Garten. Darum pflanzt sie keine Blumen."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "Oma", "einen Garten", "hätte,", "würde", "sie", "Blumen", "pflanzen"]
+  ablenker: ["hat", "habe"]
+  klammer: ["hätte", "würde", "pflanzen"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b12
+  art: bedingung
+  ausgang: "Wir haben keine Ferien. Darum verreisen wir nicht."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "wir", "Ferien", "hätten,", "würden", "wir", "verreisen"]
+  ablenker: ["haben", "hatten"]
+  klammer: ["hätten", "würden", "verreisen"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: w7
+  art: wunsch
+  ausgang: "Ich habe keinen Bruder."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["hätte", "ich", "doch", "einen Bruder"]
+  ablenker: ["habe", "hatte", "wenn"]
+  ende: "!"
+  klammer: ["hätte"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w8
+  art: wunsch
+  ausgang: "Es schneit nicht."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["würde", "es", "doch", "schneien"]
+  ablenker: ["wird", "wurde", "wenn"]
+  ende: "!"
+  klammer: ["würde", "schneien"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w9
+  art: wunsch
+  ausgang: "Ich bin nicht groß."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["wäre", "ich", "doch", "groß"]
+  ablenker: ["bin", "war", "wenn"]
+  ende: "!"
+  klammer: ["wäre"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w10
+  art: wunsch
+  ausgang: "Wir dürfen nicht länger aufbleiben."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["dürften", "wir", "doch", "länger", "aufbleiben"]
+  ablenker: ["dürfen", "durften", "wenn"]
+  ende: "!"
+  klammer: ["dürften", "aufbleiben"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w11
+  art: wunsch
+  ausgang: "Oma kommt nicht."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["käme", "Oma", "doch"]
+  ablenker: ["kommt", "kam", "wenn"]
+  auch:
+    - ["käme", "doch", "Oma"]
+  ende: "!"
+  klammer: ["käme"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w12
+  art: wunsch
+  ausgang: "Ich sehe das Meer nicht."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["sähe", "ich", "doch", "das Meer"]
+  ablenker: ["sehe", "sah", "wenn"]
+  auch:
+    - ["sähe", "ich", "das Meer", "doch"]
+  ende: "!"
+  klammer: ["sähe"]
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: h7
+  art: bitte
+  ausgang: "Reich mir das Brot."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["könntest", "du", "mir", "das Brot", "reichen"]
+  ablenker: ["kannst", "reich"]
+  ende: "?"
+  klammer: ["könntest", "reichen"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h8
+  art: bitte
+  ausgang: "Öffnen Sie bitte die Tür."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würden", "Sie", "bitte", "die Tür", "öffnen"]
+  ablenker: ["werden", "öffnet"]
+  auch:
+    - ["würden", "Sie", "die Tür", "bitte", "öffnen"]
+  ende: "?"
+  klammer: ["würden", "öffnen"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h9
+  art: bitte
+  ausgang: "Erklär mir die Aufgabe."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["könntest", "du", "mir", "die Aufgabe", "erklären"]
+  ablenker: ["kannst", "erklär"]
+  ende: "?"
+  klammer: ["könntest", "erklären"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h10
+  art: bitte
+  ausgang: "Bringt mir den Ball."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würdet", "ihr", "mir", "den Ball", "bringen"]
+  ablenker: ["werdet", "bringt"]
+  ende: "?"
+  klammer: ["würdet", "bringen"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h11
+  art: bitte
+  ausgang: "Ruft mich an."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["könntet", "ihr", "mich", "anrufen"]
+  ablenker: ["könnt", "ruft"]
+  ende: "?"
+  klammer: ["könntet", "anrufen"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h12
+  art: bitte
+  ausgang: "Sprich bitte lauter."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würdest", "du", "bitte", "lauter", "sprechen"]
+  ablenker: ["wirst", "sprich"]
+  auch:
+    - ["würdest", "du", "lauter", "bitte", "sprechen"]
+  ende: "?"
+  klammer: ["würdest", "sprechen"]
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: r7
+  art: rede
+  ausgang: "„Ich habe Durst“, sagt Mira."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Mira sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Mira", "sagt,", "sie", "habe", "Durst"]
+  ablenker: ["ich", "hat", "hätte"]
+  klammer: ["sagt", "habe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: r8
+  art: rede
+  ausgang: "„Ich lese gern“, sagt Ida."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Ida sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Ida", "sagt,", "sie", "lese", "gern"]
+  ablenker: ["ich", "liest", "läse"]
+  klammer: ["sagt", "lese"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: r9
+  art: rede
+  ausgang: "„Ich nehme den Bus“, sagt Ben."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Ben sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Ben", "sagt,", "er", "nehme", "den Bus"]
+  ablenker: ["ich", "nimmt", "nähme"]
+  klammer: ["sagt", "nehme"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: r10
+  art: rede
+  ausgang: "„Ich sehe nichts“, sagt Opa."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Opa sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Opa", "sagt,", "er", "sehe", "nichts"]
+  ablenker: ["ich", "sieht", "sähe"]
+  klammer: ["sagt", "sehe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: r11
+  art: rede
+  ausgang: "„Ich will mitspielen“, sagt Noah."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Noah sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Noah", "sagt,", "er", "wolle", "mitspielen"]
+  ablenker: ["ich", "will", "wollte"]
+  klammer: ["sagt", "wolle", "mitspielen"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: r12
+  art: rede
+  ausgang: "„Ich helfe gern“, sagt Clara."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Clara sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Clara", "sagt,", "sie", "helfe", "gern"]
+  ablenker: ["ich", "hilft", "hälfe"]
+  klammer: ["sagt", "helfe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs0
+  art: rede-start
+  ausgang: "„Ich habe Zeit“, sagt Pia."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Pia sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Pia", "sagt,", "sie", "habe", "Zeit"]
+  ablenker: ["ich", "hat", "hätte"]
+  klammer: ["sagt", "habe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs1
+  art: rede-start
+  ausgang: "„Ich bin hungrig“, sagt Ali."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Ali sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Ali", "sagt,", "er", "sei", "hungrig"]
+  ablenker: ["ich", "ist", "wäre"]
+  klammer: ["sagt", "sei"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs2
+  art: rede-start
+  ausgang: "„Ich mag Tee“, sagt Nora."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Nora sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Nora", "sagt,", "sie", "möge", "Tee"]
+  ablenker: ["ich", "mag", "möchte"]
+  klammer: ["sagt", "möge"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs3
+  art: rede-start
+  ausgang: "„Ich gehe jetzt“, sagt Paul."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Paul sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Paul", "sagt,", "er", "gehe", "jetzt"]
+  ablenker: ["ich", "geht", "ginge"]
+  klammer: ["sagt", "gehe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs4
+  art: rede-start
+  ausgang: "„Ich weiß nichts“, sagt Emma."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emma sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Emma", "sagt,", "sie", "wisse", "nichts"]
+  ablenker: ["ich", "weiß", "wüsste"]
+  klammer: ["sagt", "wisse"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs5
+  art: rede-start
+  ausgang: "„Ich kann schwimmen“, sagt Emil."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emil sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Emil", "sagt,", "er", "könne", "schwimmen"]
+  ablenker: ["ich", "kann", "könnte"]
+  klammer: ["sagt", "könne", "schwimmen"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs6
+  art: rede-start
+  ausgang: "„Ich muss üben“, sagt Lina."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Lina sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Lina", "sagt,", "sie", "müsse", "üben"]
+  ablenker: ["ich", "muss", "müsste"]
+  klammer: ["sagt", "müsse", "üben"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs7
+  art: rede-start
+  ausgang: "„Ich komme mit“, sagt Ole."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Ole sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Ole", "sagt,", "er", "komme", "mit"]
+  ablenker: ["ich", "kommt", "käme"]
+  klammer: ["sagt", "komme"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs8
+  art: rede-start
+  ausgang: "„Ich schlafe schlecht“, sagt Sofia."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Sofia sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Sofia", "sagt,", "sie", "schlafe", "schlecht"]
+  ablenker: ["ich", "schläft", "schliefe"]
+  klammer: ["sagt", "schlafe"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs9
+  art: rede-start
+  ausgang: "„Ich lerne Polnisch“, sagt Jonas."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Jonas sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Jonas", "sagt,", "er", "lerne", "Polnisch"]
+  ablenker: ["ich", "lernt", "lernte"]
+  klammer: ["sagt", "lerne"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs10
+  art: rede-start
+  ausgang: "„Ich tanze gern“, sagt Mira."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Mira sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Mira", "sagt,", "sie", "tanze", "gern"]
+  ablenker: ["ich", "tanzt", "tanzte"]
+  klammer: ["sagt", "tanze"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: rs11
+  art: rede-start
+  ausgang: "„Ich gebe nicht auf“, sagt Tom."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Tom sagt“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Tom", "sagt,", "er", "gebe", "nicht", "auf"]
+  ablenker: ["ich", "gibt", "gäbe"]
+  klammer: ["sagt", "gebe", "auf"]
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+- id: a7
+  art: anpassen
+  ausgang: "„Ich habe hier gewartet“, sagte Pia."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Pia sagte“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Pia", "sagte,", "sie", "habe", "dort", "gewartet"]
+  ablenker: ["ich", "hat", "hier"]
+  klammer: ["sagte", "habe", "gewartet"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a8
+  art: anpassen
+  ausgang: "„Wir waren gestern hier“, sagten die Gäste."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Gäste sagten“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["die Gäste", "sagten,", "sie", "seien", "am Tag davor", "dort", "gewesen"]
+  ablenker: ["wir", "waren", "hier", "gestern"]
+  auch:
+    - ["die Gäste", "sagten,", "sie", "seien", "dort", "am Tag davor", "gewesen"]
+  klammer: ["sagten", "seien", "gewesen"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a9
+  art: anpassen
+  ausgang: "„Ich bin hier geboren“, sagte Nora."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Nora sagte“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Nora", "sagte,", "sie", "sei", "dort", "geboren"]
+  ablenker: ["ich", "ist", "hier"]
+  klammer: ["sagte", "sei", "geboren"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a10
+  art: anpassen
+  ausgang: "„Wir haben hier gespielt“, sagten die Kinder."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Kinder sagten“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["die Kinder", "sagten,", "sie", "hätten", "dort", "gespielt"]
+  ablenker: ["wir", "haben", "hier"]
+  klammer: ["sagten", "hätten", "gespielt"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a11
+  art: anpassen
+  ausgang: "„Ich habe gestern hier gelesen“, sagte Ole."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Ole sagte“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["Ole", "sagte,", "er", "habe", "am Tag davor", "dort", "gelesen"]
+  ablenker: ["ich", "hat", "hier", "gestern"]
+  auch:
+    - ["Ole", "sagte,", "er", "habe", "dort", "am Tag davor", "gelesen"]
+  klammer: ["sagte", "habe", "gelesen"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a12
+  art: anpassen
+  ausgang: "„Wir kommen morgen wieder“, sagten die Nachbarn."
+  auftrag: "Später und an einem anderen Ort erzählst du davon. Beginne mit „Die Nachbarn sagten“. Nach dem Komma kommt zuerst, um wen es geht."
+  ziel: ["die Nachbarn", "sagten,", "sie", "kämen", "am nächsten Tag", "wieder"]
+  ablenker: ["wir", "kommen", "morgen"]
+  klammer: ["sagten", "kämen", "wieder"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."

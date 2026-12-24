@@ -3,9 +3,9 @@ title: Modalverben
 description: "Mit können, dürfen, müssen, sollen, wollen und möchten sagen, was möglich, erlaubt, nötig oder gewollt ist."
 competencies: [modalverben]
 scope: >-
-  Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und „möchte“ (eine Form von mögen): Sie
-  stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis, Zwang oder
-  Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht. Sie zeigen auch, wie sicher etwas ist:
+  Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und mögen mit der Form „möchte“: Sie
+  stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis (dürfen, auch
+  können), Zwang oder Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht, Vermutung (muss). Sie zeigen auch, wie sicher etwas ist:
   „er muss zu Hause sein“ (fast sicher), „er kann zu Hause sein“ (möglich), „er soll zu Hause sein“ (vom Hörensagen).
   „nicht müssen“ heißt: es ist nicht nötig. „nicht dürfen“ heißt: es ist verboten. Typischer Fehler: „muss“ und
   „soll“ gleich behandeln.
@@ -22,7 +22,7 @@ blocks:
         id: modal-einstieg
         component: Einordnen
         props:
-          art: bedeutung
+          art: bedeutung-start
           runde: 1
           frage: Was drückt das markierte Wort aus?
           kategorien: [Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag von jemand anderem, Wunsch oder Absicht]
@@ -45,19 +45,28 @@ blocks:
           Das Modalverb ist das gebeugte Verb und steht in der linken Klammer. Das andere Verb steht als Infinitiv am
           Satzende: „Mira **kann** gut **schwimmen**.“ Die Frage ist immer: **Woher** kommt das, was das Modalverb
           sagt?
+      - type: text
+        text: |
+          „**möchte**“ ist eine Form von „**mögen**“. „Ich mag Äpfel“ heißt: Ich habe Äpfel gern. „Ich **möchte**
+          einen Apfel“ ist ein Wunsch. Er klingt höflicher als „Ich **will** einen Apfel“.
       - type: table
         caption: Wer oder was steckt hinter dem Modalverb?
         header: [Modalverb, Woher kommt es?, Beispiel]
         rows:
           - [können, ich habe die Fähigkeit, "Ich kann tauchen."]
           - [dürfen, jemand erlaubt es, "Du darfst mitkommen."]
+          - [können, "auch: jemand erlaubt es", "Du bist fertig, du kannst gehen."]
           - [müssen, es geht nicht anders, "Ich muss niesen."]
           - [sollen, ein anderer will es, "Ich soll Brot holen."]
           - [wollen / möchten, ich will es selbst, "Ich will üben."]
+          - [müssen, "auch: ich vermute es aus Hinweisen", "Du gähnst, du musst müde sein."]
       - type: text
         text: |
           Bei „**müssen**“ zwingt die Sache selbst: Ohne Schlüssel muss ich klingeln. Bei „**sollen**“ steht hinter dem
           Satz eine Person, die etwas von mir will. Du könntest es auch lassen.
+
+          Dasselbe Wort kann also Verschiedenes heißen. Erst der Zusammenhang entscheidet. Eine **Vermutung** ist
+          etwas, das du nicht weißt, aber aus Hinweisen schließt.
 
           Modalverben zeigen auch, **wie sicher** du bist:
       - type: table
@@ -103,7 +112,13 @@ blocks:
           art: bedeutung
           runde: 4
           frage: Was drückt das markierte Wort aus?
-          kategorien: [Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag von jemand anderem, Wunsch oder Absicht]
+          kategorien:
+            - Fähigkeit
+            - Erlaubnis
+            - Zwang oder Notwendigkeit
+            - Auftrag von jemand anderem
+            - Wunsch oder Absicht
+            - Vermutung
           saetze: { data: konjunktiv-einordnen }
           texte: { data: meldungen }
         examples:
@@ -136,9 +151,24 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 5, 1, 3], seed: 3 }
+            - { answer: [1, 4, 2], seed: 3 }
           rejected:
-            - { answer: [3, 2, 5, 1], seed: 3 }
+            - { answer: [2, 1, 4], seed: 3 }
+      - type: vue-component
+        id: modal-felder
+        component: SatzKarten
+        props:
+          runde: 2
+          modus: felder
+          variante: fest
+          art: modal
+          feste: { data: konjunktiv-felder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2, 3], seed: 2 }
+          rejected:
+            - { answer: [0, 1, 0, 2, 3], seed: 2 }
       - type: single-choice
         id: soll-wirkung
         text: "In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?"

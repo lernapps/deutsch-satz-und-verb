@@ -6,7 +6,8 @@ scope: >-
   Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit
   hätte!“), die gedachte (irreale) Bedingung mit „wenn“ („Wenn ich Zeit hätte, käme ich.“) und die höfliche Bitte
   („Könntest du mir helfen?“). Bei der irrealen Bedingung stehen beide Verben im Konjunktiv II oder mit „würde“.
-  Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
+  Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II: „Wenn ich geübt hätte, hätte ich
+  gewonnen.“ Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
 blocks:
   - type: section
     id: einstieg
@@ -19,7 +20,7 @@ blocks:
         id: gebrauch-einstieg
         component: Einordnen
         props:
-          art: gebrauch
+          art: gebrauch-start
           runde: 1
           frage: Wozu steht das markierte Verb hier?
           kategorien: [Wunsch, Bedingung (nur gedacht), höfliche Bitte]
@@ -47,6 +48,10 @@ blocks:
           (oder „würde“). Das Verb des „wenn“-Satzes steht am Ende, danach folgt sofort das Verb des Hauptsatzes:
           „**Wenn** ich Zeit **hätte**, **käme** ich.“
 
+          Denkst du an **Vergangenes**, nimmst du „**hätte**“ oder „**wäre**“ und das Partizip II: „Wenn Ben **geübt
+          hätte**, **hätte** er **gewonnen**.“ Das heißt: Er hat nicht geübt. „Wenn Ida früher **gekommen wäre**, …“
+          heißt: Ida kam nicht früher.
+
           Beim **Wunsch** ohne „wenn“ steht das Verb vorn: „**Wäre** doch Freitag!“
   - type: section
     id: merke
@@ -57,8 +62,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. Fremde Rede gibst du eigentlich mit
-              dem Konjunktiv I wieder. Der Konjunktiv II hilft dort nur als Ersatz. Das lernst du auf den nächsten Seiten.
+              Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. „Wenn ich Zeit habe, komme
+              ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe keine.
   - type: section
     id: uebung
     title: Übung
@@ -99,9 +104,24 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [4, 7, 2, 0, 3, 5, 8], seed: 3 }
+            - { answer: [6, 1, 9, 0, 4, 2, 7, 10, 8], seed: 3 }
           rejected:
-            - { answer: [8, 4, 7, 2, 0, 3, 5], seed: 3 }
+            - { answer: [8, 6, 1, 9, 0, 4, 2, 7, 10], seed: 3 }
+      - type: vue-component
+        id: wuerde-felder
+        component: SatzKarten
+        props:
+          runde: 5
+          modus: felder
+          variante: fest
+          art: wuerde
+          feste: { data: konjunktiv-felder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 2, 2, 2, 3], seed: 5 }
+          rejected:
+            - { answer: [1, 0, 2, 2, 3], seed: 5 }
       - type: single-choice
         id: wirklich-oder-nicht
         text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was stimmt?"
@@ -120,13 +140,13 @@ blocks:
         id: bitte-wirkung
         text: "„Würden Sie das Fenster schließen?“ Was ändert sich für die angesprochene Person, verglichen mit „Schließen Sie das Fenster!“?"
         options:
-          - text: Die Bitte klingt wie eine Frage, nicht wie ein Befehl.
+          - text: Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen.
             correct: true
-            info: "Der Konjunktiv II macht aus dem Befehl eine vorsichtige Frage."
-          - text: Sie weiß, dass das Fenster schon geschlossen ist.
+            info: "Der Konjunktiv II macht aus der Aufforderung eine vorsichtige Frage."
+          - text: Sie soll sich das Schließen nur vorstellen, das Fenster kann offen bleiben.
             correct: false
-            info: "„würden … schließen“ fragt nach etwas, das erst noch geschehen soll."
-          - text: Sie darf das Fenster auf keinen Fall schließen.
+            info: "Der Konjunktiv II steht nicht nur für Gedachtes. Überleg, welche der drei Aufgaben hier passt."
+          - text: Sie erfährt, dass eine andere Person um das Schließen gebeten hat.
             correct: false
-            info: "Die Frage bittet um das Schließen, sie verbietet nichts."
+            info: "Hier wird keine fremde Rede weitergegeben. Die Person wird direkt angesprochen."
         explanation: "Höflichkeit entsteht, weil die Bitte offenlässt, ob sie erfüllt wird."

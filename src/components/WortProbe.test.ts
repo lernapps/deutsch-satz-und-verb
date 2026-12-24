@@ -98,7 +98,7 @@ test("Konjunktivprobe (E04): beide Schlüsse, Lösung richtig, Meldungen fertig"
     texte: parse(konjTexte),
     formen: parse(konjFormen),
   };
-  for (const art of ["k1", "k2"]) {
+  for (const art of ["k1", "k2", "k1-start", "k2-start"]) {
     const props: Props = { ...eigene, art };
     const schluesse = new Set<string>();
     for (let seed = 1; seed <= 300; seed++) {
@@ -106,7 +106,9 @@ test("Konjunktivprobe (E04): beide Schlüsse, Lösung richtig, Meldungen fertig"
       expect(generate(seed, props)).toEqual(task);
       expect(check(task, solution(task))).toBe(true);
       expect(check(task, wrong(task))).toBe(false);
-      expect(new Set(task.ergebnisse.map((o) => o.text)).size).toBe(3);
+      expect(new Set(task.ergebnisse.map((o) => o.text)).size).toBe(4);
+      expect(new Set(task.ersatzformen?.map((o) => o.text)).size).toBe(4);
+      if (task.ersatz) expect(task.ersatzformen?.map((o) => o.id)).toContain(task.ersatz);
       expect(task.markiert).toHaveLength(1);
       expect(satzMitMarke(task)).toContain("**");
       fertig(task.frage);
@@ -128,7 +130,47 @@ test("Konjunktivformen: Ersatz nur bei Gleichheit, markierte Form steht im Satz"
   for (const f of parse(konjFormen) as KonjForm[]) {
     expect(f.satz).toContain(f.stelle);
     expect(f.ablenker).not.toContain(f.konj);
+    expect(f.gilt).toContain(f.konj);
     if (f.konj !== f.vergleich) expect(f.ersatz).toBe(f.konj);
     else expect(f.ersatz).not.toBe(f.konj);
   }
+});
+
+const konj: Props = { ...basis, plaene: [], probe: "konjunktiv", texte: parse(konjTexte), formen: parse(konjFormen) };
+
+test("Konjunktivprobe mit Eingabe: mit und ohne Pronomen richtig, fremdes Pronomen und Indikativ falsch", () => {
+  for (const art of ["k1", "k2"]) {
+    const props: Props = { ...konj, art, eingabe: true };
+    for (let seed = 1; seed <= 200; seed++) {
+      const task = generate(seed, props);
+      expect(task.ergebnisse).toEqual([]);
+      const richtig = solution(task);
+      const verb = task.ergebnis.slice(task.ergebnis.indexOf(" ") + 1);
+      for (const ergebnis of [task.ergebnis, verb, ` ${task.ergebnis.toUpperCase()}. `])
+        expect(check(task, { ...richtig, ergebnis })).toBe(true);
+      expect(check(task, { ...richtig, ergebnis: `man ${verb}` })).toBe(false);
+      expect(check(task, { ...richtig, ergebnis: `${verb}x` })).toBe(false);
+      expect(reason(task, { ...richtig, ergebnis: `${verb}x` }, props)).toBe(task.hinweis);
+      fertig(describe(task, props, "de").task);
+      fertig(describe(task, props, "de").solution);
+    }
+  }
+});
+
+test("Konjunktivprobe: bei „gleich“ gehört die Ersatzform dazu", () => {
+  const props: Props = { ...konj, art: "k1" };
+  let gefunden = 0;
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, props);
+    if (!task.ersatz) continue;
+    gefunden++;
+    const richtig = solution(task);
+    expect(check(task, { ergebnis: richtig.ergebnis, schluss: richtig.schluss })).toBe(false);
+    fertig(reason(task, { ergebnis: richtig.ergebnis, schluss: "gleich" }, props));
+    const falsch = task.ersatzformen?.find((o) => o.id !== task.ersatz)?.id ?? "";
+    const meldung = reason(task, { ...richtig, ersatz: falsch }, props);
+    fertig(meldung);
+    expect(meldung).not.toContain(task.ersatz);
+  }
+  expect(gefunden).toBeGreaterThan(10);
 });
