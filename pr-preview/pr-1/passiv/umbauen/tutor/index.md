@@ -64,10 +64,10 @@ jemandem oder etwas geschieht: „Der Salat wird vom Koch gewaschen.“ Das Pass
 Wer es tut, kannst du mit „**von**“ anhängen („vom Koch“) oder weglassen.
 
 Derselbe Vorgang im Aktiv und im Passiv:
-- Vorfeld | Klammer | Mittelfeld
-- Der Koch | wäscht | den Salat
-- Der Salat | wird … gewaschen | vom Koch
-- Die Salate | werden … gewaschen | vom Koch
+- Satz | Satzklammer
+- Der Koch wäscht den Salat. | wäscht
+- Der Salat wird vom Koch gewaschen. | wird … gewaschen
+- Die Salate werden vom Koch gewaschen. | werden … gewaschen
 
 - **Passiv**: Die Form des Satzes, die sagt, was mit jemandem oder etwas geschieht: eine Form von „werden“ plus Partizip II.
 

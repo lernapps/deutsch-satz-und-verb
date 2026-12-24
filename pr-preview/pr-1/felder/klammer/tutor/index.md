@@ -191,10 +191,10 @@ Nr. | Auftrag | Satz | Lösung | F12
 
 ### Aufgabe nur-gebeugt
 
-- Aufgabe: In „Tom hat am Samstag keine Zeit.“ ist „hat“ das ganze Prädikat.
+- Aufgabe: In „Tom gibt am Samstag nicht auf.“ ist „gibt“ das ganze Prädikat.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Es gibt keinen zweiten Verbteil. Die rechte Klammer bleibt leer.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Das Verb heißt „aufgeben“. „auf“ steht in der rechten Klammer und gehört zum Prädikat.
 - Link: [../?via=tutor#nur-gebeugt](../?via=tutor#nur-gebeugt)
 
 ### Aufgabe weg-warten

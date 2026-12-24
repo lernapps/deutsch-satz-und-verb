@@ -181,7 +181,7 @@ Nr. | Wort | Text | Lösung | F1
 
 ```
 Nr. | Wort | Text | Lösung | F1
-1 | Diese | Frau Sommer hat zwei Söhne und eine Tochter. Die Söhne spielen Fußball. Diese spielt lieber Schach. | Tochter | Fußball
+1 | Diese | Herr Sommer hat zwei Söhne und eine Tochter. Diese spielt Schach, die Jungen spielen Fußball. So hat jedes Kind sein Hobby. | Tochter | Schach
 2 | damit | Die Klasse sammelt Spenden. Sie will damit neue Bäume kaufen. Die Bäume kommen auf den Schulhof. | Spenden | Sie
 3 | sie | Auf dem Dachboden steht eine alte Kiste. Der Deckel klemmt. Erst mit viel Mühe öffnen wir sie und finden Fotos. | Kiste | Mühe
 4 | Darin | Ali schreibt seiner Oma einen Brief. Darin erzählt er von der neuen Schule. Die Oma antwortet noch in derselben Woche. | Brief | Oma

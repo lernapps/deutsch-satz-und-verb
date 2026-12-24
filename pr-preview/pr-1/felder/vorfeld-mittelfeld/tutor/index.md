@@ -46,7 +46,7 @@ Jede Karte hat ihr Feld: eine ins Vorfeld, die anderen ins Mittelfeld. Was tun, 
 ### Was passt vor das gebeugte Verb?
 
 Du kennst die Klammer. Jetzt geht es um den Platz davor. Probier: Hol die genannte Karte vor das gebeugte
-Verb (den **Pfosten** aus „Sätze bauen“).
+Verb. Es steht fest wie ein Pfosten, deshalb heißt es in der Aufgabe **Pfosten**.
 
 - Aufgabe `vorfeld-einstieg` (unten)
 
