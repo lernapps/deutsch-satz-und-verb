@@ -238,18 +238,19 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review live gehen
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Der Katalogeintrag ist laut Auftrag Sache von Mensch und Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Nicht direkt auf main pushen: Der Plan kommt per Pull Request, den Mensch oder Orchestrator mergen) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -269,14 +270,14 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
-Gebaut sind alle sechs Kapitel; die Vorschau-PR nach `main` ist offen. Bestanden: Recherche, Plan, Musterseite (beantwortet von der Orchestrator-Sitzung). Veröffentlichen ist gemeldet, aber nicht freigegeben; nicht gemergt, nicht gelistet.
-Die Haken im Plan stehen nur bis Aufgabe 10. Die Aufgaben danach wurden gebaut, ohne sie einzeln abzuhaken. Das spätere Nachholen in einem Rutsch hat das Rechtesystem abgelehnt; die Freigabe dafür liegt beim Creator.
+Commit: veröffentlicht. Der Creator hat die PR gemergt, die App ist online. Bestanden: Recherche, Plan, Musterseite (beantwortet von der Orchestrator-Sitzung), Veröffentlichen (Creator). Nicht gelistet: Den Katalogeintrag machen Mensch und Orchestrator.
+Die Haken ab Aufgabe 11 wurden erst nach dem Veröffentlichen gesetzt, einzeln und mit Freigabe des Creators: Die Aufgaben waren ohne einzelnes Abhaken gebaut worden, und das Nachholen in einem Rutsch hatte das Rechtesystem abgelehnt.
 
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
-0 Nachrichten eines Menschen in dieser Sitzung. Die Orchestrator-Sitzung antwortete an Stelle des Creators: Musterseite, Selbsteinschätzung behalten, neue Regeln prüfen, Kommaregel, Nacharbeit (Plan, generierte Runden, Abwechslung).
+1 Antwort eines Menschen in dieser Sitzung (Haken setzen und PR dafür). Die Orchestrator-Sitzung antwortete an Stelle des Creators: Musterseite, Selbsteinschätzung behalten, neue Regeln prüfen, Kommaregel, Nacharbeit (Plan, generierte Runden, Abwechslung).
 
 ### Where I had to guess
 
@@ -285,4 +286,4 @@ Die Haken im Plan stehen nur bis Aufgabe 10. Die Aufgaben danach wurden gebaut, 
 - Kapitel 2 bis 6 nutzen überwiegend geschriebene Sätze statt des Satzbaukastens, damit Haupt- und Nebensatz, Passiv und Konjunktiv zusammenpassen (geraten). Nachgeholt: je Kapitel eine generierte Runde aus Satzbausteinen.
 - Beim Umbau steht nur der Ausgangssatz über den Karten, nicht beide Feldermodelle (geraten).
 - Die Komponenten Einordnen, Umbau, Textfaden, Finden und Bausteine sowie die Modi `felder` und `gliedsatz` sind neu; der Modus `felder` bleibt laut Orchestrator in dieser App.
-- Prüfungen: Kind, Fachprüfer (zwei Runden) und zweimal ein Fable-Prüfer. Die letzten Korrekturen hat kein Prüfer mehr gelesen.
+- Prüfungen: Kind, Fachprüfer (zwei Runden) und zweimal ein Fable-Prüfer, ein Rundgang durch alle Ansichten nach dem Veröffentlichen. Die letzten Korrekturen hat kein Fachprüfer mehr gelesen.
