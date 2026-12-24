@@ -5,7 +5,7 @@ competencies: [feldermodell]
 scope: >-
   Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht in der
   linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz ist eine
-  Karte im Hauptsatz und steht im Vorfeld oder im Nachfeld. Steht er im Vorfeld, folgt das gebeugte Verb des
+  Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist. Steht er im Vorfeld, folgt das gebeugte Verb des
   Hauptsatzes sofort: „Weil der Mond Besuch bekommt, bügelt die Giraffe eine Wolke.“ Typischer Fehler: das gebeugte
   Verb im Nebensatz wie im Hauptsatz an die zweite Stelle setzen.
 blocks:
@@ -37,7 +37,8 @@ blocks:
       - type: text
         text: |
           Im Nebensatz steht die **Konjunktion** (weil, obwohl, wenn, bevor …) in der linken Klammer. Alle Verbteile
-          rutschen ans Ende in die rechte Klammer, auch das gebeugte Verb. Das Vorfeld bleibt leer.
+          rutschen ans Ende in die rechte Klammer, auch das gebeugte Verb. Bei einem Nebensatz mit
+          Konjunktion bleibt das Vorfeld leer.
       - type: table
         caption: Ein Nebensatz im Feldermodell
         header: [links, Mittelfeld, rechts]
@@ -46,9 +47,10 @@ blocks:
           - [obwohl, er keine Lust, hat]
       - type: text
         text: |
-          Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht im Vorfeld oder im Nachfeld: „**Weil** es
+          Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfeld oder im Nachfeld: „**Weil** es
           regnet, bleibt Tom zu Hause.“ Oder: „Tom bleibt zu Hause, **weil** es regnet.“ Steht er im Vorfeld, folgt
-          das gebeugte Verb sofort.
+          das gebeugte Verb sofort. Im Nachfeld steht er auch dann,
+          wenn die rechte Klammer leer ist: „Tom bleibt zu Hause“ hat nur „bleibt“, der Nebensatz kommt danach.
   - type: section
     id: merke
     title: Worauf du achten musst

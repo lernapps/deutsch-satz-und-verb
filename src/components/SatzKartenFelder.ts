@@ -18,6 +18,7 @@ export interface Satzteile {
   perfekt: string[];
   modal: string[];
   befehl?: string[] | undefined;
+  befehlKarten?: string[] | undefined;
   ns: { konj: string; karten: string[]; praesens: string[]; perfekt: string[] };
 }
 
@@ -34,6 +35,8 @@ export interface Aufgabe extends Grundaufgabe {
   satz: string;
   /** Feld je Karte (-1: die Karte bleibt ohne Feld). */
   soll: number[];
+  /** Das Feld je Karte nach dem Feldermodell, auch für Karten, die liegen bleiben dürfen. */
+  feld: number[];
   /** Karten, die Teile des Prädikats sind (im Nebensatz auch die Konjunktion nicht). */
   verbteile: number[];
   /** Die Karte mit dem gebeugten Verb. */
@@ -129,7 +132,7 @@ function baue(seed: number, d: FelderProps): Gebaut {
   let teile: Stueck[];
   let ende = ".";
   if (art === "befehl" && s.befehl) {
-    teile = hauptsatz(s.karten.slice(1), s.befehl, undefined);
+    teile = hauptsatz(s.befehlKarten ?? s.karten.slice(1), s.befehl, undefined);
     ende = "!";
   } else {
     // In der Variante „leer“ bleibt bei einer Aussage auch die rechte Klammer leer.
@@ -167,6 +170,7 @@ export function generate(seed: number, d: FelderProps): Aufgabe {
     variante,
     satz: g.satz,
     soll: g.teile.map((x) => (variante === "klammer" && !x.verb ? -1 : x.feld)),
+    feld: g.teile.map((x) => x.feld),
     verbteile,
     finit,
     neben: neben >= 0 ? neben : undefined,
@@ -176,8 +180,12 @@ export function generate(seed: number, d: FelderProps): Aufgabe {
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
   Array.isArray(answer) && answer.length === task.soll.length;
 
+// Bei „nur die Klammer“ darf eine andere Karte liegen bleiben (-1) oder in ihrem richtigen Feld liegen.
+const passt = (task: Aufgabe, i: number, f: number | undefined) =>
+  f === task.soll[i] || (task.soll[i] === -1 && f === task.feld[i]);
+
 export const check = (task: Aufgabe, answer: Antwort | undefined): boolean =>
-  gueltig(task, answer) && task.soll.every((f, i) => answer[i] === f);
+  gueltig(task, answer) && task.soll.every((_, i) => passt(task, i, answer[i]));
 
 export const solution = (task: Aufgabe): Antwort => [...task.soll];
 
@@ -197,7 +205,7 @@ export function wrong(task: Aufgabe): Antwort {
 
 export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): string | undefined {
   if (!gueltig(task, answer) || check(task, answer)) return undefined;
-  const falsch = task.soll.map((f, i) => answer[i] !== f);
+  const falsch = task.soll.map((_, i) => !passt(task, i, answer[i]));
   const text = (i: number) => task.einheiten[i]?.text ?? "";
   if (task.verbteile.some((i) => falsch[i])) {
     if (task.variante === "nebensatz") return t(d, "sk.felder.r.neben-klammer");
@@ -209,6 +217,10 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: Props): st
   const zuviel = falsch.findIndex((f, i) => f && !task.verbteile.includes(i) && (answer[i] === LK || answer[i] === RK));
   if (task.variante === "nebensatz") return t(d, "sk.felder.r.neben-klammer");
   if (zuviel >= 0) return t(d, "sk.felder.r.klammer-zuviel", { karte: text(zuviel) });
+  if (task.variante === "klammer" && !task.verbteile.some((i) => falsch[i])) {
+    const i = falsch.findIndex((f) => f);
+    return t(d, "sk.felder.r.klammer-rest", { karte: text(i) });
+  }
   if (answer.filter((f) => f === VF).length > 1) return t(d, "sk.felder.r.vorfeld-zuviel");
   const erste = falsch.findIndex((f) => f);
   if (answer[erste] === -1) return t(d, "sk.felder.r.fehlt");

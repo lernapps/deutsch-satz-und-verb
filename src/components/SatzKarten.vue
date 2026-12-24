@@ -44,6 +44,7 @@ const props = defineProps<{
     perfekt: string[];
     modal: string[];
     befehl?: string[];
+    befehlKarten?: string[];
     ns: { konj: string; karten: string[]; praesens: string[]; perfekt: string[] };
   }[];
   /** Eine eigene Folge von Sätzen für diesen Block (verschiebt den Seed). */
@@ -734,7 +735,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
               :class="{ 'sk-gewaehlt': feldKarte === k, 'sk-klammer': zeigeKlammer(k) }"
               :data-karte="k"
               :aria-pressed="feldKarte === k"
-              @click="feldKarte = feldKarte === k ? undefined : k"
+              @click.stop="feldKarte = feldKarte === k ? undefined : k"
               @keydown="feldTaste($event, k)"
             >
               <span v-if="feldKarte === k" aria-hidden="true">➜ </span>{{ karteText(k) }}
@@ -743,7 +744,13 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
         </template>
       </ul>
       <div class="sk-felder">
-        <section v-for="(f, fi) in FELDER" :key="f" class="sk-feldplatz" :aria-label="feldName(fi)">
+        <section
+          v-for="(f, fi) in FELDER"
+          :key="f"
+          class="sk-feldplatz"
+          :aria-label="feldName(fi)"
+          @click="feldKarte !== undefined && felderWahl[feldKarte] !== fi && legeInFeld(feldKarte, fi)"
+        >
           <p class="sk-feld-name">{{ feldName(fi) }}</p>
           <ul class="sk-reihe">
             <template v-for="(_, k) in task.karten" :key="k">
@@ -754,7 +761,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
                   :class="{ 'sk-gewaehlt': feldKarte === k, 'sk-klammer': zeigeKlammer(k) }"
                   :data-karte="k"
                   :aria-pressed="feldKarte === k"
-                  @click="feldKarte = feldKarte === k ? undefined : k"
+                  @click.stop="feldKarte = feldKarte === k ? undefined : k"
                   @keydown="feldTaste($event, k)"
                 >
                   <span v-if="feldKarte === k" aria-hidden="true">➜ </span>{{ karteText(k) }}

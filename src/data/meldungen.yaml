@@ -640,7 +640,7 @@
   }
 - {
     id: sk.felder.r.klammer-infinit,
-    text: "„{wort}“ passt nicht zu „ich, du, er“ als Personalform. Ein solcher Teil steht am Ende, in der rechten Klammer. Such das gebeugte Verb für die linke.",
+    text: "„{wort}“ ist in diesem Satz nicht das gebeugte Verb. Dieser Teil steht am Ende, in der rechten Klammer. Such für die linke Klammer das Verb, das sich nach dem Subjekt richtet.",
   }
 - {
     id: sk.felder.r.klammer-zuviel,
@@ -658,6 +658,10 @@
     id: sk.felder.r.seite,
     text: "Die Klammer ist markiert. Steht „{karte}“ im Satz vor oder hinter dem gebeugten Verb? Und vor oder hinter dem Verbteil am Ende?",
   }
+- {
+    id: sk.felder.r.klammer-rest,
+    text: "„{karte}“ liegt im falschen Feld. Hier geht es nur um die Klammer: Diese Karte darf liegen bleiben.",
+  }
 - { id: sk.felder.r.nachfeld, text: "„{karte}“: Schau, was hinter der rechten Klammer kommt. Dort steht das Nachfeld." }
 - { id: sk.felder.r.fehlt, text: "Leg alle Karten, die gefragt sind, in ein Feld." }
-- { id: sk.felder.loesung, text: "Lösung: {liste}" }
+- { id: sk.felder.loesung, text: "{liste}" }

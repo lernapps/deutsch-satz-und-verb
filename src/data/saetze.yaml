@@ -2,6 +2,7 @@
 # karten: Satzglieder in der Reihenfolge, in der sie im Mittelfeld stehen (Subjekt zuerst). Jede kann ins Vorfeld.
 # praesens, perfekt, modal: [linke Klammer, rechte Klammer]; leer: rechte Klammer bleibt leer.
 # befehl: [linke Klammer, rechte Klammer] für die Aufforderung (ohne Subjekt).
+# befehlKarten: nur, wenn sich die Karten im Befehl ändern (dein statt ihr).
 # ns: Nebensatz mit Konjunktion; praesens/perfekt: alle Verbteile in der Reihenfolge am Satzende.
 - id: buegeln
   absurd: true
@@ -19,11 +20,12 @@
   befehl: [koch]
   ns: { konj: weil, karten: [seine Freunde], praesens: [kommen], perfekt: [gekommen, sind] }
 - id: anrufen
-  karten: [Lina, nach der Schule, ihre Oma]
+  karten: [Lina, nach der Schule, ihren Opa]
   praesens: [ruft, an]
   perfekt: [hat, angerufen]
   modal: [möchte, anrufen]
   befehl: [ruf, an]
+  befehlKarten: [nach der Schule, deinen Opa]
   ns: { konj: bevor, karten: [sie, zum Training], praesens: [geht], perfekt: [gegangen, ist] }
 - id: aufraeumen
   karten: [Tom, am Samstag, sein Zimmer]
@@ -31,6 +33,7 @@
   perfekt: [hat, aufgeräumt]
   modal: [muss, aufräumen]
   befehl: [räum, auf]
+  befehlKarten: [am Samstag, dein Zimmer]
   ns: { konj: obwohl, karten: [er, keine Lust], praesens: [hat], perfekt: [gehabt, hat] }
 - id: lesen
   karten: [die Ente, im Bett, ein spannendes Buch]
@@ -116,4 +119,5 @@
   perfekt: [hat, abgeholt]
   modal: [muss, abholen]
   befehl: [hol, ab]
+  befehlKarten: [am Mittag, deinen Bruder, von der Kita]
   ns: { konj: weil, karten: [ihre Mutter, noch], praesens: [arbeitet], perfekt: [gearbeitet, hat] }

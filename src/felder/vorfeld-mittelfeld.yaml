@@ -6,7 +6,7 @@ scope: >-
   Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den
   Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau
   eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. In der Frage
-  ohne Fragewort und in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte
+  ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte
   Klammer leer. Beispiel: „Heute | will | die Ente im Keller eine Wolke | bügeln.“ Typischer Fehler: zwei Karten ins
   Vorfeld legen.
 blocks:
@@ -58,8 +58,8 @@ blocks:
         explanation: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
       - type: text
         text: |
-          Manche Felder bleiben leer. In der **Frage** ohne Fragewort und in der **Aufforderung** steht vorn keine
-          Karte: „| Will | die Ente heute eine Wolke | bügeln?“ und „| Bügle | heute eine Wolke | !“.
+          Manche Felder bleiben leer. In der **Frage** ohne Fragewort und meist in der **Aufforderung** steht vorn
+          keine Karte: „| Will | die Ente heute eine Wolke | bügeln?“ und „| Bügle | heute eine Wolke | !“.
   - type: section
     id: merke
     title: Worauf du achten musst
