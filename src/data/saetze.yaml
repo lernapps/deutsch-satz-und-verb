@@ -1,0 +1,119 @@
+# Satzteile für das Feldermodell (SatzKarten, Modus `felder`). Kuratiert, damit Haupt- und Nebensatz zusammenpassen.
+# karten: Satzglieder in der Reihenfolge, in der sie im Mittelfeld stehen (Subjekt zuerst). Jede kann ins Vorfeld.
+# praesens, perfekt, modal: [linke Klammer, rechte Klammer]; leer: rechte Klammer bleibt leer.
+# befehl: [linke Klammer, rechte Klammer] für die Aufforderung (ohne Subjekt).
+# ns: Nebensatz mit Konjunktion; praesens/perfekt: alle Verbteile in der Reihenfolge am Satzende.
+- id: buegeln
+  absurd: true
+  karten: [die Giraffe, heute, im Keller, eine Wolke]
+  praesens: [bügelt]
+  perfekt: [hat, gebügelt]
+  modal: [will, bügeln]
+  befehl: [bügle]
+  ns: { konj: weil, karten: [der Mond, Besuch], praesens: [bekommt], perfekt: [bekommen, hat] }
+- id: kochen
+  karten: [der Pinguin, am Abend, in der Küche, eine Suppe]
+  praesens: [kocht]
+  perfekt: [hat, gekocht]
+  modal: [will, kochen]
+  befehl: [koch]
+  ns: { konj: weil, karten: [seine Freunde], praesens: [kommen], perfekt: [gekommen, sind] }
+- id: anrufen
+  karten: [Lina, nach der Schule, ihre Oma]
+  praesens: [ruft, an]
+  perfekt: [hat, angerufen]
+  modal: [möchte, anrufen]
+  befehl: [ruf, an]
+  ns: { konj: bevor, karten: [sie, zum Training], praesens: [geht], perfekt: [gegangen, ist] }
+- id: aufraeumen
+  karten: [Tom, am Samstag, sein Zimmer]
+  praesens: [räumt, auf]
+  perfekt: [hat, aufgeräumt]
+  modal: [muss, aufräumen]
+  befehl: [räum, auf]
+  ns: { konj: obwohl, karten: [er, keine Lust], praesens: [hat], perfekt: [gehabt, hat] }
+- id: lesen
+  karten: [die Ente, im Bett, ein spannendes Buch]
+  praesens: [liest]
+  perfekt: [hat, gelesen]
+  modal: [darf, lesen]
+  befehl: [lies]
+  ns: { konj: weil, karten: [sie, nicht müde], praesens: [ist], perfekt: [gewesen, ist] }
+- id: giessen
+  karten: [der Nachbar, am Morgen, die Blumen]
+  praesens: [gießt]
+  perfekt: [hat, gegossen]
+  modal: [soll, gießen]
+  befehl: [gieß]
+  ns: { konj: weil, karten: [die Sonne, stark], praesens: [scheint], perfekt: [geschienen, hat] }
+- id: backen
+  karten: [meine Schwester, am Sonntag, einen Kuchen]
+  praesens: [backt]
+  perfekt: [hat, gebacken]
+  modal: [will, backen]
+  befehl: [back]
+  ns: { konj: weil, karten: [Opa, Geburtstag], praesens: [hat], perfekt: [gehabt, hat] }
+- id: tanzen
+  karten: [der Igel, heute, auf dem Dach]
+  praesens: [tanzt]
+  perfekt: [hat, getanzt]
+  modal: [will, tanzen]
+  befehl: [tanz]
+  ns: { konj: obwohl, karten: [es], praesens: [regnet], perfekt: [geregnet, hat] }
+- id: einkaufen
+  karten: [Herr Yilmaz, am Freitag, im Dorfladen, Brot]
+  praesens: [kauft, ein]
+  perfekt: [hat, eingekauft]
+  modal: [muss, einkaufen]
+  befehl: [kauf, ein]
+  ns: { konj: bevor, karten: [der Laden], praesens: [schließt], perfekt: [geschlossen, hat] }
+- id: schreiben
+  karten: [Frau Weber, am Abend, einen Brief]
+  praesens: [schreibt]
+  perfekt: [hat, geschrieben]
+  modal: [möchte, schreiben]
+  befehl: [schreib]
+  ns: { konj: weil, karten: [ihr Bruder, Geburtstag], praesens: [hat], perfekt: [gehabt, hat] }
+- id: ueben
+  karten: [die Katze, jeden Tag, im Garten, Trompete]
+  praesens: [übt]
+  perfekt: [hat, geübt]
+  modal: [darf, üben]
+  befehl: [üb]
+  ns: { konj: wenn, karten: [die Nachbarn, nicht zu Hause], praesens: [sind], perfekt: [gewesen, sind] }
+- id: fahren
+  karten: [Emil, am Nachmittag, mit dem Rad, zum Schwimmbad]
+  praesens: [fährt]
+  perfekt: [ist, gefahren]
+  modal: [will, fahren]
+  befehl: [fahr]
+  ns: { konj: weil, karten: [es, sehr warm], praesens: [ist], perfekt: [gewesen, ist] }
+- id: einschlafen
+  karten: [das Baby, nach dem Essen, sofort]
+  praesens: [schläft, ein]
+  perfekt: [ist, eingeschlafen]
+  modal: [will, einschlafen]
+  ns: { konj: obwohl, karten: [der Hund], praesens: [bellt], perfekt: [gebellt, hat] }
+- id: malen
+  absurd: true
+  karten: [der Kaktus, in der Pause, ein Bild]
+  praesens: [malt]
+  perfekt: [hat, gemalt]
+  modal: [möchte, malen]
+  befehl: [mal]
+  ns: { konj: weil, karten: [ihm, langweilig], praesens: [ist], perfekt: [gewesen, ist] }
+- id: singen
+  absurd: true
+  karten: [der Kühlschrank, am Abend, im Chor]
+  praesens: [singt]
+  perfekt: [hat, gesungen]
+  modal: [will, singen]
+  befehl: [sing]
+  ns: { konj: obwohl, karten: [er, heiser], praesens: [ist], perfekt: [gewesen, ist] }
+- id: abholen
+  karten: [Mia, am Mittag, ihren Bruder, von der Kita]
+  praesens: [holt, ab]
+  perfekt: [hat, abgeholt]
+  modal: [muss, abholen]
+  befehl: [hol, ab]
+  ns: { konj: weil, karten: [ihre Mutter, noch], praesens: [arbeitet], perfekt: [gearbeitet, hat] }

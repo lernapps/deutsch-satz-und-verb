@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vorfeld, Mittelfeld, Nachfeld
+description: "Jede Karte hat ihr Feld: eine ins Vorfeld, die anderen ins Mittelfeld. Was tun, wenn ein Feld leer bleibt?"
+competencies: [feldermodell]
+scope: >-
+  Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den
+  Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau
+  eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. In der Frage
+  ohne Fragewort und in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte
+  Klammer leer. Beispiel: „Heute | will | die Ente im Keller eine Wolke | bügeln.“ Typischer Fehler: zwei Karten ins
+  Vorfeld legen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was passt vor das gebeugte Verb?
+    blocks:
+      - type: text
+        text: |
+          Du kennst die Klammer. Jetzt geht es um den Platz davor. Probier: Hol die genannte Karte vor das gebeugte
+          Verb (den **Pfosten** aus „Sätze bauen“).
+      - type: vue-component
+        id: vorfeld-einstieg
+        component: SatzKarten
+        props:
+          runde: 3
+          modus: umstellen
+          plaene: [proben]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 1, 0, 3], seed: 1 }
+          rejected:
+            - { answer: [2, 0, 1, 3], seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Die fünf Felder
+    blocks:
+      - type: text
+        text: |
+          Die Klammer teilt den Satz in Felder. Vor der linken Klammer liegt das **Vorfeld**, zwischen den Klammern
+          das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Ins Vorfeld passt genau **eine** Karte,
+          ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen: Das ist die **Umstellprobe**.
+      - type: table
+        caption: Derselbe Satz mit zwei verschiedenen Karten im Vorfeld
+        header: [Vorfeld, links, Mittelfeld, rechts]
+        rows:
+          - [Heute, will, die Ente im Keller eine Wolke, bügeln]
+          - [Eine Wolke, will, die Ente heute im Keller, bügeln]
+      - type: definition
+        term: Feldermodell
+        explanation: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
+      - type: text
+        text: |
+          Manche Felder bleiben leer. In der **Frage** ohne Fragewort und in der **Aufforderung** steht vorn keine
+          Karte: „| Will | die Ente heute eine Wolke | bügeln?“ und „| Bügle | heute eine Wolke | !“.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „Heute die Ente will …“ geht nicht: Vor dem gebeugten Verb hat nur **eine** Karte Platz.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: alle-ueben
+        component: SatzKarten
+        props:
+          runde: 4
+          modus: felder
+          variante: alle
+          saetze: { data: saetze }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 2, 2, 3], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 2, 2, 3], seed: 1 }
+      - type: vue-component
+        id: leer-ueben
+        component: SatzKarten
+        props:
+          runde: 5
+          modus: felder
+          variante: leer
+          saetze: { data: saetze }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 2, 2], seed: 1 }
+          rejected:
+            - { answer: [1, 0, 2], seed: 1 }
+      - type: single-choice
+        id: vorfeld-zwei
+        text: "Welcher Satz ist falsch gebaut, weil zwei Karten im Vorfeld stehen?"
+        options:
+          - text: Am Abend kocht der Pinguin eine Suppe.
+            correct: false
+            info: "„Am Abend“ ist eine Karte aus zwei Wörtern. Frag: Was wandert beim Umstellen zusammen?"
+          - text: In der Küche der Pinguin kocht eine Suppe.
+            correct: true
+            info: Vor „kocht“ stehen „In der Küche“ und „der Pinguin“, also zwei Karten.
+          - text: Eine Suppe kocht der Pinguin am Abend.
+            correct: false
+            info: "„Eine Suppe“ ist eine Karte im Vorfeld, „der Pinguin“ steht im Mittelfeld."
+        explanation: Vor der linken Klammer hat genau eine Karte Platz.
+      - type: matching
+        id: felder-zuordnen
+        text: "„Gestern hat Lina ihre Oma angerufen.“ Ordne zu."
+        pairs:
+          - { left: Gestern, right: Vorfeld }
+          - { left: hat, right: linke Klammer }
+          - { left: Lina ihre Oma, right: Mittelfeld }
+          - { left: angerufen, right: rechte Klammer }
+        explanation: Die Klammer „hat … angerufen“ teilt den Satz. Davor steht eine Karte, dazwischen mehrere.
