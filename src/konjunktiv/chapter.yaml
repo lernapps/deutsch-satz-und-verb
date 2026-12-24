@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Modalverben und Konjunktiv
+summary: |
+  Mit Modalverben und dem Konjunktiv sagst du, was sein kann, sein muss oder nur gedacht ist, und gibst weiter, was
+  andere gesagt haben.
+pages: [wiederholung, modalverben, konjunktiv-bilden, wunsch-bedingung-bitte, indirekte-rede, rede-anpassen]

@@ -3,6 +3,8 @@
 // (src/components/WortProbe.ts), nach docs/konzepte/K-03-proben.md im Branch konzepte/deutsch von
 // lernapps/app-templates. Kopien nennen diese Herkunft. Neue Proben kommen als neuer Zweig in `probeBauen` dazu;
 // Props `probe`, `plaene`, `woerter`, die Antwort { ergebnis, schluss } und die Kernproben bleiben.
+// Erweiterung E04 (Konjunktiv): probe „konjunktiv“ nimmt keine Baupläne, sondern Datensätze (`formen`): Form wählen,
+// Schluss „eindeutig“ oder „gleich dem Indikativ, also Ersatzform“.
 //
 // Ein Wort in seinem Satz (aus dem Satzbaukasten, K-15) und eine Probe. Das Kind führt die Probe aus (ergebnis)
 // und zieht den Schluss (schluss). check vergleicht mit dem Satz, reason zeigt die richtig ausgeführte Probe.
@@ -23,8 +25,12 @@ import {
 } from "./Wortarten.ts";
 
 export interface Props extends Daten {
-  /** Die Probe: artikel, konjugation, steigerung, beugen, fall. */
+  /** Die Probe: artikel, konjugation, steigerung, beugen, fall, konjunktiv. */
   probe: string;
+  /** Nur konjunktiv: die Formen, ihre Teilmenge (k1, k2) und eine eigene Folge für den Block. */
+  formen?: KonjForm[] | undefined;
+  art?: string | undefined;
+  runde?: number | undefined;
   /** Welche Wortarten befragt werden dürfen; ohne: je nach Probe. */
   woerter?: string[] | undefined;
   /** Die Schlüsse zur Wahl (Wortarten); ohne: je nach Probe. */
@@ -33,6 +39,22 @@ export interface Props extends Daten {
   klein?: boolean | undefined;
 }
 export type Option = { id: string; text: string };
+/** Eine Verbform für die Konjunktivprobe (src/data/konjunktiv-formen.yaml). */
+export interface KonjForm {
+  id: string;
+  art: string;
+  satz: string;
+  /** Die markierte Form im Satz. */
+  stelle: string;
+  inf: string;
+  person: string;
+  /** Die Indikativform derselben Person: Präsens (k1) oder Präteritum (k2). */
+  vergleich: string;
+  konj: string;
+  ablenker: string[];
+  /** Nur bedeutsam, wenn `konj` gleich `vergleich` ist. */
+  ersatz: string;
+}
 export interface Task {
   probe: string;
   satz: Satz;
@@ -105,6 +127,7 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
 
 /** Die Aufgabe zum Seed: ein Satz, ein Wort, das die Probe sinnvoll befragt, Angebote und Lösung. */
 export function generate(seed: number, d: Props): Task {
+  if (d.probe === "konjunktiv") return konjunktivAufgabe(seed, d);
   const std = STANDARD[d.probe] ?? STANDARD["artikel"];
   const woerter = d.woerter ?? std?.woerter ?? [];
   const schluesse = d.probe === "fall" ? (std?.schluesse ?? []) : (d.schluesse ?? std?.schluesse ?? []);
@@ -125,6 +148,43 @@ export function generate(seed: number, d: Props): Task {
     return probeBauen(d, satz, wort, schluesse, seed);
   }
   throw new Error(`WortProbe: kein Wort für die Probe ${d.probe}`);
+}
+
+/** Erst „gleich“ oder „eindeutig“ wählen, dann die Form: So kommen beide Schlüsse oft genug dran. */
+function konjunktivAufgabe(seed: number, d: Props): Task {
+  const t = (id: string, werte: Record<string, string> = {}) => text(d, id, werte);
+  const z = zufall(seed * 6007 + (d.runde ?? 0) * 859 + 3);
+  const alle = (d.formen ?? []).filter((f) => d.art === undefined || f.art === d.art);
+  if (alle.length === 0) throw new Error("WortProbe: keine Formen für die Konjunktivprobe");
+  const gleich = (f: KonjForm) => f.konj === f.vergleich;
+  const klasse = z.wahl([...new Set(alle.map(gleich))]);
+  const f = z.wahl(alle.filter((x) => gleich(x) === klasse));
+  const woerter: { i: number; text: string }[] = [];
+  const luecken: { nach: number; muss: string }[] = [];
+  let markiert: number[] = [];
+  f.satz.split(" ").forEach((teil, i) => {
+    const zeichen = /[,.!?“:]+$/.exec(teil)?.[0] ?? "";
+    const wort = teil.slice(0, teil.length - zeichen.length);
+    woerter.push({ i, text: wort });
+    if (zeichen) luecken.push({ nach: i, muss: zeichen });
+    if (markiert.length === 0 && wort.replace(/^„/, "") === f.stelle) markiert = [i];
+  });
+  const werte = { inf: f.inf, person: f.person, konj: f.konj, vergleich: f.vergleich, ersatz: f.ersatz };
+  const ergebnisse = [f.konj, ...f.ablenker].map((x) => ({ id: x, text: x }));
+  return {
+    probe: d.probe,
+    satz: { woerter, luecken } as unknown as Satz,
+    wort: markiert[0] ?? 0,
+    markiert,
+    auftrag: t("auftrag.probe.konjunktiv"),
+    frage: t(`frage.probe.${f.art}`, werte),
+    ergebnisse: mische(ergebnisse, seed),
+    schluesse: ["eindeutig", "gleich", "doppelt"].map((s) => ({ id: s, text: t(`schluss.${s}`) })),
+    ergebnis: f.konj,
+    schluss: gleich(f) ? "gleich" : "eindeutig",
+    erklaerung: t(`ergebnis.konjunktiv.${gleich(f) ? "gleich" : "eindeutig"}`, werte),
+    hinweis: t(`hinweis.probe.${f.art}`, werte),
+  };
 }
 
 function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: number): Task {
@@ -310,7 +370,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
 }
 
 export const about = {
-  task: "Ein Satz mit einem markierten Wort. Das Kind macht eine Probe (Artikel davor, „ich“ davor, steigern, zwischen Artikel und Nomen beugen oder nach dem Fall fragen), wählt das Ergebnis der Probe und zieht dann den Schluss: die Wortart oder den Fall. Danach drückt es „Prüfen“.",
+  task: "Ein Satz mit einem markierten Wort. Das Kind macht eine Probe (Artikel davor, „ich“ davor, steigern, zwischen Artikel und Nomen beugen, nach dem Fall fragen oder den Konjunktiv bilden), wählt das Ergebnis der Probe und zieht dann den Schluss: die Wortart, den Fall oder ob die Konjunktivform eindeutig ist. Danach drückt es „Prüfen“.",
   answer: "Zwei Wahlen: das Ergebnis der Probe und den Schluss daraus.",
   correct: "Richtig, wenn das Ergebnis der Probe und der Schluss zum Wort im Satz passen.",
   mistakes: [

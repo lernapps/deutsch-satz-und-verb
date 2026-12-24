@@ -4,14 +4,31 @@
 // docs/konzepte/K-03-proben.md im Branch konzepte/deutsch von lernapps/app-templates. Kopien nennen diese Herkunft.
 // Oben der Satz mit dem befragten Wort (Rahmen und fett), darunter erst die Probe, dann der Schluss. Die Logik ist
 // in WortProbe.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
-import { computed, ref, useId } from "vue";
-import { generate, type Answer } from "./WortProbe.ts";
+import { computed, ref, useId, watch } from "vue";
+import { generate, type Answer, type Props } from "./WortProbe.ts";
 
 const props = defineProps<{
-  /** Die Probe: artikel, konjugation, steigerung, beugen, fall. @verbatim */
+  /** Die Probe: artikel, konjugation, steigerung, beugen, fall, konjunktiv. @verbatim */
   probe: string;
-  /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
-  plaene: string[];
+  /** Die ids der Baupläne, aus denen die Sätze kommen (nicht bei konjunktiv). @verbatim */
+  plaene?: string[];
+  /** Nur konjunktiv: die Verbformen. */
+  formen?: {
+    id: string;
+    art: string;
+    satz: string;
+    stelle: string;
+    inf: string;
+    person: string;
+    vergleich: string;
+    konj: string;
+    ablenker: string[];
+    ersatz: string;
+  }[];
+  /** Nur konjunktiv: k1 oder k2. @verbatim */
+  art?: string;
+  /** Eine eigene Folge für diesen Block. */
+  runde?: number;
   /** Welche Wortarten befragt werden dürfen. @verbatim */
   woerter?: string[];
   /** Die Schlüsse zur Wahl (Wortarten). @verbatim */
@@ -19,8 +36,8 @@ const props = defineProps<{
   /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
   klein?: boolean;
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
-  nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
-  verben: {
+  nomen?: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
+  verben?: {
     id: string;
     inf: string;
     du?: string;
@@ -33,7 +50,7 @@ const props = defineProps<{
     lage?: string;
     satz?: string;
   }[];
-  adjektive: {
+  adjektive?: {
     id: string;
     grund: string;
     komp: string;
@@ -42,8 +59,8 @@ const props = defineProps<{
     attributiv?: boolean;
     gruppen: string[];
   }[];
-  adverbien: { id: string; wort: string; art: string; komp?: string; sup?: string; verwandt?: boolean }[];
-  praepositionen: {
+  adverbien?: { id: string; wort: string; art: string; komp?: string; sup?: string; verwandt?: boolean }[];
+  praepositionen?: {
     id: string;
     wort: string;
     fall: string;
@@ -51,8 +68,8 @@ const props = defineProps<{
     verschmilzt?: string[];
     plural?: boolean;
   }[];
-  konjunktionen: { id: string; wort: string; art: string; bedeutung: string; meiden?: boolean; braucht?: string }[];
-  bauplaene: {
+  konjunktionen?: { id: string; wort: string; art: string; bedeutung: string; meiden?: boolean; braucht?: string }[];
+  bauplaene?: {
     id: string;
     satzart: string;
     verbstellung: string;
@@ -90,12 +107,20 @@ const props = defineProps<{
 }>();
 const emit = defineEmits<{ answer: [Answer | undefined] }>();
 
-const task = computed(() => generate(props.seed, props));
+const task = computed(() => generate(props.seed, props as Props));
 const ergebnis = ref("");
 const schluss = ref("");
 const id = useId();
 const t = (key: string) => props.texte.find((x) => x.id === key)?.text ?? key;
 const zeige = (s: string) => (props.klein ? s.toLowerCase() : s);
+watch(
+  () => props.seed,
+  () => {
+    ergebnis.value = "";
+    schluss.value = "";
+    emit("answer", undefined);
+  },
+);
 const nach = computed(() => new Map(task.value.satz.luecken.map((l) => [l.nach, l.muss])));
 
 function melde(): void {

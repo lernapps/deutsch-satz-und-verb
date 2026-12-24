@@ -3,9 +3,21 @@
 // Meldung ist ein fertiger Text aus den Daten (kein Platzhalter, keine fehlende id).
 import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
+import konjFormen from "../data/konjunktiv-formen.yaml?raw";
+import konjTexte from "../data/konjunktiv-texte.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import { lexikon, plaene } from "./Satzbaukasten.test.ts";
-import { check, describe, generate, reason, solution, wrong, type Props } from "./WortProbe.ts";
+import {
+  check,
+  describe,
+  generate,
+  reason,
+  satzMitMarke,
+  solution,
+  wrong,
+  type KonjForm,
+  type Props,
+} from "./WortProbe.ts";
 
 const texte: { id: string; text: string }[] = parse(meldungen);
 const basis = { ...lexikon, bauplaene: plaene, texte };
@@ -76,4 +88,47 @@ test("Steigerungsprobe an „gern“: gelingt, der Schluss Adjektiv bekommt den 
     );
   }
   expect(gefunden).toBe(true);
+});
+
+test("Konjunktivprobe (E04): beide Schlüsse, Lösung richtig, Meldungen fertig", () => {
+  const eigene: Props = {
+    ...basis,
+    plaene: [],
+    probe: "konjunktiv",
+    texte: parse(konjTexte),
+    formen: parse(konjFormen),
+  };
+  for (const art of ["k1", "k2"]) {
+    const props: Props = { ...eigene, art };
+    const schluesse = new Set<string>();
+    for (let seed = 1; seed <= 300; seed++) {
+      const task = generate(seed, props);
+      expect(generate(seed, props)).toEqual(task);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+      expect(new Set(task.ergebnisse.map((o) => o.text)).size).toBe(3);
+      expect(task.markiert).toHaveLength(1);
+      expect(satzMitMarke(task)).toContain("**");
+      fertig(task.frage);
+      fertig(task.auftrag);
+      for (const o of task.schluesse) fertig(o.text);
+      const falsch = task.ergebnisse.find((o) => o.id !== task.ergebnis)?.id ?? "";
+      const meldung = reason(task, { ergebnis: falsch, schluss: task.schluss }, props);
+      fertig(meldung);
+      expect(meldung).not.toContain(task.ergebnis);
+      fertig(reason(task, wrong(task), props));
+      fertig(describe(task, props, "de").solution);
+      schluesse.add(task.schluss);
+    }
+    expect([...schluesse].sort()).toEqual(["eindeutig", "gleich"]);
+  }
+});
+
+test("Konjunktivformen: Ersatz nur bei Gleichheit, markierte Form steht im Satz", () => {
+  for (const f of parse(konjFormen) as KonjForm[]) {
+    expect(f.satz).toContain(f.stelle);
+    expect(f.ablenker).not.toContain(f.konj);
+    if (f.konj !== f.vergleich) expect(f.ersatz).toBe(f.konj);
+    else expect(f.ersatz).not.toBe(f.konj);
+  }
 });

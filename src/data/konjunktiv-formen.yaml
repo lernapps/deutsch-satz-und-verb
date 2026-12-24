@@ -1,0 +1,263 @@
+# Formen für die Konjunktivprobe (WortProbe, probe: konjunktiv). art k1: Konjunktiv I, verglichen mit dem Indikativ Präsens;
+# art k2: Konjunktiv II, verglichen mit dem Präteritum. `ersatz` nur, wenn die Form gleich dem Indikativ ist.
+# Formen am deutschen Wiktionary (Flexion:…) nachgeschlagen.
+- id: er-haben
+  art: k1
+  satz: "„Ich habe den Schlüssel“, sagt Tom."
+  stelle: habe
+  inf: haben
+  person: "er"
+  vergleich: "er hat"
+  konj: "er habe"
+  ablenker: ["er hat", "er hätte"]
+  ersatz: "er habe"
+- id: sie-sein
+  art: k1
+  satz: "„Ich bin schon fertig“, sagt Emma."
+  stelle: bin
+  inf: sein
+  person: "sie (eine Person)"
+  vergleich: "sie ist"
+  konj: "sie sei"
+  ablenker: ["sie ist", "sie wäre"]
+  ersatz: "sie sei"
+- id: er-kommen
+  art: k1
+  satz: "„Ich komme später“, sagt Jonas."
+  stelle: komme
+  inf: kommen
+  person: "er"
+  vergleich: "er kommt"
+  konj: "er komme"
+  ablenker: ["er kommt", "er käme"]
+  ersatz: "er komme"
+- id: sie-fahren
+  art: k1
+  satz: "„Ich fahre mit dem Bus“, sagt Lina."
+  stelle: fahre
+  inf: fahren
+  person: "sie (eine Person)"
+  vergleich: "sie fährt"
+  konj: "sie fahre"
+  ablenker: ["sie fährt", "sie führe"]
+  ersatz: "sie fahre"
+- id: er-geben
+  art: k1
+  satz: "„Ich gebe nicht auf“, sagt Onur."
+  stelle: gebe
+  inf: geben
+  person: "er"
+  vergleich: "er gibt"
+  konj: "er gebe"
+  ablenker: ["er gibt", "er gäbe"]
+  ersatz: "er gebe"
+- id: sie-koennen
+  art: k1
+  satz: "„Ich kann nicht kommen“, sagt Sofia."
+  stelle: kann
+  inf: können
+  person: "sie (eine Person)"
+  vergleich: "sie kann"
+  konj: "sie könne"
+  ablenker: ["sie kann", "sie könnte"]
+  ersatz: "sie könne"
+- id: sie-wissen
+  art: k1
+  satz: "„Ich weiß die Antwort“, sagt Mira."
+  stelle: weiß
+  inf: wissen
+  person: "sie (eine Person)"
+  vergleich: "sie weiß"
+  konj: "sie wisse"
+  ablenker: ["sie weiß", "sie wüsste"]
+  ersatz: "sie wisse"
+- id: pl-sein
+  art: k1
+  satz: "„Wir sind müde“, sagen die Gäste."
+  stelle: sind
+  inf: sein
+  person: "sie (mehrere)"
+  vergleich: "sie sind"
+  konj: "sie seien"
+  ablenker: ["sie sind", "sie wären"]
+  ersatz: "sie seien"
+- id: pl-haben
+  art: k1
+  satz: "„Wir haben Hunger“, sagen die Kinder."
+  stelle: haben
+  inf: haben
+  person: "sie (mehrere)"
+  vergleich: "sie haben"
+  konj: "sie haben"
+  ablenker: ["sie habe", "sie hätten"]
+  ersatz: "sie hätten"
+- id: pl-kommen
+  art: k1
+  satz: "„Wir kommen morgen“, sagen die Nachbarn."
+  stelle: kommen
+  inf: kommen
+  person: "sie (mehrere)"
+  vergleich: "sie kommen"
+  konj: "sie kommen"
+  ablenker: ["sie komme", "sie kämen"]
+  ersatz: "sie kämen"
+- id: pl-muessen
+  art: k1
+  satz: "„Wir müssen los“, sagen die Eltern."
+  stelle: müssen
+  inf: müssen
+  person: "sie (mehrere)"
+  vergleich: "sie müssen"
+  konj: "sie müssen"
+  ablenker: ["sie müsse", "sie müssten"]
+  ersatz: "sie müssten"
+- id: pl-gehen
+  art: k1
+  satz: "„Wir gehen ins Kino“, sagen die Freunde."
+  stelle: gehen
+  inf: gehen
+  person: "sie (mehrere)"
+  vergleich: "sie gehen"
+  konj: "sie gehen"
+  ablenker: ["sie gehe", "sie gingen"]
+  ersatz: "sie würden gehen"
+- id: pl-spielen
+  art: k1
+  satz: "„Wir spielen am Samstag“, sagen die Mädchen."
+  stelle: spielen
+  inf: spielen
+  person: "sie (mehrere)"
+  vergleich: "sie spielen"
+  konj: "sie spielen"
+  ablenker: ["sie spiele", "sie spielten"]
+  ersatz: "sie würden spielen"
+- id: er-kommen2
+  art: k2
+  satz: "Er kam pünktlich."
+  stelle: kam
+  inf: kommen
+  person: "er"
+  vergleich: "er kam"
+  konj: "er käme"
+  ablenker: ["er kam", "er komme"]
+  ersatz: "er käme"
+- id: er-geben2
+  art: k2
+  satz: "Er gab mir einen Tipp."
+  stelle: gab
+  inf: geben
+  person: "er"
+  vergleich: "er gab"
+  konj: "er gäbe"
+  ablenker: ["er gab", "er gebe"]
+  ersatz: "er gäbe"
+- id: pl-haben2
+  art: k2
+  satz: "Die Kinder hatten viel Zeit."
+  stelle: hatten
+  inf: haben
+  person: "sie (mehrere)"
+  vergleich: "sie hatten"
+  konj: "sie hätten"
+  ablenker: ["sie hatten", "sie haben"]
+  ersatz: "sie hätten"
+- id: ich-sein2
+  art: k2
+  satz: "Ich war im Urlaub."
+  stelle: war
+  inf: sein
+  person: "ich"
+  vergleich: "ich war"
+  konj: "ich wäre"
+  ablenker: ["ich war", "ich sei"]
+  ersatz: "ich wäre"
+- id: er-gehen2
+  art: k2
+  satz: "Tom ging früh ins Bett."
+  stelle: ging
+  inf: gehen
+  person: "er"
+  vergleich: "er ging"
+  konj: "er ginge"
+  ablenker: ["er ging", "er gehe"]
+  ersatz: "er ginge"
+- id: pl-kommen2
+  art: k2
+  satz: "Wir kamen mit dem Rad."
+  stelle: kamen
+  inf: kommen
+  person: "wir"
+  vergleich: "wir kamen"
+  konj: "wir kämen"
+  ablenker: ["wir kamen", "wir kommen"]
+  ersatz: "wir kämen"
+- id: er-koennen2
+  art: k2
+  satz: "Sie konnte gut schwimmen."
+  stelle: konnte
+  inf: können
+  person: "sie (eine Person)"
+  vergleich: "sie konnte"
+  konj: "sie könnte"
+  ablenker: ["sie konnte", "sie könne"]
+  ersatz: "sie könnte"
+- id: er-bleiben2
+  art: k2
+  satz: "Lina blieb zu Hause."
+  stelle: blieb
+  inf: bleiben
+  person: "sie (eine Person)"
+  vergleich: "sie blieb"
+  konj: "sie bliebe"
+  ablenker: ["sie blieb", "sie bleibe"]
+  ersatz: "sie bliebe"
+- id: er-spielen2
+  art: k2
+  satz: "Jonas spielte jeden Tag Gitarre."
+  stelle: spielte
+  inf: spielen
+  person: "er"
+  vergleich: "er spielte"
+  konj: "er spielte"
+  ablenker: ["er würde spielen", "er spiele"]
+  ersatz: "er würde spielen"
+- id: pl-kaufen2
+  art: k2
+  satz: "Die Eltern kauften ein Zelt."
+  stelle: kauften
+  inf: kaufen
+  person: "sie (mehrere)"
+  vergleich: "sie kauften"
+  konj: "sie kauften"
+  ablenker: ["sie würden kaufen", "sie kaufen"]
+  ersatz: "sie würden kaufen"
+- id: pl-gehen2
+  art: k2
+  satz: "Wir gingen zu Fuß."
+  stelle: gingen
+  inf: gehen
+  person: "wir"
+  vergleich: "wir gingen"
+  konj: "wir gingen"
+  ablenker: ["wir würden gehen", "wir gehen"]
+  ersatz: "wir würden gehen"
+- id: pl-bleiben2
+  art: k2
+  satz: "Wir blieben länger."
+  stelle: blieben
+  inf: bleiben
+  person: "wir"
+  vergleich: "wir blieben"
+  konj: "wir blieben"
+  ablenker: ["wir würden bleiben", "wir bleiben"]
+  ersatz: "wir würden bleiben"
+- id: er-lachen2
+  art: k2
+  satz: "Opa lachte laut."
+  stelle: lachte
+  inf: lachen
+  person: "er"
+  vergleich: "er lachte"
+  konj: "er lachte"
+  ablenker: ["er würde lachen", "er lache"]
+  ersatz: "er würde lachen"

@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Modalverben
+description: "Mit können, dürfen, müssen, sollen, wollen und möchten sagen, was möglich, erlaubt, nötig oder gewollt ist."
+competencies: [modalverben]
+scope: >-
+  Die Seite zeigt die Modalverben können, dürfen, müssen, sollen, wollen und „möchte“ (eine Form von mögen): Sie
+  stehen gebeugt in der linken Klammer, der Infinitiv am Satzende. Bedeutungen: Fähigkeit, Erlaubnis, Zwang oder
+  Notwendigkeit, Auftrag eines anderen (sollen), eigener Wunsch oder Absicht. Sie zeigen auch, wie sicher etwas ist:
+  „er muss zu Hause sein“ (fast sicher), „er kann zu Hause sein“ (möglich), „er soll zu Hause sein“ (vom Hörensagen).
+  „nicht müssen“ heißt: es ist nicht nötig. „nicht dürfen“ heißt: es ist verboten. Typischer Fehler: „muss“ und
+  „soll“ gleich behandeln.
+blocks:
+  - type: section
+    id: einstieg
+    title: Muss oder soll?
+    blocks:
+      - type: text
+        text: |
+          „Ich **muss** mein Zimmer aufräumen“ und „Ich **soll** mein Zimmer aufräumen“: Ist das dasselbe? Probier
+          zuerst: Was sagt das markierte Wort in diesem Satz?
+      - type: vue-component
+        id: modal-einstieg
+        component: Einordnen
+        props:
+          art: bedeutung
+          runde: 1
+          frage: Was drückt das markierte Wort aus?
+          kategorien: [Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag von jemand anderem, Wunsch oder Absicht]
+          saetze: { data: konjunktiv-einordnen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Auftrag von jemand anderem", seed: 1 }
+          rejected:
+            - { answer: "Fähigkeit", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Was ein Modalverb sagt
+    blocks:
+      - type: definition
+        term: Modalverb
+        explanation: Ein Verb wie können, dürfen, müssen, sollen, wollen oder mögen, das zu einem anderen Verb im Infinitiv gehört und sagt, wie es gemeint ist.
+      - type: text
+        text: |
+          Das Modalverb ist das gebeugte Verb und steht in der linken Klammer. Das andere Verb steht als Infinitiv am
+          Satzende: „Mira **kann** gut **schwimmen**.“ Die Frage ist immer: **Woher** kommt das, was das Modalverb
+          sagt?
+      - type: table
+        caption: Wer oder was steckt hinter dem Modalverb?
+        header: [Modalverb, Woher kommt es?, Beispiel]
+        rows:
+          - [können, ich habe die Fähigkeit, "Ich kann tauchen."]
+          - [dürfen, jemand erlaubt es, "Du darfst mitkommen."]
+          - [müssen, es geht nicht anders, "Ich muss niesen."]
+          - [sollen, ein anderer will es, "Ich soll Brot holen."]
+          - [wollen / möchten, ich will es selbst, "Ich will üben."]
+      - type: text
+        text: |
+          Bei „**müssen**“ zwingt die Sache selbst: Ohne Schlüssel muss ich klingeln. Bei „**sollen**“ steht hinter dem
+          Satz eine Person, die etwas von mir will. Du könntest es auch lassen.
+
+          Modalverben zeigen auch, **wie sicher** du bist:
+      - type: table
+        caption: Wie sicher ist die Aussage?
+        header: [Satz, So sicher bin ich]
+        rows:
+          - ["Er muss zu Hause sein.", "fast sicher: Ich habe gute Gründe."]
+          - ["Er kann zu Hause sein.", "nur möglich"]
+          - ["Er soll zu Hause sein.", "nur gehört: Jemand hat es mir erzählt."]
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „**Muss**“ und „**soll**“ sind nicht gleich. „nicht müssen“ heißt: Es ist nicht nötig. „nicht dürfen“
+              heißt: Es ist verboten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: nicht-muessen
+        text: "„Du musst das Fenster nicht schließen.“ Was heißt das?"
+        options:
+          - text: Du darfst das Fenster nicht schließen.
+            correct: false
+            info: "Ein Verbot sagt man mit „nicht dürfen“. Hier geht es darum, ob etwas nötig ist."
+          - text: Es ist nicht nötig, du kannst es aber tun.
+            correct: true
+            info: "„nicht müssen“ nimmt nur den Zwang weg."
+          - text: Jemand will, dass das Fenster offen bleibt.
+            correct: false
+            info: "Einen Wunsch eines anderen zeigt „sollen“, nicht „müssen“."
+        explanation: "„nicht müssen“ bedeutet: nicht nötig."
+      - type: vue-component
+        id: modal-bedeutung
+        component: Einordnen
+        props:
+          art: bedeutung
+          runde: 4
+          frage: Was drückt das markierte Wort aus?
+          kategorien: [Fähigkeit, Erlaubnis, Zwang oder Notwendigkeit, Auftrag von jemand anderem, Wunsch oder Absicht]
+          saetze: { data: konjunktiv-einordnen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Erlaubnis", seed: 7 }
+          rejected:
+            - { answer: "Fähigkeit", seed: 7 }
+      - type: vue-component
+        id: modal-sicher
+        component: Einordnen
+        props:
+          art: sicher
+          runde: 2
+          frage: Wie sicher ist sich der Sprecher?
+          kategorien: [Ich bin fast sicher, Ich halte es für möglich, Ich habe es nur gehört]
+          saetze: { data: konjunktiv-einordnen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "Ich bin fast sicher", seed: 2 }
+          rejected:
+            - { answer: "Ich halte es für möglich", seed: 2 }
+      - type: vue-component
+        id: modal-umbau
+        component: Umbau
+        props:
+          art: modal
+          runde: 3
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 5, 1, 3], seed: 3 }
+          rejected:
+            - { answer: [3, 2, 5, 1], seed: 3 }
+      - type: single-choice
+        id: soll-wirkung
+        text: "In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?"
+        options:
+          - text: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
+            correct: true
+            info: "So verspricht sie nichts, was sie nicht sicher weiß."
+          - text: Mit „soll“ befiehlt die Zeitung dem Spielplatz, zu öffnen.
+            correct: false
+            info: "Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat."
+          - text: Mit „soll“ sagt die Zeitung, dass das Öffnen ganz sicher ist.
+            correct: false
+            info: "Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“."
+        explanation: "Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht."

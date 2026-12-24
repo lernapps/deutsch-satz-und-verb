@@ -1,0 +1,292 @@
+# Kapitel Modalverben und Konjunktiv: Umbauten. art: modal, bedingung, wunsch, bitte, rede, anpassen.
+# `auch` enthält alle weiteren richtigen Reihenfolgen aus den nötigen Karten.
+- id: u1
+  art: modal
+  ausgang: "Tom räumt sein Zimmer auf."
+  auftrag: "Sag: Jemand anderes will das von Tom. Beginne mit „Tom“."
+  ziel: ["Tom", "soll", "sein Zimmer", "aufräumen"]
+  ablenker: ["muss", "räumt", "will"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u2
+  art: modal
+  ausgang: "Mira schwimmt."
+  auftrag: "Sag: Sie hat die Erlaubnis dazu. Beginne mit „Mira“."
+  ziel: ["Mira", "darf", "schwimmen"]
+  ablenker: ["kann", "muss", "schwimmt"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u3
+  art: modal
+  ausgang: "Wir bleiben heute drinnen."
+  auftrag: "Sag: Es geht nicht anders, denn es gewittert. Beginne mit „Wir“."
+  ziel: ["wir", "müssen", "heute", "drinnen", "bleiben"]
+  ablenker: ["dürfen", "wollen"]
+  auch:
+    - ["wir", "müssen", "drinnen", "heute", "bleiben"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u4
+  art: modal
+  ausgang: "Ben repariert sein Fahrrad."
+  auftrag: "Sag: Er versteht, wie man das macht. Beginne mit „Ben“."
+  ziel: ["Ben", "kann", "sein Fahrrad", "reparieren"]
+  ablenker: ["darf", "soll", "repariert"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u5
+  art: modal
+  ausgang: "Lina lernt Gitarre."
+  auftrag: "Sag: Das ist ihr eigener Plan. Beginne mit „Lina“."
+  ziel: ["Lina", "will", "Gitarre", "lernen"]
+  ablenker: ["soll", "muss", "lernt"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: u6
+  art: modal
+  ausgang: "Die Kinder gehen früh ins Bett."
+  auftrag: "Sag: Die Eltern haben das verlangt. Beginne mit „Die Kinder“."
+  ziel: ["die Kinder", "sollen", "früh", "ins Bett", "gehen"]
+  ablenker: ["dürfen", "wollen"]
+  hinweis: "Welches Modalverb passt zum Auftrag? Das gebeugte Modalverb steht an zweiter Stelle, der Infinitiv ganz am Ende."
+- id: b1
+  art: bedingung
+  ausgang: "Ich habe keine Zeit. Darum komme ich nicht."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "ich", "Zeit", "hätte,", "käme", "ich"]
+  ablenker: ["habe", "komme"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b2
+  art: bedingung
+  ausgang: "Es ist kalt. Darum gehen wir nicht baden."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "es", "warm", "wäre,", "würden", "wir", "baden", "gehen"]
+  ablenker: ["ist", "geht"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b3
+  art: bedingung
+  ausgang: "Tom ist nicht da. Darum gibt er dir das Buch nicht."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "dir", "das Buch"]
+  ablenker: ["ist", "gibt"]
+  auch:
+    - ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "das Buch", "dir"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b4
+  art: bedingung
+  ausgang: "Ich weiß die Antwort nicht. Darum melde ich mich nicht."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "ich", "die Antwort", "wüsste,", "würde", "ich", "mich", "melden"]
+  ablenker: ["weiß", "werde"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b5
+  art: bedingung
+  ausgang: "Wir haben keinen Hund. Darum gehen wir selten spazieren."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "wir", "einen Hund", "hätten,", "würden", "wir", "oft", "spazieren", "gehen"]
+  ablenker: ["haben", "geht"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: b6
+  art: bedingung
+  ausgang: "Lina kann nicht tanzen. Darum macht sie nicht mit."
+  auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
+  ziel: ["wenn", "Lina", "tanzen", "könnte,", "würde", "sie", "mitmachen"]
+  ablenker: ["kann", "wird"]
+  hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
+- id: w1
+  art: wunsch
+  ausgang: "Ich habe keine Ferien."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["hätte", "ich", "doch", "Ferien"]
+  ablenker: ["habe", "hatte", "wenn"]
+  auch:
+    - ["hätte", "doch", "ich", "Ferien"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w2
+  art: wunsch
+  ausgang: "Es ist nicht Freitag."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["wäre", "es", "doch", "Freitag"]
+  ablenker: ["ist", "war", "wenn"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w3
+  art: wunsch
+  ausgang: "Ich kann nicht fliegen."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["könnte", "ich", "doch", "fliegen"]
+  ablenker: ["kann", "konnte", "wenn"]
+  auch:
+    - ["könnte", "doch", "ich", "fliegen"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w4
+  art: wunsch
+  ausgang: "Du kommst nicht mit."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["kämst", "du", "doch", "mit"]
+  ablenker: ["kommst", "kamst", "wenn"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w5
+  art: wunsch
+  ausgang: "Wir wissen das Ergebnis nicht."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["wüssten", "wir", "doch", "das Ergebnis"]
+  ablenker: ["wissen", "wussten", "wenn"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: w6
+  art: wunsch
+  ausgang: "Oma wohnt nicht näher."
+  auftrag: "Mach daraus einen Wunsch, ohne „wenn“."
+  ziel: ["würde", "Oma", "doch", "näher", "wohnen"]
+  ablenker: ["wird", "wurde", "wenn"]
+  auch:
+    - ["würde", "doch", "Oma", "näher", "wohnen"]
+  ende: "!"
+  hinweis: "Ein Wunsch ohne „wenn“ beginnt mit dem Verb im Konjunktiv II. Danach folgen Subjekt und „doch“."
+- id: h1
+  art: bitte
+  ausgang: "Mach das Fenster zu."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["könntest", "du", "das Fenster", "zumachen"]
+  ablenker: ["kannst", "mach"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h2
+  art: bitte
+  ausgang: "Helft mir beim Tragen."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würdet", "ihr", "mir", "beim Tragen", "helfen"]
+  ablenker: ["werdet", "helft"]
+  auch:
+    - ["würdet", "ihr", "beim Tragen", "mir", "helfen"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h3
+  art: bitte
+  ausgang: "Gib mir deinen Stift."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["könntest", "du", "mir", "deinen Stift", "geben"]
+  ablenker: ["kannst", "gib"]
+  auch:
+    - ["könntest", "du", "deinen Stift", "mir", "geben"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h4
+  art: bitte
+  ausgang: "Zeigen Sie mir den Weg."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würden", "Sie", "mir", "den Weg", "zeigen"]
+  ablenker: ["werden", "zeigt"]
+  auch:
+    - ["würden", "Sie", "den Weg", "mir", "zeigen"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h5
+  art: bitte
+  ausgang: "Warte kurz auf mich."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["würdest", "du", "kurz", "auf mich", "warten"]
+  ablenker: ["wirst", "warte"]
+  auch:
+    - ["würdest", "du", "auf mich", "kurz", "warten"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: h6
+  art: bitte
+  ausgang: "Leih mir bitte dein Buch."
+  auftrag: "Mach daraus eine höfliche Bitte im Konjunktiv II."
+  ziel: ["dürfte", "ich", "bitte", "dein Buch", "ausleihen"]
+  ablenker: ["darf", "leih"]
+  auch:
+    - ["dürfte", "ich", "dein Buch", "bitte", "ausleihen"]
+  ende: "?"
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+- id: r1
+  art: rede
+  ausgang: "„Ich habe Hunger“, sagt Tom."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Tom sagt, er“."
+  ziel: ["Tom", "sagt,", "er", "habe", "Hunger"]
+  ablenker: ["ich", "hat"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: r2
+  art: rede
+  ausgang: "„Ich bin krank“, sagt Emma."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Emma sagt, sie“."
+  ziel: ["Emma", "sagt,", "sie", "sei", "krank"]
+  ablenker: ["ich", "ist"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: r3
+  art: rede
+  ausgang: "„Ich komme später“, sagt Jonas."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Jonas sagt, er“."
+  ziel: ["Jonas", "sagt,", "er", "komme", "später"]
+  ablenker: ["ich", "kommt"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: r4
+  art: rede
+  ausgang: "„Ich kann gut kochen“, sagt Lina."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Lina sagt, sie“."
+  ziel: ["Lina", "sagt,", "sie", "könne", "gut", "kochen"]
+  ablenker: ["ich", "kann"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: r5
+  art: rede
+  ausgang: "„Ich fahre gern Rad“, sagt Onur."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Onur sagt, er“."
+  ziel: ["Onur", "sagt,", "er", "fahre", "gern", "Rad"]
+  ablenker: ["ich", "fährt"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: r6
+  art: rede
+  ausgang: "„Ich weiß den Weg“, sagt Sofia."
+  auftrag: "Gib die Rede indirekt wieder. Beginne mit „Sofia sagt, sie“."
+  ziel: ["Sofia", "sagt,", "sie", "wisse", "den Weg"]
+  ablenker: ["ich", "weiß"]
+  hinweis: "Nach „sagt,“ kommt die Person, dann das Verb im Konjunktiv I. Such die Form, die nicht wie der Indikativ aussieht, und pass das Pronomen an."
+- id: a1
+  art: anpassen
+  ausgang: "„Wir haben heute keine Zeit“, sagten die Nachbarn."
+  auftrag: "Später erzählst du davon. Beginne mit „Die Nachbarn sagten, sie“."
+  ziel: ["die Nachbarn", "sagten,", "sie", "hätten", "an diesem Tag", "keine Zeit"]
+  ablenker: ["wir", "haben", "heute"]
+  auch:
+    - ["die Nachbarn", "sagten,", "sie", "hätten", "keine Zeit", "an diesem Tag"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a2
+  art: anpassen
+  ausgang: "„Ich helfe dir morgen“, sagte Ben zu mir."
+  auftrag: "Später erzählst du davon. Beginne mit „Ben sagte, er“."
+  ziel: ["Ben", "sagte,", "er", "helfe", "mir", "am nächsten Tag"]
+  ablenker: ["ich", "dir", "morgen"]
+  auch:
+    - ["Ben", "sagte,", "er", "helfe", "am nächsten Tag", "mir"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a3
+  art: anpassen
+  ausgang: "„Wir bleiben hier“, sagten die Gäste."
+  auftrag: "Später erzählst du davon. Beginne mit „Die Gäste sagten, sie“."
+  ziel: ["die Gäste", "sagten,", "sie", "würden", "dort", "bleiben"]
+  ablenker: ["wir", "bleiben,", "hier"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a4
+  art: anpassen
+  ausgang: "„Mein Fahrrad ist kaputt“, sagte Mira."
+  auftrag: "Später erzählst du davon. Beginne mit „Mira sagte, ihr Fahrrad“."
+  ziel: ["Mira", "sagte,", "ihr Fahrrad", "sei", "kaputt"]
+  ablenker: ["mein Fahrrad", "ist"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a5
+  art: anpassen
+  ausgang: "„Wir müssen heute üben“, sagten die Jungen."
+  auftrag: "Später erzählst du davon. Beginne mit „Die Jungen sagten, sie“."
+  ziel: ["die Jungen", "sagten,", "sie", "müssten", "an diesem Tag", "üben"]
+  ablenker: ["wir", "müssen", "heute"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
+- id: a6
+  art: anpassen
+  ausgang: "„Ich war gestern krank“, sagte Ole."
+  auftrag: "Später erzählst du davon. Beginne mit „Ole sagte, er“."
+  ziel: ["Ole", "sagte,", "er", "sei", "am Tag davor", "krank", "gewesen"]
+  ablenker: ["ich", "war", "gestern"]
+  auch:
+    - ["Ole", "sagte,", "er", "sei", "krank", "gewesen", "am Tag davor"]
+  hinweis: "Wer spricht jetzt über wen? Pass Pronomen und Zeit an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
