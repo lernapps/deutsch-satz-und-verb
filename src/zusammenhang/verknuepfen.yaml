@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze verknüpfen
+description: "Verknüpfungswörter wählen, die zur Beziehung passen, und das Verb an die richtige Stelle setzen."
+competencies: [textzusammenhang]
+scope: >-
+  Die Seite zeigt Verknüpfungswörter: Verbindungsadverbien (deshalb, darum, trotzdem, außerdem, dagegen, vorher,
+  danach) stehen meist im Vorfeld, danach folgt sofort das gebeugte Verb. Nebenordnende Konjunktionen (und, oder, aber,
+  denn, sondern) verbinden Hauptsätze, unterordnende (weil, obwohl, damit, bevor, während, sobald, sodass, seit)
+  leiten Nebensätze mit dem Verb am Ende ein. Beispiel: „Es regnet. Deshalb bleiben wir drin.“ Typische Fehler:
+  „trotzdem“ für einen Grund; „Deshalb wir bleiben drin“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das passende Wort
+    blocks:
+      - type: text
+        text: |
+          Wie hängen zwei Sätze zusammen? Ein **Verknüpfungswort** sagt es: Grund, Folge, Gegensatz oder Reihenfolge.
+          Probier zuerst: Welches Wort passt in die Lücke?
+      - type: vue-component
+        id: wahl-einstieg
+        component: Textfaden
+        props:
+          modus: wahl
+          art: adverb
+          runde: 1
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "Trotzdem", seed: 1 }
+          rejected:
+            - { answer: "Vorher", seed: 1 }
+  - type: section
+    id: erklaerung
+    title: Welches Wort für welche Beziehung?
+    blocks:
+      - type: text
+        text: |
+          Lies die Sätze davor und danach. Frag: Was hat der zweite mit dem ersten zu tun?
+      - type: table
+        caption: Welche Beziehung nennt welches Wort?
+        header: [Beziehung, im Vorfeld eines Hauptsatzes, als Konjunktion]
+        rows:
+          - [Grund, "–", "weil, denn"]
+          - [Folge, "deshalb, darum", sodass]
+          - [Gegensatz, "trotzdem, dagegen", "obwohl, aber"]
+          - [Zweck (Ziel), "–", damit]
+          - [Zeit, "vorher, danach", "bevor, während, sobald, seit"]
+          - [Zusatz, außerdem, und]
+          - [Wahl oder Ersatz, "–", "oder, sondern"]
+      - type: text
+        text: |
+          **Gleiche Gedanken, drei Bauweisen:**
+
+          - Verbindungsadverb: „Mia ist krank. **Deshalb bleibt** sie zu Hause.“ Das Adverb steht im Vorfeld (vor dem
+            gebeugten Verb), dann folgt sofort das Verb.
+          - Nebenordnende Konjunktion: „Mia bleibt zu Hause, **denn** sie **ist** krank.“ Nach „denn“ bleibt der Satz
+            ein Hauptsatz.
+          - Unterordnende Konjunktion: „Mia bleibt zu Hause, **weil** sie krank **ist**.“ Das Verb steht am Ende.
+
+          **„trotzdem“ ist kein Grund:** „Es regnet. Trotzdem spielen wir.“ Der Regen spricht gegen das Spielen. Mit
+          „deshalb“ würde er zum Grund fürs Spielen.
+  - type: section
+    id: merke
+    title: Worauf du achten musst
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nach „deshalb“, „trotzdem“ oder „außerdem“ am Satzanfang kommt das gebeugte Verb: „Deshalb **bleibt**
+              sie zu Hause.“ Nicht „Deshalb sie bleibt“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: trotzdem-oder-deshalb
+        text: "Was ändert sich für den Leser, wenn aus „Er hat kaum geübt. Deshalb gewinnt er.“ „Er hat kaum geübt. Trotzdem gewinnt er.“ wird?"
+        options:
+          - text: Das Gewinnen wird überraschend, weil man es nicht erwartet.
+            correct: true
+            info: "„trotzdem“ stellt das Gewinnen gegen die Erwartung."
+          - text: Das Üben wird zum Grund für das Gewinnen.
+            correct: false
+            info: "Einen Grund nennt „trotzdem“ nicht."
+          - text: Das Gewinnen passiert erst viel später.
+            correct: false
+            info: "„trotzdem“ sagt nichts über die Zeit."
+        explanation: "„trotzdem“ zeigt einen Gegensatz zur Erwartung."
+      - type: vue-component
+        id: wahl-adverb
+        component: Textfaden
+        props:
+          modus: wahl
+          art: adverb
+          runde: 2
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "Außerdem", seed: 1 }
+          rejected:
+            - { answer: "Vorher", seed: 1 }
+      - type: vue-component
+        id: wahl-konjunktion
+        component: Textfaden
+        props:
+          modus: wahl
+          art: konjunktion
+          runde: 3
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "oder", seed: 1 }
+          rejected:
+            - { answer: "aber", seed: 1 }
+      - type: vue-component
+        id: wahl-subjunktion
+        component: Textfaden
+        props:
+          modus: wahl
+          art: subjunktion
+          runde: 4
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "obwohl", seed: 1 }
+          rejected:
+            - { answer: "damit", seed: 1 }
+      - type: single-choice
+        id: weil-denn
+        text: "Du willst „Jan lacht. Der Witz war gut.“ mit einem Grund verbinden. Welcher Satz ist richtig gebaut?"
+        options:
+          - text: Jan lacht, weil der Witz war gut.
+            correct: false
+            info: "Nach „weil“ steht das gebeugte Verb am Ende."
+          - text: Jan lacht, denn der Witz war gut.
+            correct: true
+            info: "„denn“ lässt das Verb an zweiter Stelle."
+          - text: Jan lacht, denn der Witz gut war.
+            correct: false
+            info: "Nach „denn“ kommt ein Hauptsatz."
+        explanation: "„denn“ verbindet zwei Hauptsätze, „weil“ leitet einen Nebensatz ein."
+      - type: vue-component
+        id: wahl-stellung
+        component: Textfaden
+        props:
+          modus: wahl
+          art: stellung
+          runde: 5
+          aufgaben: { data: zusammenhang }
+          texte: { data: zusammenhang-meldungen }
+        examples:
+          accepted:
+            - { answer: "das Bad ist geschlossen", seed: 1 }
+          rejected:
+            - { answer: "geschlossen das Bad ist", seed: 1 }
+      - type: vue-component
+        id: saetze-verbinden
+        component: Umbau
+        props:
+          art: verbinden
+          runde: 1
+          saetze: { data: zusammenhang-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 2, 5, 3, 1], seed: 1 }
+          rejected:
+            - { answer: [1, 0, 2, 5, 3], seed: 1 }

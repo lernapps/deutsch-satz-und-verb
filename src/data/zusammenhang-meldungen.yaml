@@ -1,0 +1,36 @@
+# Texte der Komponente Textfaden (Kapitel Textzusammenhang). tf.w.<wort>: Meldung, wenn dieses Wort falsch gewählt ist.
+- { id: tf.auftrag.bezug, text: "Worauf bezieht sich das markierte Wort „{wort}“? Tippe das Bezugswort im Text an." }
+- { id: tf.auftrag.wahl, text: Was passt in die Lücke? }
+- { id: tf.name.text, text: Text zum Antippen }
+- { id: tf.name.angebote, text: Angebote }
+- { id: tf.unanswered.bezug, text: Tippe zuerst ein Wort im Text an. }
+- { id: tf.unanswered.wahl, text: Wähle zuerst ein Angebot. }
+- { id: tf.loesung, text: "{loesung}" }
+- { id: tf.r.bezug, text: "Setz „{getippt}“ für „{wort}“ ein. Passen Genus, Numerus und Sinn?" }
+- {
+    id: tf.r.kein-nomen,
+    text: "„{getippt}“ ist kein Nomen und kein Name. „{wort}“ steht für ein Nomen oder einen Namen.",
+  }
+- { id: tf.w.deshalb, text: "„deshalb“ sagt: Jetzt kommt die Folge aus dem Satz davor." }
+- { id: tf.w.darum, text: "„darum“ sagt: Jetzt kommt die Folge aus dem Satz davor." }
+- {
+    id: tf.w.trotzdem,
+    text: "„trotzdem“ nennt keinen Grund und keine Folge: Es passiert etwas, das man nicht erwartet.",
+  }
+- { id: tf.w.außerdem, text: "„außerdem“ fügt nur noch etwas Ähnliches hinzu." }
+- { id: tf.w.dagegen, text: "„dagegen“ stellt zwei Dinge gegenüber, die verschieden sind." }
+- { id: tf.w.vorher, text: "„vorher“ sagt: Das Folgende passiert früher als das davor." }
+- { id: tf.w.danach, text: "„danach“ sagt nur, dass etwas später passiert." }
+- { id: tf.w.denn, text: "„denn“ nennt einen Grund." }
+- { id: tf.w.aber, text: "„aber“ setzt etwas dagegen." }
+- { id: tf.w.und, text: "„und“ reiht nur etwas an." }
+- { id: tf.w.oder, text: "„oder“ bietet eine Wahl an." }
+- { id: tf.w.sondern, text: "„sondern“ ersetzt etwas, das vorher verneint wurde." }
+- { id: tf.w.weil, text: "„weil“ nennt einen Grund." }
+- { id: tf.w.obwohl, text: "„obwohl“ nennt etwas, das eigentlich dagegen spricht." }
+- { id: tf.w.damit, text: "„damit“ nennt ein Ziel oder einen Zweck." }
+- { id: tf.w.bevor, text: "„bevor“ sagt: Das im Nebensatz passiert erst danach." }
+- { id: tf.w.während, text: "„während“ sagt: Zwei Dinge passieren zur selben Zeit." }
+- { id: tf.w.sobald, text: "„sobald“ sagt: Gleich wenn das eine eintritt, passiert das andere." }
+- { id: tf.w.sodass, text: "„sodass“ nennt eine Folge." }
+- { id: tf.w.seit, text: "„seit“ nennt den Beginn einer Zeit, die bis jetzt dauert." }

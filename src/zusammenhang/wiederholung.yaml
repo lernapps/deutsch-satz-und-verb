@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Pronomen erkennen und Konjunktionen unterscheiden."
+recap: [deutsch/pronomen, deutsch/konjunktionen]
+scope: >-
+  Die Wiederholungsseite frischt auf: Pronomen stehen für ein Nomen oder begleiten es (er, sie, sein, dieser, der als
+  Relativpronomen). Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze, unterordnende
+  (weil, obwohl, damit) leiten einen Nebensatz mit dem gebeugten Verb am Ende ein.
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel brauchst du zwei Dinge aus „Wortarten“.
+
+      **Ich kann Personal-, Possessiv-, Demonstrativ- und Relativpronomen unterscheiden.** Ein **Pronomen** steht für
+      ein Nomen oder begleitet es: „er“ (Personalpronomen), „ihr“ Zimmer (Possessivpronomen, zeigt, wem etwas
+      gehört), „diese“ (Demonstrativpronomen, zeigt auf etwas), „der Hund, **der** bellt“ (Relativpronomen).
+
+      **Ich kann nebenordnende und unterordnende Konjunktionen unterscheiden und Sätze damit verbinden.**
+      Eine **Konjunktion** verbindet Sätze. **Nebenordnend** („und“, „oder“, „aber“, „denn“, „sondern“): Zwei
+      Hauptsätze stehen nebeneinander. **Unterordnend** („weil“, „obwohl“, „damit“): Es folgt ein Nebensatz, und
+      sein gebeugtes Verb (es richtet sich nach dem Subjekt) steht am Ende.
+  - type: single-choice
+    id: pronomen-erkennen
+    text: "Welches Wort ist in „Sein Rad steht im Hof.“ ein Pronomen?"
+    options:
+      - text: Sein
+        correct: true
+        info: "„Sein“ zeigt, wem das Rad gehört. Es ist ein Possessivpronomen."
+      - text: Rad
+        correct: false
+        info: "„Rad“ ist ein Nomen. Ein Pronomen steht für ein Nomen oder begleitet es."
+      - text: Hof
+        correct: false
+        info: "„Hof“ ist ein Nomen mit Artikel davor („im“ = „in dem“)."
+    explanation: Ein Possessivpronomen begleitet ein Nomen und zeigt, wem es gehört.
+  - type: single-choice
+    id: konjunktion-art
+    text: "In welchem Satz verbindet die Konjunktion zwei Hauptsätze?"
+    options:
+      - text: Ich bleibe hier, weil ich warte.
+        correct: false
+        info: "Schau, wo „warte“ steht: am Ende. Das ist ein Nebensatz."
+      - text: Ich bleibe hier, denn ich warte.
+        correct: true
+        info: "Nach „denn“ steht „warte“ an zweiter Stelle: ein Hauptsatz."
+      - text: Ich bleibe hier, obwohl ich friere.
+        correct: false
+        info: "Schau, wo „friere“ steht: am Ende. Das ist ein Nebensatz."
+    explanation: "„denn“ ist nebenordnend. „weil“ und „obwohl“ sind unterordnend."

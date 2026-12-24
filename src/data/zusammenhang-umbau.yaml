@@ -1,0 +1,115 @@
+# Umbau (Kapitel Textzusammenhang): unklaren Bezug klären, Sätze mit „deshalb“/„trotzdem“ verbinden. Jede Reihenfolge von Hand geprüft.
+- id: u1
+  art: unklar
+  ausgang: "Lina trifft Sara im Park. Sie hat einen neuen Hund."
+  auftrag: "Gemeint ist die Person, die im Park getroffen wird. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["Sara", "hat", "einen neuen Hund"]
+  ablenker: ["sie", "Lina"]
+  auch:
+    - ["einen neuen Hund", "hat", "Sara"]
+  hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
+- id: u2
+  art: unklar
+  ausgang: "Der Vater ruft den Onkel an. Er ist gerade in Köln."
+  auftrag: "Gemeint ist, wer angerufen wird. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["der Onkel", "ist", "gerade in Köln"]
+  ablenker: ["er", "der Vater"]
+  auch:
+    - ["gerade in Köln", "ist", "der Onkel"]
+  hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
+- id: u3
+  art: unklar
+  ausgang: "Der Hund jagt den Briefträger. Er hat große Angst."
+  auftrag: "Gemeint ist, wer gejagt wird. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["der Briefträger", "hat", "große Angst"]
+  ablenker: ["er", "der Hund"]
+  auch:
+    - ["große Angst", "hat", "der Briefträger"]
+  hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
+- id: u4
+  art: unklar
+  ausgang: "Die Trainerin lobt die Torhüterin. Sie hat heute gut gehalten."
+  auftrag: "Gemeint ist, wer gelobt wird. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["die Torhüterin", "hat", "heute gut gehalten"]
+  ablenker: ["sie", "die Trainerin"]
+  auch:
+    - ["heute gut gehalten", "hat", "die Torhüterin"]
+  hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
+- id: u5
+  art: unklar
+  ausgang: "Ben legt das Buch neben das Tablet. Es ist ganz neu."
+  auftrag: "Gemeint ist das, was schon dalag. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["das Tablet", "ist", "ganz neu"]
+  ablenker: ["es", "das Buch"]
+  auch:
+    - ["ganz neu", "ist", "das Tablet"]
+  hinweis: "Wer ist gemeint? Nimm statt „es“ die Karte, die nur eine Deutung zulässt."
+- id: u6
+  art: unklar
+  ausgang: "Mia backt mit ihrer Mutter Kuchen. Sie nascht vom Teig."
+  auftrag: "Gemeint ist die Person, die mit Mia backt. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["die Mutter", "nascht", "vom Teig"]
+  ablenker: ["sie", "Mia"]
+  auch:
+    - ["vom Teig", "nascht", "die Mutter"]
+  hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt."
+- id: u7
+  art: unklar
+  ausgang: "Tim erzählt Ole einen Witz. Dann lacht er laut."
+  auftrag: "Gemeint ist, wer den Witz hört. Bau den zweiten Satz so, dass das klar ist."
+  ziel: ["dann", "lacht", "Ole"]
+  ablenker: ["er", "Tim"]
+  auch:
+    - ["Ole", "lacht", "dann"]
+  hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt."
+- id: j1
+  art: verbinden
+  ausgang: "Es ist kalt. Ben setzt eine Mütze auf."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["deshalb", "setzt", "Ben", "eine Mütze", "auf"]
+  ablenker: ["trotzdem"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j2
+  art: verbinden
+  ausgang: "Es regnet. Lea geht ohne Schirm los."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["trotzdem", "geht", "Lea", "ohne Schirm", "los"]
+  ablenker: ["deshalb"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j3
+  art: verbinden
+  ausgang: "Ali hat lange geübt. Er spielt das Lied ohne Fehler."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["deshalb", "spielt", "er", "das Lied", "ohne Fehler"]
+  ablenker: ["trotzdem"]
+  auch:
+    - ["deshalb", "spielt", "er", "ohne Fehler", "das Lied"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j4
+  art: verbinden
+  ausgang: "Der Bus ist weg. Wir laufen zur Schule."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["deshalb", "laufen", "wir", "zur Schule"]
+  ablenker: ["trotzdem"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j5
+  art: verbinden
+  ausgang: "Emma ist sehr müde. Sie liest noch ein Kapitel."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["trotzdem", "liest", "sie", "noch ein Kapitel"]
+  ablenker: ["deshalb"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j6
+  art: verbinden
+  ausgang: "Die Suppe ist heiß. Paul wartet noch kurz."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["deshalb", "wartet", "Paul", "noch kurz"]
+  ablenker: ["trotzdem"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
+- id: j7
+  art: verbinden
+  ausgang: "Nico hat wenig Zeit. Er hilft seinem Nachbarn."
+  auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort."
+  ziel: ["trotzdem", "hilft", "er", "seinem Nachbarn"]
+  ablenker: ["deshalb"]
+  hinweis: "Ist der zweite Satz die erwartete Folge oder kommt er unerwartet? Und was steht direkt nach dem ersten Wort?"
