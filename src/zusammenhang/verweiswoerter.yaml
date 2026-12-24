@@ -41,7 +41,7 @@ blocks:
         explanation: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
       - type: definition
         term: Bezugswort
-        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal nicht im ersten, sondern in einem späteren Satz.
+        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal mehrere Sätze vorher.
       - type: text
         text: |
           **Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches

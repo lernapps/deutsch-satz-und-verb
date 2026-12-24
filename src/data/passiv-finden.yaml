@@ -101,7 +101,7 @@
       },
     ]
 - id: "chor"
-  teile: ["Der Chor", "wird", "bald", "auftreten.", "Die Lieder", "haben", "allen", "gefallen."]
+  teile: ["Der Chor", "wird", "bald", "auftreten.", "Die Zuschauer", "haben", "geklatscht."]
   gesucht: []
   auftrag: "Tippe alle Verbteile an, die zu einem Passiv gehören."
   hinweis: "Such jede Form von „werden“, „haben“ und „sein“ und dann das Wort am Ende dieses Satzes. Tut das Subjekt selbst etwas, oder geschieht etwas mit ihm?"
@@ -120,8 +120,8 @@
         "meldung": "„haben“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
       },
       {
-        "teil": 7,
-        "meldung": "„gefallen“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
+        "teil": 6,
+        "meldung": "„geklatscht“ gehört zu einem Satz, in dem das Subjekt selbst etwas getan hat. Schau auf das Hilfsverb.",
       },
     ]
 - id: "garten"

@@ -70,6 +70,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "Tom", "da", "wäre,", "gäbe", "er", "dir", "das Buch"]
   ablenker: ["ist", "gibt"]
+  auch: [["wenn", "er", "da", "wäre,", "gäbe", "Tom", "dir", "das Buch"]]
   klammer: ["wäre", "gäbe"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b4
@@ -213,7 +214,7 @@
     - ["dürfte", "ich", "dein Buch", "bitte", "ausleihen"]
   ende: "?"
   klammer: ["dürfte", "ausleihen"]
-  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die angesprochene Person, der Infinitiv am Ende."
+  hinweis: "Eine höfliche Bitte ist eine Frage: Zuerst das Verb im Konjunktiv II, dann die Person, die fragt, der Infinitiv am Ende."
 - id: r1
   art: rede
   ausgang: "„Ich habe Hunger“, sagt Tom."
@@ -320,7 +321,10 @@
   ziel: ["Ole", "sagte,", "er", "sei", "am Tag davor", "krank", "gewesen"]
   ablenker: ["ich", "war", "habe", "gestern"]
   auch:
-    - ["Ole", "sagte,", "er", "sei", "krank", "gewesen", "am Tag davor"]
+    [
+      ["Ole", "sagte,", "er", "sei", "krank", "gewesen", "am Tag davor"],
+      ["Ole", "sagte,", "er", "sei", "krank", "am Tag davor", "gewesen"],
+    ]
   klammer: ["sagte", "sei", "gewesen"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 - id: u7
@@ -379,6 +383,7 @@
   auftrag: "Stell dir das Gegenteil für damals vor: pünktlich statt zu spät. Beginne mit „wenn“."
   ziel: ["wenn", "Lina", "den Wecker", "gehört", "hätte,", "wäre", "sie", "pünktlich", "gekommen"]
   ablenker: ["hat", "ist", "würde"]
+  auch: [["wenn", "sie", "den Wecker", "gehört", "hätte,", "wäre", "Lina", "pünktlich", "gekommen"]]
   klammer: ["gehört", "hätte", "wäre", "gekommen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b8
@@ -413,6 +418,7 @@
   auftrag: "Stell dir das Gegenteil vor. Beginne mit „wenn“."
   ziel: ["wenn", "Oma", "einen Garten", "hätte,", "würde", "sie", "Blumen", "pflanzen"]
   ablenker: ["hat", "habe"]
+  auch: [["wenn", "sie", "einen Garten", "hätte,", "würde", "Oma", "Blumen", "pflanzen"]]
   klammer: ["hätte", "würde", "pflanzen"]
   hinweis: "Beginne mit „wenn“. Beide Verben stehen im Konjunktiv II. Im Nebensatz steht das Verb am Ende, danach kommt sofort das Verb des Hauptsatzes."
 - id: b12
@@ -594,7 +600,7 @@
   ziel: ["Pia", "sagt,", "sie", "habe", "Zeit"]
   ablenker: ["ich", "hat", "hätte"]
   klammer: ["sagt", "habe"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs1
   art: rede-start
   ausgang: "„Ich bin hungrig“, sagt Ali."
@@ -602,7 +608,7 @@
   ziel: ["Ali", "sagt,", "er", "sei", "hungrig"]
   ablenker: ["ich", "ist", "wäre"]
   klammer: ["sagt", "sei"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs2
   art: rede-start
   ausgang: "„Ich mag Tee“, sagt Nora."
@@ -610,7 +616,7 @@
   ziel: ["Nora", "sagt,", "sie", "möge", "Tee"]
   ablenker: ["ich", "mag", "möchte"]
   klammer: ["sagt", "möge"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs3
   art: rede-start
   ausgang: "„Ich gehe jetzt“, sagt Paul."
@@ -618,7 +624,7 @@
   ziel: ["Paul", "sagt,", "er", "gehe", "jetzt"]
   ablenker: ["ich", "geht", "ginge"]
   klammer: ["sagt", "gehe"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs4
   art: rede-start
   ausgang: "„Ich weiß nichts“, sagt Emma."
@@ -626,7 +632,7 @@
   ziel: ["Emma", "sagt,", "sie", "wisse", "nichts"]
   ablenker: ["ich", "weiß", "wüsste"]
   klammer: ["sagt", "wisse"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs5
   art: rede-start
   ausgang: "„Ich kann schwimmen“, sagt Emil."
@@ -634,7 +640,7 @@
   ziel: ["Emil", "sagt,", "er", "könne", "schwimmen"]
   ablenker: ["ich", "kann", "könnte"]
   klammer: ["sagt", "könne", "schwimmen"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs6
   art: rede-start
   ausgang: "„Ich muss üben“, sagt Lina."
@@ -642,7 +648,7 @@
   ziel: ["Lina", "sagt,", "sie", "müsse", "üben"]
   ablenker: ["ich", "muss", "müsste"]
   klammer: ["sagt", "müsse", "üben"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs7
   art: rede-start
   ausgang: "„Ich komme mit“, sagt Ole."
@@ -650,7 +656,7 @@
   ziel: ["Ole", "sagt,", "er", "komme", "mit"]
   ablenker: ["ich", "kommt", "käme"]
   klammer: ["sagt", "komme"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs8
   art: rede-start
   ausgang: "„Ich schlafe schlecht“, sagt Sofia."
@@ -658,7 +664,7 @@
   ziel: ["Sofia", "sagt,", "sie", "schlafe", "schlecht"]
   ablenker: ["ich", "schläft", "schliefe"]
   klammer: ["sagt", "schlafe"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs9
   art: rede-start
   ausgang: "„Ich lerne Polnisch“, sagt Jonas."
@@ -666,7 +672,7 @@
   ziel: ["Jonas", "sagt,", "er", "lerne", "Polnisch"]
   ablenker: ["ich", "lernt", "lernte"]
   klammer: ["sagt", "lerne"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs10
   art: rede-start
   ausgang: "„Ich tanze gern“, sagt Mira."
@@ -674,7 +680,7 @@
   ziel: ["Mira", "sagt,", "sie", "tanze", "gern"]
   ablenker: ["ich", "tanzt", "tanzte"]
   klammer: ["sagt", "tanze"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: rs11
   art: rede-start
   ausgang: "„Ich gebe nicht auf“, sagt Tom."
@@ -682,7 +688,7 @@
   ziel: ["Tom", "sagt,", "er", "gebe", "nicht", "auf"]
   ablenker: ["ich", "gibt", "gäbe"]
   klammer: ["sagt", "gebe", "auf"]
-  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb im Konjunktiv I. Sieht der Konjunktiv I nicht anders aus als der Indikativ, nimm die Ersatzform."
+  hinweis: "Nach „sagt,“ kommt, um wen es geht, dann das Verb in der besonderen Form für die indirekte Rede, zum Beispiel „er fahre“ statt „er fährt“."
 - id: a7
   art: anpassen
   ausgang: "„Ich habe hier gewartet“, sagte Pia."

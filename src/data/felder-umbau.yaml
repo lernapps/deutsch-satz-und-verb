@@ -2,7 +2,7 @@
 # `auch`: jede Karte darf ins Vorfeld, die übrigen in jeder Reihenfolge ins Mittelfeld.
 - id: sofia
   ausgang: "Heute Sofia tanzt im Garten."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Sofia", "tanzt", "heute", "im Garten"]
   ablenker: []
   auch:
@@ -15,7 +15,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: ben
   ausgang: "Am Morgen Ben joggt im Park."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Ben", "joggt", "am Morgen", "im Park"]
   ablenker: []
   auch:
@@ -28,7 +28,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: oma
   ausgang: "Auf dem Sofa Oma schläft am Abend."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Oma", "schläft", "am Abend", "auf dem Sofa"]
   ablenker: []
   auch:
@@ -41,7 +41,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: mia
   ausgang: "Am Montag in der Halle turnt Mia."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Mia", "turnt", "am Montag", "in der Halle"]
   ablenker: []
   auch:
@@ -54,7 +54,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: paul
   ausgang: "Im Flur Paul übt jeden Tag."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Paul", "übt", "jeden Tag", "im Flur"]
   ablenker: []
   auch:
@@ -67,7 +67,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: zug
   ausgang: "Heute der Zug hält am Bahnhof."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["der Zug", "hält", "heute", "am Bahnhof"]
   ablenker: []
   auch:
@@ -80,7 +80,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: suppe
   ausgang: "Am Abend Jonas will eine Suppe kochen."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Jonas", "will", "am Abend", "eine Suppe", "kochen"]
   ablenker: []
   auch:
@@ -93,7 +93,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: opa
   ausgang: "Nach der Schule Lina ruft ihren Opa an."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Lina", "ruft", "nach der Schule", "ihren Opa", "an"]
   ablenker: []
   auch:
@@ -106,7 +106,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: buch
   ausgang: "Im Bett Emma hat ein Buch gelesen."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Emma", "hat", "im Bett", "ein Buch", "gelesen"]
   ablenker: []
   auch:
@@ -119,7 +119,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: zimmer
   ausgang: "Am Samstag Tom muss sein Zimmer aufräumen."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Tom", "muss", "am Samstag", "sein Zimmer", "aufräumen"]
   ablenker: []
   auch:
@@ -132,7 +132,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: rad
   ausgang: "Am Nachmittag Noah hat sein Rad geputzt."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Noah", "hat", "am Nachmittag", "sein Rad", "geputzt"]
   ablenker: []
   auch:
@@ -145,7 +145,7 @@
   hinweis: "Lies den falschen Satz: Wie viele Satzglieder stehen vor dem gebeugten Verb?"
 - id: apfel
   ausgang: "In der Pause Ali isst einen Apfel."
-  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht."
+  auftrag: "So ist der Satz falsch gebaut. Leg die Karten so, dass ein richtiger Aussagesatz entsteht. Beginne nicht mit einem Verbteil."
   ziel: ["Ali", "isst", "in der Pause", "einen Apfel"]
   ablenker: []
   auch:

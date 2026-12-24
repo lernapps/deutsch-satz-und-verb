@@ -675,7 +675,10 @@
 - { id: um.vorrat, text: Karten }
 - { id: um.komma, text: "Komma ," }
 - { id: um.komma-hinweis, text: "Setz auch das Komma: Es ist eine eigene Karte." }
-- { id: um.komma-fehlt, text: "Die Wörter stehen richtig. Ein Komma fehlt oder steht falsch: Wo endet ein Teilsatz?" }
+- {
+    id: um.komma-fehlt,
+    text: "Die Wörter stehen richtig. Ein Komma fehlt oder steht falsch: Wo endet ein Teilsatz oder eine Gruppe?",
+  }
 - { id: um.r.ablenker, text: "„{karte}“ brauchst du in diesem Satz nicht." }
 - { id: um.r.fehlt, text: "Es fehlt noch mindestens eine Karte. Lies den Auftrag noch einmal." }
 - { id: um.r.reihenfolge, text: "„{karte}“ ist die erste Karte, die noch nicht an der richtigen Stelle steht." }

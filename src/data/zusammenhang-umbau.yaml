@@ -104,9 +104,9 @@
     art: "einstieg",
     ausgang: "Mia sieht Lea am Fenster. Sie putzt gerade Zähne.",
     auftrag: "Gemeint ist die Person, die gesehen wird. Bau den zweiten Satz so, dass das klar ist.",
-    ziel: ["Lea", "putzt", "gerade Zähne"],
+    ziel: ["Lea", "putzt", "gerade", "Zähne"],
     ablenker: ["sie", "Mia"],
-    auch: [["gerade Zähne", "putzt", "Lea"]],
+    auch: [["gerade", "putzt", "Lea", "Zähne"]],
     klammer: ["putzt"],
     hinweis: "Wer ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
   }
@@ -203,9 +203,9 @@
     art: "unklar",
     ausgang: "Die Katze beobachtet die Maus. Sie versteckt sich schnell.",
     auftrag: "Gemeint ist das Tier, das beobachtet wird. Bau den zweiten Satz so, dass das klar ist.",
-    ziel: ["die Maus", "versteckt", "sich schnell"],
+    ziel: ["die Maus", "versteckt", "sich", "schnell"],
     ablenker: ["sie", "die Katze"],
-    auch: [["sich schnell", "versteckt", "die Maus"]],
+    auch: [["schnell", "versteckt", "sich", "die Maus"]],
     klammer: ["versteckt"],
     hinweis: "Was ist gemeint? Nimm statt „sie“ die Karte, die nur eine Deutung zulässt.",
   }
@@ -260,7 +260,7 @@
     auftrag: "Gemeint ist die Person, die den Witz hört. Bau den zweiten Satz so, dass das klar ist.",
     ziel: ["dann", "lacht", "Ole", "laut"],
     ablenker: ["er", "Tim"],
-    auch: [["Ole", "lacht", "dann", "laut"]],
+    auch: [["Ole", "lacht", "dann", "laut"], ["laut", "lacht", "dann", "Ole"]],
     klammer: ["lacht"],
     hinweis: "Wer ist gemeint? Nimm statt „er“ die Karte, die nur eine Deutung zulässt.",
   }
@@ -498,7 +498,7 @@
     ablenker: ["er", "den"],
     auch: [["der Vater", "ruft", "den Onkel,", "der", "gerade in Köln", "ist,", "an"]],
     klammer: ["ruft", "an", "ist"],
-    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz sagt etwas über eine Person: Stell ihn nah an sie heran. Wo steht in ihm das Verb?",
   }
 - {
     id: "r2",
@@ -597,6 +597,7 @@
     auftrag: "Gemeint ist: Die Köchin steht am Herd. Mach aus beiden Sätzen einen, in dem das klar ist.",
     ziel: ["die Köchin,", "die", "am Herd", "steht,", "winkt", "der Kellnerin"],
     ablenker: ["sie", "der"],
+    auch: [["der Kellnerin", "winkt", "die Köchin,", "die", "am Herd", "steht"]],
     klammer: ["winkt", "steht"],
     hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
   }
@@ -607,8 +608,13 @@
     auftrag: "Gemeint ist: Der Vater sitzt im Zug. Mach aus beiden Sätzen einen, in dem das klar ist.",
     ziel: ["der Vater,", "der", "im Zug", "sitzt,", "ruft", "den Onkel", "an"],
     ablenker: ["er", "den"],
+    auch:
+      [
+        ["den Onkel", "ruft", "der Vater", "an,", "der", "im Zug", "sitzt"],
+        ["den Onkel", "ruft", "der Vater,", "der", "im Zug", "sitzt,", "an"],
+      ],
     klammer: ["ruft", "an", "sitzt"],
-    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz steht direkt dahinter. Wo steht in ihm das Verb?",
+    hinweis: "Zu wem gehört die zweite Aussage? Der Nebensatz sagt etwas über eine Person: Stell ihn nah an sie heran. Wo steht in ihm das Verb?",
   }
 - {
     id: "j1",
@@ -735,7 +741,7 @@
 - {
     id: "j13",
     art: "verbinden",
-    ausgang: "Am Montag pflanzt Opa die Samen. Am Dienstag gießt er das Beet.",
+    ausgang: "Am Montag sät Opa die Samen. Am Dienstag gießt er das Beet.",
     auftrag: "Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. Die Uhrzeit oder den Tag brauchst du dann nicht mehr.",
     ziel: ["danach", "gießt", "er", "das Beet"],
     ablenker: ["vorher", "dagegen"],

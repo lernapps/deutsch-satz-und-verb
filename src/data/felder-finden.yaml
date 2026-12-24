@@ -5,7 +5,7 @@
   teile: ["Der", "Zug", "hält", "an", "der", "Ampel", "an."]
   gesucht: [2, 6]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 3, meldung: "Dieses „an“ steht vor „der Ampel“ und gehört zu dieser Ortsangabe." }
 - id: p-ferien
@@ -13,7 +13,7 @@
   teile: ["Tom", "denkt", "oft", "an", "die", "Ferien."]
   gesucht: [1]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 3, meldung: "„an“ gehört hier zu „an die Ferien“. Es steht direkt vor seinem Nomen." }
 - id: p-bus
@@ -21,13 +21,13 @@
   teile: ["Lina", "kommt", "mit", "dem", "Bus", "an."]
   gesucht: [1, 5]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
 - id: p-warten
   art: praedikat
   teile: ["Emma", "friert", "beim", "Warten", "ein", "bisschen."]
   gesucht: [1]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - {
         teil: 3,
@@ -38,13 +38,13 @@
   teile: ["Ben", "zieht", "vor", "dem", "Spiel", "seine", "Schuhe", "an."]
   gesucht: [1, 7]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
 - id: p-tuer
   art: praedikat
   teile: ["Hast", "du", "heute", "schon", "an", "der", "Tür", "geklingelt?"]
   gesucht: [0, 7]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 4, meldung: "„an“ gehört hier zu „an der Tür“." }
 - id: p-schwimmen
@@ -52,7 +52,7 @@
   teile: ["Mia", "will", "nach", "dem", "Essen", "noch", "schwimmen", "gehen."]
   gesucht: [1, 6, 7]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 4, meldung: "„Essen“ ist hier ein Nomen: „nach dem Essen“." }
 - id: p-gefaellt
@@ -60,7 +60,7 @@
   teile: ["Das", "Schwimmen", "gefällt", "Ali", "sehr."]
   gesucht: [2]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 1, meldung: "„Schwimmen“ ist hier ein Nomen: Es hat den Begleiter „Das“ und ist großgeschrieben." }
 - id: p-kuchen
@@ -68,13 +68,13 @@
   teile: ["Oma", "hat", "den", "Kuchen", "schon", "gestern", "gebacken."]
   gesucht: [1, 6]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
 - id: p-auf
   art: praedikat
   teile: ["Paul", "steht", "am", "Morgen", "nicht", "gern", "auf."]
   gesucht: [1, 6]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 2, meldung: "„am“ gehört zu „am Morgen“, einer Zeitangabe." }
 - id: p-einsteigen
@@ -82,7 +82,7 @@
   teile: ["Die", "Kinder", "steigen", "am", "Markt", "in", "den", "Bus", "ein."]
   gesucht: [2, 8]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 5, meldung: "„in“ steht vor „den Bus“ und gehört dorthin." }
 - id: p-training
@@ -90,7 +90,7 @@
   teile: ["Nora", "ist", "mit", "ihrem", "Rad", "zum", "Training", "gefahren."]
   gesucht: [1, 7]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 6, meldung: "„Training“ ist ein Nomen: „zum Training“." }
 - id: p-mit
@@ -98,13 +98,13 @@
   teile: ["Kommst", "du", "am", "Freitag", "mit?"]
   gesucht: [0, 4]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
 - id: p-balkon
   art: praedikat
   teile: ["Jonas", "sitzt", "auf", "dem", "Balkon."]
   gesucht: [1]
   auftrag: "Tippe alle Teile des Prädikats an."
-  hinweis: "Weglassprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
+  hinweis: "Klammerprobe: Welche Wörter gehören zum Verb? Schau auch ganz ans Satzende."
   fehler:
     - { teil: 2, meldung: "„auf“ gehört zu „auf dem Balkon“. Es steht vor seinem Nomen." }
 - id: f-krank
