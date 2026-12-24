@@ -1,7 +1,6 @@
 // Bausteine (neu in lernapps/deutsch-satz-und-verb): Ein Datensatz wird zum Bauplan, wenn er `bausteine` hat. Je
 // Baustein wird ein Eintrag gewählt und in alle Texte des Datensatzes eingesetzt: `{person.name}`. Was zueinander passen
 // muss (Form, Fall, Begleiter), steht im selben Eintrag; verschiedene Bausteine passen beliebig zusammen.
-import { zufall } from "./Satzbaukasten.ts";
 
 /** Ein Baustein: die Namen der Platzhalter und je Eintrag ihre Werte in derselben Reihenfolge. */
 export type Bausteine = { felder: string[]; werte: string[][] }[];
@@ -17,10 +16,28 @@ function einsetzen(wert: unknown, wahl: Wahl): unknown {
 const eintrag = (b: Bausteine[number], werte: string[]): Wahl =>
   Object.fromEntries(b.felder.map((f, i) => [f, werte[i] ?? ""]));
 
-export function fuellen<T extends { bausteine?: Bausteine | undefined }>(s: T, z: ReturnType<typeof zufall>): T {
-  if (!s.bausteine) return s;
-  const wahl = Object.assign({}, ...s.bausteine.map((b) => eintrag(b, z.wahl(b.werte)))) as Wahl;
-  return einsetzen({ ...s, bausteine: undefined }, wahl) as T;
+const anzahl = (b: Bausteine) => b.reduce((n, x) => n * x.werte.length, 1);
+
+/**
+ * Die Aufgabe Nummer `nr` aus allen Kombinationen aller Baupläne. Verschiedene Nummern im Abstand einer großen
+ * Primzahl treffen verschiedene Kombinationen, solange es genug gibt: So wiederholt sich keine Aufgabe zu früh.
+ */
+export function ziehen<T extends { bausteine?: Bausteine | undefined }>(plaene: T[], nr: number): T {
+  let k = nr % plaene.reduce((n, p) => n + anzahl(p.bausteine ?? []), 0);
+  for (const plan of plaene) {
+    const b = plan.bausteine ?? [];
+    if (k >= anzahl(b)) {
+      k -= anzahl(b);
+      continue;
+    }
+    const wahl: Wahl = {};
+    for (const x of b) {
+      Object.assign(wahl, eintrag(x, x.werte[k % x.werte.length] ?? []));
+      k = Math.floor(k / x.werte.length);
+    }
+    return einsetzen({ ...plan, bausteine: undefined }, wahl) as T;
+  }
+  throw new Error("Kein Bauplan");
 }
 
 /** Alle Aufgaben, die ein Bauplan ergeben kann (für die Tests). */

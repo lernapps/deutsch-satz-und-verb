@@ -189,14 +189,15 @@ blocks:
         id: verbinden-neu
         component: Umbau
         props:
+          runde: 7
           art: neu-verbinden
           saetze: { data: zusammenhang-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [2, 3, 0, 1], seed: 1 }
+            - { answer: [2, 1, 5, 4], seed: 1 }
           rejected:
-            - { answer: [1, 2, 3, 0], seed: 1 }
+            - { answer: [4, 2, 1, 5], seed: 1 }
       - type: vue-component
         id: saetze-verbinden
         component: Umbau

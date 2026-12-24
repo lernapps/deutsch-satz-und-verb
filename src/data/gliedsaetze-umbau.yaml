@@ -757,16 +757,16 @@
 - id: neu-weil
   art: neu-adv
   bausteine:
-    - felder: [p.n, p.pro]
+    - felder: [p.n]
       werte:
-        - [Ben, er]
-        - [Mia, sie]
-        - [Ali, er]
-        - [Lina, sie]
-        - [Tom, er]
-        - [Nina, sie]
-        - [Jonas, er]
-        - [Ida, sie]
+        - [Ben]
+        - [Mia]
+        - [Ali]
+        - [Lina]
+        - [Tom]
+        - [Nina]
+        - [Jonas]
+        - [Ida]
     - felder: [w.gen, w.verb]
       werte:
         - [des Regens, regnet]
@@ -778,30 +778,31 @@
       werte:
         - [zu Hause]
         - [im Haus]
-        - [in der Küche]
+        - [drinnen]
         - [im Zimmer]
   ausgang: "Wegen {w.gen} bleibt {p.n} {o.ort}."
-  auftrag: "Mach aus der Angabe mit „wegen“ einen Nebensatz. Beginne mit dem Subjekt des Hauptsatzes."
+  auftrag: "Mach aus der Angabe mit „wegen“ einen Gliedsatz."
   ziel: ["{p.n}", "bleibt", "{o.ort},", "weil", "es", "{w.verb}"]
+  auch: [["weil", "es", "{w.verb},", "bleibt", "{p.n}", "{o.ort}"]]
   ablenker: ["denn", "wegen"]
-  hinweis: "Wo steht im Nebensatz das gebeugte Verb?"
-  klammer: ["weil", "{w.verb}"]
+  hinweis: "Wo steht im Gliedsatz das gebeugte Verb?"
+  klammer: ["bleibt", "{w.verb}"]
   fehler:
-    - { karte: "denn", meldung: "Nach „denn“ kommt ein Hauptsatz. Gesucht ist ein Nebensatz." }
-    - { karte: "wegen", meldung: "„wegen“ steht vor einer Angabe, nicht vor einem Nebensatz." }
+    - { karte: "denn", meldung: "Nach „denn“ kommt ein Hauptsatz. Gesucht ist ein Gliedsatz." }
+    - { karte: "wegen", meldung: "„wegen“ steht vor einer Angabe, nicht vor einem Gliedsatz." }
 - id: neu-obwohl
   art: neu-adv
   bausteine:
-    - felder: [p.n, p.pro]
+    - felder: [p.n]
       werte:
-        - [Ben, er]
-        - [Mia, sie]
-        - [Ali, er]
-        - [Lina, sie]
-        - [Tom, er]
-        - [Nina, sie]
-        - [Jonas, er]
-        - [Ida, sie]
+        - [Ben]
+        - [Mia]
+        - [Ali]
+        - [Lina]
+        - [Tom]
+        - [Nina]
+        - [Jonas]
+        - [Ida]
     - felder: [w.gen, w.verb]
       werte:
         - [des Regens, regnet]
@@ -815,11 +816,12 @@
         - [auf der Wiese]
         - [vor dem Haus]
   ausgang: "Trotz {w.gen} spielt {p.n} {o.ort}."
-  auftrag: "Mach aus der Angabe mit „trotz“ einen Nebensatz. Beginne mit dem Subjekt des Hauptsatzes."
+  auftrag: "Mach aus der Angabe mit „trotz“ einen Gliedsatz."
   ziel: ["{p.n}", "spielt", "{o.ort},", "obwohl", "es", "{w.verb}"]
+  auch: [["obwohl", "es", "{w.verb},", "spielt", "{p.n}", "{o.ort}"]]
   ablenker: ["trotzdem", "trotz"]
-  hinweis: "Wo steht im Nebensatz das gebeugte Verb?"
-  klammer: ["obwohl", "{w.verb}"]
+  hinweis: "Wo steht im Gliedsatz das gebeugte Verb?"
+  klammer: ["spielt", "{w.verb}"]
   fehler:
-    - { karte: "trotzdem", meldung: "„trotzdem“ leitet keinen Nebensatz ein." }
-    - { karte: "trotz", meldung: "„trotz“ steht vor einer Angabe, nicht vor einem Nebensatz." }
+    - { karte: "trotzdem", meldung: "„trotzdem“ leitet hier keinen Gliedsatz ein." }
+    - { karte: "trotz", meldung: "„trotz“ steht vor einer Angabe, nicht vor einem Gliedsatz." }

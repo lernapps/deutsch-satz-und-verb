@@ -73,7 +73,8 @@ blocks:
           - type: text
             text: |
               Das Partizip II beginnt oft mit „ge-“, trotzdem ist „wird gewaschen“ **keine** Vergangenheit und **kein**
-              Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“.
+              Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“. Ein **Dativobjekt** (Wem?)
+              bleibt, wie es ist: „Den Nachbarn wird ein Paket gebracht.“
   - type: section
     id: uebung
     title: Übung
@@ -96,14 +97,13 @@ blocks:
             - { answer: [0, 1, 3], seed: 1 }
       - type: matching
         id: wird-subjekt
-        text: "„Am Morgen bringt der Bote den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu."
+        text: "„Der Bote bringt den Nachbarn ein Paket.“ Was geschieht mit jedem Teil im Passiv? Ordne zu."
         pairs:
-          - { left: ein Paket, right: wird zum Subjekt }
-          - { left: den Nachbarn, right: bleibt Objekt im Dativ }
-          - { left: der Bote, right: "fällt weg oder kommt mit „von“ dazu" }
-          - { left: bringt, right: "wird zu „wird … gebracht“" }
-          - { left: Am Morgen, right: bleibt eine Zeitangabe }
-        explanation: "Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Am Morgen wird den Nachbarn ein Paket gebracht.“"
+          - { left: ein Paket, right: wird Subjekt }
+          - { left: den Nachbarn, right: bleibt im Dativ }
+          - { left: der Bote, right: "weg oder mit „von“" }
+          - { left: bringt, right: "„wird gebracht“" }
+        explanation: "Nur das Akkusativobjekt (Wen oder was?) wird zum Subjekt: „Den Nachbarn wird ein Paket gebracht.“ „den Nachbarn“ antwortet auf „Wem?“ und bleibt im Dativ."
       - type: vue-component
         id: passiv-bauen
         component: Umbau

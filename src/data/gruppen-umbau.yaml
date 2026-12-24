@@ -868,7 +868,7 @@
       ],
   }
 
-# Bauplan (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
 - id: neu-um-zu
   art: neu-inf
   bausteine:
@@ -888,8 +888,8 @@
         - [übt jeden Tag, das Turnier, gewinnt, gewinnen]
         - [lernt Vokabeln, den Test, besteht, bestehen]
         - [läuft schnell, den Bus, erreicht, erreichen]
-        - [geht in die Bücherei, ein Buch, holt, holen]
-        - [meldet sich, die Aufgabe, versteht, verstehen]
+        - [geht in die Bücherei, ein Buch, findet, finden]
+        - [fragt nach, die Aufgabe, versteht, verstehen]
         - [kauft Mehl, einen Kuchen, backt, backen]
         - [schreibt eine Liste, nichts, vergisst, vergessen]
   ausgang: "{p.n} {z.tut}, damit {p.pro} {z.obj} {z.fin}."
@@ -901,3 +901,35 @@
   fehler:
     - { karte: "damit", meldung: "Mit „um … zu“ brauchst du „damit“ nicht mehr." }
     - { karte: "{z.fin}", meldung: "In der Infinitivgruppe steht kein gebeugtes Verb." }
+- id: neu-um-zu-trennbar
+  art: neu-inf
+  bausteine:
+    - felder: [p.n, p.pro]
+      werte:
+        - [Ben, er]
+        - [Mia, sie]
+        - [Ali, er]
+        - [Lina, sie]
+        - [Tom, er]
+        - [Nina, sie]
+        - [Jonas, er]
+        - [Ida, sie]
+    - felder: [z.tut, z.obj, z.fin, z.zu, z.inf]
+      werte:
+        - [stellt den Wecker, früh, aufsteht, aufzustehen, aufstehen]
+        - [geht in die Bücherei, ein Buch, ausleiht, auszuleihen, ausleihen]
+        - [macht das Fenster auf, frische Luft, hereinlässt, hereinzulassen, hereinlassen]
+        - [nimmt das Handy mit, Oma, anruft, anzurufen, anrufen]
+        - [setzt sich an den Tisch, das Formular, ausfüllt, auszufüllen, ausfüllen]
+        - [geht in den Laden, Milch, einkauft, einzukaufen, einkaufen]
+  ausgang: "{p.n} {z.tut}, damit {p.pro} {z.obj} {z.fin}."
+  auftrag: "Bau den Satz mit „um … zu“. Beginne mit dem Namen."
+  ziel: ["{p.n}", "{z.tut},", "um", "{z.obj}", "{z.zu}"]
+  ablenker: ["damit", "{z.fin}", "zu", "{z.inf}"]
+  hinweis: "Was fällt weg, und wo steht „zu“?"
+  klammer: ["{z.zu}"]
+  fehler:
+    - { karte: "zu", meldung: "Bei einem trennbaren Verb steht „zu“ mitten im Wort." }
+    - { karte: "damit", meldung: "Mit „um … zu“ brauchst du „damit“ nicht mehr." }
+    - { karte: "{z.fin}", meldung: "In der Infinitivgruppe steht kein gebeugtes Verb." }
+    - { karte: "{z.inf}", meldung: "Hier fehlt noch „zu“. Wo steht es bei einem trennbaren Verb?" }

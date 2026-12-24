@@ -72,6 +72,19 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
+        id: umform-neu
+        component: Umbau
+        props:
+          runde: 5
+          art: neu-adv
+          saetze: { data: gliedsaetze-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [6, 1, 8, 5, 3, 2, 7], seed: 1 }
+          rejected:
+            - { answer: [7, 6, 1, 8, 5, 3, 2], seed: 1 }
+      - type: vue-component
         id: zu-satz-ueben
         component: Umbau
         props:
@@ -84,18 +97,6 @@ blocks:
             - { answer: [7, 0, 8, 3, 6, 4, 2, 9], seed: 1 }
           rejected:
             - { answer: [9, 7, 0, 8, 3, 6, 4, 2], seed: 1 }
-      - type: vue-component
-        id: umform-neu
-        component: Umbau
-        props:
-          art: neu-adv
-          saetze: { data: gliedsaetze-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [5, 1, 6, 4, 0, 2, 3], seed: 1 }
-          rejected:
-            - { answer: [3, 5, 1, 6, 4, 0, 2], seed: 1 }
       - type: vue-component
         id: zu-glied-ueben
         component: Umbau

@@ -90,6 +90,19 @@ blocks:
           rejected:
             - { answer: { ergebnis: "sie müssen", schluss: "eindeutig" }, seed: 2 }
       - type: vue-component
+        id: rede-neu
+        component: Umbau
+        props:
+          runde: 9
+          art: neu-rede
+          saetze: { data: konjunktiv-umbau }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [2, 7, 6, 1, 0, 8], seed: 1 }
+          rejected:
+            - { answer: [8, 2, 7, 6, 1, 0], seed: 1 }
+      - type: vue-component
         id: rede-bauen
         component: Umbau
         props:
@@ -102,18 +115,6 @@ blocks:
             - { answer: [4, 7, 2, 0, 3, 5], seed: 3 }
           rejected:
             - { answer: [5, 4, 7, 2, 0, 3], seed: 3 }
-      - type: vue-component
-        id: rede-neu
-        component: Umbau
-        props:
-          art: neu-rede
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [3, 4, 1, 0, 2, 7], seed: 1 }
-          rejected:
-            - { answer: [7, 3, 4, 1, 0, 2], seed: 1 }
       - type: vue-component
         id: k1-eigen
         component: WortProbe

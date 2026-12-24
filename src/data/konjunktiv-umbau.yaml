@@ -748,7 +748,7 @@
   klammer: ["sagten", "kämen", "wieder"]
   hinweis: "Wer spricht jetzt über wen? Pass Pronomen, Zeit und Ort an. Ist der Konjunktiv I gleich dem Indikativ, nimm die Ersatzform."
 
-# Bauplan (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
 - id: neu-rede
   art: neu-rede
   bausteine:
@@ -762,24 +762,28 @@
         - [Nina, sie]
         - [Jonas, er]
         - [Ida, sie]
-    - felder: [v.ich, v.k1, v.ind, v.rest]
+    - felder: [v.ich, v.k1, v.k2, v.ind, v.rest]
       werte:
-        - [habe, habe, hat, heute Zeit]
-        - [bin, sei, ist, krank]
-        - [komme, komme, kommt, später]
-        - [gehe, gehe, geht, ins Kino]
-        - [weiß, wisse, weiß, die Antwort]
-        - [kann, könne, kann, gut schwimmen]
-        - [muss, müsse, muss, noch lernen]
-        - [fahre, fahre, fährt, mit dem Rad]
-        - [sehe, sehe, sieht, den Turm]
-        - [nehme, nehme, nimmt, den Bus]
+        - [bleibe, bleibe, bliebe, bleibt, zu Hause]
+        - [schlafe, schlafe, schliefe, schläft, lange]
+        - [will, wolle, wollte, will, Medizin studieren]
+        - [gehe, gehe, ginge, geht, ins Kino]
+        - [muss, müsse, müsste, muss, noch lernen]
+        - [habe, habe, hätte, hat, heute Zeit]
+        - [trinke, trinke, tränke, trinkt, gern Kakao]
+        - [schreibe, schreibe, schriebe, schreibt, eine Karte]
+        - [bin, sei, wäre, ist, neu hier]
+        - [laufe, laufe, liefe, läuft, jeden Morgen]
   ausgang: "{p.n} sagt: „Ich {v.ich} {v.rest}.“"
-  auftrag: "Gib in indirekter Rede wieder, was {p.n} sagt. Beginne mit dem Namen."
+  auftrag: "Gib in indirekter Rede wieder, was {p.n} sagt. Beginne mit dem Namen. Nach dem Komma kommt zuerst, um wen es geht."
   ziel: ["{p.n}", "sagt,", "{p.pro}", "{v.k1}", "{v.rest}"]
-  ablenker: ["ich", "{v.ind}"]
+  ablenker: ["ich", "{v.ind}", "{v.k2}"]
   hinweis: "Wer ist „ich“? Welche Verbform zeigt, dass du nur weitergibst?"
   klammer: ["{v.k1}"]
   fehler:
-    - { karte: "ich", meldung: "„ich“ wärst jetzt du. Gemeint ist die Person, die spricht." }
+    - { karte: "ich", meldung: "Wenn du „ich“ sagst, meinst du dich. Gemeint ist aber {p.n}." }
     - { karte: "{v.ind}", meldung: "Das ist der Indikativ. Gesucht ist der Konjunktiv." }
+    - {
+        karte: "{v.k2}",
+        meldung: "Das ist der Konjunktiv II. Den brauchst du nur, wenn der Konjunktiv I wie der Indikativ aussieht.",
+      }

@@ -1385,7 +1385,38 @@
   hinweis: Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das
     Verb zum Subjekt passt.
 
-# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt, je Zeitform einer.
+# Baupläne (Bausteine.ts): je Aufgabe neu zusammengesetzt.
+- id: neu-praesens-m
+  art: neu-passiv
+  bausteine:
+    - felder: [s.gross, s.von]
+      werte:
+        - [Der Koch, vom Koch]
+        - [Die Köchin, von der Köchin]
+        - [Der Vater, vom Vater]
+        - [Die Mutter, von der Mutter]
+        - [Oma, von Oma]
+        - [Der Nachbar, vom Nachbarn]
+    - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
+      werte:
+        - [den Kuchen, der Kuchen, backt, backte, gebacken]
+        - [den Zaun, der Zaun, repariert, reparierte, repariert]
+        - [den Korb, der Korb, trägt, trug, getragen]
+        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [den Rasen, der Rasen, mäht, mähte, gemäht]
+        - [den Brief, der Brief, schreibt, schrieb, geschrieben]
+        - [den Boden, der Boden, wischt, wischte, gewischt]
+  ausgang: "{s.gross} {h.praes} {h.akk}."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["{h.nom}", "wird", "{s.von}", "{h.part}"]
+  auch: [["{s.von}", "wird", "{h.nom}", "{h.part}"]]
+  ablenker: ["wurde", "ist", "{h.akk}"]
+  hinweis: "Welche Zeit hat der Ausgangssatz? Wer wird zum Subjekt?"
+  klammer: ["wird", "{h.part}"]
+  fehler:
+    - { karte: "ist", meldung: "„ist“ beschreibt einen Zustand. Hier geschieht gerade etwas." }
+    - { karte: "wurde", meldung: "„wurde“ ist Vergangenheit. Welche Zeit hat der Ausgangssatz?" }
+    - { karte: "{h.akk}", meldung: "Im Passiv ist das das Subjekt. In welchem Fall steht es?" }
 - id: neu-praesens
   art: neu-passiv
   bausteine:
@@ -1400,14 +1431,14 @@
     - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
       werte:
         - [die Suppe, die Suppe, kocht, kochte, gekocht]
-        - [den Kuchen, der Kuchen, backt, backte, gebacken]
         - [das Auto, das Auto, wäscht, wusch, gewaschen]
-        - [den Zaun, der Zaun, repariert, reparierte, repariert]
         - [das Fenster, das Fenster, putzt, putzte, geputzt]
-        - [den Korb, der Korb, trägt, trug, getragen]
-        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [die Hecke, die Hecke, schneidet, schnitt, geschnitten]
+        - [das Brot, das Brot, backt, backte, gebacken]
+        - [die Tür, die Tür, streicht, strich, gestrichen]
+        - [die Torte, die Torte, verziert, verzierte, verziert]
   ausgang: "{s.gross} {h.praes} {h.akk}."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["{h.nom}", "wird", "{s.von}", "{h.part}"]
   auch: [["{s.von}", "wird", "{h.nom}", "{h.part}"]]
   ablenker: ["wurde", "ist"]
@@ -1416,6 +1447,37 @@
   fehler:
     - { karte: "ist", meldung: "„ist“ beschreibt einen Zustand. Hier geschieht gerade etwas." }
     - { karte: "wurde", meldung: "„wurde“ ist Vergangenheit. Welche Zeit hat der Ausgangssatz?" }
+- id: neu-praeteritum-m
+  art: neu-passiv
+  bausteine:
+    - felder: [s.gross, s.von]
+      werte:
+        - [Der Koch, vom Koch]
+        - [Die Köchin, von der Köchin]
+        - [Der Vater, vom Vater]
+        - [Die Mutter, von der Mutter]
+        - [Oma, von Oma]
+        - [Der Nachbar, vom Nachbarn]
+    - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
+      werte:
+        - [den Kuchen, der Kuchen, backt, backte, gebacken]
+        - [den Zaun, der Zaun, repariert, reparierte, repariert]
+        - [den Korb, der Korb, trägt, trug, getragen]
+        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [den Rasen, der Rasen, mäht, mähte, gemäht]
+        - [den Brief, der Brief, schreibt, schrieb, geschrieben]
+        - [den Boden, der Boden, wischt, wischte, gewischt]
+  ausgang: "{s.gross} {h.praet} {h.akk}."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["{h.nom}", "wurde", "{s.von}", "{h.part}"]
+  auch: [["{s.von}", "wurde", "{h.nom}", "{h.part}"]]
+  ablenker: ["wird", "war", "{h.akk}"]
+  hinweis: "Welche Zeit hat der Ausgangssatz? Wer wird zum Subjekt?"
+  klammer: ["wurde", "{h.part}"]
+  fehler:
+    - { karte: "war", meldung: "„war“ beschreibt einen Zustand. Hier ist etwas geschehen." }
+    - { karte: "wird", meldung: "„wird“ ist Gegenwart. Welche Zeit hat der Ausgangssatz?" }
+    - { karte: "{h.akk}", meldung: "Im Passiv ist das das Subjekt. In welchem Fall steht es?" }
 - id: neu-praeteritum
   art: neu-passiv
   bausteine:
@@ -1430,14 +1492,14 @@
     - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
       werte:
         - [die Suppe, die Suppe, kocht, kochte, gekocht]
-        - [den Kuchen, der Kuchen, backt, backte, gebacken]
         - [das Auto, das Auto, wäscht, wusch, gewaschen]
-        - [den Zaun, der Zaun, repariert, reparierte, repariert]
         - [das Fenster, das Fenster, putzt, putzte, geputzt]
-        - [den Korb, der Korb, trägt, trug, getragen]
-        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [die Hecke, die Hecke, schneidet, schnitt, geschnitten]
+        - [das Brot, das Brot, backt, backte, gebacken]
+        - [die Tür, die Tür, streicht, strich, gestrichen]
+        - [die Torte, die Torte, verziert, verzierte, verziert]
   ausgang: "{s.gross} {h.praet} {h.akk}."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["{h.nom}", "wurde", "{s.von}", "{h.part}"]
   auch: [["{s.von}", "wurde", "{h.nom}", "{h.part}"]]
   ablenker: ["wird", "war"]
@@ -1446,6 +1508,37 @@
   fehler:
     - { karte: "war", meldung: "„war“ beschreibt einen Zustand. Hier ist etwas geschehen." }
     - { karte: "wird", meldung: "„wird“ ist Gegenwart. Welche Zeit hat der Ausgangssatz?" }
+- id: neu-perfekt-m
+  art: neu-passiv
+  bausteine:
+    - felder: [s.gross, s.von]
+      werte:
+        - [Der Koch, vom Koch]
+        - [Die Köchin, von der Köchin]
+        - [Der Vater, vom Vater]
+        - [Die Mutter, von der Mutter]
+        - [Oma, von Oma]
+        - [Der Nachbar, vom Nachbarn]
+    - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
+      werte:
+        - [den Kuchen, der Kuchen, backt, backte, gebacken]
+        - [den Zaun, der Zaun, repariert, reparierte, repariert]
+        - [den Korb, der Korb, trägt, trug, getragen]
+        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [den Rasen, der Rasen, mäht, mähte, gemäht]
+        - [den Brief, der Brief, schreibt, schrieb, geschrieben]
+        - [den Boden, der Boden, wischt, wischte, gewischt]
+  ausgang: "{s.gross} hat {h.akk} {h.part}."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["{h.nom}", "ist", "{s.von}", "{h.part}", "worden"]
+  auch: [["{s.von}", "ist", "{h.nom}", "{h.part}", "worden"]]
+  ablenker: ["geworden", "hat", "{h.akk}"]
+  hinweis: "Welche Zeit hat der Ausgangssatz? Wer wird zum Subjekt?"
+  klammer: ["ist", "{h.part}", "worden"]
+  fehler:
+    - { karte: "geworden", meldung: "Im Passiv heißt es „worden“, ohne „ge“." }
+    - { karte: "hat", meldung: "Das Passiv bildet das Perfekt nicht mit „haben“." }
+    - { karte: "{h.akk}", meldung: "Im Passiv ist das das Subjekt. In welchem Fall steht es?" }
 - id: neu-perfekt
   art: neu-passiv
   bausteine:
@@ -1460,14 +1553,14 @@
     - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
       werte:
         - [die Suppe, die Suppe, kocht, kochte, gekocht]
-        - [den Kuchen, der Kuchen, backt, backte, gebacken]
         - [das Auto, das Auto, wäscht, wusch, gewaschen]
-        - [den Zaun, der Zaun, repariert, reparierte, repariert]
         - [das Fenster, das Fenster, putzt, putzte, geputzt]
-        - [den Korb, der Korb, trägt, trug, getragen]
-        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [die Hecke, die Hecke, schneidet, schnitt, geschnitten]
+        - [das Brot, das Brot, backt, backte, gebacken]
+        - [die Tür, die Tür, streicht, strich, gestrichen]
+        - [die Torte, die Torte, verziert, verzierte, verziert]
   ausgang: "{s.gross} hat {h.akk} {h.part}."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["{h.nom}", "ist", "{s.von}", "{h.part}", "worden"]
   auch: [["{s.von}", "ist", "{h.nom}", "{h.part}", "worden"]]
   ablenker: ["geworden", "hat"]
@@ -1476,3 +1569,64 @@
   fehler:
     - { karte: "geworden", meldung: "Im Passiv heißt es „worden“, ohne „ge“." }
     - { karte: "hat", meldung: "Das Passiv bildet das Perfekt nicht mit „haben“." }
+- id: neu-plusquamperfekt-m
+  art: neu-passiv
+  bausteine:
+    - felder: [s.gross, s.von]
+      werte:
+        - [Der Koch, vom Koch]
+        - [Die Köchin, von der Köchin]
+        - [Der Vater, vom Vater]
+        - [Die Mutter, von der Mutter]
+        - [Oma, von Oma]
+        - [Der Nachbar, vom Nachbarn]
+    - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
+      werte:
+        - [den Kuchen, der Kuchen, backt, backte, gebacken]
+        - [den Zaun, der Zaun, repariert, reparierte, repariert]
+        - [den Korb, der Korb, trägt, trug, getragen]
+        - [den Tisch, der Tisch, deckt, deckte, gedeckt]
+        - [den Rasen, der Rasen, mäht, mähte, gemäht]
+        - [den Brief, der Brief, schreibt, schrieb, geschrieben]
+        - [den Boden, der Boden, wischt, wischte, gewischt]
+  ausgang: "{s.gross} hatte {h.akk} {h.part}."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["{h.nom}", "war", "{s.von}", "{h.part}", "worden"]
+  auch: [["{s.von}", "war", "{h.nom}", "{h.part}", "worden"]]
+  ablenker: ["geworden", "ist", "{h.akk}"]
+  hinweis: "Welche Zeit hat der Ausgangssatz? Wer wird zum Subjekt?"
+  klammer: ["war", "{h.part}", "worden"]
+  fehler:
+    - { karte: "geworden", meldung: "Im Passiv heißt es „worden“, ohne „ge“." }
+    - { karte: "ist", meldung: "„ist“ gehört zum Perfekt. Welche Zeit hat der Ausgangssatz?" }
+    - { karte: "{h.akk}", meldung: "Im Passiv ist das das Subjekt. In welchem Fall steht es?" }
+- id: neu-plusquamperfekt
+  art: neu-passiv
+  bausteine:
+    - felder: [s.gross, s.von]
+      werte:
+        - [Der Koch, vom Koch]
+        - [Die Köchin, von der Köchin]
+        - [Der Vater, vom Vater]
+        - [Die Mutter, von der Mutter]
+        - [Oma, von Oma]
+        - [Der Nachbar, vom Nachbarn]
+    - felder: [h.akk, h.nom, h.praes, h.praet, h.part]
+      werte:
+        - [die Suppe, die Suppe, kocht, kochte, gekocht]
+        - [das Auto, das Auto, wäscht, wusch, gewaschen]
+        - [das Fenster, das Fenster, putzt, putzte, geputzt]
+        - [die Hecke, die Hecke, schneidet, schnitt, geschnitten]
+        - [das Brot, das Brot, backt, backte, gebacken]
+        - [die Tür, die Tür, streicht, strich, gestrichen]
+        - [die Torte, die Torte, verziert, verzierte, verziert]
+  ausgang: "{s.gross} hatte {h.akk} {h.part}."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["{h.nom}", "war", "{s.von}", "{h.part}", "worden"]
+  auch: [["{s.von}", "war", "{h.nom}", "{h.part}", "worden"]]
+  ablenker: ["geworden", "ist"]
+  hinweis: "Welche Zeit hat der Ausgangssatz? Wer wird zum Subjekt?"
+  klammer: ["war", "{h.part}", "worden"]
+  fehler:
+    - { karte: "geworden", meldung: "Im Passiv heißt es „worden“, ohne „ge“." }
+    - { karte: "ist", meldung: "„ist“ gehört zum Perfekt. Welche Zeit hat der Ausgangssatz?" }

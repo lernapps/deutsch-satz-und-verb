@@ -124,7 +124,7 @@ blocks:
             - { answer: [1, 0, 2, 2, 3], seed: 5 }
       - type: multiple-choice
         id: wirklich-oder-nicht
-        text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz?"
+        text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt."
         options:
           - text: Lina hat nicht genug geschlafen.
             correct: true
