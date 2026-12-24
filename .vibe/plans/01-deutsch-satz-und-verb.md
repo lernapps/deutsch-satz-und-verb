@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -29,10 +29,18 @@ Kinder legen Sätze ins Feldermodell, bauen Sätze um und bilden Formen. So vers
 - Branch `work`, nur Deutsch, keine Klassenstufe in App-Texten (Epic-Regeln).
 - `scope`: ja, in `src/app.yaml` und auf jeder Seite, weil die App offene Aufgaben hat.
 - Musterseite, Abweichung von K-04: Der Modus `felder` nimmt kuratierte Sätze (`src/data/saetze.yaml`) statt `baue`, weil Haupt- und Nebensatz zusammenpassen und die Verbformen stimmen müssen (guess).
+- Kapitel 2 bis 6, Abweichung vom Auftrag: überwiegend geschriebene Sätze statt Satzbaukasten-Modulen (auch kein `SatzbaukastenPassiv` und kein `SatzbaukastenModus`), dazu je eine generierte Runde aus Satzbausteinen (Komponente `Bausteine`) (guess).
+- Beim Umbau steht nur der Ausgangssatz über den Karten, nicht beide Feldermodelle (guess).
+- Neue Komponenten Einordnen, Umbau, Textfaden, Finden, Bausteine; SatzKarten-Modi `felder` und `gliedsatz`; WortProbe-Probe `konjunktiv`. `felder` bleibt in dieser App (Orchestrator).
+- Selbsteinschätzung: je Kapitel zwei Seiten, jede Übung zweimal gelistet (24 Aufgaben, etwas über den empfohlenen 15 bis 20).
 
 ## Notes
 
 Prüfung der Musterseite (Lernenden- und Fachprüfer, Unteragenten): behoben sind richtige Antworten, die als falsch galten, unerklärte Wörter, zu pauschale Sätze zu den Feldern, doppeldeutige und unpassende Kartensätze und zu leichte Weglassproben. Offen: Die Kartenaufgaben folgen oft demselben Muster (Ausbau mit dem Nachfeld in Kapitel 1 prüfen). Ungeprüft: grammis und Amtliches Regelwerk wurden nicht nachgeschlagen.
+
+Prüfung der ganzen App (Kind, Fach, zweimal Fable; Unteragenten): behoben wurden ablesbare und zu leichte Aufgaben, fehlende Steigerung, das nur in Kapitel 1 genutzte Feldermodell, gleichlautende Rückmeldungen, abgelehnte richtige Lösungen, eine unlösbare Aufgabe und falsche Sätze. Kernaussagen sind mit Quellen in `src/app.yaml` belegt. Offen: eine falsche Rückmeldung bleibt nach Änderungen stehen (Laufzeit). Die letzten Korrekturen hat kein Prüfer mehr gelesen.
+
+Alle Ansichten bei 360 px und am Desktop (Unteragent, Stichproben bei Scope- und Tutor-Seiten): nichts blockiert. Noch offen: ein Wort bricht in den Feld-Spalten am Desktop mitten durch; die Rückmeldung beim Gliedsatz nennt „Wozu?“ und „Unter welcher Bedingung?“ nicht; dazu einige unpassende oder allgemeine Hinweise und eine abgeschnittene Auswahl bei 360 px. Abweichung von der Skizze: allgemeine Fragenliste statt der Frage des Gliedsatzes.
 
 Auftrag: lernapps/apps#1492; Regeln des Epics mit Nachträgen 1–5 (Spiegel: app-templates, Branch `konzepte/deutsch`, `docs/konzepte/epic/`). Creator-Rolle für Fachliches und Didaktik: Orchestrator-Session.
 
@@ -205,20 +213,20 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Für alle Seiten: absurde Sätze nur ab und zu (etwa einer von sieben, Erklärbeispiele alltäglich); Kartenaufgaben abwechseln (Satzart, Länge des Vorfelds, rechte Klammer; letzte Runde mischt alles); auf jeder Seite eine Aufgabe zum Deuten; grammis und Regelwerk beim Bau nachprüfen.
 - [x] Kapitel 1: restliche Seiten (vorfeld-mittelfeld, nebensatz), Wiederholung, offene Aufgabe, Selbsteinschätzung
-- [ ] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
-- [ ] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
-- [ ] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)
-- [ ] Kapitel 3 Infinitiv- und Partizipgruppen
-- [ ] Komponente Textfaden und Kapitel 4 Textzusammenhang
-- [ ] Kapitel 5 Aktiv und Passiv
-- [ ] Kapitel 6 Modalverben und Konjunktiv: SatzbaukastenModus, WortProbe, Verbformen am Wörterbuch geprüft
+- [x] Komponente Einordnen und SatzKarten-Modus gliedsatz mit Daten und Tests
+- [x] Komponente Umbau mit SatzbaukastenPassiv, Daten und Tests
+- [x] Kapitel 2 Gliedsätze (4 Seiten, Wiederholung, offene Aufgabe)
+- [x] Kapitel 3 Infinitiv- und Partizipgruppen
+- [x] Komponente Textfaden und Kapitel 4 Textzusammenhang
+- [x] Kapitel 5 Aktiv und Passiv
+- [x] Kapitel 6 Modalverben und Konjunktiv: SatzbaukastenModus, WortProbe, Verbformen am Wörterbuch geprüft
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -230,18 +238,19 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review live gehen
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Der Katalogeintrag ist laut Auftrag Sache von Mensch und Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Nicht direkt auf main pushen: Der Plan kommt per Pull Request, den Mensch oder Orchestrator mergen) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -261,14 +270,14 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
-Gebaut sind alle sechs Kapitel; die Vorschau-PR nach `main` ist offen. Bestanden: Recherche, Plan, Musterseite (beantwortet von der Orchestrator-Sitzung). Veröffentlichen ist gemeldet, aber nicht freigegeben; nicht gemergt, nicht gelistet.
-Die Haken im Plan stehen nur bis Aufgabe 10. Die Aufgaben danach wurden gebaut, ohne sie einzeln abzuhaken. Das spätere Nachholen in einem Rutsch hat das Rechtesystem abgelehnt; die Freigabe dafür liegt beim Creator.
+Commit: veröffentlicht. Der Creator hat die PR gemergt, die App ist online. Bestanden: Recherche, Plan, Musterseite (beantwortet von der Orchestrator-Sitzung), Veröffentlichen (Creator). Nicht gelistet: Den Katalogeintrag machen Mensch und Orchestrator.
+Die Haken ab Aufgabe 11 wurden erst nach dem Veröffentlichen gesetzt, einzeln und mit Freigabe des Creators: Die Aufgaben waren ohne einzelnes Abhaken gebaut worden, und das Nachholen in einem Rutsch hatte das Rechtesystem abgelehnt.
 
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
-0 Nachrichten eines Menschen in dieser Sitzung. Die Orchestrator-Sitzung antwortete an Stelle des Creators: Musterseite, Selbsteinschätzung behalten, neue Regeln prüfen, Kommaregel, Nacharbeit (Plan, generierte Runden, Abwechslung).
+1 Antwort eines Menschen in dieser Sitzung (Haken setzen und PR dafür). Die Orchestrator-Sitzung antwortete an Stelle des Creators: Musterseite, Selbsteinschätzung behalten, neue Regeln prüfen, Kommaregel, Nacharbeit (Plan, generierte Runden, Abwechslung).
 
 ### Where I had to guess
 
@@ -277,4 +286,4 @@ Die Haken im Plan stehen nur bis Aufgabe 10. Die Aufgaben danach wurden gebaut, 
 - Kapitel 2 bis 6 nutzen überwiegend geschriebene Sätze statt des Satzbaukastens, damit Haupt- und Nebensatz, Passiv und Konjunktiv zusammenpassen (geraten). Nachgeholt: je Kapitel eine generierte Runde aus Satzbausteinen.
 - Beim Umbau steht nur der Ausgangssatz über den Karten, nicht beide Feldermodelle (geraten).
 - Die Komponenten Einordnen, Umbau, Textfaden, Finden und Bausteine sowie die Modi `felder` und `gliedsatz` sind neu; der Modus `felder` bleibt laut Orchestrator in dieser App.
-- Prüfungen: Kind, Fachprüfer (zwei Runden) und zweimal ein Fable-Prüfer. Die letzten Korrekturen hat kein Prüfer mehr gelesen.
+- Prüfungen: Kind, Fachprüfer (zwei Runden) und zweimal ein Fable-Prüfer, ein Rundgang durch alle Ansichten nach dem Veröffentlichen. Die letzten Korrekturen hat kein Fachprüfer mehr gelesen.

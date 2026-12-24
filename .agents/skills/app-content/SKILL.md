@@ -139,7 +139,8 @@ Neues Kapitel:
 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, `wiederholung.yaml` und Seiten nach „Content structure“; in
    `src/app.yaml` unter `chapters` eintragen, `scope` dort und je Seite.
 3. Daten als `src/data/<kapitel>-einordnen|finden|felder|umbau.yaml`; Einstieg mit eigener `art`.
-4. 1 bis 3 Übungen je Kapitel in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt:
+   2 bis 3 je abgefragter Seite. Bisher je Kapitel zwei Seiten, jede Komponenten-Übung zweimal gelistet.
 
 Danach: `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, dann committen. Die Unit-Tests lesen von
 den Inhalten nur `saetze.yaml`, die Wortlisten, `zusammenhang.yaml`, `gliedsaetze-ersatz.yaml`, `konjunktiv-formen.yaml` und die

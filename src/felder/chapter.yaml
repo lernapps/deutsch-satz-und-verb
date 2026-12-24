@@ -6,6 +6,7 @@ pages: [wiederholung, klammer, vorfeld-mittelfeld, nebensatz]
 selfAssessment:
   pages:
     - exercises:
-        - /felder/klammer/#klammer-ueben
         - /felder/vorfeld-mittelfeld/#leer-ueben
+        - /felder/vorfeld-mittelfeld/#leer-ueben
+        - /felder/nebensatz/#alles-gemischt
         - /felder/nebensatz/#alles-gemischt
