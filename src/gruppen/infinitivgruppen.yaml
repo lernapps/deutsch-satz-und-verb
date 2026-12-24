@@ -18,21 +18,20 @@ blocks:
       - type: text
         text: |
           Ein **gebeugtes Verb** richtet sich nach dem Subjekt: „sie joggt“. Der **Infinitiv** ist die Grundform:
-          „joggen“. Ein **Partizip** ist eine Form wie „geweckt“ oder „lachend“. Schau genau hin und wähle für jeden
-          markierten Teil.
+          „joggen“. Schau genau hin und wähle für jeden markierten Teil.
       - type: vue-component
         id: verbform-einstieg
         component: Einordnen
         props:
           saetze: { data: gruppen-einordnen }
-          kategorien: ["gebeugtes Verb", "Infinitiv mit „zu“", "Partizip"]
+          kategorien: ["gebeugtes Verb", "Infinitiv mit „zu“", "Infinitiv ohne „zu“"]
           frage: Welches Verb steckt im markierten Teil?
-          art: verbform
+          art: einstieg-inf
           runde: 1
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "Partizip", seed: 1 }
+            - { answer: "Infinitiv ohne „zu“", seed: 1 }
           rejected:
             - { answer: "gebeugtes Verb", seed: 1 }
   - type: section
@@ -50,8 +49,11 @@ blocks:
         explanation: "Ein Infinitiv mit „zu“ und alles, was zu ihm gehört: „um fit zu bleiben“."
       - type: text
         text: |
-          Die Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. Manche Bücher nennen sie
-          „infiniten Nebensatz“.
+          „um“ allein macht keine Gruppe: „Der Zug fährt um acht Uhr.“ Ein Nebensatz kann auch mit „wer“, „wo“ oder
+          „wie“ beginnen: „Ich weiß, **wo** er wohnt.“
+      - type: text
+        text: |
+          Die Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**.
 
           **Probe: Zähl die gebeugten Verben.**
 
@@ -61,6 +63,15 @@ blocks:
 
           Steht die Gruppe vorn, ist sie eine Karte im Vorfeld. Danach kommt sofort das gebeugte Verb: „Um fit zu
           bleiben, **joggt** Emma.“
+      - type: number
+        id: verben-zaehlen
+        text: "Wie viele gebeugte Verben hat der Satz: „Ohne auf die Uhr zu schauen, liest Mia ihr Buch zu Ende.“?"
+        answer: 1
+        tolerance: 0
+        mistakes:
+          - { answer: 2, message: "Prüf „zu schauen“: Richtet sich die Form nach einem Subjekt?" }
+          - { answer: 3, message: "Ist „zu Ende“ überhaupt ein Verb? Schau auf die Großschreibung." }
+        explanation: Nur „liest“ ist gebeugt. „zu schauen“ ist ein Infinitiv, „zu Ende“ enthält ein Nomen.
       - type: text
         text: |
           **Nicht jeder Infinitiv bildet eine Gruppe.** In „Lina will ihren Opa **anrufen**“ bilden „will“ und
@@ -92,7 +103,8 @@ blocks:
       - type: text
         text: |
           Nach einigen Verben wie „bitten“ oder „raten“ tut nicht das Subjekt das, was in der Gruppe steht, sondern
-          die angesprochene Person: „Ich bitte **dich**, leise zu sein“ heißt: Du sollst leise sein.
+          die angesprochene Person: „Ich bitte **dich**, leise zu sein“ heißt: Du sollst leise sein. Nach „versprechen“
+          dagegen bleibt es beim Subjekt: „Ich verspreche dir, leise zu sein.“
   - type: section
     id: merke
     title: Worauf du achten musst
@@ -108,15 +120,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: number
-        id: verben-zaehlen
-        text: "Wie viele gebeugte Verben hat der Satz: „Ohne auf die Uhr zu schauen, liest Mia ihr Buch zu Ende.“?"
-        answer: 1
-        tolerance: 0
-        mistakes:
-          - { answer: 2, message: "Prüf „zu schauen“: Richtet sich die Form nach einem Subjekt?" }
-          - { answer: 3, message: "Ist „zu Ende“ überhaupt ein Verb? Schau auf die Großschreibung." }
-        explanation: Nur „liest“ ist gebeugt. „zu schauen“ ist ein Infinitiv, „zu Ende“ enthält ein Nomen.
       - type: vue-component
         id: gruppe-oder
         component: Einordnen
@@ -132,20 +135,34 @@ blocks:
             - { answer: "Nebensatz", seed: 2 }
           rejected:
             - { answer: "Infinitivgruppe", seed: 2 }
+      - type: vue-component
+        id: gruppe-finden
+        component: Finden
+        props:
+          runde: 6
+          saetze: { data: gruppen-finden }
+          art: finden-inf
+          keine: true
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [4, 5, 6, 7], seed: 1 }
+          rejected:
+            - { answer: [0, 4, 5, 6, 7], seed: 1 }
       - type: single-choice
         id: wer-giesst
-        text: "„Oma bittet Tom, die Blumen zu gießen.“ Wer soll gießen?"
+        text: In welchem Satz soll jemand anderes als Mia aufräumen?
         options:
-          - text: Oma
+          - text: Mia verspricht Papa, das Zimmer aufzuräumen.
             correct: false
-            info: "Schau auf das Verb im Hauptsatz: Wer wird gebeten?"
-          - text: Tom
+            info: "Wer gibt hier das Versprechen? Und wer muss es halten?"
+          - text: Mia bittet Papa, das Zimmer aufzuräumen.
             correct: true
             info: Nach „bitten“ tut die angesprochene Person, was in der Gruppe steht.
-          - text: Oma und Tom zusammen
+          - text: Papa bittet Mia, das Zimmer aufzuräumen.
             correct: false
-            info: Jemand bittet, und jemand soll etwas tun. Das sind zwei Rollen.
-        explanation: Nach „bitten“ und „raten“ gehört die Gruppe zum Objekt, nicht zum Subjekt.
+            info: "Schau, wen Papa anspricht."
+        explanation: "Nach „bitten“ und „raten“ meint die Gruppe das Objekt, nach „versprechen“ das Subjekt."
       - type: single-choice
         id: komisch
         text: "„Die Lehrerin gibt viele Übungen auf, um sicherer zu werden.“ Warum liest sich der Satz seltsam?"
@@ -175,6 +192,21 @@ blocks:
             - { answer: "ja, mit „um … zu“", seed: 1 }
           rejected:
             - { answer: "ja, mit „ohne … zu“", seed: 1 }
+      - type: vue-component
+        id: gruppe-felder
+        component: SatzKarten
+        props:
+          runde: 7
+          modus: felder
+          variante: fest
+          feste: { data: gruppen-felder }
+          art: felder-inf
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3, 4], seed: 1 }
+          rejected:
+            - { answer: [0, 1, 0, 3, 4], seed: 1 }
       - type: single-choice
         id: gruppe-vorn
         text: Welcher Satz ist richtig gebaut?
@@ -226,6 +258,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [7, 5, 4, 2, 6, 9, 0], seed: 2 }
+            - { answer: [8, 6, 5, 1, 0, 7, 10, 2], seed: 2 }
           rejected:
-            - { answer: [0, 7, 5, 4, 2, 6, 9], seed: 2 }
+            - { answer: [2, 8, 6, 5, 1, 0, 7, 10], seed: 2 }
