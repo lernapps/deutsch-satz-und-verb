@@ -1,173 +1,1329 @@
-# Umbau-Aufgaben im Kapitel „Aktiv und Passiv“: art bau (Aktiv→Passiv, Präsens), zurueck (Passiv→Aktiv), zeit.
+# Umbau-Aufgaben im Kapitel „Aktiv und Passiv“: bau-start, bau (Aktiv→Passiv, Präsens), zurueck (Passiv→Aktiv),
+# zeit-start, zeit, zeit-mix (gemischte Zeiten und Zahl), alles (beide Richtungen, alle Zeiten).
 # `auch`: alle weiteren richtigen Reihenfolgen.
+- id: "s-pizza"
+  art: "bau-start"
+  ausgang: "Papa belegt die Pizza."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Pizza", "wird", "von Papa", "belegt"]
+  ablenker: ["werden", "belegen", "ist"]
+  auch: [["von Papa", "wird", "die Pizza", "belegt"]]
+  klammer: ["wird", "belegt"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "belegen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-hecke"
+  art: "bau-start"
+  ausgang: "Der Nachbar schneidet den Busch."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Busch", "wird", "vom Nachbarn", "geschnitten"]
+  ablenker: ["den Busch", "schneiden", "ist"]
+  auch: [["vom Nachbarn", "wird", "der Busch", "geschnitten"]]
+  klammer: ["wird", "geschnitten"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "schneiden",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-fenster"
+  art: "bau-start"
+  ausgang: "Frau Kaya putzt die Fenster."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Fenster", "werden", "von Frau Kaya", "geputzt"]
+  ablenker: ["wird", "putzen", "sind"]
+  auch: [["von Frau Kaya", "werden", "die Fenster", "geputzt"]]
+  klammer: ["werden", "geputzt"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "putzen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-salat"
+  art: "bau-start"
+  ausgang: "Der Koch wäscht den Salat."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Salat", "wird", "vom Koch", "gewaschen"]
+  ablenker: ["den Salat", "waschen", "ist"]
+  auch: [["vom Koch", "wird", "der Salat", "gewaschen"]]
+  klammer: ["wird", "gewaschen"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "waschen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-lied"
+  art: "bau-start"
+  ausgang: "Die Klasse übt das Lied."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Lied", "wird", "von der Klasse", "geübt"]
+  ablenker: ["werden", "üben", "ist"]
+  auch: [["von der Klasse", "wird", "das Lied", "geübt"]]
+  klammer: ["wird", "geübt"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "üben",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-hasen"
+  art: "bau-start"
+  ausgang: "Ben füttert die Hasen."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Hasen", "werden", "von Ben", "gefüttert"]
+  ablenker: ["wird", "füttern", "sind"]
+  auch: [["von Ben", "werden", "die Hasen", "gefüttert"]]
+  klammer: ["werden", "gefüttert"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "füttern",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-tisch"
+  art: "bau-start"
+  ausgang: "Opa deckt den Tisch."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Tisch", "wird", "von Opa", "gedeckt"]
+  ablenker: ["den Tisch", "decken", "ist"]
+  auch: [["von Opa", "wird", "der Tisch", "gedeckt"]]
+  klammer: ["wird", "gedeckt"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "decken",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-rad"
+  art: "bau-start"
+  ausgang: "Die Werkstatt prüft das Fahrrad."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Fahrrad", "wird", "von der Werkstatt", "geprüft"]
+  ablenker: ["werden", "prüfen", "ist"]
+  auch: [["von der Werkstatt", "wird", "das Fahrrad", "geprüft"]]
+  klammer: ["wird", "geprüft"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "prüfen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-plakat"
+  art: "bau-start"
+  ausgang: "Aylin malt das Plakat."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Plakat", "wird", "von Aylin", "gemalt"]
+  ablenker: ["werden", "malen", "ist"]
+  auch: [["von Aylin", "wird", "das Plakat", "gemalt"]]
+  klammer: ["wird", "gemalt"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "malen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-baelle"
+  art: "bau-start"
+  ausgang: "Der Trainer zählt die Bälle."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Bälle", "werden", "vom Trainer", "gezählt"]
+  ablenker: ["wird", "zählen", "sind"]
+  auch: [["vom Trainer", "werden", "die Bälle", "gezählt"]]
+  klammer: ["werden", "gezählt"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "zählen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-brief"
+  art: "bau-start"
+  ausgang: "Die Schulleiterin öffnet den Brief."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Brief", "wird", "von der Schulleiterin", "geöffnet"]
+  ablenker: ["den Brief", "öffnen", "ist"]
+  auch: [["von der Schulleiterin", "wird", "der Brief", "geöffnet"]]
+  klammer: ["wird", "geöffnet"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "öffnen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "s-obst"
+  art: "bau-start"
+  ausgang: "Lea verkauft das Obst."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Obst", "wird", "von Lea", "verkauft"]
+  ablenker: ["werden", "verkaufen", "ist"]
+  auch: [["von Lea", "wird", "das Obst", "verkauft"]]
+  klammer: ["wird", "verkauft"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "verkaufen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "kuchen"
   art: "bau"
   ausgang: "Oma backt den Kuchen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Kuchen", "wird", "von Oma", "gebacken"]
-  ablenker: ["den Kuchen", "ist"]
+  ablenker: ["den Kuchen", "backen", "ist"]
   auch: [["von Oma", "wird", "der Kuchen", "gebacken"]]
   klammer: ["wird", "gebacken"]
-  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "backen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "katzen"
   art: "bau"
   ausgang: "Der Tierarzt untersucht die Katzen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Katzen", "werden", "vom Tierarzt", "untersucht"]
-  ablenker: ["wird", "der Tierarzt"]
+  ablenker: ["wird", "untersuchen", "sind"]
   auch: [["vom Tierarzt", "werden", "die Katzen", "untersucht"]]
   klammer: ["werden", "untersucht"]
-  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "untersuchen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "roller"
   art: "bau"
   ausgang: "Jonas repariert den Roller."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Roller", "wird", "von Jonas", "repariert"]
-  ablenker: ["den Roller", "ist"]
+  ablenker: ["den Roller", "reparieren", "ist"]
   auch: [["von Jonas", "wird", "der Roller", "repariert"]]
   klammer: ["wird", "repariert"]
-  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "reparieren",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "blumen"
   art: "bau"
   ausgang: "Die Nachbarin gießt die Blumen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Blumen", "werden", "von der Nachbarin", "gegossen"]
-  ablenker: ["wird", "gießt"]
+  ablenker: ["wird", "gießen", "sind"]
   auch: [["von der Nachbarin", "werden", "die Blumen", "gegossen"]]
   klammer: ["werden", "gegossen"]
-  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "gießen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "torwart"
   art: "bau"
   ausgang: "Der Trainer lobt den Torwart."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Torwart", "wird", "vom Trainer", "gelobt"]
-  ablenker: ["den Torwart", "lobt"]
+  ablenker: ["den Torwart", "loben", "ist"]
   auch: [["vom Trainer", "wird", "der Torwart", "gelobt"]]
   klammer: ["wird", "gelobt"]
-  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "loben",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "tor"
   art: "bau"
   ausgang: "Jemand schließt am Abend das Tor."
-  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Tor", "wird", "am Abend", "geschlossen"]
-  ablenker: ["von jemand", "ist"]
+  ablenker: ["werden", "schließen", "ist"]
   auch: [["am Abend", "wird", "das Tor", "geschlossen"]]
   klammer: ["wird", "geschlossen"]
-  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. „werden“ steht in der linken Klammer, das Partizip II in der rechten."
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "schließen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "eier"
   art: "bau"
   ausgang: "Man verkauft hier frische Eier."
-  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["frische Eier", "werden", "hier", "verkauft"]
-  ablenker: ["von man", "wird"]
+  ablenker: ["wird", "verkaufen", "sind"]
   auch: [["hier", "werden", "frische Eier", "verkauft"]]
   klammer: ["werden", "verkauft"]
-  hinweis: "Feldermodell: Die linke Klammer richtet sich nach dem neuen Subjekt. In der rechten Klammer steht ein Partizip II."
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "verkaufen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "boden"
+  art: "bau"
+  ausgang: "Der Hausmeister wischt den Boden."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Boden", "wird", "vom Hausmeister", "gewischt"]
+  ablenker: ["den Boden", "wischen", "ist"]
+  auch: [["vom Hausmeister", "wird", "der Boden", "gewischt"]]
+  klammer: ["wird", "gewischt"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "wischen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "pakete"
+  art: "bau"
+  ausgang: "Die Botin bringt die Pakete."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Pakete", "werden", "von der Botin", "gebracht"]
+  ablenker: ["wird", "bringen", "sind"]
+  auch: [["von der Botin", "werden", "die Pakete", "gebracht"]]
+  klammer: ["werden", "gebracht"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "bringen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "zaun"
+  art: "bau"
+  ausgang: "Mein Onkel streicht den Zaun."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Zaun", "wird", "von meinem Onkel", "gestrichen"]
+  ablenker: ["den Zaun", "streichen", "ist"]
+  auch: [["von meinem Onkel", "wird", "der Zaun", "gestrichen"]]
+  klammer: ["wird", "gestrichen"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "streichen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "raeder"
+  art: "bau"
+  ausgang: "Man stiehlt hier oft Räder."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["hier", "werden", "oft", "Räder", "gestohlen"]
+  ablenker: ["wird", "stehlen", "sind"]
+  auch:
+    [
+      ["Räder", "werden", "hier", "oft", "gestohlen"],
+      ["oft", "werden", "hier", "Räder", "gestohlen"],
+      ["hier", "werden", "Räder", "oft", "gestohlen"],
+      ["Räder", "werden", "oft", "hier", "gestohlen"],
+    ]
+  klammer: ["werden", "gestohlen"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "stehlen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "aufgaben"
+  art: "bau"
+  ausgang: "Die Lehrerin verteilt die Aufgaben."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Aufgaben", "werden", "von der Lehrerin", "verteilt"]
+  ablenker: ["wird", "verteilen", "sind"]
+  auch: [["von der Lehrerin", "werden", "die Aufgaben", "verteilt"]]
+  klammer: ["werden", "verteilt"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "verteilen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
+- id: "hund"
+  art: "bau"
+  ausgang: "Der Junge ruft den Hund."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Hund", "wird", "vom Jungen", "gerufen"]
+  ablenker: ["den Hund", "rufen", "ist"]
+  auch: [["vom Jungen", "wird", "der Hund", "gerufen"]]
+  klammer: ["wird", "gerufen"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+      {
+        "karte": "rufen",
+        "meldung": "Mit der Grundform am Ende wird daraus kein Passiv. Welche Form des Verbs gehört in die rechte Klammer?",
+      },
+    ]
+  hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
 - id: "hund"
   art: "zurueck"
   ausgang: "Der Hund wird von Lina gefüttert."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["Lina", "füttert", "den Hund"]
-  ablenker: ["der Hund", "wird"]
+  ablenker: ["der Hund", "füttern", "wird"]
   auch: [["den Hund", "füttert", "Lina"]]
   klammer: ["füttert"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
 - id: "ball"
   art: "zurueck"
   ausgang: "Der Ball wird von Emil geworfen."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["Emil", "wirft", "den Ball"]
-  ablenker: ["der Ball", "geworfen"]
+  ablenker: ["der Ball", "werfen", "geworfen"]
   auch: [["den Ball", "wirft", "Emil"]]
   klammer: ["wirft"]
-  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
 - id: "suppe"
   art: "zurueck"
   ausgang: "Die Suppe wird vom Koch gewürzt."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["der Koch", "würzt", "die Suppe"]
-  ablenker: ["den Koch", "gewürzt"]
+  ablenker: ["den Koch", "würzen", "wird"]
   auch: [["die Suppe", "würzt", "der Koch"]]
   klammer: ["würzt"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
 - id: "brief"
   art: "zurueck"
   ausgang: "Der Brief wird von Frau Weber geschrieben."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["Frau Weber", "schreibt", "den Brief"]
-  ablenker: ["der Brief", "wird"]
+  ablenker: ["der Brief", "schreiben", "wird"]
   auch: [["den Brief", "schreibt", "Frau Weber"]]
   klammer: ["schreibt"]
-  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
 - id: "karten"
   art: "zurueck"
   ausgang: "Die Fahrkarten werden vom Schaffner geprüft."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["der Schaffner", "prüft", "die Fahrkarten"]
-  ablenker: ["den Schaffner", "prüfen"]
+  ablenker: ["den Schaffner", "prüfen", "werden"]
   auch: [["die Fahrkarten", "prüft", "der Schaffner"]]
   klammer: ["prüft"]
-  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. In der linken Klammer steht dann das Verb selbst, die rechte Klammer bleibt leer."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
 - id: "rasen"
   art: "zurueck"
   ausgang: "Der Rasen wird von Herrn Yilmaz gemäht."
   auftrag: "Bau den Satz ins Aktiv um."
   ziel: ["Herr Yilmaz", "mäht", "den Rasen"]
-  ablenker: ["Herrn Yilmaz", "gemäht"]
+  ablenker: ["Herrn Yilmaz", "der Rasen", "gemäht"]
   auch: [["den Rasen", "mäht", "Herr Yilmaz"]]
   klammer: ["mäht"]
-  hinweis: "Feldermodell: Frag „Wer oder was?“ und „Wen oder was?“. Prüf bei jedem Satzglied, in welchem Fall es im Aktiv steht."
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "turm"
+  art: "zurueck"
+  ausgang: "Der Turm wird von den Kindern gebaut."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["die Kinder", "bauen", "den Turm"]
+  ablenker: ["der Turm", "baut", "den Kindern"]
+  auch: [["den Turm", "bauen", "die Kinder"]]
+  klammer: ["bauen"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "apfel"
+  art: "zurueck"
+  ausgang: "Der Apfel wird von Mia geschält."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Mia", "schält", "den Apfel"]
+  ablenker: ["der Apfel", "schälen", "geschält"]
+  auch: [["den Apfel", "schält", "Mia"]]
+  klammer: ["schält"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "garten"
+  art: "zurueck"
+  ausgang: "Der Garten wird von unseren Nachbarn gepflegt."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["unsere Nachbarn", "pflegen", "den Garten"]
+  ablenker: ["der Garten", "pflegt", "unseren Nachbarn"]
+  auch: [["den Garten", "pflegen", "unsere Nachbarn"]]
+  klammer: ["pflegen"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "torte"
+  art: "zurueck"
+  ausgang: "Die Torte wird vom Bäcker verziert."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["der Bäcker", "verziert", "die Torte"]
+  ablenker: ["den Bäcker", "verzieren", "wird"]
+  auch: [["die Torte", "verziert", "der Bäcker"]]
+  klammer: ["verziert"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "koffer"
+  art: "zurueck"
+  ausgang: "Die Koffer werden vom Fahrer verladen."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["der Fahrer", "verlädt", "die Koffer"]
+  ablenker: ["den Fahrer", "verladen", "werden"]
+  auch: [["die Koffer", "verlädt", "der Fahrer"]]
+  klammer: ["verlädt"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "teppich"
+  art: "zurueck"
+  ausgang: "Der Teppich wird von Tante Ida gesaugt."
+  auftrag: "Bau den Satz ins Aktiv um."
+  ziel: ["Tante Ida", "saugt", "den Teppich"]
+  ablenker: ["der Teppich", "saugen", "wird"]
+  auch: [["den Teppich", "saugt", "Tante Ida"]]
+  klammer: ["saugt"]
+  hinweis: "Feldermodell: Wer tut hier etwas? Das wird Subjekt. Prüf bei jedem Satzglied den Fall und ob das Verb dazu passt."
+- id: "s-mauer"
+  art: "zeit-start"
+  ausgang: "Der Maurer baute die Mauer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Mauer", "wurde", "vom Maurer", "gebaut"]
+  ablenker: ["war", "wurden", "bauen"]
+  auch: [["vom Maurer", "wurde", "die Mauer", "gebaut"]]
+  klammer: ["wurde", "gebaut"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-saft"
+  art: "zeit-start"
+  ausgang: "Opa presste den Saft."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Saft", "wurde", "von Opa", "gepresst"]
+  ablenker: ["den Saft", "war", "pressen"]
+  auch: [["von Opa", "wurde", "der Saft", "gepresst"]]
+  klammer: ["wurde", "gepresst"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-stuehle"
+  art: "zeit-start"
+  ausgang: "Die Klasse stellte die Stühle hoch."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Stühle", "wurden", "von der Klasse", "hochgestellt"]
+  ablenker: ["wurde", "waren", "hochstellen"]
+  auch: [["von der Klasse", "wurden", "die Stühle", "hochgestellt"]]
+  klammer: ["wurden", "hochgestellt"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-zelt"
+  art: "zeit-start"
+  ausgang: "Ben hat das Zelt aufgebaut."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Zelt", "ist", "von Ben", "aufgebaut", "worden"]
+  ablenker: ["hat", "geworden", "aufbauen"]
+  auch: [["von Ben", "ist", "das Zelt", "aufgebaut", "worden"]]
+  klammer: ["ist", "aufgebaut", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "s-kerzen"
+  art: "zeit-start"
+  ausgang: "Mama hat die Kerzen angezündet."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Kerzen", "sind", "von Mama", "angezündet", "worden"]
+  ablenker: ["haben", "geworden", "ist"]
+  auch: [["von Mama", "sind", "die Kerzen", "angezündet", "worden"]]
+  klammer: ["sind", "angezündet", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "s-bild"
+  art: "zeit-start"
+  ausgang: "Lina malte das Bild."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Bild", "wurde", "von Lina", "gemalt"]
+  ablenker: ["war", "wurden", "malen"]
+  auch: [["von Lina", "wurde", "das Bild", "gemalt"]]
+  klammer: ["wurde", "gemalt"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-schnee"
+  art: "zeit-start"
+  ausgang: "Der Nachbar hat den Schnee geräumt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Schnee", "ist", "vom Nachbarn", "geräumt", "worden"]
+  ablenker: ["hat", "geworden", "den Schnee"]
+  auch: [["vom Nachbarn", "ist", "der Schnee", "geräumt", "worden"]]
+  klammer: ["ist", "geräumt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "s-zug"
+  art: "zeit-start"
+  ausgang: "Der Fahrer stoppte den Zug."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Zug", "wurde", "vom Fahrer", "gestoppt"]
+  ablenker: ["den Zug", "war", "stoppen"]
+  auch: [["vom Fahrer", "wurde", "der Zug", "gestoppt"]]
+  klammer: ["wurde", "gestoppt"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-beete"
+  art: "zeit-start"
+  ausgang: "Die Gärtnerin hat die Beete bepflanzt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Beete", "sind", "von der Gärtnerin", "bepflanzt", "worden"]
+  ablenker: ["haben", "geworden", "ist"]
+  auch: [["von der Gärtnerin", "sind", "die Beete", "bepflanzt", "worden"]]
+  klammer: ["sind", "bepflanzt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "s-regal"
+  art: "zeit-start"
+  ausgang: "Emil leimte das Regal."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Regal", "wurde", "von Emil", "geleimt"]
+  ablenker: ["war", "wurden", "leimen"]
+  auch: [["von Emil", "wurde", "das Regal", "geleimt"]]
+  klammer: ["wurde", "geleimt"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-koerbe"
+  art: "zeit-start"
+  ausgang: "Die Kinder trugen die Körbe."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Körbe", "wurden", "von den Kindern", "getragen"]
+  ablenker: ["wurde", "waren", "tragen"]
+  auch: [["von den Kindern", "wurden", "die Körbe", "getragen"]]
+  klammer: ["wurden", "getragen"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "s-teig"
+  art: "zeit-start"
+  ausgang: "Sofia hat den Teig geknetet."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Teig", "ist", "von Sofia", "geknetet", "worden"]
+  ablenker: ["hat", "geworden", "den Teig"]
+  auch: [["von Sofia", "ist", "der Teig", "geknetet", "worden"]]
+  klammer: ["ist", "geknetet", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
 - id: "kuchen"
   art: "zeit"
   ausgang: "Oma hat den Kuchen gebacken."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Kuchen", "ist", "von Oma", "gebacken", "worden"]
-  ablenker: ["geworden", "hat"]
+  ablenker: ["geworden", "hat", "den Kuchen"]
   auch: [["von Oma", "ist", "der Kuchen", "gebacken", "worden"]]
   klammer: ["ist", "gebacken", "worden"]
-  hinweis: "Der Ausgangssatz steht im Perfekt. Im Passiv steht links eine Form von „sein“, ganz rechts auch eine Form von „werden“."
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
 - id: "hecken"
   art: "zeit"
   ausgang: "Der Gärtner hat die Hecken geschnitten."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Hecken", "sind", "vom Gärtner", "geschnitten", "worden"]
-  ablenker: ["geworden", "haben"]
+  ablenker: ["geworden", "haben", "ist"]
   auch: [["vom Gärtner", "sind", "die Hecken", "geschnitten", "worden"]]
   klammer: ["sind", "geschnitten", "worden"]
-  hinweis: "Der Ausgangssatz steht im Perfekt. Im Passiv steht links eine Form von „sein“, ganz rechts auch eine Form von „werden“."
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
 - id: "schild"
   art: "zeit"
   ausgang: "Mia malte das Schild."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Schild", "wurde", "von Mia", "gemalt"]
-  ablenker: ["war", "worden"]
+  ablenker: ["war", "wurden", "malen"]
   auch: [["von Mia", "wurde", "das Schild", "gemalt"]]
   klammer: ["wurde", "gemalt"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
   hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
 - id: "daecher"
   art: "zeit"
   ausgang: "Der Sturm beschädigte die Dächer."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Dächer", "wurden", "vom Sturm", "beschädigt"]
-  ablenker: ["wurde", "waren"]
+  ablenker: ["wurde", "waren", "beschädigen"]
   auch: [["vom Sturm", "wurden", "die Dächer", "beschädigt"]]
   klammer: ["wurden", "beschädigt"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
   hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
 - id: "suppe"
   art: "zeit"
   ausgang: "Jonas hatte die Suppe gekocht."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Suppe", "war", "von Jonas", "gekocht", "worden"]
-  ablenker: ["hatte", "geworden"]
+  ablenker: ["hatte", "geworden", "ist"]
   auch: [["von Jonas", "war", "die Suppe", "gekocht", "worden"]]
   klammer: ["war", "gekocht", "worden"]
-  hinweis: "Der Ausgangssatz steht im Plusquamperfekt. Links steht „sein“ in der Vergangenheit, ganz rechts auch eine Form von „werden“."
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
 - id: "hof"
   art: "zeit"
   ausgang: "Die Klasse hatte den Hof gefegt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Lass das Nachfeld leer."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Hof", "war", "von der Klasse", "gefegt", "worden"]
-  ablenker: ["geworden", "hatte"]
+  ablenker: ["geworden", "hatte", "den Hof"]
   auch: [["von der Klasse", "war", "der Hof", "gefegt", "worden"]]
   klammer: ["war", "gefegt", "worden"]
-  hinweis: "Der Ausgangssatz steht im Plusquamperfekt. Links steht „sein“ in der Vergangenheit, ganz rechts auch eine Form von „werden“."
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "garage"
+  art: "zeit"
+  ausgang: "Mein Vater hat die Garage aufgeräumt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Garage", "ist", "von meinem Vater", "aufgeräumt", "worden"]
+  ablenker: ["geworden", "hat", "sind"]
+  auch: [["von meinem Vater", "ist", "die Garage", "aufgeräumt", "worden"]]
+  klammer: ["ist", "aufgeräumt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "waesche"
+  art: "zeit"
+  ausgang: "Tom hat die Socken gewaschen."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Socken", "sind", "von Tom", "gewaschen", "worden"]
+  ablenker: ["geworden", "haben", "ist"]
+  auch: [["von Tom", "sind", "die Socken", "gewaschen", "worden"]]
+  klammer: ["sind", "gewaschen", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "bruecke"
+  art: "zeit"
+  ausgang: "Arbeiter erneuerten die Brücke."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Brücke", "wurde", "von Arbeitern", "erneuert"]
+  ablenker: ["war", "wurden", "erneuern"]
+  auch: [["von Arbeitern", "wurde", "die Brücke", "erneuert"]]
+  klammer: ["wurde", "erneuert"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "zettel"
+  art: "zeit"
+  ausgang: "Der Wind verteilte die Zettel."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Zettel", "wurden", "vom Wind", "verteilt"]
+  ablenker: ["wurde", "waren", "verteilen"]
+  auch: [["vom Wind", "wurden", "die Zettel", "verteilt"]]
+  klammer: ["wurden", "verteilt"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "vase"
+  art: "zeit"
+  ausgang: "Die Katze hatte den Krug umgeworfen."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Krug", "war", "von der Katze", "umgeworfen", "worden"]
+  ablenker: ["hatte", "geworden", "den Krug"]
+  auch: [["von der Katze", "war", "der Krug", "umgeworfen", "worden"]]
+  klammer: ["war", "umgeworfen", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "fotos"
+  art: "zeit"
+  ausgang: "Lea hatte die Fotos sortiert."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Fotos", "waren", "von Lea", "sortiert", "worden"]
+  ablenker: ["hatten", "geworden", "war"]
+  auch: [["von Lea", "waren", "die Fotos", "sortiert", "worden"]]
+  klammer: ["waren", "sortiert", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-tueren"
+  art: "zeit-mix"
+  ausgang: "Der Hausmeister schließt die Türen ab."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Türen", "werden", "vom Hausmeister", "abgeschlossen"]
+  ablenker: ["wird", "wurden", "sind"]
+  auch: [["vom Hausmeister", "werden", "die Türen", "abgeschlossen"]]
+  klammer: ["werden", "abgeschlossen"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+    ]
+  hinweis: "In welcher Zeit steht der Ausgangssatz? Die Form von „werden“ muss dazu und zum neuen Subjekt passen."
+- id: "m-paket"
+  art: "zeit-mix"
+  ausgang: "Man hat das Paket geöffnet."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Paket", "ist", "geöffnet", "worden"]
+  ablenker: ["hat", "geworden", "von man"]
+  auch: []
+  klammer: ["ist", "geöffnet", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-baeume"
+  art: "zeit-mix"
+  ausgang: "Man fällte zwei Bäume."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["zwei Bäume", "wurden", "gefällt"]
+  ablenker: ["wurde", "waren", "von man"]
+  auch: []
+  klammer: ["wurden", "gefällt"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "m-saal"
+  art: "zeit-mix"
+  ausgang: "Jemand hatte den Saal geschmückt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Saal", "war", "geschmückt", "worden"]
+  ablenker: ["hatte", "waren", "von jemand"]
+  auch: []
+  klammer: ["war", "geschmückt", "worden"]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-namen"
+  art: "zeit-mix"
+  ausgang: "Die Trainerin ruft die Namen auf."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Namen", "werden", "von der Trainerin", "aufgerufen"]
+  ablenker: ["wird", "wurden", "sind"]
+  auch: [["von der Trainerin", "werden", "die Namen", "aufgerufen"]]
+  klammer: ["werden", "aufgerufen"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+    ]
+  hinweis: "In welcher Zeit steht der Ausgangssatz? Die Form von „werden“ muss dazu und zum neuen Subjekt passen."
+- id: "m-weg"
+  art: "zeit-mix"
+  ausgang: "Man sperrte den Weg."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Weg", "wurde", "gesperrt"]
+  ablenker: ["war", "wurden", "den Weg"]
+  auch: []
+  klammer: ["wurde", "gesperrt"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "m-gaeste"
+  art: "zeit-mix"
+  ausgang: "Frau Wolf hat die Gäste begrüßt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Gäste", "sind", "von Frau Wolf", "begrüßt", "worden"]
+  ablenker: ["ist", "geworden", "waren"]
+  auch: [["von Frau Wolf", "sind", "die Gäste", "begrüßt", "worden"]]
+  klammer: ["sind", "begrüßt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-preis"
+  art: "zeit-mix"
+  ausgang: "Die Jury verleiht den Preis."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Preis", "wird", "von der Jury", "verliehen"]
+  ablenker: ["werden", "wurde", "ist"]
+  auch: [["von der Jury", "wird", "der Preis", "verliehen"]]
+  klammer: ["wird", "verliehen"]
+  fehler:
+    [
+      {
+        "karte": "ist",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+    ]
+  hinweis: "In welcher Zeit steht der Ausgangssatz? Die Form von „werden“ muss dazu und zum neuen Subjekt passen."
+- id: "m-plaetze"
+  art: "zeit-mix"
+  ausgang: "Man hatte alle Plätze reserviert."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["alle Plätze", "waren", "reserviert", "worden"]
+  ablenker: ["war", "geworden", "hatten"]
+  auch: []
+  klammer: ["waren", "reserviert", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-lampe"
+  art: "zeit-mix"
+  ausgang: "Ein Ball traf die Lampe."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Lampe", "wurde", "von einem Ball", "getroffen"]
+  ablenker: ["wurden", "war", "treffen"]
+  auch: [["von einem Ball", "wurde", "die Lampe", "getroffen"]]
+  klammer: ["wurde", "getroffen"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "m-hefte"
+  art: "zeit-mix"
+  ausgang: "Die Lehrerin hat die Hefte eingesammelt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Hefte", "sind", "von der Lehrerin", "eingesammelt", "worden"]
+  ablenker: ["haben", "geworden", "ist"]
+  auch: [["von der Lehrerin", "sind", "die Hefte", "eingesammelt", "worden"]]
+  klammer: ["sind", "eingesammelt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "m-kaefig"
+  art: "zeit-mix"
+  ausgang: "Die Kinder säubern den Käfig."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Käfig", "wird", "von den Kindern", "gesäubert"]
+  ablenker: ["werden", "wurde", "den Käfig"]
+  auch: [["von den Kindern", "wird", "der Käfig", "gesäubert"]]
+  klammer: ["wird", "gesäubert"]
+  hinweis: "In welcher Zeit steht der Ausgangssatz? Die Form von „werden“ muss dazu und zum neuen Subjekt passen."
+- id: "a-turnier"
+  art: "alles"
+  ausgang: "Die Schule hat das Turnier abgesagt."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["das Turnier", "ist", "von der Schule", "abgesagt", "worden"]
+  ablenker: ["hat", "geworden", "war"]
+  auch: [["von der Schule", "ist", "das Turnier", "abgesagt", "worden"]]
+  klammer: ["ist", "abgesagt", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "a-autos"
+  art: "alles"
+  ausgang: "Man kontrollierte die Autos."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Autos", "wurden", "kontrolliert"]
+  ablenker: ["wurde", "waren", "von man"]
+  auch: []
+  klammer: ["wurden", "kontrolliert"]
+  fehler:
+    [
+      {
+        "karte": "waren",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "a-korb"
+  art: "alles"
+  ausgang: "Der Hund hatte den Korb zerbissen."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Korb", "war", "vom Hund", "zerbissen", "worden"]
+  ablenker: ["hatte", "geworden", "ist"]
+  auch: [["vom Hund", "war", "der Korb", "zerbissen", "worden"]]
+  klammer: ["war", "zerbissen", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "a-mails"
+  art: "alles"
+  ausgang: "Der Verein verschickt die Einladungen."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Einladungen", "werden", "vom Verein", "verschickt"]
+  ablenker: ["wird", "wurden", "sind"]
+  auch: [["vom Verein", "werden", "die Einladungen", "verschickt"]]
+  klammer: ["werden", "verschickt"]
+  fehler:
+    [
+      {
+        "karte": "sind",
+        "meldung": "Mit „ist“ oder „sind“ und dem Partizip sagt der Satz nur, wie etwas schon ist: fertig. Gefragt ist, was gerade geschieht. Welches Hilfsverb gehört zu diesem Passiv?",
+      },
+    ]
+  hinweis: "In welcher Zeit steht der Ausgangssatz? Die Form von „werden“ muss dazu und zum neuen Subjekt passen."
+- id: "a-turm"
+  art: "alles"
+  ausgang: "Ein Blitz traf den Turm."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["der Turm", "wurde", "von einem Blitz", "getroffen"]
+  ablenker: ["den Turm", "war", "wurden"]
+  auch: [["von einem Blitz", "wurde", "der Turm", "getroffen"]]
+  klammer: ["wurde", "getroffen"]
+  fehler:
+    [
+      {
+        "karte": "war",
+        "meldung": "Mit „war“ oder „waren“ und dem Partizip allein sagt der Satz nur, wie etwas damals schon war: fertig. Gefragt ist, was damals geschah. Welches Verb steht in der linken Klammer?",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
+- id: "a-rechner"
+  art: "alles"
+  ausgang: "Frau Demir hat die Rechner geprüft."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  ziel: ["die Rechner", "sind", "von Frau Demir", "geprüft", "worden"]
+  ablenker: ["haben", "geworden", "ist"]
+  auch: [["von Frau Demir", "sind", "die Rechner", "geprüft", "worden"]]
+  klammer: ["sind", "geprüft", "worden"]
+  fehler:
+    [
+      {
+        "karte": "geworden",
+        "meldung": "„geworden“ passt, wenn „werden“ allein steht („Er ist Arzt geworden“). Hier steht noch ein Partizip davor.",
+      },
+    ]
+  hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
+- id: "a-hof"
+  art: "alles"
+  ausgang: "Der Hof ist von der Klasse gefegt worden."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["die Klasse", "hat", "den Hof", "gefegt"]
+  ablenker: ["der Hof", "ist", "haben"]
+  auch: [["den Hof", "hat", "die Klasse", "gefegt"]]
+  klammer: ["hat", "gefegt"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: "a-daecher"
+  art: "alles"
+  ausgang: "Die Dächer wurden vom Sturm beschädigt."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["der Sturm", "beschädigte", "die Dächer"]
+  ablenker: ["den Sturm", "beschädigten", "beschädigt"]
+  auch: [["die Dächer", "beschädigte", "der Sturm"]]
+  klammer: ["beschädigte"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: "a-suppe"
+  art: "alles"
+  ausgang: "Die Suppe war von Jonas gekocht worden."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["Jonas", "hatte", "die Suppe", "gekocht"]
+  ablenker: ["war", "hat", "worden"]
+  auch: [["die Suppe", "hatte", "Jonas", "gekocht"]]
+  klammer: ["hatte", "gekocht"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: "a-brief"
+  art: "alles"
+  ausgang: "Der Brief wird von den Eltern unterschrieben."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["die Eltern", "unterschreiben", "den Brief"]
+  ablenker: ["der Brief", "unterschreibt", "den Eltern"]
+  auch: [["den Brief", "unterschreiben", "die Eltern"]]
+  klammer: ["unterschreiben"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: "a-zaun"
+  art: "alles"
+  ausgang: "Der Zaun wurde von Opa repariert."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["Opa", "reparierte", "den Zaun"]
+  ablenker: ["der Zaun", "repariert", "wurde"]
+  auch: [["den Zaun", "reparierte", "Opa"]]
+  klammer: ["reparierte"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."
+- id: "a-kisten"
+  art: "alles"
+  ausgang: "Die Kisten sind vom Fahrer gebracht worden."
+  auftrag: "Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich."
+  ziel: ["der Fahrer", "hat", "die Kisten", "gebracht"]
+  ablenker: ["den Fahrer", "haben", "ist"]
+  auch: [["die Kisten", "hat", "der Fahrer", "gebracht"]]
+  klammer: ["hat", "gebracht"]
+  hinweis: "Frag „Wer oder was?“ und „Wen oder was?“. Schau auch, in welcher Zeit der Ausgangssatz steht und ob das Verb zum Subjekt passt."

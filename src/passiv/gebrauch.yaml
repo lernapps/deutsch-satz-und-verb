@@ -6,7 +6,8 @@ scope: >-
   Die Seite zeigt den Gebrauch des Vorgangspassivs: wenn man nicht weiß, wer es war, wenn es nicht wichtig ist, oder
   wenn jemand es nicht sagen will. Wer etwas tut, kann mit „von“ dazukommen. Ist das wichtig, passt oft das Aktiv
   besser. Probe: „Von wem?“ fragen und prüfen, ob der Satz die Antwort gibt. Typischer Fehler: zu denken, das Passiv
-  sei immer unehrlich.
+  sei immer unehrlich. Die Seite zeigt auch Anleitungen und Berichte als Textsorten, in denen das Passiv oft
+  vorkommt.
 blocks:
   - type: section
     id: einstieg
@@ -19,7 +20,7 @@ blocks:
         id: gebrauch-einstieg
         component: Einordnen
         props:
-          art: gebrauch
+          art: gebrauch-start
           runde: 1
           kategorien:
             - Man weiß nicht, wer es war
@@ -48,6 +49,13 @@ blocks:
 
           **Gegenbeispiel:** „Unsere Klasse hat den ersten Preis gewonnen.“ Hier ist gerade wichtig, **wer** es war.
           Deshalb passt das Aktiv.
+      - type: text
+        text: |
+          Oft liest du das Passiv in zwei Textsorten:
+
+          - In **Anleitungen** (Rezept, Bastelbogen): „Zuerst wird der Teig geknetet.“ Gemeint ist jede Person, die
+            es nachmacht. Es zählt, was zu tun ist.
+          - In **Berichten** (Zeitung, Unfallbericht): „Die Straße wurde gesperrt.“ Es zählt, was passiert ist.
       - type: text
         text: |
           **Probe:** Frag beim Passivsatz „**Von wem?**“. Steht die Antwort nicht da, überleg, ob du sie brauchst.
@@ -85,6 +93,34 @@ blocks:
           rejected:
             - { answer: "Man weiß nicht, wer es war", seed: 1 }
       - type: single-choice
+        id: anleitung-anrede
+        text: "In einer Anleitung wird aus „Zuerst faltest du den Karton.“ der Satz „Zuerst wird der Karton gefaltet.“ Was ändert sich für die Leserin?"
+        options:
+          - text: Sie wird nicht mehr direkt angesprochen. Der Arbeitsschritt steht im Vordergrund.
+            correct: true
+            info: "„du“ ist weg, der Karton ist jetzt das Subjekt."
+          - text: Jemand anderes faltet den Karton, und sie muss nichts mehr tun.
+            correct: false
+            info: "In einer Anleitung ist weiter die Person gemeint, die sie befolgt. Sie wird nur nicht genannt."
+          - text: Der Schritt ist jetzt schon erledigt, bevor sie anfängt.
+            correct: false
+            info: "Schau auf die Zeit von „wird“."
+        explanation: Anleitungen nutzen das Passiv, wenn es auf den Schritt ankommt und nicht auf die Person.
+      - type: single-choice
+        id: bericht-spielplatz
+        text: "In einem Bericht steht: „Am Samstag wurde der neue Spielplatz eröffnet. Als Erste rutschte die Bürgermeisterin.“ Warum passt nur beim ersten Satz das Passiv so gut?"
+        options:
+          - text: Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer es war.
+            correct: true
+            info: "Im zweiten Satz ist die Person die eigentliche Nachricht."
+          - text: Beim ersten Satz ist nicht sicher, ob der Spielplatz wirklich eröffnet wurde.
+            correct: false
+            info: "Das Passiv sagt nichts über Zweifel. Der Satz stellt fest, was geschah."
+          - text: Der erste Satz spielt früher, deshalb braucht er das Passiv.
+            correct: false
+            info: "Beide Sätze stehen im Präteritum. Die Zeit entscheidet nicht über Aktiv oder Passiv."
+        explanation: Ein Bericht nennt die Handelnden dort, wo sie für die Leserin wichtig sind.
+      - type: single-choice
         id: bestellung-verschweigt
         text: "In einer Nachricht steht: „Leider ist Ihre Bestellung verwechselt worden.“ Was verschweigt der Satz?"
         options:
@@ -112,18 +148,23 @@ blocks:
             correct: false
             info: "Wer Müll abholt, weiß man schon."
         explanation: Ob „von …“ wichtig ist, hängt davon ab, was die Leserin erfahren will.
+      - type: text
+        text: |
+          Zum Schluss alles durcheinander: ins Passiv oder zurück ins Aktiv, in allen vier Zeiten. Lies zuerst den
+          Auftrag.
       - type: vue-component
         id: alles-gemischt
         component: Umbau
         props:
+          art: alles
           runde: 3
           saetze: { data: passiv-umbau }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [1, 4, 2, 3], seed: 3 }
+            - { answer: [1, 4, 2], seed: 3 }
           rejected:
-            - { answer: [3, 1, 4, 2], seed: 3 }
+            - { answer: [2, 1, 4], seed: 3 }
       - type: open-task
         id: paket-erklaeren
         task: >-
