@@ -216,15 +216,15 @@ blocks:
             - { answer: "Zeit (temporal)", seed: 1 }
       - type: single-choice
         id: adv-wirkung
-        text: "„Mia übt Geige, obwohl ihr Arm weh tut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?"
+        text: "„Mia übt Geige, obwohl ihr Arm wehtut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?"
         options:
           - text: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
             correct: true
             info: "„weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben."
-          - text: Sie erfährt, dass der Arm erst vom Üben weh tut und Mia danach aufhören will.
+          - text: Sie erfährt, dass der Arm erst vom Üben wehtut und Mia danach aufhören will.
             correct: false
             info: "Ein Zeitpunkt wird mit „weil“ nicht genannt."
-          - text: Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm weh tut.
+          - text: Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm wehtut.
             correct: false
             info: "Eine Bedingung wäre „wenn“ oder „falls“."
         explanation: Die Konjunktion sagt, wie der Umstand zum Üben steht.

@@ -54,7 +54,7 @@
   muster: "Die Straße ist {x} nass."
   loesung: "wegen des Regens"
   falsch: ["trotz des Regens", "vor dem Regen", "seit dem Regen"]
-  grund: ["frage", "sinn", "frage"]
+  grund: ["frage", "frage", "frage"]
 - id: "adverbial-8"
   art: "adverbial"
   satz: "Bevor die Schule beginnt, füttert Ben den Hasen."
@@ -177,9 +177,9 @@
   grund: ["fall", "frage", "sinn"]
 - id: "objekt-7"
   art: "objekt"
-  satz: "Oma glaubt nicht, was Ben berichtet."
+  satz: "Oma prüft, was Ben berichtet."
   stelle: "was Ben berichtet"
-  muster: "Oma glaubt {x} nicht."
+  muster: "Oma prüft {x}."
   loesung: "den Bericht von Ben"
   falsch: ["der Bericht von Ben", "beim Bericht von Ben", "den Witz von Ben"]
   grund: ["fall", "frage", "sinn"]
@@ -297,9 +297,9 @@
   grund: ["fall", "frage", "sinn"]
 - id: "objekt-13"
   art: "objekt"
-  satz: "Papa glaubt, dass wir pünktlich sind."
+  satz: "Papa erwartet, dass wir pünktlich sind."
   stelle: "dass wir pünktlich sind"
-  muster: "Papa glaubt {x}."
+  muster: "Papa erwartet {x}."
   loesung: "unsere Pünktlichkeit"
   falsch: ["unserer Pünktlichkeit", "zu unserer Pünktlichkeit", "unsere Verspätung"]
   grund: ["fall", "frage", "sinn"]

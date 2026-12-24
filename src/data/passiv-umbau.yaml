@@ -4,7 +4,7 @@
 - id: "s-pizza"
   art: "bau-start"
   ausgang: "Papa belegt die Pizza."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Pizza", "wird", "von Papa", "belegt"]
   ablenker: ["werden", "belegen", "ist"]
   auch: [["von Papa", "wird", "die Pizza", "belegt"]]
@@ -24,7 +24,7 @@
 - id: "s-hecke"
   art: "bau-start"
   ausgang: "Der Nachbar schneidet den Busch."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Busch", "wird", "vom Nachbarn", "geschnitten"]
   ablenker: ["den Busch", "schneiden", "ist"]
   auch: [["vom Nachbarn", "wird", "der Busch", "geschnitten"]]
@@ -44,7 +44,7 @@
 - id: "s-fenster"
   art: "bau-start"
   ausgang: "Frau Kaya putzt die Fenster."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Fenster", "werden", "von Frau Kaya", "geputzt"]
   ablenker: ["wird", "putzen", "sind"]
   auch: [["von Frau Kaya", "werden", "die Fenster", "geputzt"]]
@@ -64,7 +64,7 @@
 - id: "s-salat"
   art: "bau-start"
   ausgang: "Der Koch wäscht den Salat."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Salat", "wird", "vom Koch", "gewaschen"]
   ablenker: ["den Salat", "waschen", "ist"]
   auch: [["vom Koch", "wird", "der Salat", "gewaschen"]]
@@ -84,7 +84,7 @@
 - id: "s-lied"
   art: "bau-start"
   ausgang: "Die Klasse übt das Lied."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Lied", "wird", "von der Klasse", "geübt"]
   ablenker: ["werden", "üben", "ist"]
   auch: [["von der Klasse", "wird", "das Lied", "geübt"]]
@@ -104,7 +104,7 @@
 - id: "s-hasen"
   art: "bau-start"
   ausgang: "Ben füttert die Hasen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Hasen", "werden", "von Ben", "gefüttert"]
   ablenker: ["wird", "füttern", "sind"]
   auch: [["von Ben", "werden", "die Hasen", "gefüttert"]]
@@ -124,7 +124,7 @@
 - id: "s-tisch"
   art: "bau-start"
   ausgang: "Opa deckt den Tisch."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Tisch", "wird", "von Opa", "gedeckt"]
   ablenker: ["den Tisch", "decken", "ist"]
   auch: [["von Opa", "wird", "der Tisch", "gedeckt"]]
@@ -144,7 +144,7 @@
 - id: "s-rad"
   art: "bau-start"
   ausgang: "Die Werkstatt prüft das Fahrrad."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Fahrrad", "wird", "von der Werkstatt", "geprüft"]
   ablenker: ["werden", "prüfen", "ist"]
   auch: [["von der Werkstatt", "wird", "das Fahrrad", "geprüft"]]
@@ -164,7 +164,7 @@
 - id: "s-plakat"
   art: "bau-start"
   ausgang: "Aylin malt das Plakat."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Plakat", "wird", "von Aylin", "gemalt"]
   ablenker: ["werden", "malen", "ist"]
   auch: [["von Aylin", "wird", "das Plakat", "gemalt"]]
@@ -184,7 +184,7 @@
 - id: "s-baelle"
   art: "bau-start"
   ausgang: "Der Trainer zählt die Bälle."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Bälle", "werden", "vom Trainer", "gezählt"]
   ablenker: ["wird", "zählen", "sind"]
   auch: [["vom Trainer", "werden", "die Bälle", "gezählt"]]
@@ -204,7 +204,7 @@
 - id: "s-brief"
   art: "bau-start"
   ausgang: "Die Schulleiterin öffnet den Brief."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Brief", "wird", "von der Schulleiterin", "geöffnet"]
   ablenker: ["den Brief", "öffnen", "ist"]
   auch: [["von der Schulleiterin", "wird", "der Brief", "geöffnet"]]
@@ -224,7 +224,7 @@
 - id: "s-obst"
   art: "bau-start"
   ausgang: "Lea verkauft das Obst."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Obst", "wird", "von Lea", "verkauft"]
   ablenker: ["werden", "verkaufen", "ist"]
   auch: [["von Lea", "wird", "das Obst", "verkauft"]]
@@ -244,7 +244,7 @@
 - id: "kuchen"
   art: "bau"
   ausgang: "Oma backt den Kuchen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Kuchen", "wird", "von Oma", "gebacken"]
   ablenker: ["den Kuchen", "backen", "ist"]
   auch: [["von Oma", "wird", "der Kuchen", "gebacken"]]
@@ -264,7 +264,7 @@
 - id: "katzen"
   art: "bau"
   ausgang: "Der Tierarzt untersucht die Katzen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Katzen", "werden", "vom Tierarzt", "untersucht"]
   ablenker: ["wird", "untersuchen", "sind"]
   auch: [["vom Tierarzt", "werden", "die Katzen", "untersucht"]]
@@ -284,7 +284,7 @@
 - id: "roller"
   art: "bau"
   ausgang: "Jonas repariert den Roller."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Roller", "wird", "von Jonas", "repariert"]
   ablenker: ["den Roller", "reparieren", "ist"]
   auch: [["von Jonas", "wird", "der Roller", "repariert"]]
@@ -304,7 +304,7 @@
 - id: "blumen"
   art: "bau"
   ausgang: "Die Nachbarin gießt die Blumen."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Blumen", "werden", "von der Nachbarin", "gegossen"]
   ablenker: ["wird", "gießen", "sind"]
   auch: [["von der Nachbarin", "werden", "die Blumen", "gegossen"]]
@@ -324,7 +324,7 @@
 - id: "torwart"
   art: "bau"
   ausgang: "Der Trainer lobt den Torwart."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Torwart", "wird", "vom Trainer", "gelobt"]
   ablenker: ["den Torwart", "loben", "ist"]
   auch: [["vom Trainer", "wird", "der Torwart", "gelobt"]]
@@ -344,7 +344,7 @@
 - id: "tor"
   art: "bau"
   ausgang: "Jemand schließt am Abend das Tor."
-  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Tor", "wird", "am Abend", "geschlossen"]
   ablenker: ["werden", "schließen", "ist"]
   auch: [["am Abend", "wird", "das Tor", "geschlossen"]]
@@ -364,7 +364,7 @@
 - id: "eier"
   art: "bau"
   ausgang: "Man verkauft hier frische Eier."
-  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["frische Eier", "werden", "hier", "verkauft"]
   ablenker: ["wird", "verkaufen", "sind"]
   auch: [["hier", "werden", "frische Eier", "verkauft"]]
@@ -384,7 +384,7 @@
 - id: "boden"
   art: "bau"
   ausgang: "Der Hausmeister wischt den Boden."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Boden", "wird", "vom Hausmeister", "gewischt"]
   ablenker: ["den Boden", "wischen", "ist"]
   auch: [["vom Hausmeister", "wird", "der Boden", "gewischt"]]
@@ -404,7 +404,7 @@
 - id: "pakete"
   art: "bau"
   ausgang: "Die Botin bringt die Pakete."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Pakete", "werden", "von der Botin", "gebracht"]
   ablenker: ["wird", "bringen", "sind"]
   auch: [["von der Botin", "werden", "die Pakete", "gebracht"]]
@@ -424,7 +424,7 @@
 - id: "zaun"
   art: "bau"
   ausgang: "Mein Onkel streicht den Zaun."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Zaun", "wird", "von meinem Onkel", "gestrichen"]
   ablenker: ["den Zaun", "streichen", "ist"]
   auch: [["von meinem Onkel", "wird", "der Zaun", "gestrichen"]]
@@ -444,7 +444,7 @@
 - id: "raeder"
   art: "bau"
   ausgang: "Man stiehlt hier oft Räder."
-  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["hier", "werden", "oft", "Räder", "gestohlen"]
   ablenker: ["wird", "stehlen", "sind"]
   auch:
@@ -453,6 +453,7 @@
       ["oft", "werden", "hier", "Räder", "gestohlen"],
       ["hier", "werden", "Räder", "oft", "gestohlen"],
       ["Räder", "werden", "oft", "hier", "gestohlen"],
+      ["oft", "werden", "Räder", "hier", "gestohlen"],
     ]
   klammer: ["werden", "gestohlen"]
   fehler:
@@ -470,7 +471,7 @@
 - id: "aufgaben"
   art: "bau"
   ausgang: "Die Lehrerin verteilt die Aufgaben."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Aufgaben", "werden", "von der Lehrerin", "verteilt"]
   ablenker: ["wird", "verteilen", "sind"]
   auch: [["von der Lehrerin", "werden", "die Aufgaben", "verteilt"]]
@@ -490,7 +491,7 @@
 - id: "hund"
   art: "bau"
   ausgang: "Der Junge ruft den Hund."
-  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Hund", "wird", "vom Jungen", "gerufen"]
   ablenker: ["den Hund", "rufen", "ist"]
   auch: [["vom Jungen", "wird", "der Hund", "gerufen"]]
@@ -507,7 +508,7 @@
       },
     ]
   hinweis: "Feldermodell: Wen oder was trifft die Handlung? Das wird Subjekt. Die linke Klammer richtet sich nach ihm, die rechte bekommt eine andere Verbform."
-- id: "hund"
+- id: "hund-zurueck"
   art: "zurueck"
   ausgang: "Der Hund wird von Lina gefüttert."
   auftrag: "Bau den Satz ins Aktiv um."
@@ -618,7 +619,7 @@
 - id: "s-mauer"
   art: "zeit-start"
   ausgang: "Der Maurer baute die Mauer."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Mauer", "wurde", "vom Maurer", "gebaut"]
   ablenker: ["war", "wurden", "bauen"]
   auch: [["vom Maurer", "wurde", "die Mauer", "gebaut"]]
@@ -634,7 +635,7 @@
 - id: "s-saft"
   art: "zeit-start"
   ausgang: "Opa presste den Saft."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Saft", "wurde", "von Opa", "gepresst"]
   ablenker: ["den Saft", "war", "pressen"]
   auch: [["von Opa", "wurde", "der Saft", "gepresst"]]
@@ -650,7 +651,7 @@
 - id: "s-stuehle"
   art: "zeit-start"
   ausgang: "Die Klasse stellte die Stühle hoch."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Stühle", "wurden", "von der Klasse", "hochgestellt"]
   ablenker: ["wurde", "waren", "hochstellen"]
   auch: [["von der Klasse", "wurden", "die Stühle", "hochgestellt"]]
@@ -666,7 +667,7 @@
 - id: "s-zelt"
   art: "zeit-start"
   ausgang: "Ben hat das Zelt aufgebaut."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Zelt", "ist", "von Ben", "aufgebaut", "worden"]
   ablenker: ["hat", "geworden", "aufbauen"]
   auch: [["von Ben", "ist", "das Zelt", "aufgebaut", "worden"]]
@@ -682,7 +683,7 @@
 - id: "s-kerzen"
   art: "zeit-start"
   ausgang: "Mama hat die Kerzen angezündet."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Kerzen", "sind", "von Mama", "angezündet", "worden"]
   ablenker: ["haben", "geworden", "ist"]
   auch: [["von Mama", "sind", "die Kerzen", "angezündet", "worden"]]
@@ -698,7 +699,7 @@
 - id: "s-bild"
   art: "zeit-start"
   ausgang: "Lina malte das Bild."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Bild", "wurde", "von Lina", "gemalt"]
   ablenker: ["war", "wurden", "malen"]
   auch: [["von Lina", "wurde", "das Bild", "gemalt"]]
@@ -714,7 +715,7 @@
 - id: "s-schnee"
   art: "zeit-start"
   ausgang: "Der Nachbar hat den Schnee geräumt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Schnee", "ist", "vom Nachbarn", "geräumt", "worden"]
   ablenker: ["hat", "geworden", "den Schnee"]
   auch: [["vom Nachbarn", "ist", "der Schnee", "geräumt", "worden"]]
@@ -730,7 +731,7 @@
 - id: "s-zug"
   art: "zeit-start"
   ausgang: "Der Fahrer stoppte den Zug."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Zug", "wurde", "vom Fahrer", "gestoppt"]
   ablenker: ["den Zug", "war", "stoppen"]
   auch: [["vom Fahrer", "wurde", "der Zug", "gestoppt"]]
@@ -746,7 +747,7 @@
 - id: "s-beete"
   art: "zeit-start"
   ausgang: "Die Gärtnerin hat die Beete bepflanzt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Beete", "sind", "von der Gärtnerin", "bepflanzt", "worden"]
   ablenker: ["haben", "geworden", "ist"]
   auch: [["von der Gärtnerin", "sind", "die Beete", "bepflanzt", "worden"]]
@@ -762,7 +763,7 @@
 - id: "s-regal"
   art: "zeit-start"
   ausgang: "Emil leimte das Regal."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Regal", "wurde", "von Emil", "geleimt"]
   ablenker: ["war", "wurden", "leimen"]
   auch: [["von Emil", "wurde", "das Regal", "geleimt"]]
@@ -778,7 +779,7 @@
 - id: "s-koerbe"
   art: "zeit-start"
   ausgang: "Die Kinder trugen die Körbe."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Körbe", "wurden", "von den Kindern", "getragen"]
   ablenker: ["wurde", "waren", "tragen"]
   auch: [["von den Kindern", "wurden", "die Körbe", "getragen"]]
@@ -794,7 +795,7 @@
 - id: "s-teig"
   art: "zeit-start"
   ausgang: "Sofia hat den Teig geknetet."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Teig", "ist", "von Sofia", "geknetet", "worden"]
   ablenker: ["hat", "geworden", "den Teig"]
   auch: [["von Sofia", "ist", "der Teig", "geknetet", "worden"]]
@@ -807,10 +808,10 @@
       },
     ]
   hinweis: "Der Ausgangssatz steht im Perfekt oder Plusquamperfekt. Stehen nur „sein“ und das Partizip da, sagt der Satz bloß, wie etwas ist. Was muss zeigen, dass etwas getan wurde?"
-- id: "kuchen"
+- id: "kuchen-zeit"
   art: "zeit"
   ausgang: "Oma hat den Kuchen gebacken."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Kuchen", "ist", "von Oma", "gebacken", "worden"]
   ablenker: ["geworden", "hat", "den Kuchen"]
   auch: [["von Oma", "ist", "der Kuchen", "gebacken", "worden"]]
@@ -826,7 +827,7 @@
 - id: "hecken"
   art: "zeit"
   ausgang: "Der Gärtner hat die Hecken geschnitten."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Hecken", "sind", "vom Gärtner", "geschnitten", "worden"]
   ablenker: ["geworden", "haben", "ist"]
   auch: [["vom Gärtner", "sind", "die Hecken", "geschnitten", "worden"]]
@@ -842,7 +843,7 @@
 - id: "schild"
   art: "zeit"
   ausgang: "Mia malte das Schild."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Schild", "wurde", "von Mia", "gemalt"]
   ablenker: ["war", "wurden", "malen"]
   auch: [["von Mia", "wurde", "das Schild", "gemalt"]]
@@ -858,7 +859,7 @@
 - id: "daecher"
   art: "zeit"
   ausgang: "Der Sturm beschädigte die Dächer."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Dächer", "wurden", "vom Sturm", "beschädigt"]
   ablenker: ["wurde", "waren", "beschädigen"]
   auch: [["vom Sturm", "wurden", "die Dächer", "beschädigt"]]
@@ -871,10 +872,10 @@
       },
     ]
   hinweis: "Der Ausgangssatz steht im Präteritum. In welcher Form steht „werden“ dann in der linken Klammer?"
-- id: "suppe"
+- id: "suppe-zeit"
   art: "zeit"
   ausgang: "Jonas hatte die Suppe gekocht."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Suppe", "war", "von Jonas", "gekocht", "worden"]
   ablenker: ["hatte", "geworden", "ist"]
   auch: [["von Jonas", "war", "die Suppe", "gekocht", "worden"]]
@@ -890,7 +891,7 @@
 - id: "hof"
   art: "zeit"
   ausgang: "Die Klasse hatte den Hof gefegt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Hof", "war", "von der Klasse", "gefegt", "worden"]
   ablenker: ["geworden", "hatte", "den Hof"]
   auch: [["von der Klasse", "war", "der Hof", "gefegt", "worden"]]
@@ -906,7 +907,7 @@
 - id: "garage"
   art: "zeit"
   ausgang: "Mein Vater hat die Garage aufgeräumt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Garage", "ist", "von meinem Vater", "aufgeräumt", "worden"]
   ablenker: ["geworden", "hat", "sind"]
   auch: [["von meinem Vater", "ist", "die Garage", "aufgeräumt", "worden"]]
@@ -922,7 +923,7 @@
 - id: "waesche"
   art: "zeit"
   ausgang: "Tom hat die Socken gewaschen."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Socken", "sind", "von Tom", "gewaschen", "worden"]
   ablenker: ["geworden", "haben", "ist"]
   auch: [["von Tom", "sind", "die Socken", "gewaschen", "worden"]]
@@ -938,7 +939,7 @@
 - id: "bruecke"
   art: "zeit"
   ausgang: "Arbeiter erneuerten die Brücke."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Brücke", "wurde", "von Arbeitern", "erneuert"]
   ablenker: ["war", "wurden", "erneuern"]
   auch: [["von Arbeitern", "wurde", "die Brücke", "erneuert"]]
@@ -954,7 +955,7 @@
 - id: "zettel"
   art: "zeit"
   ausgang: "Der Wind verteilte die Zettel."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Zettel", "wurden", "vom Wind", "verteilt"]
   ablenker: ["wurde", "waren", "verteilen"]
   auch: [["vom Wind", "wurden", "die Zettel", "verteilt"]]
@@ -970,7 +971,7 @@
 - id: "vase"
   art: "zeit"
   ausgang: "Die Katze hatte den Krug umgeworfen."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Krug", "war", "von der Katze", "umgeworfen", "worden"]
   ablenker: ["hatte", "geworden", "den Krug"]
   auch: [["von der Katze", "war", "der Krug", "umgeworfen", "worden"]]
@@ -986,7 +987,7 @@
 - id: "fotos"
   art: "zeit"
   ausgang: "Lea hatte die Fotos sortiert."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Fotos", "waren", "von Lea", "sortiert", "worden"]
   ablenker: ["hatten", "geworden", "war"]
   auch: [["von Lea", "waren", "die Fotos", "sortiert", "worden"]]
@@ -1002,7 +1003,7 @@
 - id: "m-tueren"
   art: "zeit-mix"
   ausgang: "Der Hausmeister schließt die Türen ab."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Türen", "werden", "vom Hausmeister", "abgeschlossen"]
   ablenker: ["wird", "wurden", "sind"]
   auch: [["vom Hausmeister", "werden", "die Türen", "abgeschlossen"]]
@@ -1018,7 +1019,7 @@
 - id: "m-paket"
   art: "zeit-mix"
   ausgang: "Man hat das Paket geöffnet."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Paket", "ist", "geöffnet", "worden"]
   ablenker: ["hat", "geworden", "von man"]
   auch: []
@@ -1034,7 +1035,7 @@
 - id: "m-baeume"
   art: "zeit-mix"
   ausgang: "Man fällte zwei Bäume."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["zwei Bäume", "wurden", "gefällt"]
   ablenker: ["wurde", "waren", "von man"]
   auch: []
@@ -1050,7 +1051,7 @@
 - id: "m-saal"
   art: "zeit-mix"
   ausgang: "Jemand hatte den Saal geschmückt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Saal", "war", "geschmückt", "worden"]
   ablenker: ["hatte", "waren", "von jemand"]
   auch: []
@@ -1059,7 +1060,7 @@
 - id: "m-namen"
   art: "zeit-mix"
   ausgang: "Die Trainerin ruft die Namen auf."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Namen", "werden", "von der Trainerin", "aufgerufen"]
   ablenker: ["wird", "wurden", "sind"]
   auch: [["von der Trainerin", "werden", "die Namen", "aufgerufen"]]
@@ -1075,7 +1076,7 @@
 - id: "m-weg"
   art: "zeit-mix"
   ausgang: "Man sperrte den Weg."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Weg", "wurde", "gesperrt"]
   ablenker: ["war", "wurden", "den Weg"]
   auch: []
@@ -1091,7 +1092,7 @@
 - id: "m-gaeste"
   art: "zeit-mix"
   ausgang: "Frau Wolf hat die Gäste begrüßt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Gäste", "sind", "von Frau Wolf", "begrüßt", "worden"]
   ablenker: ["ist", "geworden", "waren"]
   auch: [["von Frau Wolf", "sind", "die Gäste", "begrüßt", "worden"]]
@@ -1107,7 +1108,7 @@
 - id: "m-preis"
   art: "zeit-mix"
   ausgang: "Die Jury verleiht den Preis."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Preis", "wird", "von der Jury", "verliehen"]
   ablenker: ["werden", "wurde", "ist"]
   auch: [["von der Jury", "wird", "der Preis", "verliehen"]]
@@ -1123,7 +1124,7 @@
 - id: "m-plaetze"
   art: "zeit-mix"
   ausgang: "Man hatte alle Plätze reserviert."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["alle Plätze", "waren", "reserviert", "worden"]
   ablenker: ["war", "geworden", "hatten"]
   auch: []
@@ -1139,7 +1140,7 @@
 - id: "m-lampe"
   art: "zeit-mix"
   ausgang: "Ein Ball traf die Lampe."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Lampe", "wurde", "von einem Ball", "getroffen"]
   ablenker: ["wurden", "war", "treffen"]
   auch: [["von einem Ball", "wurde", "die Lampe", "getroffen"]]
@@ -1155,7 +1156,7 @@
 - id: "m-hefte"
   art: "zeit-mix"
   ausgang: "Die Lehrerin hat die Hefte eingesammelt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Hefte", "sind", "von der Lehrerin", "eingesammelt", "worden"]
   ablenker: ["haben", "geworden", "ist"]
   auch: [["von der Lehrerin", "sind", "die Hefte", "eingesammelt", "worden"]]
@@ -1171,7 +1172,7 @@
 - id: "m-kaefig"
   art: "zeit-mix"
   ausgang: "Die Kinder säubern den Käfig."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Käfig", "wird", "von den Kindern", "gesäubert"]
   ablenker: ["werden", "wurde", "den Käfig"]
   auch: [["von den Kindern", "wird", "der Käfig", "gesäubert"]]
@@ -1180,7 +1181,7 @@
 - id: "a-turnier"
   art: "alles"
   ausgang: "Die Schule hat das Turnier abgesagt."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["das Turnier", "ist", "von der Schule", "abgesagt", "worden"]
   ablenker: ["hat", "geworden", "war"]
   auch: [["von der Schule", "ist", "das Turnier", "abgesagt", "worden"]]
@@ -1196,7 +1197,7 @@
 - id: "a-autos"
   art: "alles"
   ausgang: "Man kontrollierte die Autos."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Lass weg, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Autos", "wurden", "kontrolliert"]
   ablenker: ["wurde", "waren", "von man"]
   auch: []
@@ -1212,7 +1213,7 @@
 - id: "a-korb"
   art: "alles"
   ausgang: "Der Hund hatte den Korb zerbissen."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Korb", "war", "vom Hund", "zerbissen", "worden"]
   ablenker: ["hatte", "geworden", "ist"]
   auch: [["vom Hund", "war", "der Korb", "zerbissen", "worden"]]
@@ -1228,7 +1229,7 @@
 - id: "a-mails"
   art: "alles"
   ausgang: "Der Verein verschickt die Einladungen."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Einladungen", "werden", "vom Verein", "verschickt"]
   ablenker: ["wird", "wurden", "sind"]
   auch: [["vom Verein", "werden", "die Einladungen", "verschickt"]]
@@ -1244,7 +1245,7 @@
 - id: "a-turm"
   art: "alles"
   ausgang: "Ein Blitz traf den Turm."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["der Turm", "wurde", "von einem Blitz", "getroffen"]
   ablenker: ["den Turm", "war", "wurden"]
   auch: [["von einem Blitz", "wurde", "der Turm", "getroffen"]]
@@ -1260,7 +1261,7 @@
 - id: "a-rechner"
   art: "alles"
   ausgang: "Frau Demir hat die Rechner geprüft."
-  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Nach der rechten Klammer kommt nichts mehr."
+  auftrag: "Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr."
   ziel: ["die Rechner", "sind", "von Frau Demir", "geprüft", "worden"]
   ablenker: ["haben", "geworden", "ist"]
   auch: [["von Frau Demir", "sind", "die Rechner", "geprüft", "worden"]]

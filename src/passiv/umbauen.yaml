@@ -58,7 +58,7 @@ blocks:
       - type: definition
         term: Passiv
         explanation: >-
-          Die Form des Satzes, die sagt, was mit jemandem oder etwas geschieht: eine Form von „werden“ plus Partizip II.
+          Eine Verbform, die sagt, was mit jemandem oder etwas geschieht: eine Form von „werden“ plus Partizip II.
       - type: text
         text: |
           **Gegenbeispiel:** „Der Koch wird den Salat waschen.“ Hier steht am Ende die Grundform („waschen“), nicht

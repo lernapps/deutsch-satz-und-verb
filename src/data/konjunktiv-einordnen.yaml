@@ -515,7 +515,7 @@
 - {
     id: g9,
     art: gebrauch,
-    satz: "Könnten Sie mir bitte die Tür aufhalten.",
+    satz: "Könnten Sie mir bitte die Tür aufhalten?",
     stelle: "Könnten",
     loesung: "höfliche Bitte",
     hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene und achte nicht nur auf das Satzzeichen: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",

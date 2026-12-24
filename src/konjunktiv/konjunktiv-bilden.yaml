@@ -134,7 +134,7 @@ blocks:
           - text: "„würde kaufen“ zeigt, dass der Kauf sicher stattfindet, sobald Geld da ist."
             correct: false
             info: "Beide Sätze sagen: Es ist nur gedacht. Sicher ist nichts."
-          - text: "„kaufte“ ist falsch gebildet, weil regelmäßige Verben keinen Konjunktiv II haben."
+          - text: "„kaufte“ ist falsch gebildet, weil schwache Verben keinen Konjunktiv II haben."
             correct: false
             info: "Die Form ist richtig gebildet, sie sieht nur wie die Vergangenheit aus."
         explanation: "Die Ersatzform macht für die Leserin sichtbar, dass etwas nicht wirklich ist."

@@ -2,7 +2,7 @@
 - id: "adv-einstieg-1"
   art: "adv-einstieg"
   ausgang: "Wegen des Regens fällt das Fest aus."
-  auftrag: "Mach aus „wegen des Regens“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „wegen des Regens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["das Fest", "fällt", "aus,", "weil", "es", "regnet"]
   ablenker: ["denn", "regnen"]
   auch: []
@@ -11,7 +11,7 @@
 - id: "adv-einstieg-2"
   art: "adv-einstieg"
   ausgang: "Wegen des Windes wackelt das Zelt."
-  auftrag: "Mach aus „wegen des Windes“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „wegen des Windes“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["das Zelt", "wackelt,", "weil", "es", "windig", "ist"]
   ablenker: ["denn", "sein"]
   auch: []
@@ -56,10 +56,10 @@
 - id: "adv-einstieg-7"
   art: "adv-einstieg"
   ausgang: "Wegen seines Hustens bleibt Ben im Bett."
-  auftrag: "Mach aus „wegen seines Hustens“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „wegen seines Hustens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["Ben", "bleibt", "im Bett,", "weil", "er", "hustet"]
   ablenker: ["wegen", "husten"]
-  auch: [["er", "bleibt", "im Bett,", "weil", "Ben", "hustet"]]
+  auch: [["er", "bleibt", "im Bett,", "weil", "Ben", "hustet"], ["im Bett", "bleibt", "Ben,", "weil", "er", "hustet"]]
   klammer: ["bleibt", "hustet"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
 - id: "adv-einstieg-8"
@@ -101,10 +101,10 @@
 - id: "adv-einstieg-12"
   art: "adv-einstieg"
   ausgang: "Wegen eines Staus kommt der Bus spät."
-  auftrag: "Mach aus „wegen eines Staus“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „wegen eines Staus“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["der Bus", "kommt", "spät,", "weil", "es", "einen Stau", "gibt"]
   ablenker: ["wegen", "geben"]
-  auch: []
+  auch: [["spät", "kommt", "der Bus,", "weil", "es", "einen Stau", "gibt"]]
   klammer: ["kommt", "gibt"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
 - id: "adv-satz-1"
@@ -137,10 +137,14 @@
 - id: "adv-satz-4"
   art: "adv-satz"
   ausgang: "Mia geht zum Trainieren in die Halle."
-  auftrag: "Mach aus „zum Trainieren“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „zum Trainieren“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["Mia", "geht", "in die Halle,", "damit", "sie", "trainieren", "kann"]
   ablenker: ["um", "können"]
-  auch: [["sie", "geht", "in die Halle,", "damit", "Mia", "trainieren", "kann"]]
+  auch:
+    [
+      ["sie", "geht", "in die Halle,", "damit", "Mia", "trainieren", "kann"],
+      ["in die Halle", "geht", "Mia,", "damit", "sie", "trainieren", "kann"],
+    ]
   klammer: ["geht", "trainieren", "kann"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
 - id: "adv-satz-5"
@@ -200,10 +204,14 @@
 - id: "adv-satz-11"
   art: "adv-satz"
   ausgang: "Zum Wachwerden trinkt Papa Kaffee."
-  auftrag: "Mach aus „zum Wachwerden“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „zum Wachwerden“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["Papa", "trinkt", "Kaffee,", "damit", "er", "wach", "wird"]
   ablenker: ["um", "werden"]
-  auch: [["er", "trinkt", "Kaffee,", "damit", "Papa", "wach", "wird"]]
+  auch:
+    [
+      ["er", "trinkt", "Kaffee,", "damit", "Papa", "wach", "wird"],
+      ["Kaffee", "trinkt", "Papa,", "damit", "er", "wach", "wird"],
+    ]
   klammer: ["trinkt", "wird"]
   hinweis: "Im Gliedsatz steht die Konjunktion vorn und das gebeugte Verb ganz am Ende. Steht der Gliedsatz vorn, kommt danach sofort das gebeugte Verb des Hauptsatzes."
 - id: "adv-satz-12"
@@ -529,7 +537,7 @@
 - id: "so-einstieg-2"
   art: "so-einstieg"
   ausgang: "Ich erwarte deine Antwort."
-  auftrag: "Mach aus „deine Antwort“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „deine Antwort“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["ich", "erwarte,", "dass", "du", "antwortest"]
   ablenker: ["deine", "antworten"]
   auch: []
@@ -547,7 +555,7 @@
 - id: "so-einstieg-4"
   art: "so-einstieg"
   ausgang: "Wir bemerken sein Fehlen."
-  auftrag: "Mach aus „sein Fehlen“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „sein Fehlen“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["wir", "bemerken,", "dass", "er", "fehlt"]
   ablenker: ["sein", "fehlen"]
   auch: []
@@ -574,7 +582,7 @@
 - id: "so-einstieg-7"
   art: "so-einstieg"
   ausgang: "Ich kenne die Abfahrtszeit des Zuges nicht."
-  auftrag: "Mach aus „die Abfahrtszeit des Zuges“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „die Abfahrtszeit des Zuges“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["ich", "weiß", "nicht,", "wann", "der Zug", "abfährt"]
   ablenker: ["ob", "abfahren"]
   auch: []
@@ -592,7 +600,7 @@
 - id: "so-einstieg-9"
   art: "so-einstieg"
   ausgang: "Ich höre sein Lachen."
-  auftrag: "Mach aus „sein Lachen“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „sein Lachen“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["ich", "höre,", "dass", "er", "lacht"]
   ablenker: ["sein", "lachen"]
   auch: []
@@ -609,12 +617,12 @@
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
 - id: "so-einstieg-11"
   art: "so-einstieg"
-  ausgang: "Wir fragen nach seiner Teilnahme."
-  auftrag: "Mach aus „nach seiner Teilnahme“ einen Gliedsatz. Er steht hinten."
-  ziel: ["wir", "fragen,", "ob", "er", "teilnimmt"]
+  ausgang: "Wir prüfen seine Teilnahme."
+  auftrag: "Mach aus „seine Teilnahme“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
+  ziel: ["wir", "prüfen,", "ob", "er", "teilnimmt"]
   ablenker: ["weil", "teilnehmen"]
   auch: []
-  klammer: ["fragen", "teilnimmt"]
+  klammer: ["prüfen", "teilnimmt"]
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
 - id: "so-einstieg-12"
   art: "so-einstieg"
@@ -646,7 +654,7 @@
 - id: "so-satz-3"
   art: "so-satz"
   ausgang: "Wir vergessen den Zeitpunkt des Treffens nicht."
-  auftrag: "Mach aus „den Zeitpunkt des Treffens“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „den Zeitpunkt des Treffens“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["wir", "vergessen", "nicht,", "wann", "wir", "uns", "treffen"]
   ablenker: ["ob", "trifft"]
   auch: []
@@ -673,7 +681,7 @@
 - id: "so-satz-6"
   art: "so-satz"
   ausgang: "Wir erfahren den Namen des Siegers."
-  auftrag: "Mach aus „den Namen des Siegers“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „den Namen des Siegers“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["wir", "erfahren,", "wer", "gewonnen", "hat"]
   ablenker: ["wen", "gewinnen"]
   auch: []
@@ -691,7 +699,7 @@
 - id: "so-satz-8"
   art: "so-satz"
   ausgang: "Wir gratulieren dem Sieger."
-  auftrag: "Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["wir", "gratulieren,", "wem", "der Sieg", "gelingt"]
   ablenker: ["wer", "gelingen"]
   auch: []
@@ -709,7 +717,7 @@
 - id: "so-satz-10"
   art: "so-satz"
   ausgang: "Ich sehe den Schaden."
-  auftrag: "Mach aus „den Schaden“ einen Gliedsatz. Er steht hinten."
+  auftrag: "Mach aus „den Schaden“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
   ziel: ["ich", "sehe,", "was", "kaputt", "ist"]
   ablenker: ["dass", "sind"]
   auch: []
@@ -726,10 +734,10 @@
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
 - id: "so-satz-12"
   art: "so-satz"
-  ausgang: "Ich frage nach Lenas Schlafenszeit."
-  auftrag: "Mach aus „nach Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten."
-  ziel: ["ich", "frage,", "wann", "Lena", "schläft"]
+  ausgang: "Ich kenne Lenas Schlafenszeit."
+  auftrag: "Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes."
+  ziel: ["ich", "weiß,", "wann", "Lena", "schläft"]
   ablenker: ["ob", "schlafen"]
   auch: []
-  klammer: ["frage", "schläft"]
+  klammer: ["weiß", "schläft"]
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."

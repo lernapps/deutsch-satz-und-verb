@@ -413,7 +413,12 @@
         },
         { "karte": "gestrahlt", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gestrahlt“ ist." },
       ],
-    auch: [[vor Freude, strahlend, erzählt, Ida, vom Sieg]],
+    auch:
+      [
+        ["vor Freude", "strahlend", "erzählt", "Ida", "vom Sieg"],
+        ["strahlend", "vor Freude,", "erzählt", "Ida", "vom Sieg"],
+        ["strahlend", "vor Freude", "erzählt", "Ida", "vom Sieg"],
+      ],
   }
 - {
     "id": "part-bauen-3",
@@ -455,7 +460,12 @@
         },
         { "karte": "gesessen", "meldung": "Was passiert hier gleichzeitig? Schau, welches Partizip „gesessen“ ist." },
       ],
-    auch: [[am Fenster, sitzend, liest, Nina, ein Buch]],
+    auch:
+      [
+        ["am Fenster", "sitzend", "liest", "Nina", "ein Buch"],
+        ["sitzend", "am Fenster,", "liest", "Nina", "ein Buch"],
+        ["sitzend", "am Fenster", "liest", "Nina", "ein Buch"],
+      ],
   }
 - {
     "id": "part-bauen-5",
@@ -523,7 +533,12 @@
         },
         { "karte": "er", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
       ],
-    auch: [[von der Reise, erschöpft, schläft, Ali, sofort, ein]],
+    auch:
+      [
+        ["von der Reise", "erschöpft", "schläft", "Ali", "sofort", "ein"],
+        ["erschöpft", "von der Reise,", "schläft", "Ali", "sofort", "ein"],
+        ["erschöpft", "von der Reise", "schläft", "Ali", "sofort", "ein"],
+      ],
   }
 - {
     "id": "part-bauen-8",
@@ -540,7 +555,7 @@
       [
         {
           "karte": "ausrüstend",
-          "meldung": "„ausrüstend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Person geschehen?",
+          "meldung": "„ausrüstend“ sagt, dass jemand selbst etwas tut. Was ist hier mit der Gruppe geschehen?",
         },
         { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
       ],
@@ -565,7 +580,12 @@
         },
         { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
       ],
-    auch: [[vom Regen, durchnässt, rennt, Lia, ins Haus]],
+    auch:
+      [
+        ["vom Regen", "durchnässt", "rennt", "Lia", "ins Haus"],
+        ["durchnässt", "vom Regen,", "rennt", "Lia", "ins Haus"],
+        ["durchnässt", "vom Regen", "rennt", "Lia", "ins Haus"],
+      ],
   }
 - {
     "id": "part-bauen-10",
@@ -586,7 +606,12 @@
         },
         { "karte": "sie", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
       ],
-    auch: [[von der Idee, begeistert, ruft, Mia, ihre Freundin, an]],
+    auch:
+      [
+        ["von der Idee", "begeistert", "ruft", "Mia", "ihre Freundin", "an"],
+        ["begeistert", "von der Idee,", "ruft", "Mia", "ihre Freundin", "an"],
+        ["begeistert", "von der Idee", "ruft", "Mia", "ihre Freundin", "an"],
+      ],
   }
 - {
     "id": "part-bauen-11",
@@ -607,7 +632,12 @@
         },
         { "karte": "er", "meldung": "Der neue Satz muss sagen, wer gemeint ist." },
       ],
-    auch: [[in eine Decke, gewickelt, friert, Opa, nicht]],
+    auch:
+      [
+        ["in eine Decke", "gewickelt", "friert", "Opa", "nicht"],
+        ["gewickelt", "in eine Decke,", "friert", "Opa", "nicht"],
+        ["gewickelt", "in eine Decke", "friert", "Opa", "nicht"],
+      ],
   }
 - {
     "id": "part-bauen-12",
@@ -622,9 +652,13 @@
     "klammer": ["meldet"],
     "auch":
       [
-        [vom Lob, "ermutigt,", meldet, Nina, sich, noch einmal],
-        [vom Lob, ermutigt, meldet, sich, Nina, noch einmal],
-        [vom Lob, ermutigt, meldet, Nina, sich, noch einmal],
+        ["vom Lob", "ermutigt,", "meldet", "Nina", "sich", "noch einmal"],
+        ["vom Lob", "ermutigt", "meldet", "sich", "Nina", "noch einmal"],
+        ["vom Lob", "ermutigt", "meldet", "Nina", "sich", "noch einmal"],
+        ["ermutigt", "vom Lob,", "meldet", "sich", "Nina", "noch einmal"],
+        ["ermutigt", "vom Lob", "meldet", "sich", "Nina", "noch einmal"],
+        ["ermutigt", "vom Lob,", "meldet", "Nina", "sich", "noch einmal"],
+        ["ermutigt", "vom Lob", "meldet", "Nina", "sich", "noch einmal"],
       ],
     "fehler":
       [

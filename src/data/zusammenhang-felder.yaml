@@ -114,6 +114,7 @@
         { "text": "Fieber", "feld": 2 },
         { "text": "hat", "feld": 3, "finit": true },
       ],
+    ende: ",",
     auftrag: "Das ist ein Nebensatz. Leg jede Karte in ihr Feld.",
   }
 - {
@@ -126,6 +127,7 @@
         { "text": "noch", "feld": 2 },
         { "text": "wehtut", "feld": 3, "finit": true },
       ],
+    ende: ",",
     auftrag: "Das ist ein Nebensatz. Leg jede Karte in ihr Feld.",
   }
 - {

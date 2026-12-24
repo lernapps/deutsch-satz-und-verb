@@ -21,7 +21,7 @@
 - {
     id: "be4",
     art: "einstieg",
-    text: "Vor dem Haus parkt ein {Auto}. [Es] ist blau. Die Tür steht offen.",
+    text: "Auf der Straße parkt ein {Auto}. [Es] ist blau. Die Tür steht offen.",
     hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
   }
 - {
@@ -39,7 +39,7 @@
 - {
     id: "be7",
     art: "einstieg",
-    text: "Auf dem Tisch liegt ein {Brief}. [Er] ist von der Oma. Ali öffnet ihn sofort.",
+    text: "Auf der Kommode liegt ein {Brief}. [Er] ist von der Oma. Ali öffnet ihn sofort.",
     hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
   }
 - {
@@ -129,7 +129,7 @@
 - {
     id: "p10",
     art: "pronomen",
-    text: "Die Familie fährt ans Meer. Im Kofferraum liegt das {Zelt} neben der Kiste. Am Strand stellen alle [es] auf.",
+    text: "Die Familie fährt ans Meer. Im Kofferraum liegt das {Zelt} neben der Kiste. Am Strand stellen [es] alle auf.",
     hinweis: "Schau auf Genus und Numerus: Welches Nomen davor passt dazu? Lies den Satz mit diesem Nomen.",
   }
 - {
@@ -308,7 +308,7 @@
     id: "we12",
     art: "einstieg",
     text: "Um acht beginnt die Schule. ___ frühstückt Ole in Ruhe. Um sieben sitzt er am Tisch.",
-    angebote: ["Vorher", "Danach", "Trotzdem", "Dagegen"],
+    angebote: ["Vorher", "Danach", "Außerdem", "Dagegen"],
     loesung: "Vorher",
     hinweis: "Lies den Satz davor noch einmal: Ist das Folgende eine Folge, ein Gegensatz, ein Zusatz oder eine Reihenfolge?",
   }
@@ -515,7 +515,7 @@
 - {
     id: "k12",
     art: "konjunktion",
-    text: "Am Nachmittag malt Ali ein Bild, ___ er schenkt es seiner Oma. Die Oma freut sich. Sie hängt es auf.",
+    text: "Am Nachmittag malt Ali ein Bild, ___ er hört dabei Musik. Die Musik ist leise. Er bleibt lange am Tisch.",
     angebote: ["und", "denn", "oder", "sondern"],
     loesung: "und",
     hinweis: "Lies beide Teile: Gibt der zweite einen Grund, einen Gegensatz, eine Wahl oder einen Ersatz?",
@@ -579,7 +579,7 @@
 - {
     id: "s8",
     art: "subjunktion",
-    text: "Es schneit so stark, ___ die Busse nicht fahren. Viele laufen zu Fuß. Die Schule beginnt später.",
+    text: "Es schneit stark, ___ die Busse nicht fahren. Viele laufen zu Fuß. Die Schule beginnt später.",
     angebote: ["sodass", "obwohl", "damit", "bevor"],
     loesung: "sodass",
     hinweis: "Ist der Nebensatz die Folge, ein Ziel oder eine Zeit?",
@@ -828,9 +828,9 @@
     luecken:
       [
         {
-          "angebote": ["Tim", "Er", "Ben"],
+          "angebote": ["Tim", "Es", "Ben"],
           "loesung": "Tim",
-          "hinweis": "Passt ein Pronomen hier auf zwei? Und wer kann nach dem Satz davor gemeint sein?",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
         },
         {
           "angebote": ["Deshalb", "Trotzdem", "Vorher"],
@@ -852,9 +852,9 @@
     luecken:
       [
         {
-          "angebote": ["Sara", "Sie", "Lina"],
+          "angebote": ["Sara", "Er", "Lina"],
           "loesung": "Sara",
-          "hinweis": "Passt ein Pronomen hier auf zwei? Und wer kann nach dem Satz davor gemeint sein?",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
         },
         {
           "angebote": ["obwohl", "weil", "damit"],
@@ -876,7 +876,7 @@
     luecken:
       [
         {
-          "angebote": ["Dort", "Davon", "Darin"],
+          "angebote": ["Dort", "Davon", "Dahin"],
           "loesung": "Dort",
           "hinweis": "Such das Bezugswort: Prüf Genus, Numerus und Sinn.",
         },
@@ -948,9 +948,9 @@
     luecken:
       [
         {
-          "angebote": ["Der Torwart", "Er", "Der Trainer"],
+          "angebote": ["Der Torwart", "Sie", "Der Trainer"],
           "loesung": "Der Torwart",
-          "hinweis": "Passt ein Pronomen hier auf zwei? Und wer kann nach dem Satz davor gemeint sein?",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
         },
         {
           "angebote": ["Deshalb", "Trotzdem", "Vorher"],
@@ -968,7 +968,7 @@
 - {
     id: "l7",
     art: "text",
-    text: "Mia und ihr Bruder backen Waffeln. ___ rührt er den Teig. ___ heizt sie das Eisen. Nach zehn Minuten sind die Waffeln fertig, und ___ duften in der ganzen Küche.",
+    text: "Mia und ihr Bruder backen Waffeln. ___ rührt er den Teig. ___ heizt sie das Waffeleisen vor. Nach zehn Minuten sind die Waffeln fertig, und ___ duften in der ganzen Küche.",
     luecken:
       [
         {
@@ -992,7 +992,7 @@
 - {
     id: "l8",
     art: "text",
-    text: "Oma schenkt Emma ein Buch über Wale. ___ stehen viele Fotos. Emma ist müde. ___ liest sie noch eine Stunde, ___ sie das Licht ausmacht.",
+    text: "Oma schenkt Emma ein Buch über Wale. ___ sind viele Fotos. Emma ist müde. ___ liest sie noch eine Stunde, ___ sie das Licht ausmacht.",
     luecken:
       [
         {
@@ -1020,9 +1020,9 @@
     luecken:
       [
         {
-          "angebote": ["Die Tochter", "Sie", "Frau Kurz"],
+          "angebote": ["Die Tochter", "Er", "Frau Kurz"],
           "loesung": "Die Tochter",
-          "hinweis": "Passt ein Pronomen hier auf zwei? Und wer kann nach dem Satz davor gemeint sein?",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
         },
         {
           "angebote": ["Deshalb", "Trotzdem", "Vorher"],
@@ -1030,7 +1030,7 @@
           "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
         },
         {
-          "angebote": ["damit", "obwohl", "während"],
+          "angebote": ["damit", "bevor", "während"],
           "loesung": "damit",
           "hinweis": "Was hat dieser Satz mit dem davor zu tun?",
         },
@@ -1068,9 +1068,9 @@
     luecken:
       [
         {
-          "angebote": ["Nora", "Sie", "Jule"],
+          "angebote": ["Nora", "Er", "Jule"],
           "loesung": "Nora",
-          "hinweis": "Passt ein Pronomen hier auf zwei? Und wer kann nach dem Satz davor gemeint sein?",
+          "hinweis": "Passt das Genus? Und wer kann nach dem Satz davor gemeint sein?",
         },
         {
           "angebote": ["während", "bevor", "damit"],
