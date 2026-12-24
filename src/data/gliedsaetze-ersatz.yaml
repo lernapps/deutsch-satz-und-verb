@@ -1,0 +1,193 @@
+# Ersatzproben des Kapitels Gliedsätze (SatzKarten, Modus gliedsatz). Jeder Satz geprüft.
+- id: "adverbial-1"
+  art: "adverbial"
+  satz: "Weil es regnet, bleiben wir drin."
+  stelle: "Weil es regnet"
+  muster: "{x} bleiben wir drin."
+  loesung: "wegen des Regens"
+  falsch: ["trotz des Regens", "nach dem Regen", "wegen der Sonne"]
+  grund: ["frage", "frage", "sinn"]
+- id: "adverbial-2"
+  art: "adverbial"
+  satz: "Nachdem wir gegessen haben, gehen wir spazieren."
+  stelle: "Nachdem wir gegessen haben"
+  muster: "{x} gehen wir spazieren."
+  loesung: "nach dem Essen"
+  falsch: ["wegen des Essens", "vor dem Essen", "trotz des Essens"]
+  grund: ["frage", "sinn", "frage"]
+- id: "adverbial-3"
+  art: "adverbial"
+  satz: "Obwohl Jonas Fieber hatte, ging er zur Probe."
+  stelle: "Obwohl Jonas Fieber hatte"
+  muster: "{x} ging Jonas zur Probe."
+  loesung: "trotz seines Fiebers"
+  falsch: ["wegen seines Fiebers", "nach seinem Fieber", "trotz seines Termins"]
+  grund: ["frage", "frage", "sinn"]
+- id: "adverbial-4"
+  art: "adverbial"
+  satz: "Wenn ein Feuer ausbricht, verlassen alle das Haus."
+  stelle: "Wenn ein Feuer ausbricht"
+  muster: "{x} verlassen alle das Haus."
+  loesung: "bei einem Feuer"
+  falsch: ["trotz eines Feuers", "vor einem Feuer", "seit einem Feuer"]
+  grund: ["frage", "sinn", "frage"]
+- id: "adverbial-5"
+  art: "adverbial"
+  satz: "Damit sie fit bleibt, joggt Oma jeden Morgen."
+  stelle: "Damit sie fit bleibt"
+  muster: "{x} joggt Oma jeden Morgen."
+  loesung: "für ihre Fitness"
+  falsch: ["seit ihrer Jugend", "trotz ihrer Fitness", "für ihre Nachbarn"]
+  grund: ["frage", "frage", "sinn"]
+- id: "adverbial-6"
+  art: "adverbial"
+  satz: "Während wir schlafen, backt der Bäcker die Brötchen."
+  stelle: "Während wir schlafen"
+  muster: "{x} backt der Bäcker die Brötchen."
+  loesung: "während unseres Schlafs"
+  falsch: ["wegen unseres Schlafs", "vor unserem Schlaf", "trotz unseres Schlafs"]
+  grund: ["frage", "sinn", "frage"]
+- id: "adverbial-7"
+  art: "adverbial"
+  satz: "Die Straße ist nass, weil es geregnet hat."
+  stelle: "weil es geregnet hat"
+  muster: "Die Straße ist {x} nass."
+  loesung: "wegen des Regens"
+  falsch: ["trotz des Regens", "vor dem Regen", "seit dem Regen"]
+  grund: ["frage", "sinn", "frage"]
+- id: "adverbial-8"
+  art: "adverbial"
+  satz: "Bevor die Schule beginnt, füttert Ben den Hasen."
+  stelle: "Bevor die Schule beginnt"
+  muster: "{x} füttert Ben den Hasen."
+  loesung: "vor Schulbeginn"
+  falsch: ["nach Schulbeginn", "wegen des Schulbeginns", "trotz des Schulbeginns"]
+  grund: ["sinn", "frage", "frage"]
+- id: "subjekt-1"
+  art: "subjekt"
+  satz: "Dass Mia hilft, freut den Trainer."
+  stelle: "Dass Mia hilft"
+  muster: "{x} freut den Trainer."
+  loesung: "der Einsatz von Mia"
+  falsch: ["den Einsatz von Mia", "mit dem Einsatz von Mia", "der Urlaub von Mia"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-2"
+  art: "subjekt"
+  satz: "Wer zuerst kommt, bekommt den besten Platz."
+  stelle: "Wer zuerst kommt"
+  muster: "{x} bekommt den besten Platz."
+  loesung: "der erste Gast"
+  falsch: ["dem ersten Gast", "beim ersten Gast", "der letzte Gast"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-3"
+  art: "subjekt"
+  satz: "Dass der Bus ausfällt, ärgert alle."
+  stelle: "Dass der Bus ausfällt"
+  muster: "{x} ärgert alle."
+  loesung: "der Ausfall des Busses"
+  falsch: ["den Ausfall des Busses", "wegen des Ausfalls", "die Ankunft des Busses"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-4"
+  art: "subjekt"
+  satz: "Was gestern passiert ist, bleibt ein Rätsel."
+  stelle: "Was gestern passiert ist"
+  muster: "{x} bleibt ein Rätsel."
+  loesung: "der Vorfall von gestern"
+  falsch: ["den Vorfall von gestern", "seit dem Vorfall von gestern", "der Plan für morgen"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-5"
+  art: "subjekt"
+  satz: "Ob Tom mitspielt, ist noch unklar."
+  stelle: "Ob Tom mitspielt"
+  muster: "{x} ist noch unklar."
+  loesung: "der Einsatz von Tom"
+  falsch: ["den Einsatz von Tom", "beim Einsatz von Tom", "der Geburtstag von Tom"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-6"
+  art: "subjekt"
+  satz: "Dass der Hund bellt, stört den Nachbarn."
+  stelle: "Dass der Hund bellt"
+  muster: "{x} stört den Nachbarn."
+  loesung: "das Bellen des Hundes"
+  falsch: ["dem Bellen des Hundes", "beim Bellen des Hundes", "das Schlafen des Hundes"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-7"
+  art: "subjekt"
+  satz: "Dass es schneit, gefällt den Kindern."
+  stelle: "Dass es schneit"
+  muster: "{x} gefällt den Kindern."
+  loesung: "der Schnee"
+  falsch: ["den Schnee", "im Schnee", "der Regen"]
+  grund: ["fall", "frage", "sinn"]
+- id: "subjekt-8"
+  art: "subjekt"
+  satz: "Es ärgert Jonas, dass er verliert."
+  stelle: "dass er verliert"
+  muster: "{x} ärgert Jonas."
+  loesung: "seine Niederlage"
+  falsch: ["seiner Niederlage", "nach seiner Niederlage", "sein Sieg"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-1"
+  art: "objekt"
+  satz: "Ich erwarte, dass du antwortest."
+  stelle: "dass du antwortest"
+  muster: "Ich erwarte {x}."
+  loesung: "deine Antwort"
+  falsch: ["deiner Antwort", "nach deiner Antwort", "deine Frage"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-2"
+  art: "objekt"
+  satz: "Wir bemerken, dass der Hund fehlt."
+  stelle: "dass der Hund fehlt"
+  muster: "Wir bemerken {x}."
+  loesung: "das Fehlen des Hundes"
+  falsch: ["dem Fehlen des Hundes", "beim Fehlen des Hundes", "das Bellen des Hundes"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-3"
+  art: "objekt"
+  satz: "Die Lehrerin lobt, wie fleißig Emma übt."
+  stelle: "wie fleißig Emma übt"
+  muster: "Die Lehrerin lobt {x}."
+  loesung: "den Fleiß von Emma"
+  falsch: ["der Fleiß von Emma", "mit dem Fleiß von Emma", "den Mut von Emma"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-4"
+  art: "objekt"
+  satz: "Tom vergisst, dass er einen Termin hat."
+  stelle: "dass er einen Termin hat"
+  muster: "Tom vergisst {x}."
+  loesung: "seinen Termin"
+  falsch: ["sein Termin", "vor seinem Termin", "seinen Geburtstag"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-5"
+  art: "objekt"
+  satz: "Lina weiß nicht, wann der Zug abfährt."
+  stelle: "wann der Zug abfährt"
+  muster: "Lina weiß {x} nicht."
+  loesung: "die Abfahrtszeit des Zuges"
+  falsch: ["der Abfahrtszeit des Zuges", "zur Abfahrtszeit des Zuges", "die Farbe des Zuges"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-6"
+  art: "objekt"
+  satz: "Die Direktorin gratuliert, wem ein Preis verliehen wird."
+  stelle: "wem ein Preis verliehen wird"
+  muster: "Die Direktorin gratuliert {x}."
+  loesung: "den Preisträgern"
+  falsch: ["die Preisträger", "mit den Preisträgern", "den Zuschauern"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-7"
+  art: "objekt"
+  satz: "Oma glaubt nicht, was Ben berichtet."
+  stelle: "was Ben berichtet"
+  muster: "Oma glaubt {x} nicht."
+  loesung: "den Bericht von Ben"
+  falsch: ["der Bericht von Ben", "beim Bericht von Ben", "den Witz von Ben"]
+  grund: ["fall", "frage", "sinn"]
+- id: "objekt-8"
+  art: "objekt"
+  satz: "Der Koch prüft, ob die Suppe salzig genug ist."
+  stelle: "ob die Suppe salzig genug ist"
+  muster: "Der Koch prüft {x}."
+  loesung: "den Salzgehalt der Suppe"
+  falsch: ["der Salzgehalt der Suppe", "mit dem Salz in der Suppe", "die Farbe der Suppe"]
+  grund: ["fall", "frage", "sinn"]

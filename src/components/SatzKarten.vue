@@ -10,6 +10,7 @@ import { satzText } from "./SatzKartenKern.ts";
 import { mitAngebot } from "./SatzKartenErsetzen.ts";
 import { mitNeu } from "./SatzKartenErweitern.ts";
 import { FELDER } from "./SatzKartenFelder.ts";
+import { mitSatzglied } from "./SatzKartenGliedsatz.ts";
 import { ohne } from "./SatzKartenWeglassen.ts";
 import { satzAus } from "./SatzKartenBauen.ts";
 import { mitUnterkarte, satzText as attributSatz } from "./SatzKartenAttribut.ts";
@@ -25,6 +26,19 @@ const props = defineProps<{
   ersatz?: string;
   /** satzart: erkennen (Standard) oder umbauen; felder: klammer, alle, leer, nebensatz, gefuege, gemischt. @verbatim */
   variante?: string;
+  /** gliedsatz: die Ersatzproben (src/data/gliedsaetze-ersatz.yaml). */
+  proben?: {
+    id: string;
+    art: string;
+    satz: string;
+    stelle: string;
+    muster: string;
+    loesung: string;
+    falsch: string[];
+    grund: string[];
+  }[];
+  /** gliedsatz: nur Datensätze dieser Art (adverbial, subjekt, objekt). @verbatim */
+  art?: string;
   /** satzart: die Satzarten zur Wahl. @verbatim */
   arten?: string[];
   /** rolle, erweitern: mehrteiliges Prädikat: trennbar, perfekt oder beide. @verbatim */
@@ -261,6 +275,7 @@ function waehleAngebot(i: number): void {
   wahl.value = i;
   const tk = task.value;
   if (tk.modus === "ersetzen") ansage.value = t("sk.ansage", { satz: mitAngebot(tk, tk.angebote[i]) });
+  if (tk.modus === "gliedsatz") ansage.value = t("sk.ansage", { satz: mitSatzglied(tk, tk.angebote[i]) });
   if (tk.modus === "erweitern") ansage.value = t("sk.ansage", { satz: mitNeu(tk, i) });
   gib([i]);
 }
@@ -722,6 +737,28 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
       </p>
     </template>
 
+    <template v-else-if="task.modus === 'gliedsatz'">
+      <p class="sk-satz">
+        {{ task.vor }}<strong class="sk-gliedsatz">{{ task.stelle }}</strong
+        >{{ task.nach }}
+      </p>
+      <fieldset class="sk-feld">
+        <legend>{{ t("sk.gliedsatz.angebote") }}</legend>
+        <div class="sk-wahl">
+          <label v-for="(a, i) in task.angebote" :key="a" class="sk-option">
+            <input
+              type="radio"
+              :name="`${name}-${props.runde ?? 0}`"
+              :checked="wahl === i"
+              @change="waehleAngebot(i)"
+            />
+            <span>{{ a }}</span>
+          </label>
+        </div>
+      </fieldset>
+      <p class="sk-vorschau">{{ mitSatzglied(task, wahl === undefined ? undefined : task.angebote[wahl]) }}</p>
+    </template>
+
     <template v-else-if="task.modus === 'felder'">
       <p class="sk-satz">{{ t("sk.felder.satz", { satz: task.satz }) }}</p>
       <p class="sk-hilfe">{{ t("sk.hilfe.felder") }}</p>
@@ -1075,6 +1112,11 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 }
 .sk-satz {
   font-size: 1.1rem;
+}
+.sk-gliedsatz {
+  border: 2px solid var(--page-text);
+  border-radius: 0.3rem;
+  padding: 0 0.2rem;
 }
 .sk-felder {
   display: grid;
