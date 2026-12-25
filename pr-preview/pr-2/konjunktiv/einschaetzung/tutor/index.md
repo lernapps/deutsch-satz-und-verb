@@ -82,14 +82,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Modalverben“ · Aufgaben A1
-- „Den Konjunktiv II bilden“ · Aufgaben A2
+- „Modalverben“ · nicht abgefragt
+- „Den Konjunktiv II bilden“ · Aufgaben A1, A2
 - „Wunsch, Bedingung, Bitte“ · nicht abgefragt
 - „Indirekte Rede“ · nicht abgefragt
-- „Indirekte Rede anpassen“ · Aufgaben A3
+- „Indirekte Rede anpassen“ · Aufgaben A3, A4
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe modal-bedeutung der Seite „Modalverben“
+- A1: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“
 - A2: Aufgabe k2-probe der Seite „Den Konjunktiv II bilden“
 - A3: Aufgabe anpassen-bauen der Seite „Indirekte Rede anpassen“
+- A4: Aufgabe anpassen-bauen der Seite „Indirekte Rede anpassen“

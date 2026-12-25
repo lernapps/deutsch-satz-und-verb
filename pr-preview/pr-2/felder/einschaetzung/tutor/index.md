@@ -42,9 +42,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Die Satzklammer“ · Aufgaben A1
-- „Vorfeld, Mittelfeld, Nachfeld“ · Aufgaben A2
-- „Der Nebensatz im Feldermodell“ · Aufgaben A3
+- „Die Satzklammer“ · nicht abgefragt
+- „Vorfeld, Mittelfeld, Nachfeld“ · Aufgaben A1, A2
+- „Der Nebensatz im Feldermodell“ · Aufgaben A3, A4
 
 ### Kapitel „Gliedsätze“
 
@@ -90,6 +90,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe klammer-ueben der Seite „Die Satzklammer“
+- A1: Aufgabe leer-ueben der Seite „Vorfeld, Mittelfeld, Nachfeld“
 - A2: Aufgabe leer-ueben der Seite „Vorfeld, Mittelfeld, Nachfeld“
 - A3: Aufgabe alles-gemischt der Seite „Der Nebensatz im Feldermodell“
+- A4: Aufgabe alles-gemischt der Seite „Der Nebensatz im Feldermodell“

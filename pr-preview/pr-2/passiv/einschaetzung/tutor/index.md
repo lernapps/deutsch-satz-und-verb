@@ -74,9 +74,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Vom Aktiv zum Passiv“ · Aufgaben A1
-- „Passiv in vier Zeiten“ · Aufgaben A2
-- „Wann Passiv?“ · Aufgaben A3
+- „Vom Aktiv zum Passiv“ · nicht abgefragt
+- „Passiv in vier Zeiten“ · Aufgaben A1, A2
+- „Wann Passiv?“ · Aufgaben A3, A4
 
 ### Kapitel „Modalverben und Konjunktiv“
 
@@ -90,6 +90,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe erkennen der Seite „Vom Aktiv zum Passiv“
-- A2: Aufgabe zeit-bauen der Seite „Passiv in vier Zeiten“
+- A1: Aufgabe zeit-gemischt der Seite „Passiv in vier Zeiten“
+- A2: Aufgabe zeit-gemischt der Seite „Passiv in vier Zeiten“
 - A3: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“
+- A4: Aufgabe gebrauch-ueben der Seite „Wann Passiv?“

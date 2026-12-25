@@ -66,9 +66,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Verweiswörter“ · Aufgaben A1
-- „Sätze verknüpfen“ · Aufgaben A2
-- „Klarer Bezug“ · Aufgaben A3
+- „Verweiswörter“ · Aufgaben A1, A2
+- „Sätze verknüpfen“ · nicht abgefragt
+- „Klarer Bezug“ · Aufgaben A3, A4
 
 ### Kapitel „Aktiv und Passiv“
 
@@ -91,5 +91,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe bezug-pronomen der Seite „Verweiswörter“
-- A2: Aufgabe wahl-adverb der Seite „Sätze verknüpfen“
+- A2: Aufgabe bezug-pronomen der Seite „Verweiswörter“
 - A3: Aufgabe misch-text der Seite „Klarer Bezug“
+- A4: Aufgabe misch-text der Seite „Klarer Bezug“
