@@ -50,7 +50,7 @@ oft amtlich, und wer sie in normale Sätze übersetzt, merkt, was darin nicht ge
 
 **Beispiel: Aushang (ausgedacht)**
 
-„**Die Abgabe der Bücher** erfolgt am Freitag.“
+„**Die Abgabe der Bücher** am Freitag ist Pflicht.“
 
 - Aufgabe `abgabe-wer` (unten)
 
@@ -99,12 +99,12 @@ Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du ka
   - ✗ Was abgegeben wird. – „der Bücher“ sagt es.
   - ✗ An welchem Tag abgegeben wird. – „am Freitag“ sagt es.
 - Lösung: Wer die Bücher abgibt.
-- Erklärung: „Gebt die Bücher ab“ oder „dass ihr die Bücher abgebt“ nennt die Handelnden. Das Nomen lässt sie weg.
+- Erklärung: „Dass ihr die Bücher am Freitag abgebt, ist Pflicht“ nennt die Handelnden. Das Nomen lässt sie weg.
 - Link: [../?via=tutor#abgabe-wer](../?via=tutor#abgabe-wer)
 
 ### Aufgabe umform-wirkung-so
 
-- Aufgabe: In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat die Miete.“?
+- Aufgabe: In einem Brief steht: „Der Vermieter erwartet die Zahlung der Miete.“ Was ändert sich mit „Der Vermieter erwartet, dass du die Miete zahlst.“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die zweite Fassung nennt den Grund, warum man Miete zahlen muss. – Ein Grund wird in keiner Fassung genannt.
@@ -295,9 +295,9 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 2 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | schlafen · ob · wann · Lena · ich · schläft · weiß · , | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
 3 | Mach aus „der Bericht des Mannes“ einen Gliedsatz. Er steht vorn. | Der Bericht des Mannes klingt seltsam. | berichtet · des Mannes · , · was · klingt · berichten · der Mann · seltsam | Was der Mann berichtet, klingt seltsam. | Seltsam was der Mann berichtet, klingt.
 4 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | , · wann · weiß · ob · ich · Lena · schlafen · schläft | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
-5 | Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir gratulieren dem Sieger. | der Sieg · gehören · wem · wir · gratulieren · wer · gehört · , | Wir gratulieren, wem der Sieg gehört. | Gehört wir gratulieren, wem der Sieg.
+5 | Mach aus „dem Verlierer“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir helfen dem Verlierer. | etwas · misslingen · wem · wir · helfen · wer · misslingt · , | Wir helfen, wem etwas misslingt. | Misslingt wir helfen, wem etwas.
 6 | Mach aus „sein Geschenk“ einen Gliedsatz. Er steht vorn. | Sein Geschenk gefällt Oma. | dass · , · schenken · Oma · er · gefällt · was · schenkt | Was er schenkt, gefällt Oma. | Oma was er schenkt, gefällt.
-7 | Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir gratulieren dem Sieger. | der Sieg · wem · gehören · gratulieren · gehört · wir · , · wer | Wir gratulieren, wem der Sieg gehört. | Gehört wir gratulieren, wem der Sieg.
+7 | Mach aus „dem Verlierer“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir helfen dem Verlierer. | etwas · wem · misslingen · helfen · misslingt · wir · , · wer | Wir helfen, wem etwas misslingt. | Misslingt wir helfen, wem etwas.
 8 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | ob · Lena · ich · schlafen · weiß · schläft · wann · , | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
 9 | Mach aus „Jonas’ Hilfe“ einen Gliedsatz. Er steht vorn. | Jonas’ Hilfe freut den Trainer. | freut · Jonas’ · hilft · Jonas · dass · helfen · den Trainer · , | Dass Jonas hilft, freut den Trainer. | Den Trainer dass Jonas hilft, freut.
 10 | Mach aus „das Fehlen des Schlüssels“ einen Gliedsatz. Er steht vorn. | Das Fehlen des Schlüssels ärgert Papa. | der Schlüssel · ärgert · fehlt · fehlen · , · dass · Papa · des Schlüssels | Dass der Schlüssel fehlt, ärgert Papa. | Papa dass der Schlüssel fehlt, ärgert.
@@ -482,13 +482,14 @@ Nr. | Auftrag | Satz | Gliedsatz | Angebote | Lösung | F15
 
 ### Aufgabe aushang-fuer-lea
 
-- Aufgabe: An der Turnhalle hängt dieser Aushang (ausgedacht): „**Bei Regen** findet der Sporttag in der Halle statt. **Wegen Bauarbeiten** ist der Eingang am Hof gesperrt. **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da sein.“ Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der vier fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der vier Sachen noch nicht sicher passiert, und warum.
+- Aufgabe: An der Turnhalle hängt dieser Aushang (ausgedacht): „**Bei Regen** findet der Sporttag in der Halle statt. **Wegen Bauarbeiten** ist der Eingang am Hof gesperrt. **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da sein. **Die Teilnahme aller Klassen** ist Pflicht.“ Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der fünf fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der fünf Sachen noch nicht sicher passiert, und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Aus „Bei Regen“ wird zum Beispiel „Wenn es regnet“: eine Bedingung. Nur hier ist offen, ob es passiert. Quelle: [/gliedsaetze/adverbialsaetze/#erklaerung](../../../gliedsaetze/adverbialsaetze/#erklaerung)
   - P2 (Inhalt) Aus „Wegen Bauarbeiten“ wird zum Beispiel „Weil gebaut wird“: ein Grund. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
   - P3 (Inhalt) Aus „Nach dem Ende der Wettkämpfe“ wird zum Beispiel „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit. Quelle: [/gliedsaetze/adverbialsaetze/#erklaerung](../../../gliedsaetze/adverbialsaetze/#erklaerung)
-  - P4 (Inhalt) Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung. In allen Gliedsätzen steht das gebeugte Verb am Ende. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
-- Musterantwort: „Hallo Lea! Wenn es regnet, ist der Sporttag in der Halle (Bedingung: Ob es regnet, weiß noch keiner). Weil gerade gebaut wird, kannst du nicht über den Hof rein (Grund). Nachdem die Wettkämpfe zu Ende sind, werden die Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung).“
+  - P4 (Inhalt) Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
+  - P5 (Inhalt) Aus „Die Teilnahme aller Klassen“ wird zum Beispiel „Dass alle Klassen teilnehmen“: ein Subjektsatz. In allen Gliedsätzen steht das gebeugte Verb am Ende. Quelle: [/gliedsaetze/subjekt-objektsatz/#erklaerung](../../../gliedsaetze/subjekt-objektsatz/#erklaerung)
+- Musterantwort: „Hallo Lea! Wenn es regnet, ist der Sporttag in der Halle (Bedingung: Ob es regnet, weiß noch keiner). Weil gerade gebaut wird, kannst du nicht über den Hof rein (Grund). Nachdem die Wettkämpfe zu Ende sind, werden die Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung). Dass alle Klassen teilnehmen, ist Pflicht (Subjektsatz).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#aushang-fuer-lea](../?via=tutor#aushang-fuer-lea)

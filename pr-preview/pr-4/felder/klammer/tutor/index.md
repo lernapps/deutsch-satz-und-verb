@@ -51,13 +51,13 @@ antworten willst.
 
 **Beispiel: Auf Idas Sperrbildschirm (ausgedacht)**
 
-„Deine Trainerin: Ich **sage** das Spiel am Samstag nach dem …“
+„Herr Wolf: Ich **sage** für das Spiel am Samstag nach dem …“
 
 - Aufgabe `halbe-nachricht` (unten)
 
 ### Zwei Stellen für ein Prädikat
 
-Die Trainerin kann „Ich **sage** das Spiel am Samstag **ab**“ schreiben oder „… **an**“. „sage“ allein heißt
+Herr Wolf kann „Ich **sage** für das Spiel am Samstag **ab**“ schreiben oder „… **zu**“. „sage“ allein heißt
 noch nicht viel. Alles, was zum Verb gehört, ist zusammen das **Prädikat**: Es sagt, was jemand tut oder was
 passiert. In einem Aussagesatz (er endet mit einem Punkt) verteilt es sich auf zwei feste Stellen. Das
 **gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem **Satzglied** (den Wörtern, die beim Umstellen zusammenbleiben, zum Beispiel „am Abend“).
@@ -102,9 +102,9 @@ Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wör
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil „sage“ noch nicht gebeugt ist und erst am Ende eine Person bekommt. – „sage“ passt schon zu „ich“. Es ist gebeugt und steht an seinem Platz.
-  - ✓ Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „an“. – Erst dieser Teil sagt, ob das Spiel abgesagt oder angesagt wird.
+  - ✓ Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“. – Erst dieser Teil sagt, ob abgesagt oder zugesagt wird.
   - ✗ Weil der Samstag erst am Satzende einer bestimmten Woche zugeordnet wird. – Welcher Samstag gemeint ist, ändert nichts daran, ob gespielt wird.
-- Lösung: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „an“.
+- Lösung: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“.
 - Erklärung: Das Verb ist hier auf zwei Stellen verteilt. Sein zweiter Teil kommt erst ganz am Ende.
 - Link: [../?via=tutor#halbe-nachricht](../?via=tutor#halbe-nachricht)
 

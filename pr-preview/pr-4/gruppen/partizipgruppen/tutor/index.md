@@ -68,8 +68,7 @@ ist: „Oma reicht dem Baby die Flasche, während **es** in eine Decke gewickelt
 
 Zum Prüfen fragst du „Wer?“ und baust um: „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia kommt
 herein, während **sie** laut **lacht**.“ Beim Partizip II ist oft mit der Person etwas geschehen: „Von der Reise
-erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise erschöpft **ist**.“ Vorn füllt die Gruppe
-das Vorfeld. Sie kann auch hinten stehen: „Mia kommt herein, laut lachend.“ In „Mia hat laut gelacht“ gehört
+erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise erschöpft **ist**.“ Vorn füllt die Gruppe das Vorfeld. Das Komma danach darfst du setzen, es zeigt, wo die Gruppe endet. Sie kann auch hinten stehen: „Mia kommt herein, laut lachend.“ In „Mia hat laut gelacht“ gehört
 „gelacht“ zum Prädikat, das ist keine Gruppe.
 
 **Merke: Die Partizipgruppe meint meist das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**

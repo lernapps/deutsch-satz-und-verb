@@ -68,7 +68,7 @@ Welche Form für „sie“ (mehrere)?:
 - sie gehen | sie gehen (gleich) | sie würden gehen
 - sie sind | sie seien | sie seien
 
-Auch **Pronomen** gehören jetzt zu dir als Berichtender: „ich“ wird „er“ oder „sie“, „wir“ wird „sie“,
+Auch **Pronomen** gehören jetzt zu dir als Berichtender: „ich“ wird „er“ oder „sie“, „wir“ wird „sie“ (oder „sie und ihr Team“),
 „mein“ wird „sein“ oder „ihr“. Erzählst du **später**, wird aus „heute“ „an diesem Tag“, aus „gestern“ „am
 Tag davor“, aus „morgen“ „am nächsten Tag“, aus „hier“ „dort“. Etwas **Vergangenes** gibst du mit „sei“ oder
 „habe“ und dem Partizip II wieder: „Ich war krank“ wird zu „er sei krank gewesen“.
@@ -97,7 +97,7 @@ Du kannst jetzt mit Modalverben sagen, wie sicher oder nötig etwas ist, mit dem
 
 ### Aufgabe hunger
 
-- Aufgabe: Deine Lehrerin kann nicht sehen, dass du nur weitergibst. Woran liegt das?
+- Aufgabe: Am Verb „haben“ kann deine Lehrerin nicht sehen, dass du nur weitergibst. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nach „sagen“ steht in der Rede immer der Indikativ. – Nach „sagen“ ist der Konjunktiv üblich: „er sagt, er habe …“.
@@ -109,7 +109,7 @@ Du kannst jetzt mit Modalverben sagen, wie sicher oder nötig etwas ist, mit dem
 
 ### Aufgabe ersatz-noetig
 
-- Aufgabe: Welcher Satz zeigt klar, dass hier jemand etwas wiedergibt?
+- Aufgabe: In welchem Satz zeigt auch das Verb der Rede, dass hier jemand etwas wiedergibt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Eltern sagen, sie kommen später. – „sie kommen“ ist auch Indikativ. Man hört keine Wiedergabe.

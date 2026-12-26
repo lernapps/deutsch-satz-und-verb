@@ -124,7 +124,7 @@ Wo steht das Verknüpfungswort im Feldermodell? Leg die Karten in die Felder.
   - ✗ Der Leser erfährt jetzt, dass er am Ende doch nicht gewinnt. – Lies den zweiten Satz: „gewinnt er“ steht weiterhin da.
   - ✓ Das Gewinnen wird überraschend, weil man es nicht erwartet. – „trotzdem“ stellt das Gewinnen gegen die Erwartung.
 - Lösung: Das Gewinnen wird überraschend, weil man es nicht erwartet.
-- Erklärung: „trotzdem“ zeigt einen Gegensatz zur Erwartung.
+- Erklärung: „trotzdem“ zeigt, dass etwas gegen die Erwartung passiert (Einräumung).
 - Link: [../?via=tutor#trotzdem-oder-deshalb](../?via=tutor#trotzdem-oder-deshalb)
 
 ### Aufgabe wahl-einstieg

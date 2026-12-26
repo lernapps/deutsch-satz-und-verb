@@ -58,8 +58,7 @@ zum Beispiel ab, ob du jetzt losfahren kannst, um etwas abzuholen.
 
 ### Nur „werden“ ändert sich
 
-In beiden Nachrichten steht „repariert“. Die Zeit zeigt das gebeugte Verb: „wird“, „wurde“, „ist“ oder „war“. Im Präsens und Präteritum
-steht sie allein links („wird“, „wurde“). Im Perfekt und Plusquamperfekt steht links „ist“ oder „war“ und
+In beiden Nachrichten steht „repariert“. Die Zeit erkennst du am gebeugten Verb: „wird“, „wurde“, „ist“ oder „war“. Im Präsens und Präteritum ist das eine Form von „werden“, sie steht allein links („wird“, „wurde“). Im Perfekt und Plusquamperfekt steht links „ist“ oder „war“ und
 ganz rechts „**worden**“.
 
 Der Salat wird gewaschen, in vier Zeiten:
@@ -69,10 +68,9 @@ Der Salat wird gewaschen, in vier Zeiten:
 - Perfekt | ist | gewaschen worden
 - Plusquamperfekt | war | gewaschen worden
 
-„geworden“ gehört dagegen zum Verb „werden“, wenn es allein steht: „Mia ist Ärztin **geworden**“. Dort gibt
-es kein zweites Partizip, also auch kein Passiv.
+„geworden“ gehört dagegen zum Verb „werden“, wenn es allein steht: „Mia ist Ärztin **geworden**“. Dort gibt es kein zweites Partizip, also auch kein Passiv. Und „Ihr Rad ist repariert“ beschreibt nur, wie das Rad jetzt ist.
 
-**Merke: Die Zeit zeigt das gebeugte Verb links, und im Passiv heißt es „worden“, nie „geworden“.**
+**Merke: Die Zeit erkennst du am gebeugten Verb links, und im Passiv heißt es „worden“, nie „geworden“.**
 
 ### Zeiten erkennen und bilden
 
