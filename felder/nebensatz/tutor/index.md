@@ -43,42 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Nebensätze mit Konjunktion ins Feldermodell legen und als Ganzes im Vorfeld oder Nachfeld unterbringen.
 
-### Wohin mit „weil“?
+Vorfeld und Klammern kennst du aus dem Hauptsatz. Mit einem Nebensatz sagst du, **warum** du absagst oder
+**wann** du kommst. Beim schnellen Tippen gerät er oft durcheinander.
 
-Du kennst die Klammer im Hauptsatz. Probier, wie sie im **Nebensatz** aussieht, bevor du weiterliest.
+### Ein Verb zieht um
 
-- Aufgabe `neben-einstieg` (unten)
+**Beispiel: Zwei Sätze aus einer Absage (ausgedacht)**
+
+„Ich **habe** Husten.“
+
+„Ich komme nicht, weil ich Husten **habe**.“
+
+- Aufgabe `verb-zieht-um` (unten)
 
 ### Die Klammer im Nebensatz
 
-Im Nebensatz steht die **Konjunktion** (weil, obwohl, wenn, bevor …) in der linken Klammer. Alle Verbteile
-rutschen ans Ende in die rechte Klammer, auch das gebeugte Verb. Bei einem Nebensatz mit
-Konjunktion bleibt das Vorfeld leer.
+„weil“ ist eine **Konjunktion**, ein Wort, das Sätze verbindet. Im Nebensatz steht sie in der linken
+Klammer. Damit ist der Platz vergeben, an dem sonst das gebeugte Verb steht: Alle Verbteile rücken in die
+rechte Klammer, und das Vorfeld bleibt leer. Genauso ist es mit „obwohl“, „wenn“ oder „bevor“.
 
 Ein Nebensatz im Feldermodell:
 - links | Mittelfeld | rechts
 - weil | Opa Geburtstag | gehabt hat
 - obwohl | er keine Lust | hat
 
-Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfeld oder im Nachfeld: „**Weil** es
-regnet, bleibt Tom zu Hause.“ Oder: „Tom bleibt zu Hause, **weil** es regnet.“ Steht er im Vorfeld, folgt
-das gebeugte Verb sofort. Im Nachfeld steht er auch dann,
-wenn die rechte Klammer leer ist: „Tom bleibt zu Hause“ hat nur „bleibt“, der Nebensatz kommt danach.
+Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfeld („**Weil es regnet**,
+bleibt Tom zu Hause“) oder im Nachfeld („Tom bleibt zu Hause, **weil es regnet**“). Steht er im Vorfeld, ist
+dieses voll, und das gebeugte Verb des Hauptsatzes folgt sofort.
 
-### Worauf du achten musst
+**Merke: Im Nebensatz mit „weil“, „wenn“ oder einer anderen unterordnenden Konjunktion steht das gebeugte Verb am Ende, und der ganze Nebensatz zählt im
+Hauptsatz als eine Karte.**
 
-**Merke: Merke**
+### Nebensätze legen und prüfen
 
-Im Nebensatz steht das gebeugte Verb **am Ende**, nicht an zweiter Stelle: „weil er keine Lust **hat**“,
-nicht „weil er hat keine Lust“.
+- Aufgabe `nebensatz-stellung` (unten)
 
-### Übung
+- Aufgabe `neben-einstieg` (unten)
 
 - Aufgabe `neben-ueben` (unten)
 
 - Aufgabe `gefuege-ueben` (unten)
-
-- Aufgabe `nebensatz-stellung` (unten)
 
 - Aufgabe `nebensatz-wirkung` (unten)
 
@@ -90,12 +94,37 @@ Zum Schluss alles gemischt, mit Fragen, Aufforderungen, Nachfeld und Nebensatz.
 
 - Aufgabe `alles-gemischt` (unten)
 
-- Aufgabe `eigener-satz-felder` (unten)
+- Aufgabe `grenzfall-nachsatz` (unten)
+
+- Aufgabe `nachricht-trainer` (unten)
 
 ### Rückblick
 
-Du findest jetzt die Klammer, das Vorfeld und das Nachfeld, auch mit Nebensatz. Im nächsten Kapitel wird ein
-Nebensatz zu einem **Satzglied**.
+Du findest jetzt die Klammer, das Vorfeld und das Nachfeld, auch mit Nebensatz. Im nächsten Kapitel fragst du, was so ein Nebensatz **bedeutet** und welches Satzglied er ersetzt.
+
+### Aufgabe verb-zieht-um
+
+- Aufgabe: Warum steht „habe“ im zweiten Teil an einer anderen Stelle?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Weil „weil“ die linke Klammer besetzt und das Verb deshalb ans Ende rückt. – Die linke Stelle ist vergeben, alle Verbteile sammeln sich am Ende.
+  - ✗ Weil nach einem Komma das gebeugte Verb immer ganz hinten im Satz steht. – „Ich komme, aber ich habe wenig Zeit.“ hat auch ein Komma, und „habe“ bleibt vorn.
+  - ✗ Weil „Husten“ als Nomen wichtiger ist und deshalb vor das Verb gezogen wird. – Ohne „weil“ steht „Husten“ hinter dem Verb, obwohl es genauso wichtig ist.
+- Lösung: Weil „weil“ die linke Klammer besetzt und das Verb deshalb ans Ende rückt.
+- Erklärung: Nach „weil“ als Konjunktion steht das gebeugte Verb am Ende. Beim Sprechen hörst du oft „weil ich habe“, geschrieben gilt „weil ich … habe“.
+- Link: [../?via=tutor#verb-zieht-um](../?via=tutor#verb-zieht-um)
+
+### Aufgabe nebensatz-stellung
+
+- Aufgabe: „Bevor der Film beginnt, kauft Mia noch Popcorn.“ Was steht im Vorfeld des Hauptsatzes?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ kauft Mia noch Popcorn – „kauft“ steht in der linken Klammer, der Rest dahinter. Das Vorfeld liegt davor.
+  - ✓ Bevor der Film beginnt – Der ganze Nebensatz ist eine Karte vor „kauft“.
+  - ✗ Bevor – „Bevor“ steht links im Nebensatz. Gefragt ist der Hauptsatz.
+- Lösung: Bevor der Film beginnt
+- Erklärung: Der Nebensatz ist eine Karte. Steht sie im Vorfeld, folgt sofort das gebeugte Verb.
+- Link: [../?via=tutor#nebensatz-stellung](../?via=tutor#nebensatz-stellung)
 
 ### Aufgabe neben-einstieg
 
@@ -327,26 +356,14 @@ Nr. | Auftrag | Satz | Lösung
 67 | Leg den Hauptsatz ins Feldermodell. Der Nebensatz ist eine Karte. | Wenn die Nachbarn nicht zu Hause sind, übt Noah jeden Tag im Garten Trompete. | wenn die Nachbarn nicht zu Hause sind: Vorfeld; übt: linke Klammer; Noah: Mittelfeld; jeden Tag: Mittelfeld; im Garten: Mittelfeld; Trompete: Mittelfeld
 ```
 
-### Aufgabe nebensatz-stellung
-
-- Aufgabe: „Bevor der Film beginnt, kauft Mia noch Popcorn.“ Was steht im Vorfeld des Hauptsatzes?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Mia – Wo steht „Mia“: vor oder hinter dem gebeugten Verb „kauft“?
-  - ✗ Bevor – „Bevor“ steht links im Nebensatz. Gefragt ist der Hauptsatz.
-  - ✓ Bevor der Film beginnt – Der ganze Nebensatz ist eine Karte vor „kauft“.
-- Lösung: Bevor der Film beginnt
-- Erklärung: Der Nebensatz ist eine Karte. Steht sie im Vorfeld, folgt sofort das gebeugte Verb.
-- Link: [../?via=tutor#nebensatz-stellung](../?via=tutor#nebensatz-stellung)
-
 ### Aufgabe nebensatz-wirkung
 
 - Aufgabe: „Weil es in Strömen regnet, fällt das Schulfest aus.“ Was ändert sich für die Leserin gegenüber „Das Schulfest fällt aus, weil es in Strömen regnet“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie erfährt zuerst den Grund und erst danach die Folge. – Der Nebensatz im Vorfeld stellt den Grund an den Anfang.
   - ✗ Der Regen wird zur Folge und das ausgefallene Fest zum Grund, weil die Reihenfolge getauscht ist. – Was Grund ist, zeigt das Wort „weil“, nicht die Stelle im Satz.
   - ✗ Der Teil mit „weil“ wird zum Hauptsatz, weil er jetzt am Anfang steht. – Schau, wo in diesem Teil das gebeugte Verb steht.
+  - ✓ Sie erfährt zuerst den Grund und erst danach die Folge. – Der Nebensatz im Vorfeld stellt den Grund an den Anfang.
 - Lösung: Sie erfährt zuerst den Grund und erst danach die Folge.
 - Erklärung: Vorfeld oder Nachfeld ändert nicht den Inhalt, sondern was zuerst kommt.
 - Link: [../?via=tutor#nebensatz-wirkung](../?via=tutor#nebensatz-wirkung)
@@ -422,24 +439,27 @@ Nr. | Auftrag | Satz | Lösung | F13
 13 | Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte. | Wenn die Sonne scheint, gießt Ali die Blumen nicht. | Wenn die Sonne scheint: Vorfeld; gießt: linke Klammer; Ali: Mittelfeld; die Blumen: Mittelfeld; nicht: Mittelfeld | Wenn die Sonne scheint: Vorfeld; gießt: linke Klammer; Ali: Vorfeld; die Blumen: Mittelfeld; nicht: Mittelfeld
 ```
 
-### Aufgabe eigener-satz-felder
+### Aufgabe grenzfall-nachsatz
 
-- Aufgabe: Schreib zwei eigene Sätze mit je einem Nebensatz (weil, obwohl, wenn oder bevor): einmal mit dem Nebensatz im Vorfeld, einmal im Nachfeld. Mindestens ein Hauptsatz hat beide Klammern. Zeichne dann zu einem Satz die fünf Felder und trag die Wörter ein.
-- Material:
+- Aufgabe: „Wenn du willst, ich komme mit.“ Warum ist der Satz falsch gebaut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Im Teil mit „wenn“ müsste „willst“ an der zweiten Stelle stehen. – Welches Wort sitzt dort schon in der linken Klammer?
+  - ✗ Nach dem Komma darf kein neues Subjekt wie „ich“ mehr kommen. – „Weil er friert, hole ich Tee“ hat nach dem Komma auch eins.
+  - ✓ Der wenn-Teil füllt das Vorfeld, also muss gleich „komme“ folgen. – „Wenn du willst, komme ich mit.“
+- Lösung: Der wenn-Teil füllt das Vorfeld, also muss gleich „komme“ folgen.
+- Erklärung: Der ganze Nebensatz ist eine Karte. Vor dem gebeugten Verb ist danach kein Platz mehr.
+- Link: [../?via=tutor#grenzfall-nachsatz](../?via=tutor#grenzfall-nachsatz)
 
-  - Vorlage für die fünf Felder, mit einem Beispiel:
-  - - Feld | Beispiel | Dein Satz
-  - - Vorfeld | Am Abend | …
-  - - linke Klammer | will | …
-  - - Mittelfeld | Mia noch | …
-  - - rechte Klammer | lesen | …
-  - - Nachfeld | – | …
+### Aufgabe nachricht-trainer
+
+- Aufgabe: Ida schickt ihrem Trainer diese Nachricht (ausgedacht): „Hallo Herr Wolf, ich komme am Freitag später, weil ich habe noch einen Zahnarzttermin. Heute ich bringe die Leibchen mit.“ Herr Wolf hatte gefragt: „Bringst du die Leibchen **heute** oder **am Freitag** mit?“ Schreib die Nachricht so um, dass sie richtig gebaut ist und der Satz, mit dem Ida antwortet, gleich mit der erfragten Angabe beginnt. Erkläre mit dem Feldermodell zu jeder Änderung, warum sie nötig ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vor der linken Klammer steht genau eine Karte, auch wenn diese Karte ein ganzer Nebensatz ist. Quelle: [/felder/vorfeld-mittelfeld/#erklaerung](../../../felder/vorfeld-mittelfeld/#erklaerung)
-  - P2 (Inhalt) Alle Teile des Prädikats stehen in der Klammer. Quelle: [/felder/klammer/#erklaerung](../../../felder/klammer/#erklaerung)
-  - P3 (Inhalt) Im Nebensatz steht die Konjunktion links und das gebeugte Verb ganz am Ende. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
-  - P4 (Form) Zwischen Haupt- und Nebensatz steht ein Komma.
-- Musterantwort: Zum Beispiel: „Weil es regnet, will ich heute zu Hause bleiben.“ (Vorfeld: Nebensatz; links: will; Mittelfeld: ich heute zu Hause; rechts: bleiben.) Und: „Ich bleibe zu Hause, weil es regnet.“
+  - P1 (Inhalt) Im „weil“-Satz steht „habe“ ganz am Ende: „weil“ besetzt die linke Klammer, deshalb rückt das gebeugte Verb in die rechte. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
+  - P2 (Inhalt) „Heute ich bringe“ geht nicht, weil „Heute“ und „ich“ zwei Karten sind und ins Vorfeld nur eine passt. Quelle: [/felder/vorfeld-mittelfeld/#erklaerung](../../../felder/vorfeld-mittelfeld/#erklaerung)
+  - P3 (Inhalt) „Heute“ steht im Vorfeld, weil es die Antwort auf die Frage ist. „ich“ rückt ins Mittelfeld. Quelle: [/felder/vorfeld-mittelfeld/#erklaerung](../../../felder/vorfeld-mittelfeld/#erklaerung)
+  - P4 (Inhalt) „bringe … mit“ bleibt eine Klammer: „bringe“ links, „mit“ am Ende. Quelle: [/felder/klammer/#erklaerung](../../../felder/klammer/#erklaerung)
+- Musterantwort: „Hallo Herr Wolf, ich komme am Freitag später, weil ich noch einen Zahnarzttermin habe. Heute bringe ich die Leibchen mit.“ Im zweiten Satz war „Heute ich bringe“ falsch, weil ins Vorfeld nur eine Karte passt. Jetzt steht „Heute“ allein dort, weil danach gefragt wurde. „ich“ steht im Mittelfeld, „bringe“ und „mit“ bilden die Klammer. Im „weil“-Satz steht „habe“ in der rechten Klammer, weil „weil“ die linke besetzt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-satz-felder](../?via=tutor#eigener-satz-felder)
+- Link: [../?via=tutor#nachricht-trainer](../?via=tutor#nachricht-trainer)

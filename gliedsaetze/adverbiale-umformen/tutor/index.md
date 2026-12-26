@@ -43,18 +43,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine adverbiale Bestimmung in einen Gliedsatz umbauen und zurück.
 
-### Ein Satzglied wird ein Satz
+Du erkennst, was ein Adverbialsatz bedeutet. Auf Schildern und in Elternbriefen steht dieselbe Angabe oft
+ohne eigenes Verb. Wenn du sie auflösen kannst, verstehst du den Text und kannst ihn Jüngeren erklären.
 
-„Wegen der Hitze“ und „weil es heiß ist“ sagen fast dasselbe. Probier aus, wie man das eine in das andere
-umbaut.
+### Das Schild am See
 
-- Aufgabe `umform-einstieg` (unten)
+**Beispiel: Schild am Badesee (ausgedacht)**
 
-### Dieselbe Angabe, zwei Formen
+„**Bei Gewitter** ist das Baden verboten.“
 
-Eine adverbiale Bestimmung kannst du oft als **Gliedsatz** ausdrücken. Der Gliedsatz hat ein eigenes
-gebeugtes Verb. Bei der **Ersatzprobe** setzt du ein Satzglied an seine Stelle: Es muss auf **dieselbe Frage**
-antworten.
+- Aufgabe `schild-see` (unten)
+
+### Dieselbe Angabe in zwei Formen
+
+„bei Gewitter“ und „wenn es gewittert“ antworten auf **dieselbe Frage**: Unter welcher Bedingung? Das ist
+die Probe. Eine adverbiale Bestimmung kannst du oft als Gliedsatz ausdrücken und umgekehrt. Aus dem Nomen
+(„Gewitter“) wird ein gebeugtes Verb („gewittert“), und vorn steht eine Konjunktion, die zur Frage passt.
 
 Satzglied und Gliedsatz:
 - Satzglied | Gliedsatz | Frage
@@ -64,21 +68,19 @@ Satzglied und Gliedsatz:
 - nach der Probe | nachdem wir geprobt haben | Wann?
 - zum Schreiben | damit er schreiben kann | Wozu?
 
-Beispiel: „**Trotz seiner Angst** klettert Ben.“ → „**Obwohl er Angst hat**, klettert Ben.“
+Das Wort davor entscheidet: „**Trotz** seiner Angst klettert Ben“ heißt „**obwohl** er Angst hat“. „**Wegen**
+seiner Angst klettert Ben“ würde die Angst zum Grund machen. Nach „wegen“ und „trotz“ steht in der
+Standardsprache meist der **Genitiv** (Wessen-Fall): „wegen de**s** Lärm**s**“. Im Gliedsatz rückt das
+gebeugte Verb ans Ende, und ein Komma trennt ihn vom Hauptsatz. Steht er vorn, folgt gleich das Verb des
+Hauptsatzes: „Weil es heiß ist, **bleiben** wir im Schatten.“
 
-Gegenbeispiel: „**Wegen** seiner Angst klettert Ben.“ Das nennt einen Grund und sagt etwas anderes.
+**Merke: Satzglied und Gliedsatz dürfen nur dann tauschen, wenn beide auf dieselbe Frage antworten.**
 
-Nach „wegen“ und „trotz“ steht in der Standardsprache meist der **Genitiv** (Wessen-Fall): „wegen de**s** Lärm**s**“.
-Zwischen Gliedsatz und Hauptsatz steht ein **Komma**.
+### Umbauen und vergleichen
 
-### Worauf du achten musst
+- Aufgabe `umform-richtig` (unten)
 
-**Merke: Merke**
-
-Im Gliedsatz steht das gebeugte Verb **am Ende**. Steht der Gliedsatz vorn, folgt gleich das gebeugte Verb
-des Hauptsatzes: „Weil es heiß ist, **bleiben** wir im Schatten.“
-
-### Übung
+- Aufgabe `umform-einstieg` (unten)
 
 - Aufgabe `umform-neu` (unten)
 
@@ -88,9 +90,31 @@ des Hauptsatzes: „Weil es heiß ist, **bleiben** wir im Schatten.“
 
 - Aufgabe `ersatzprobe-adverbial` (unten)
 
-- Aufgabe `umform-richtig` (unten)
-
 - Aufgabe `umform-wirkung` (unten)
+
+### Aufgabe schild-see
+
+- Aufgabe: Dein kleiner Bruder versteht „bei Gewitter“ nicht. Welcher Satz erklärt es richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wenn es gewittert, darf man nicht baden. – „bei Gewitter“ nennt die Bedingung, unter der das Verbot gilt.
+  - ✗ Weil es gewittert, darf man nicht baden. – Dann würde das Schild behaupten, dass es gerade jetzt gewittert.
+  - ✗ Obwohl es gewittert, darf man nicht baden. – „obwohl“ passt, wenn etwas trotz eines Gegengrunds geschieht. Spricht Gewitter denn fürs Baden?
+- Lösung: Wenn es gewittert, darf man nicht baden.
+- Erklärung: Zwei Wörter auf dem Schild werden zu einem ganzen Nebensatz mit eigenem Verb.
+- Link: [../?via=tutor#schild-see](../?via=tutor#schild-see)
+
+### Aufgabe umform-richtig
+
+- Aufgabe: Welcher Satz sagt dasselbe wie „Wegen der Kälte bleibt die Katze drin.“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil es kalt ist, die Katze bleibt drin. – Nach dem Gliedsatz vorn fehlt das gebeugte Verb an der richtigen Stelle.
+  - ✓ Die Katze bleibt drin, weil es kalt ist. – Grund bleibt Grund, und „ist“ steht am Ende.
+  - ✗ Die Katze bleibt drin, obwohl es kalt ist. – „obwohl“ stellt die Kälte gegen das Drinbleiben, „wegen“ nennt den Grund.
+- Lösung: Die Katze bleibt drin, weil es kalt ist.
+- Erklärung: Der Gliedsatz muss dieselbe Frage beantworten wie das Satzglied.
+- Link: [../?via=tutor#umform-richtig](../?via=tutor#umform-richtig)
 
 ### Aufgabe umform-einstieg
 
@@ -516,26 +540,14 @@ Nr. | Auftrag | Satz | Gliedsatz | Angebote | Lösung | F15
 67 | Welches Satzglied kann an die Stelle des markierten Gliedsatzes treten? Es muss auf dieselbe Frage antworten. | Wenn ein Feuer ausbricht, verlassen alle das Haus. | Wenn ein Feuer ausbricht | vor einem Feuer · seit einem Feuer · bei einem Feuer · trotz eines Feuers | bei einem Feuer | trotz eines Feuers
 ```
 
-### Aufgabe umform-richtig
-
-- Aufgabe: Welcher Satz sagt dasselbe wie „Wegen der Kälte bleibt die Katze drin.“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil es kalt ist, die Katze bleibt drin. – Nach dem Gliedsatz vorn fehlt das gebeugte Verb an der richtigen Stelle.
-  - ✗ Die Katze bleibt drin, obwohl es kalt ist. – „obwohl“ stellt die Kälte gegen das Drinbleiben, „wegen“ nennt den Grund.
-  - ✓ Die Katze bleibt drin, weil es kalt ist. – Grund bleibt Grund, und „ist“ steht am Ende.
-- Lösung: Die Katze bleibt drin, weil es kalt ist.
-- Erklärung: Der Gliedsatz muss dieselbe Frage beantworten wie das Satzglied.
-- Link: [../?via=tutor#umform-richtig](../?via=tutor#umform-richtig)
-
 ### Aufgabe umform-wirkung
 
 - Aufgabe: Eine Zeitung schreibt: „Wegen eines Stromausfalls fiel die Vorstellung aus.“ Jemand erzählt: „Weil der Strom ausgefallen ist, ist die Vorstellung ausgefallen.“ Was ist bei der Zeitung anders?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie nennt statt eines Grundes eine Bedingung, unter der die Vorstellung ausfällt. – „wegen“ nennt wie „weil“ einen Grund.
-  - ✓ Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb. – Ein Satzglied braucht kein eigenes gebeugtes Verb, der Satz wird kürzer.
   - ✗ Sie lässt offen, ob die Vorstellung wirklich ausfiel oder nur vielleicht. – Beide Sätze sagen, dass sie ausgefallen ist.
+  - ✓ Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb. – Ein Satzglied braucht kein eigenes gebeugtes Verb, der Satz wird kürzer.
 - Lösung: Sie ist knapper und sagt den Grund in einem Satzglied, ohne eigenes Verb.
 - Erklärung: Satzglieder klingen knapp und sachlich, Gliedsätze oft wie erzählt.
 - Link: [../?via=tutor#umform-wirkung](../?via=tutor#umform-wirkung)

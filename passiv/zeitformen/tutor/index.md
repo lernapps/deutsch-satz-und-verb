@@ -43,17 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Passiv im Präsens, Präteritum, Perfekt und Plusquamperfekt bilden. Im Perfekt heißt es „worden“.
 
-### Und in der Vergangenheit?
+Du kannst ins Passiv umbauen. Ob etwas gerade passiert oder schon fertig ist, zeigt „werden“. Davon hängt
+zum Beispiel ab, ob du jetzt losfahren kannst, um etwas abzuholen.
 
-Passiv gibt es auch in der Vergangenheit. Probier es mit dem Satz in der Aufgabe. Die Zeitform bleibt gleich,
-und die rechte Klammer hat jetzt manchmal **zwei** Teile.
+### Die Nachricht aus der Werkstatt
 
-- Aufgabe `zeit-einstieg` (unten)
+**Beispiel: Zwei mögliche Nachrichten (ausgedacht)**
+
+1. „Ihr Rad **wird repariert**.“
+
+2. „Ihr Rad **ist repariert worden**.“
+
+- Aufgabe `werkstatt` (unten)
 
 ### Nur „werden“ ändert sich
 
-Welche Zeit ein Passivsatz hat, zeigt die Form von „werden“. Das Partizip II des Verbs bleibt immer
-gleich. Die Beispiele heißen alle: „Der Salat … gewaschen.“
+In beiden Nachrichten steht „repariert“. Die Zeit erkennst du am gebeugten Verb: „wird“, „wurde“, „ist“ oder „war“. Im Präsens und Präteritum ist das eine Form von „werden“, sie steht allein links („wird“, „wurde“). Im Perfekt und Plusquamperfekt steht links „ist“ oder „war“ und
+ganz rechts „**worden**“.
 
 Der Salat wird gewaschen, in vier Zeiten:
 - Zeitform | linke Klammer | rechte Klammer
@@ -62,19 +68,15 @@ Der Salat wird gewaschen, in vier Zeiten:
 - Perfekt | ist | gewaschen worden
 - Plusquamperfekt | war | gewaschen worden
 
-Im **Perfekt** und **Plusquamperfekt** steht links „ist“ oder „war“, ganz rechts „**worden**“:
-„Der Salat ist gewaschen worden.“
+„geworden“ gehört dagegen zum Verb „werden“, wenn es allein steht: „Mia ist Ärztin **geworden**“. Dort gibt es kein zweites Partizip, also auch kein Passiv. Und „Ihr Rad ist repariert“ beschreibt nur, wie das Rad jetzt ist.
 
-**Gegenbeispiel:** „Mia ist Ärztin **geworden**.“ Hier ist „werden“ das ganze Verb (etwas wird anders). Es
-gibt kein zweites Partizip, also ist es kein Passiv.
+**Merke: Die Zeit erkennst du am gebeugten Verb links, und im Passiv heißt es „worden“, nie „geworden“.**
 
-### Worauf du achten musst
+### Zeiten erkennen und bilden
 
-**Merke: Merke**
+- Aufgabe `saal-deuten` (unten)
 
-Im Passiv heißt es „**worden**“, nie „geworden“: „Die Tür ist geöffnet **worden**.“
-
-### Übung
+- Aufgabe `zeit-einstieg` (unten)
 
 - Aufgabe `zeitform-einordnen` (unten)
 
@@ -86,12 +88,35 @@ Im Passiv heißt es „**worden**“, nie „geworden“: „Die Tür ist geöff
 
 - Aufgabe `zeit-bauen` (unten)
 
-Jetzt gemischt: Die vier Zeiten kommen durcheinander, mal ist das neue Subjekt Einzahl, mal Mehrzahl. Schau
-zuerst auf die Zeit, dann auf die Zahl.
+Jetzt gemischt: Die vier Zeiten kommen durcheinander, mal ist das neue Subjekt Einzahl, mal Mehrzahl. Schau zuerst auf die Zeit, dann auf die Zahl.
 
 - Aufgabe `zeit-gemischt` (unten)
 
-- Aufgabe `saal-deuten` (unten)
+- Aufgabe `grenzfall-koch` (unten)
+
+### Aufgabe werkstatt
+
+- Aufgabe: Bei welcher Nachricht kannst du gleich losfahren und das Rad holen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bei der ersten, denn „wird“ kündigt an, dass das Rad nun bereitsteht. – „wird repariert“ sagt: Die Arbeit läuft noch oder kommt erst.
+  - ✓ Bei der zweiten, denn sie meldet eine fertige Arbeit. – „ist … worden“ ist Perfekt: Die Reparatur ist vorbei.
+  - ✗ Bei beiden, denn in beiden steht das Partizip „repariert“. – Das Partizip ist gleich. Schau, was sich sonst noch ändert.
+- Lösung: Bei der zweiten, denn sie meldet eine fertige Arbeit.
+- Erklärung: Das Partizip „repariert“ bleibt. Die Zeit verrät das gebeugte Verb davor.
+- Link: [../?via=tutor#werkstatt](../?via=tutor#werkstatt)
+
+### Aufgabe saal-deuten
+
+- Aufgabe: Vergleiche: „Als Mia ankam, wurde der Saal geschmückt.“ und „Als Mia ankam, war der Saal geschmückt worden.“ Was erfährst du nur aus dem zweiten Satz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mia kam an, während noch geschmückt wurde. – Das sagt eher der erste Satz.
+  - ✗ Mia hat den Saal selbst geschmückt. – Wer geschmückt hat, steht in keinem der beiden Sätze.
+  - ✓ Das Schmücken war schon vorbei, als Mia kam. – Das Plusquamperfekt liegt vor dem „Ankam“.
+- Lösung: Das Schmücken war schon vorbei, als Mia kam.
+- Erklärung: Die Zeitform sagt, ob etwas gerade geschieht oder schon abgeschlossen ist.
+- Link: [../?via=tutor#saal-deuten](../?via=tutor#saal-deuten)
 
 ### Aufgabe zeit-einstieg
 
@@ -252,8 +277,8 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Aufgabe: Welcher Satz ist richtiges Passiv im Perfekt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Fahrrad ist repariert geworden. – Schau auf das letzte Wort. Diese Form gehört zum Verb „werden“, wenn es allein steht.
   - ✓ Das Fahrrad ist repariert worden. – „ist“ links, Partizip II und „worden“ rechts.
+  - ✗ Das Fahrrad ist repariert geworden. – Schau auf das letzte Wort. Diese Form gehört zum Verb „werden“, wenn es allein steht.
   - ✗ Das Fahrrad hat repariert worden. – Im Passiv steht im Perfekt links eine Form von „sein“.
 - Lösung: Das Fahrrad ist repariert worden.
 - Erklärung: Das Perfekt Passiv bildet man mit „sein“, dem Partizip II und „worden“.
@@ -505,14 +530,14 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Die Jury verleiht den Preis. | von der Jury · werden · wird · verliehen · der Preis · wurde · ist | Der Preis wird von der Jury verliehen. | Verliehen der Preis wird von der Jury.
 ```
 
-### Aufgabe saal-deuten
+### Aufgabe grenzfall-koch
 
-- Aufgabe: Vergleiche: „Als Mia ankam, wurde der Saal geschmückt.“ und „Als Mia ankam, war der Saal geschmückt worden.“ Was erfährst du nur aus dem zweiten Satz?
+- Aufgabe: „Mein Cousin ist Koch geworden.“ Welche Aussage stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Schmücken war schon vorbei, als Mia kam. – Das Plusquamperfekt liegt vor dem „Ankam“.
-  - ✗ Mia kam an, während noch geschmückt wurde. – Das sagt eher der erste Satz.
-  - ✗ Mia hat den Saal selbst geschmückt. – Wer geschmückt hat, steht in keinem der beiden Sätze.
-- Lösung: Das Schmücken war schon vorbei, als Mia kam.
-- Erklärung: Die Zeitform sagt, ob etwas gerade geschieht oder schon abgeschlossen ist.
-- Link: [../?via=tutor#saal-deuten](../?via=tutor#saal-deuten)
+  - ✗ Es ist Passiv im Perfekt, denn „ist“ und „geworden“ stehen da. – Welches Partizip nennt hier, was mit ihm getan wird?
+  - ✓ Es ist kein Passiv, denn „geworden“ ist hier das einzige Partizip. – Es gehört zum Verb „werden“ allein.
+  - ✗ Es ist Passiv im Präsens, denn „ist“ steht in der Gegenwart. – Passiv im Präsens bildet man mit „wird“ und einem Partizip.
+- Lösung: Es ist kein Passiv, denn „geworden“ ist hier das einzige Partizip.
+- Erklärung: Passiv braucht „werden“ und das Partizip eines zweiten Verbs.
+- Link: [../?via=tutor#grenzfall-koch](../?via=tutor#grenzfall-koch)

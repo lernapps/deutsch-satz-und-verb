@@ -43,38 +43,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Unklare Bezüge finden und so umschreiben, dass nur eine Deutung bleibt.
 
+Du kannst Bezüge finden und Sätze verknüpfen. Jetzt schreibst du für jemanden, der nicht dabei war und nicht
+nachfragen kann, wen du meinst.
+
 ### Wer lacht?
 
-„Tim erzählt Ole einen Witz. Dann lacht er.“ Wer lacht? Man kann es nicht wissen: Beide passen zu „er“.
-Probier zuerst: Bau den zweiten Satz so, dass es klar ist.
+**Beispiel: Aus einer Erzählung (ausgedacht)**
 
-- Aufgabe `unklar-einstieg` (unten)
+„Tim erzählt Ole einen Witz. Dann lacht **er**.“
+
+- Aufgabe `wer-lacht` (unten)
 
 ### Wann ist ein Bezug unklar?
 
 Ein Bezug ist **unklar**, wenn mehr als ein Nomen oder Name zum Verweiswort passt: gleiches Genus, gleicher
-Numerus, und beide ergeben Sinn.
+Numerus, und beide ergeben Sinn. Bei „Lina trifft ihren Onkel. Er hat einen Hund.“ ist alles klar, weil zu
+„er“ nur der Onkel passt. Bei „Lina trifft Sara. Sie hat einen Hund.“ passen beide.
 
-**Unklar:** „Lina trifft Sara. Sie hat einen Hund.“ Lina und Sara passen zu „sie“.
+Dann änderst du den Satz. Du nennst das Wort noch einmal („**Sara** hat einen Hund“) oder nimmst ein Wort,
+das nur eine Person meint („Anna besucht ihre Tante. **Die Nichte** bringt Blumen mit.“). Oder du stellst um
+und hängst einen **Relativsatz** (einen Nebensatz, der ein Nomen genauer beschreibt) direkt an die Person: „Lina trifft Sara, **die** einen Hund hat.“ Beim Besitz
+helfen „**dessen**“ und „**deren**“, sie zeigen auf die zuletzt genannte Person: „Ben ruft Jan und
+**dessen** Bruder an“ meint den Bruder von Jan.
 
-**Klar:** „Lina trifft ihren Onkel. Er hat einen Hund.“ Nur der Onkel passt zu „er“.
+**Merke: Lies deinen Text wie jemand, der nicht dabei war. Passt ein „er“ oder „sie“ auf zwei, nenn, wen du meinst.**
 
-So hilfst du der Leserin:
+### Unklares klar machen
 
-- Nenn das Wort noch einmal: „**Sara** hat einen Hund.“
-- Nimm ein anderes Wort, das nur eine Person meint: „Anna besucht ihre Tante. **Die Nichte** bringt Blumen mit.“
-- Stell um: Häng einen Relativsatz direkt hinter die Person: „Lina trifft Sara, **die** einen Hund hat.“
-- Bei Personen und Besitz: „**dessen**“ und „**deren**“ zeigen auf die zuletzt genannte Person. „Ben ruft Jan
-  und **dessen** Bruder an.“ meint den Bruder von Jan.
+- Aufgabe `warum-wiederholen` (unten)
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Lies deinen Text wie eine Fremde: Passt ein „er“, „sie“ oder „es“ auf zwei Wörter? Dann nenn, wen du
-meinst. Für dich ist es klar, für die Leserin nicht.
-
-### Übung
+- Aufgabe `unklar-einstieg` (unten)
 
 - Aufgabe `unklar-finden` (unten)
 
@@ -94,18 +92,42 @@ Jetzt stellst du um: Aus zwei Sätzen wird einer mit einem Relativsatz.
 
 - Aufgabe `dessen-wirkung` (unten)
 
-- Aufgabe `warum-wiederholen` (unten)
-
 Zum Schluss alles gemischt: Verweiswörter, Verknüpfungswörter und klare Bezüge in einem Text.
 
 - Aufgabe `misch-text` (unten)
 
-- Aufgabe `text-ueberarbeiten` (unten)
+- Aufgabe `grenzfall-dessen` (unten)
+
+- Aufgabe `nachricht-opa` (unten)
 
 ### Das kannst du jetzt
 
-Du findest zu einem Verweiswort das Bezugswort und prüfst es mit der Ersatzprobe. Du wählst Verknüpfungswörter
-nach der Beziehung zwischen den Sätzen, stellst das Verb an die richtige Stelle und machst unklare Bezüge auf vier Wegen klar.
+Du findest zu einem Verweiswort das Bezugswort und prüfst es mit der Ersatzprobe. Du wählst Verknüpfungswörter nach der Beziehung zwischen den Sätzen, stellst das Verb an die richtige Stelle und machst unklare Bezüge auf vier Wegen klar.
+
+### Aufgabe wer-lacht
+
+- Aufgabe: Wer lacht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das bleibt offen, denn „er“ passt zu beiden Namen. – Geschlecht, Zahl und Sinn passen bei beiden.
+  - ✗ Ole, denn wer einen Witz hört, muss darüber lachen. – Auch wer erzählt, lacht oft mit. Der Satz sagt es nicht.
+  - ✗ Tim, denn „er“ meint immer die zuerst genannte Person. – Eine solche Regel gibt es nicht.
+- Lösung: Das bleibt offen, denn „er“ passt zu beiden Namen.
+- Erklärung: Wenn zwei Wörter passen, hilft keine Probe mehr. Dann muss der Text geändert werden.
+- Link: [../?via=tutor#wer-lacht](../?via=tutor#wer-lacht)
+
+### Aufgabe warum-wiederholen
+
+- Aufgabe: „Tim erzählt Ole einen Witz. Ole lacht.“ Warum steht im zweiten Satz „Ole“ und nicht „er“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „er“ würde immer die zuerst genannte Person meinen, also Tim. – Eine solche Regel gibt es nicht: Probier beide Namen aus.
+  - ✗ „er“ steht nur für Sachen, für Personen nimmt man den Namen. – „er“ kann für Personen stehen, etwa in „Ole kommt. Er lacht.“
+  - ✓ „er“ kann auch Tim meinen, dann lacht der Erzähler selbst. – Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu.
+  - ✗ „er“ darf nach einem Punkt nicht auf den Satz davor zeigen. – Verweiswörter verbinden gerade Sätze miteinander.
+- Lösung: „er“ kann auch Tim meinen, dann lacht der Erzähler selbst.
+- Erklärung: Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre.
+- Link: [../?via=tutor#warum-wiederholen](../?via=tutor#warum-wiederholen)
 
 ### Aufgabe unklar-einstieg
 
@@ -535,26 +557,13 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Aufgabe: „Ben ruft Jan und seinen Bruder an.“ wird zu „Ben ruft Jan und dessen Bruder an.“ Was ändert sich für die Leserin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jetzt ist sicher Jans Bruder gemeint und nicht Bens Bruder. – „dessen“ zeigt auf die zuletzt genannte Person, Jan.
   - ✗ Jetzt ist sicher Bens Bruder gemeint, weil Ben das Subjekt ist. – „dessen“ richtet sich nicht nach dem Subjekt. Schau, wer direkt davor steht.
   - ✗ Jetzt ruft Ben nur noch den Bruder an und nicht mehr Jan. – „Jan und“ steht weiterhin im Satz: Beide werden angerufen.
   - ✗ Jetzt geht es um mehrere Brüder, weil „dessen“ für die Mehrzahl steht. – „Bruder“ steht in der Einzahl, und „dessen“ meint eine Person.
+  - ✓ Jetzt ist sicher Jans Bruder gemeint und nicht Bens Bruder. – „dessen“ zeigt auf die zuletzt genannte Person, Jan.
 - Lösung: Jetzt ist sicher Jans Bruder gemeint und nicht Bens Bruder.
 - Erklärung: „dessen“ und „deren“ machen den Besitzer eindeutig.
 - Link: [../?via=tutor#dessen-wirkung](../?via=tutor#dessen-wirkung)
-
-### Aufgabe warum-wiederholen
-
-- Aufgabe: „Tim erzählt Ole einen Witz. Ole lacht.“ Warum steht im zweiten Satz „Ole“ und nicht „er“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „er“ könnte auch Tim meinen, dann lachte der Erzähler selbst. – Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu.
-  - ✗ „er“ würde immer die zuerst genannte Person meinen, also Tim. – Eine solche Regel gibt es nicht: Probier beide Namen aus.
-  - ✗ „er“ steht nur für Sachen, für Personen nimmt man den Namen. – „er“ kann für Personen stehen, etwa in „Ole kommt. Er lacht.“
-  - ✗ „er“ darf nach einem Punkt nicht auf den Satz davor zeigen. – Verweiswörter verbinden gerade Sätze miteinander.
-- Lösung: „er“ könnte auch Tim meinen, dann lachte der Erzähler selbst.
-- Erklärung: Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre.
-- Link: [../?via=tutor#warum-wiederholen](../?via=tutor#warum-wiederholen)
 
 ### Aufgabe misch-text
 
@@ -638,16 +647,27 @@ Nr. | Text | Angebote | Lösung | F1
 67 | Im Schuppen steht eine Leiter. (1) …… ist sehr lang. Opa braucht (2) …… für die Kirschen. (3) …… hält Lea sie gut fest. | (1) Sie · Er · Es / (2) es · sie · ihn / (3) Darin · Davor · Dabei | (1) Sie, (2) sie, (3) Dabei | (1) Er, (2) sie, (3) Dabei
 ```
 
-### Aufgabe text-ueberarbeiten
+### Aufgabe grenzfall-dessen
 
-- Aufgabe: Mach aus diesen vier einzelnen Sätzen einen Text, der gut zusammenhängt: „Mia trifft Emma auf dem Spielplatz. Mia hat einen neuen Ball. Es fängt an zu regnen. Die Mädchen spielen weiter.“ Schreib danach zwei eigene Sätze dazu, wie es weitergeht, und binde sie an den Text an.
+- Aufgabe: „Jan besucht Max, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Bus von Jan, denn Jan ist das Subjekt des Satzes. – Für das Subjekt stünde „sein“. Warum steht hier ein anderes Wort?
+  - ✗ Das bleibt genauso offen wie bei „sein Bus“. – „dessen“ ist gerade dafür da, eine Wahl zu treffen.
+  - ✓ Der Bus von Max, der zuletzt genannten Person. – „dessen“ zeigt nicht auf das Subjekt.
+- Lösung: Der Bus von Max, der zuletzt genannten Person.
+- Erklärung: „sein“ kann hier beide meinen, „dessen“ meint die zuletzt genannte Person.
+- Link: [../?via=tutor#grenzfall-dessen](../?via=tutor#grenzfall-dessen)
+
+### Aufgabe nachricht-opa
+
+- Aufgabe: Du willst Opa erzählen, was bei Mira war. Dein erster Entwurf (ausgedacht): „Lieber Opa, gestern war Mira bei Frau Yilmaz. Sie hat ihr einen Kuchen gebacken. Er war lecker, deshalb war er am Rand angebrannt. Dann hat sie ihr ihr neues Rad gezeigt.“ Auf deinem Notizzettel steht: **Frau Yilmaz hat den Kuchen gebacken. Er war lecker. Der Rand war angebrannt. Das neue Rad gehört Mira, und Mira hat es gezeigt.** Schreib die Nachricht so um, dass Opa alles richtig versteht. Schreib unter deinen Text, was du geändert hast und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Bei jedem Verweiswort weiß man, wer oder was gemeint ist. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
-  - P2 (Inhalt) Jedes Verknüpfungswort passt zur Beziehung zwischen seinen Sätzen. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
-  - P3 (Inhalt) Bei jedem Verknüpfungswort steht das gebeugte Verb an der richtigen Stelle. Quelle: [/zusammenhang/verknuepfen/#merke](../../../zusammenhang/verknuepfen/#merke)
-  - P4 (Inhalt) Auch die eigenen Sätze sind durch Verweis- oder Verknüpfungswörter angebunden. Quelle: [/zusammenhang/verweiswoerter/#erklaerung](../../../zusammenhang/verweiswoerter/#erklaerung)
-  - P5 (Form) Ganze Sätze mit Punkt am Ende.
-- Musterantwort: „Mia trifft Emma auf dem Spielplatz. Mia bringt ihren neuen Ball mit. Dann fängt es an zu regnen. Trotzdem spielen die Mädchen weiter. Nach einer Weile sind sie ganz nass. Deshalb laufen sie schnell nach Hause.“
+  - P1 (Inhalt) Beim Kuchen steht klar, dass Frau Yilmaz gebacken hat, nicht nur „sie“: Beide Namen passen zu „sie“. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
+  - P2 (Inhalt) „deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Wort wie „aber“ oder „obwohl“ passt. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
+  - P3 (Inhalt) Beim Rad ist klar, dass Mira es zeigt und dass es Mira gehört, etwa mit „Miras neues Rad“. „ihr Rad“ allein reicht nicht. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
+  - P4 (Inhalt) Nach meinem neuen Verknüpfungswort steht das gebeugte Verb an der richtigen Stelle. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
+- Musterantwort: „Lieber Opa, gestern war Mira bei Frau Yilmaz. Frau Yilmaz hatte für Mira einen Kuchen gebacken. Er war lecker, obwohl der Rand angebrannt war. Danach hat Mira Frau Yilmaz Miras neues Rad gezeigt.“ Geändert: Namen statt „sie“, weil beide Frauen zu „sie“ passen. „obwohl“ statt „deshalb“, weil ein angebrannter Rand kein Grund für „lecker“ ist. Beim Rad steht „Mira“, damit klar ist, wem es gehört.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#text-ueberarbeiten](../?via=tutor#text-ueberarbeiten)
+- Link: [../?via=tutor#nachricht-opa](../?via=tutor#nachricht-opa)

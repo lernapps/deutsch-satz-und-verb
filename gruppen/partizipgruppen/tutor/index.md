@@ -43,50 +43,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Partizipgruppen erkennen, auf das richtige Wort beziehen und in Nebensätze umbauen.
 
-### Eine neue Verbform
+Infinitivgruppen kennst du. Auch mit einem **Partizip** lässt sich kürzen, zum Beispiel „lachend“ oder
+„gewickelt“. In Berichten steht das oft, und manchmal merkt man erst beim zweiten Lesen, wer gemeint war.
 
-Vom Verb „lachen“ gibt es das **Partizip I** „lachend“ (Infinitiv plus „d“) und das **Partizip II**
-„gelacht“. Ordne zuerst die Verbformen ein.
+### Die Decke
 
-- Aufgabe `partizip-einstieg` (unten)
+**Beispiel: Aus einem Familienbericht (ausgedacht)**
 
-### Die Partizipgruppe
-
-- **Partizipgruppe**: Ein Partizip und alles, was zu ihm gehört: „laut lachend“, „vom Regen überrascht“.
-
-Zwei Partizipien, zwei Bedeutungen:
-- Beispiel | das Partizip sagt
-- **Laut lachend**, kommt Mia herein. | Das passiert gleichzeitig: Mia lacht dabei.
-- **Vom Regen überrascht**, laufen wir ins Haus. | Das ist mit uns geschehen: Der Regen hat uns überrascht.
-
-Wie die Infinitivgruppe ist die Partizipgruppe **kein Nebensatz**: Sie hat keine Konjunktion, kein eigenes
-Subjekt und kein gebeugtes Verb. Wen sie meint, sagt der Hauptsatz. Meistens ist es das **Subjekt**.
-
-**Probe: Frag „Wer?“ und bau um.** „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia kommt herein,
-während **sie** laut **lacht**.“ Im Nebensatz sind das Subjekt und das gebeugte Verb wieder da.
-
-Zurück geht es nur bei **gleichem Subjekt**. Aus „Mia kommt herein, während **Tom** lacht“ wird keine
-Gruppe: Sonst würde Mia lachen.
-
-**Partizip II:** Ist etwas mit dem Subjekt geschehen, baust du einen Nebensatz mit „weil“ und „ist“: „Von der
-Reise erschöpft, schläft Ali.“ = „Ali schläft, weil er von der Reise erschöpft **ist**.“
-
-Steht die Gruppe vorn, füllt sie das Vorfeld: Danach kommt sofort das gebeugte Verb. Sie kann auch **hinten**
-stehen: „Mia kommt herein, laut lachend.“ Nicht jedes Partizip bildet eine Gruppe: In „Mia hat laut gelacht“
-gehört „gelacht“ mit „hat“ zum Prädikat.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Die Gruppe meint meist das **Subjekt**, auch wenn ein anderes Wort näher steht. In „Am Fenster sitzend,
-sieht Nina den Kater“ sitzt **Nina** am Fenster, nicht der Kater.
-
-### Übung
+„**In eine Decke gewickelt**, reicht Oma dem Baby die Flasche.“
 
 - Aufgabe `wer-liegt` (unten)
 
+### Die Partizipgruppe
+
+Vom Verb „lachen“ gibt es das **Partizip I** „lachend“ (Infinitiv plus „d“) und das **Partizip II**
+„gelacht“. Mit ein paar Wörtern dazu wird daraus eine Gruppe wie „in eine Decke gewickelt“.
+
+- **Partizipgruppe**: Ein Partizip und alles, was zu ihm gehört: „laut lachend“, „vom Regen überrascht“.
+
+Wie die Infinitivgruppe ist sie **kein Nebensatz**: keine Konjunktion, kein eigenes Subjekt, kein gebeugtes
+Verb. Wen sie meint, sagt der Hauptsatz, meistens sein **Subjekt**, auch wenn ein anderes Wort näher steht.
+Deshalb ist Oma gewickelt. Willst du das Baby meinen, brauchst du einen Nebensatz, in dem „Baby“ das Subjekt
+ist: „Oma reicht dem Baby die Flasche, während **es** in eine Decke gewickelt **ist**.“
+
+Zum Prüfen fragst du „Wer?“ und baust um: „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia kommt
+herein, während **sie** laut **lacht**.“ Beim Partizip II ist oft mit der Person etwas geschehen: „Von der Reise
+erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise erschöpft **ist**.“ Vorn füllt die Gruppe das Vorfeld. Das Komma danach darfst du setzen, es zeigt, wo die Gruppe endet. Sie kann auch hinten stehen: „Mia kommt herein, laut lachend.“ In „Mia hat laut gelacht“ gehört
+„gelacht“ zum Prädikat, das ist keine Gruppe.
+
+**Merke: Die Partizipgruppe meint meist das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**
+
+### Wer ist gemeint?
+
 - Aufgabe `ecke` (unten)
+
+- Aufgabe `partizip-einstieg` (unten)
 
 - Aufgabe `gruppe-finden` (unten)
 
@@ -102,12 +93,37 @@ sieht Nina den Kater“ sitzt **Nina** am Fenster, nicht der Kater.
 
 - Aufgabe `alles-umbauen` (unten)
 
-- Aufgabe `eigene-gruppen` (unten)
+- Aufgabe `grenzfall-sofa` (unten)
+
+- Aufgabe `zeitungsentwurf` (unten)
 
 ### Rückblick
 
-Du erkennst jetzt Infinitiv- und Partizipgruppen, prüfst, wer darin etwas tut, und baust sie in Nebensätze um
-und zurück. Im nächsten Kapitel geht es darum, wie Sätze zu einem **Text** zusammenhängen.
+Du erkennst jetzt Infinitiv- und Partizipgruppen, prüfst, wer darin etwas tut, und baust sie in Nebensätze um und zurück. Im nächsten Kapitel geht es darum, wie Sätze zu einem **Text** zusammenhängen.
+
+### Aufgabe wer-liegt
+
+- Aufgabe: Wer ist nach dem Bau dieses Satzes in die Decke gewickelt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Oma – Oma ist das Subjekt, und zu ihm gehört die Gruppe.
+  - ✗ die Flasche – Die Flasche wird gereicht. Frag: Wer reicht?
+  - ✗ das Baby – Vielleicht erwartest du das. Aber auf welches Satzglied bezieht sich die Gruppe?
+- Lösung: Oma
+- Erklärung: Die Gruppe nennt keine Person. Deshalb gehört sie zum Subjekt des Hauptsatzes, auch wenn man das Baby erwartet.
+- Link: [../?via=tutor#wer-liegt](../?via=tutor#wer-liegt)
+
+### Aufgabe ecke
+
+- Aufgabe: „Um die Ecke biegend, steht plötzlich ein Bus vor mir.“ Wer biegt nach dem Bau des Satzes um die Ecke?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ die Person, die erzählt – Vielleicht ist das gemeint, aber der Satz sagt es nicht: „mir“ ist nicht das Subjekt.
+  - ✓ der Bus – Er ist das Subjekt. Wer „ich biege um die Ecke“ meint, muss das sagen.
+  - ✗ die Ecke – Die Ecke ist der Ort, um den jemand biegt.
+- Lösung: der Bus
+- Erklärung: Klarer wäre: „Als ich um die Ecke biege, steht plötzlich ein Bus vor mir.“
+- Link: [../?via=tutor#ecke](../?via=tutor#ecke)
 
 ### Aufgabe partizip-einstieg
 
@@ -135,30 +151,6 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 11 | Welches Verb steckt im markierten Teil? | Die Katze schnurrt auf dem Kissen. | schnurrt | gebeugtes Verb | Partizip I
 12 | Welches Verb steckt im markierten Teil? | Jana liest die Karte. | liest | gebeugtes Verb | Partizip I
 ```
-
-### Aufgabe wer-liegt
-
-- Aufgabe: „In eine Decke gewickelt, reicht Oma dem Baby die Flasche.“ Wer ist nach dem Bau des Satzes in die Decke gewickelt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ das Baby – Vielleicht erwartest du das. Aber auf welches Satzglied bezieht sich die Gruppe?
-  - ✓ Oma – Oma ist das Subjekt. Ist das Baby gemeint, muss man den Satz anders bauen.
-  - ✗ die Flasche – Die Flasche wird gereicht. Frag: Wer reicht?
-- Lösung: Oma
-- Erklärung: Frag: Wer reicht? Diese Person ist auch gewickelt, auch wenn man es anders erwartet.
-- Link: [../?via=tutor#wer-liegt](../?via=tutor#wer-liegt)
-
-### Aufgabe ecke
-
-- Aufgabe: „Um die Ecke biegend, steht plötzlich ein Bus vor mir.“ Wer biegt nach dem Bau des Satzes um die Ecke?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ der Bus – Er ist das Subjekt. Wer „ich biege um die Ecke“ meint, muss das sagen.
-  - ✗ die Person, die erzählt – Vielleicht ist das gemeint, aber der Satz sagt es nicht: „mir“ ist nicht das Subjekt.
-  - ✗ die Ecke – Die Ecke ist der Ort, um den jemand biegt.
-- Lösung: der Bus
-- Erklärung: Klarer wäre: „Als ich um die Ecke biege, steht plötzlich ein Bus vor mir.“
-- Link: [../?via=tutor#ecke](../?via=tutor#ecke)
 
 ### Aufgabe gruppe-finden
 
@@ -397,9 +389,9 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Aufgabe: „Vor Freude strahlend, erzählt Ida von ihrem Sieg.“ Was bewirkt die Gruppe am Anfang?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich. – Das Partizip I packt beides in einen Satz und stellt die Stimmung voran.
   - ✗ Du erfährst, dass Ida zuerst strahlt und erst lange danach von ihrem Sieg erzählt. – Das Partizip I zeigt, was gleichzeitig passiert.
   - ✗ Du erfährst, unter welcher Bedingung Ida überhaupt von ihrem Sieg erzählen darf. – Eine Bedingung würde man mit „wenn“ sagen.
+  - ✓ Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich. – Das Partizip I packt beides in einen Satz und stellt die Stimmung voran.
 - Lösung: Du siehst zuerst, wie Ida dabei aussieht. Strahlen und Erzählen passieren zugleich.
 - Erklärung: Die Gruppe macht den Satz knapp und zeigt das Bild gleich am Anfang.
 - Link: [../?via=tutor#strahlend](../?via=tutor#strahlend)
@@ -521,15 +513,27 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 67 | Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt. | Vom Sport erhitzt, trinkt Emma viel Wasser. | trinkt · hat · , · sie · weil · Emma · erhitzt · viel Wasser · erhitzend · ist · vom Sport | Emma trinkt viel Wasser, weil sie vom Sport erhitzt ist. | Ist Emma trinkt viel Wasser, weil sie vom Sport erhitzt.
 ```
 
-### Aufgabe eigene-gruppen
+### Aufgabe grenzfall-sofa
 
-- Aufgabe: Schreib zwei eigene Sätze: einen mit einer Infinitivgruppe und einen mit einer Partizipgruppe. Schreib zu jedem den passenden Nebensatz dazu und erkläre in einem Satz, wer in der Gruppe etwas tut.
+- Aufgabe: „Der Hund beobachtet die Katze, auf dem Sofa liegend.“ Warum solltest du den Satz umschreiben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Eine Gruppe ohne gebeugtes Verb darf nicht am Satzende stehen. – Partizipgruppen dürfen hinten stehen.
+  - ✗ Das Partizip I „liegend“ passt nur zu etwas, das sich bewegt. – Auch wer schläft, kann „schlafend“ sein.
+  - ✓ Beim Lesen bleibt unsicher, ob der Hund oder die Katze liegt. – Nach der Regel meist der Hund, gemeint sein kann aber die Katze.
+- Lösung: Beim Lesen bleibt unsicher, ob der Hund oder die Katze liegt.
+- Erklärung: Eine Gruppe ohne eigenes Subjekt ist nur klar, wenn man nicht raten muss, zu wem sie gehört.
+- Link: [../?via=tutor#grenzfall-sofa](../?via=tutor#grenzfall-sofa)
+
+### Aufgabe zeitungsentwurf
+
+- Aufgabe: Tom schreibt für die Schülerzeitung über das Sportfest und fragt dich, ob sein Entwurf so bleiben kann (ausgedacht): A) „Auf der Tribüne sitzend, sah Herr Kern die Läuferinnen ins Ziel kommen.“ B) „Völlig erschöpft, reichte die Helferin der Läuferin Nina eine Wasserflasche.“ C) „Um die Urkunde zu bekommen, rief die Direktorin den Schüler Ben nach vorn.“ Tom erzählt dazu: „Herr Kern saß oben. Nina war nach dem Lauf fix und fertig. Ben hat eine Urkunde gekriegt.“ Antworte Tom: Sag zu jedem Satz, wen die Gruppe **nach dem Bau** meint und ob das zu seiner Erzählung passt. Schreib die missverständlichen Sätze neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Keine der beiden Gruppen hat ein gebeugtes Verb oder ein eigenes Subjekt. Quelle: [/gruppen/infinitivgruppen/#erklaerung](../../../gruppen/infinitivgruppen/#erklaerung)
-  - P2 (Inhalt) Im Nebensatz und im Hauptsatz handelt dieselbe Person oder Sache wie in der Gruppe. Quelle: [/gruppen/infinitivgruppen/#subjekt](../../../gruppen/infinitivgruppen/#subjekt)
-  - P3 (Inhalt) Die Partizipgruppe enthält ein Partizip und meint das Subjekt des Hauptsatzes. Quelle: [/gruppen/partizipgruppen/#erklaerung](../../../gruppen/partizipgruppen/#erklaerung)
-  - P4 (Inhalt) Im Nebensatz steht das gebeugte Verb am Ende. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
-- Musterantwort: Zum Beispiel: „Ida übt jeden Tag, um sicher zu spielen.“ Nebensatz: „…, damit sie sicher spielt.“ Ida spielt. Und: „Leise summend, deckt Ben den Tisch.“ Nebensatz: „Ben deckt den Tisch, während er leise summt.“ Ben summt.
+  - P1 (Inhalt) A bleibt: Die Gruppe gehört zum Subjekt „Herr Kern“, und er saß ja oben. Quelle: [/gruppen/partizipgruppen/#erklaerung](../../../gruppen/partizipgruppen/#erklaerung)
+  - P2 (Inhalt) B ist schief: Subjekt ist „die Helferin“, also wäre sie erschöpft. Im neuen Satz ist Nina erschöpft, zum Beispiel mit „weil Nina … war“. Quelle: [/gruppen/partizipgruppen/#erklaerung](../../../gruppen/partizipgruppen/#erklaerung)
+  - P3 (Inhalt) C ist schief: Subjekt ist „die Direktorin“, also bekäme sie die Urkunde. Das passt nicht, weil Ben sie bekommen soll, zum Beispiel: „damit er sie bekommt“ oder „um ihm die Urkunde zu geben“. Quelle: [/gruppen/infinitivgruppen/#erklaerung](../../../gruppen/infinitivgruppen/#erklaerung)
+  - P4 (Inhalt) Meine neuen Nebensätze haben ein eigenes Subjekt, und das gebeugte Verb steht am Ende. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
+- Musterantwort: „Satz A kannst du lassen: Herr Kern sitzt, und so war es. Bei B klingt es, als wäre die Helferin erschöpft, weil sie das Subjekt ist. Schreib: ‚Weil Nina völlig erschöpft war, reichte die Helferin ihr eine Wasserflasche.‘ Bei C bekommt nach dem Bau die Direktorin die Urkunde. Schreib: ‚Die Direktorin rief Ben nach vorn, damit er die Urkunde bekam.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigene-gruppen](../?via=tutor#eigene-gruppen)
+- Link: [../?via=tutor#zeitungsentwurf](../?via=tutor#zeitungsentwurf)

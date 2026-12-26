@@ -43,25 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus dem Präteritum den Konjunktiv II bilden und entscheiden, wann „würde“ hilft.
 
-### Aus dem Präteritum wird etwas Gedachtes
+Modalverben sagen, wie sicher etwas ist. Der **Konjunktiv II** sagt: Es ist gar nicht wirklich, nur
+gedacht. Ob du ein Rad gekauft hast oder nur davon träumst, hängt an einer Verbform.
 
-Mit dem **Konjunktiv II** sprichst du über etwas, das nur gedacht ist: „Ich **hätte** gern Ferien.“ Du
-baust ihn aus dem Präteritum. Probier zuerst: Wie heißt die Form, und ist sie vom Präteritum zu
-unterscheiden? Sieht sie gleich aus, merkt man nicht, dass etwas nur gedacht ist. Dann wählst du eine
-**Ersatzform**, also eine andere Form, an der man es erkennt.
+### Hat Ole das Rad?
 
-- Aufgabe `k2-einstieg` (unten)
+**Beispiel: Ole im Chat (ausgedacht)**
+
+„Wenn ich Geld hätte, **kaufte** ich das Rad.“
+
+- Aufgabe `rad-kauf` (unten)
 
 ### Der Weg zur Form
 
+Mit dem **Konjunktiv II** sprichst du über Gedachtes. Du baust ihn aus dem **Präteritum** (der einfachen
+Vergangenheit).
+
 - **Konjunktiv II**: Eine Verbform für Gedachtes, Gewünschtes und höflich Gefragtes. Man bildet sie aus dem Präteritum.
 
-Ein **starkes Verb** wechselt im Präteritum den Vokal und bekommt kein „-te“: kommen – kam, geben – gab.
-Ein **schwaches Verb** bekommt „-te“: spielen – spielte.
-
-**Drei Schritte:** Nimm das Präteritum. Häng ein **e** an, wenn die Form noch keines hat. Setz einen
-**Umlaut**, wenn ein starkes Verb a, o oder u hat. Auch bei **haben, sein, werden, wissen, können, dürfen,
-müssen, mögen, bringen, denken** kommt er dazu. „sollen“ und „wollen“ bekommen keinen.
+Nimm das Präteritum, häng ein **e** an, wenn die Form noch keines hat, und setz bei a, o, u einen
+**Umlaut**, wenn das Verb **stark** ist (es wechselt im Präteritum den Vokal und bekommt kein „-te“: kommen,
+kam). Auch bei haben, sein, werden, wissen, können, dürfen, müssen, mögen, bringen und denken kommt der
+Umlaut dazu, bei „sollen“ und „wollen“ nicht.
 
 Vom Präteritum zum Konjunktiv II:
 - Infinitiv | Präteritum | Konjunktiv II
@@ -72,29 +75,48 @@ Vom Präteritum zum Konjunktiv II:
 - gehen | er ging | er ginge
 - spielen | er spielte | er spielte
 
-Die letzte Zeile ist das Problem: „er spielte“ sieht genauso aus wie die Vergangenheit. Dann nimmt man die
-**Ersatzform** „würde“ mit dem Infinitiv: „er **würde spielen**“.
+Die letzte Zeile ist Oles Problem: Bei **schwachen** Verben („-te“) sieht die Form aus wie die
+Vergangenheit. Dann nimmst du die **Ersatzform** „**würde**“ mit dem Infinitiv: „er würde spielen“. Dasselbe
+gilt, wenn bei „wir“ oder „sie“ die Form gleich bleibt: „wir gingen“ wird „wir würden gehen“. Bei haben,
+sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“, „könnte“).
 
-Achte auf die **Person** (ich, du, er, wir, sie): „ich ging“ wird zu „ich **ginge**“, das ist anders. Aber
-„wir gingen“ bleibt „wir gingen“. Bei „wir“ und „sie“ (mehrere) nimmst du dann „wir **würden gehen**“. Bei haben, sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“,
-„könnte“, auch „sollte“).
+**Merke: Sieht der Konjunktiv II wie das Präteritum aus, hilft „würde“.**
 
-### Worauf du achten musst
+### Formen bilden und begründen
 
-**Merke: Merke**
+- Aufgabe `welche-wuerde` (unten)
 
-Sieht die Form aus wie das Präteritum, merkt niemand, dass etwas nur gedacht ist. Dann hilft „würde“ und
-der Infinitiv.
-
-### Übung
+- Aufgabe `k2-einstieg` (unten)
 
 - Aufgabe `k2-probe` (unten)
 
 - Aufgabe `k2-eigen` (unten)
 
-- Aufgabe `welche-wuerde` (unten)
+- Aufgabe `grenzfall-wollen` (unten)
 
-- Aufgabe `wuerde-wirkung` (unten)
+### Aufgabe rad-kauf
+
+- Aufgabe: Sein Freund fragt: „Hast du es schon?“ Woran liegt das Missverständnis?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „kaufte“ ist falsch gebildet, das Wort gibt es so nicht. – Die Form ist richtig. Sie sieht nur wie etwas anderes aus.
+  - ✗ „hätte“ sagt, dass Ole früher einmal Geld besaß. – „hätte“ zeigt gerade: Er hat keins.
+  - ✓ „kaufte“ sieht genauso aus wie die Vergangenheit. – Man muss nachdenken, ob der Kauf passiert ist oder nur gedacht.
+- Lösung: „kaufte“ sieht genauso aus wie die Vergangenheit.
+- Erklärung: „würde kaufen“ wäre klarer: Daran sieht man sofort, dass es nur gedacht ist.
+- Link: [../?via=tutor#rad-kauf](../?via=tutor#rad-kauf)
+
+### Aufgabe welche-wuerde
+
+- Aufgabe: Welcher Satz braucht „würde“, damit man den Gedanken erkennt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wenn wir Zeit hätten, … wir draußen. (spielen) – „spielten“ ist gleich dem Präteritum: „wir würden spielen“.
+  - ✗ Wenn ich Zeit hätte, … ich zu dir. (kommen) – „käme“ sieht anders aus als „kam“. Hier braucht es keinen Ersatz.
+  - ✗ Wenn ich frei hätte, … ich lange. (schlafen) – Bilde die Form aus „ich schlief“ und häng ein e an. Sieht sie wie die Vergangenheit aus?
+- Lösung: Wenn wir Zeit hätten, … wir draußen. (spielen)
+- Erklärung: Ersatz ist nötig, wenn die Form wie das Präteritum aussieht.
+- Link: [../?via=tutor#welche-wuerde](../?via=tutor#welche-wuerde)
 
 ### Aufgabe k2-einstieg
 
@@ -196,26 +218,14 @@ der Infinitiv.
   - Nr. 21: Schreib die Form selbst. Vergleich sie dann mit dem Indikativ. Wir **durften** mitkommen. Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „dürfen“ für „wir“, noch ohne Ersatzform? Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: wir dürfen · wir würden dürfen · wir werden dürfen · wir durften → Lösung: Probe: wir dürften. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „wir dürften“ ist anders als der Indikativ „wir durften“. Die Form ist eindeutig.
 - Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe welche-wuerde
+### Aufgabe grenzfall-wollen
 
-- Aufgabe: Welcher Satz braucht „würde“, damit man den Gedanken erkennt?
+- Aufgabe: „Wenn er wirklich wollte, käme er.“ Warum hat „wollte“ hier keinen Umlaut, obwohl es Konjunktiv II ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wenn ich Zeit hätte, … ich zu dir. (kommen) – „käme“ sieht anders aus als „kam“. Hier braucht es keinen Ersatz.
-  - ✓ Wenn wir Zeit hätten, … wir draußen. (spielen) – „spielten“ ist gleich dem Präteritum: „wir würden spielen“.
-  - ✗ Wenn ich frei hätte, … ich lange. (schlafen) – Bilde die Form aus „ich schlief“ und häng ein e an. Sieht sie wie die Vergangenheit aus?
-- Lösung: Wenn wir Zeit hätten, … wir draußen. (spielen)
-- Erklärung: Ersatz ist nötig, wenn die Form wie das Präteritum aussieht.
-- Link: [../?via=tutor#welche-wuerde](../?via=tutor#welche-wuerde)
-
-### Aufgabe wuerde-wirkung
-
-- Aufgabe: Jemand sagt: „Wenn ich Geld hätte, kaufte ich ein Rad.“ Warum ist „würde ich ein Rad kaufen“ hier klarer?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „kaufte“ kann auch Vergangenheit sein. „würde kaufen“ zeigt sofort, dass es nur gedacht ist. – So muss niemand überlegen, ob der Kauf schon passiert ist.
-  - ✗ „würde kaufen“ zeigt, dass der Kauf sicher stattfindet, sobald Geld da ist. – Beide Sätze sagen: Es ist nur gedacht. Sicher ist nichts.
-  - ✗ „kaufte“ ist falsch gebildet, weil schwache Verben keinen Konjunktiv II haben. – Die Form ist richtig gebildet, sie sieht nur wie die Vergangenheit aus.
-- Lösung: „kaufte“ kann auch Vergangenheit sein. „würde kaufen“ zeigt sofort, dass es nur gedacht ist.
-- Erklärung: Die Ersatzform macht für die Leserin sichtbar, dass etwas nicht wirklich ist.
-- Link: [../?via=tutor#wuerde-wirkung](../?via=tutor#wuerde-wirkung)
+  - ✗ „wollte“ ist hier kein Konjunktiv, denn nach „wenn“ steht der Indikativ. – Der Satz denkt sich etwas nur aus. Gilt das nicht für beide Teile?
+  - ✓ „wollen“ bekommt keinen Umlaut, die Form gleicht dem Präteritum. – Wie bei „sollen“.
+  - ✗ Der Satz hat einen Fehler, es muss wie bei „könnte“ „wöllte“ heißen. – Nicht jedes Modalverb bekommt einen Umlaut.
+- Lösung: „wollen“ bekommt keinen Umlaut, die Form gleicht dem Präteritum.
+- Erklärung: Gleiche Form heißt nicht gleiche Zeit: Hier zeigt der Zusammenhang, dass es nur gedacht ist.
+- Link: [../?via=tutor#grenzfall-wollen](../?via=tutor#grenzfall-wollen)

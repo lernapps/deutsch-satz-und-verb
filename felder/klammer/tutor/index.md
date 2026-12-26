@@ -43,53 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das gebeugte Verb und die anderen Verbteile finden und sie in die linke und rechte Klammer legen.
 
-### Zwei Stellen für das Verb
+Du unterscheidest Haupt- und Nebensatz am Platz des Verbs. Jetzt schaust du genauer hin: Wo stehen **alle**
+Teile eines Verbs? Das hilft dir zum Beispiel, wenn du von einer Nachricht nur den Anfang siehst und schon
+antworten willst.
 
-Das **Prädikat** sagt, was jemand tut oder was passiert. Dazu gehören alle Verbteile im Satz. Nach dieser
-Seite findest du sie und weißt, wo sie stehen: in der **linken** und der **rechten Klammer**. Die anderen
-Felder kommen auf der nächsten Seite. Probier zuerst: Welche Karten gehören in welche Klammer? Auch in einer
-Frage steht das gebeugte Verb in der linken Klammer.
+### Die halbe Nachricht
 
-- Aufgabe `klammer-einstieg` (unten)
+**Beispiel: Auf Idas Sperrbildschirm (ausgedacht)**
 
-### Die Klammer
+„Herr Wolf: Ich **sage** für das Spiel am Samstag nach dem …“
 
-Das Prädikat besteht manchmal aus zwei Teilen. Im Aussagesatz (er endet mit einem Punkt) steht das
-**gebeugte Verb** (es richtet sich nach dem Subjekt) an zweiter Stelle. Davor steht genau ein Satzglied, das
-auch aus mehreren Wörtern bestehen kann. Die Stelle des gebeugten Verbs ist die **linke Klammer**. Der zweite Teil steht am Satzende: die
-**rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du auf der nächsten Seite.) Zusammen halten sie den Satz wie zwei Klammern.
+- Aufgabe `halbe-nachricht` (unten)
 
-Die Klammer in vier Sätzen:
-- Satz | linke Klammer | rechte Klammer
-- Emma **hat** im Bett ein Buch **gelesen**. | hat | gelesen
-- Lina **ruft** nach der Schule ihren Opa **an**. | ruft | an
-- Jonas **will** am Abend eine Suppe **kochen**. | will | kochen
-- Sofia **tanzt** heute im Garten. | tanzt | (bleibt leer)
+### Zwei Stellen für ein Prädikat
 
-- **Satzklammer**: Im Hauptsatz sind das die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
+Herr Wolf kann „Ich **sage** für das Spiel am Samstag **ab**“ schreiben oder „… **zu**“. „sage“ allein heißt
+noch nicht viel. Alles, was zum Verb gehört, ist zusammen das **Prädikat**: Es sagt, was jemand tut oder was
+passiert. In einem Aussagesatz (er endet mit einem Punkt) verteilt es sich auf zwei feste Stellen. Das
+**gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem **Satzglied** (den Wörtern, die beim Umstellen zusammenbleiben, zum Beispiel „am Abend“).
+Diese Stelle heißt **linke Klammer**. Der Rest des Prädikats steht am Satzende, in der **rechten Klammer**.
 
-**Klammerprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
-„hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
-Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
+- **Satzklammer**: Die linke und die rechte feste Stelle im Satz. Im Hauptsatz stehen dort die Teile des Prädikats.
 
-**Gegenbeispiele:** Nicht alles, was wie ein Verbteil aussieht, gehört in die Klammer.
+Rechts kann ein abgetrennter Teil eines trennbaren Verbs stehen („Ich **rufe** dich **an**“), ein
+**Infinitiv**, also die Grundform („Jonas **will** eine Suppe **kochen**“), oder ein **Partizip II**
+(„Emma **hat** ein Buch **gelesen**“). Hat der Satz nur ein Verbwort, bleibt die rechte Klammer leer: „Sofia
+**tanzt** im Garten.“ In der Frage ohne Fragewort rutscht das gebeugte Verb ganz nach vorn: „**Hat** Emma ein
+Buch **gelesen**?“
 
-- „Ben **wartet** auf den Bus.“ Hier ist „auf“ eine **Präposition** (ein Verhältniswort): Es steht vor seinem
-  Nomen. Anders in „Ben **steht** um sieben **auf**.“: Dort steht „auf“ allein am Satzende. Es ist der
-  abgetrennte Teil von „aufstehen“ (**Verbzusatz**).
-- „Das Tanzen **macht** Sofia Freude.“ „Tanzen“ ist hier ein Nomen (mit „das“, großgeschrieben), kein
-  Verbteil.
+Nicht alles, was nach Verbteil aussieht, gehört dazu. In „Ben **wartet** auf den Bus“ steht „auf“ vor seinem
+Nomen: Es ist eine **Präposition** (ein Verhältniswort). In „Ben **steht** um sieben **auf**“ steht „auf“
+allein am Ende und gehört zu „aufstehen“. Und in „Das Tanzen **macht** Sofia Freude“ ist „Tanzen“ ein Nomen.
 
-### Worauf du achten musst
+**Merke: Streichst du alles außer den Verbteilen, bleibt die Klammer übrig, und oft gehört mehr dazu als das
+gebeugte Verb.**
 
-**Merke: Merke**
-
-Das **Partizip II** („gelesen“), der **Infinitiv** (die Grundform, „kochen“) und der abgetrennte Teil eines trennbaren
-Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte Verb als Prädikat zählt, legt sie fälschlich ins Mittelfeld.
-
-### Übung
+### Die Klammer finden und begründen
 
 - Aufgabe `nur-gebeugt` (unten)
+
+- Aufgabe `klammer-einstieg` (unten)
 
 - Aufgabe `verbteil-art` (unten)
 
@@ -99,12 +92,35 @@ Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte 
 
 - Aufgabe `weg-leer` (unten)
 
-- Aufgabe `warten-aufs-ende` (unten)
-
-Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wörter sehen nur wie Verbteile
-aus.
+Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wörter sehen nur wie Verbteile aus.
 
 - Aufgabe `klammer-ueben` (unten)
+
+- Aufgabe `grenzfall-vor` (unten)
+
+### Aufgabe halbe-nachricht
+
+- Aufgabe: Ida will schon antworten. Warum weiß sie noch nicht, ob sie am Samstag spielt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil „sage“ noch nicht gebeugt ist und erst am Ende eine Person bekommt. – „sage“ passt schon zu „ich“. Es ist gebeugt und steht an seinem Platz.
+  - ✓ Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“. – Erst dieser Teil sagt, ob abgesagt oder zugesagt wird.
+  - ✗ Weil der Samstag erst am Satzende einer bestimmten Woche zugeordnet wird. – Welcher Samstag gemeint ist, ändert nichts daran, ob gespielt wird.
+- Lösung: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“.
+- Erklärung: Das Verb ist hier auf zwei Stellen verteilt. Sein zweiter Teil kommt erst ganz am Ende.
+- Link: [../?via=tutor#halbe-nachricht](../?via=tutor#halbe-nachricht)
+
+### Aufgabe nur-gebeugt
+
+- Aufgabe: Mira sagt: „Das Prädikat in ‚Tom gibt beim Lauf nicht auf‘ ist nur ‚gibt‘.“ Was hält dagegen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „beim“ gehört zum Verb, denn ohne „beim“ fehlt die Angabe. – „beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen.
+  - ✗ „nicht“ gehört zum Verb, denn es ändert, was Tom tut. – „nicht“ verneint den Satz. Ein Teil des Verbs ist es nicht.
+  - ✓ „auf“ gehört zum Verb, denn gemeint ist „aufgeben“. – „auf“ steht allein am Satzende, in der rechten Klammer.
+- Lösung: „auf“ gehört zum Verb, denn gemeint ist „aufgeben“.
+- Erklärung: Zum Prädikat gehören alle Teile des Verbs, auch der abgetrennte.
+- Link: [../?via=tutor#nur-gebeugt](../?via=tutor#nur-gebeugt)
 
 ### Aufgabe klammer-einstieg
 
@@ -202,18 +218,6 @@ Nr. | Auftrag | Satz | Lösung | F12
 67 | Leg nur die Verbteile in die Klammer. Die anderen Karten bleiben liegen. | Eine Suppe hat Jonas am Abend in der Küche gekocht. | hat: linke Klammer; gekocht: rechte Klammer | hat: rechte Klammer; gekocht: linke Klammer
 ```
 
-### Aufgabe nur-gebeugt
-
-- Aufgabe: Tom gibt am Samstag beim Lauf nicht auf. Was ist das ganze Prädikat?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ gibt – Am Satzende steht noch ein Wort, das zum Verb gehört. Welches Verb ist gemeint?
-  - ✓ gibt … auf – Das Verb heißt „aufgeben“.
-  - ✗ gibt … beim … auf – „beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen.
-- Lösung: gibt … auf
-- Erklärung: „auf“ steht in der rechten Klammer und gehört zum Prädikat.
-- Link: [../?via=tutor#nur-gebeugt](../?via=tutor#nur-gebeugt)
-
 ### Aufgabe verbteil-art
 
 - Aufgabe: Was steht in der rechten Klammer? Ordne jedem Satz die Art des Verbteils zu.
@@ -227,9 +231,9 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Aufgabe: Streich alles außer der Klammer: „Der Hund hat den ganzen Tag an der Tür gewartet.“ Was bleibt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ hat … gewartet – Beide sind Verbteile.
   - ✗ hat an … gewartet – „an“ gehört hier zu „an der Tür“, einer Ortsangabe. Es ist kein Verbteil.
   - ✗ hat – Am Satzende steht noch ein Verbteil. Das Partizip gehört zum Prädikat.
-  - ✓ hat … gewartet – Beide sind Verbteile.
 - Lösung: hat … gewartet
 - Erklärung: Die Klammer besteht nur aus den Teilen des Prädikats.
 - Link: [../?via=tutor#weg-warten](../?via=tutor#weg-warten)
@@ -239,9 +243,9 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Aufgabe: In welchem Satz steht auch in der rechten Klammer ein Wort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Zug hält heute an der Ampel. – „an“ gehört zu „an der Ampel“. Das Verb heißt hier nur „halten“.
   - ✓ Der Zug hält die Fahrgäste lange auf. – „auf“ gehört zum Verb „aufhalten“.
-  - ✗ Der Zug hält an der Ampel. – „an“ gehört zu „an der Ampel“. Das Verb heißt hier nur „halten“.
-  - ✗ Tom denkt oft an die Ferien. – „an“ gehört zu „an die Ferien“. Am Satzende steht ein Nomen, kein Verbteil.
+  - ✗ Tom denkt seit Wochen an die Ferien. – „an“ gehört zu „an die Ferien“. Am Satzende steht ein Nomen, kein Verbteil.
 - Lösung: Der Zug hält die Fahrgäste lange auf.
 - Erklärung: Ein abgetrennter Verbzusatz steht in der rechten Klammer. Eine Präposition bleibt bei ihrem Nomen.
 - Link: [../?via=tutor#weg-besetzt](../?via=tutor#weg-besetzt)
@@ -252,23 +256,11 @@ Nr. | Auftrag | Satz | Lösung | F12
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ stört … Lernen – „Lernen“ ist hier ein Nomen: „beim Lernen“.
-  - ✓ stört – Es gibt nur einen Verbteil. Die rechte Klammer bleibt leer.
   - ✗ stört … beim – „beim“ gehört zu „beim Lernen“.
+  - ✓ stört – Es gibt nur einen Verbteil. Die rechte Klammer bleibt leer.
 - Lösung: stört
 - Erklärung: Nicht jeder Satz füllt beide Klammern.
 - Link: [../?via=tutor#weg-leer](../?via=tutor#weg-leer)
-
-### Aufgabe warten-aufs-ende
-
-- Aufgabe: Du hörst nur den Anfang: „Die Trainerin stellt am Montag nach dem Training die neue Spielerin …“ Warum weißt du noch nicht, was passiert?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird. – Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn.
-  - ✗ „stellt“ ist das ganze Prädikat. Es fehlt nur noch die Angabe, wohin die Spielerin gestellt wird. – Ein Verbteil in der rechten Klammer kann noch kommen. Was würde er am Sinn ändern?
-  - ✗ Die Zeitform ist noch offen. Erst am Satzende wird „stellt“ richtig gebeugt. – „stellt“ ist schon gebeugt und steht an seinem Platz.
-- Lösung: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
-- Erklärung: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
-- Link: [../?via=tutor#warten-aufs-ende](../?via=tutor#warten-aufs-ende)
 
 ### Aufgabe klammer-ueben
 
@@ -298,3 +290,15 @@ Nr. | Auftrag | Teile | Lösung | F1
 13 | Tippe alle Teile des Prädikats an. | Jonas · sitzt · auf · dem · Balkon. | sitzt | Jonas · sitzt
 14 | Tippe alle Teile des Prädikats an. | Der · Zug · hält · an · der · Ampel · an. | hält · an. | Der · hält · an.
 ```
+
+### Aufgabe grenzfall-vor
+
+- Aufgabe: „Der Trainer stellt die Mannschaft am Freitag vor dem Spiel auf.“ Was steht in der rechten Klammer?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „vor … auf“, denn beide Wörter stehen ohne Verb da und gehören zu „stellt“. – Lies „vor dem Spiel“ zusammen: Was sagen diese drei Wörter?
+  - ✓ Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht. – Das Verb heißt „aufstellen“.
+  - ✗ Nichts, denn im Aussagesatz steht das ganze Verb an zweiter Stelle. – Streich alles außer den Verbteilen und lies, ob „stellt“ allein hier reicht.
+- Lösung: Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht.
+- Erklärung: Nicht jedes kleine Wort am Ende einer Gruppe ist ein Verbteil. Entscheidend ist, zu welchem Verb es gehört.
+- Link: [../?via=tutor#grenzfall-vor](../?via=tutor#grenzfall-vor)

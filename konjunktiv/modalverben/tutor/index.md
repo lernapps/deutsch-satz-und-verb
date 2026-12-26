@@ -43,58 +43,52 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit können, dürfen, müssen, sollen, wollen und möchten sagen, was möglich, erlaubt, nötig oder gewollt ist.
 
-### Muss oder soll?
+Beim Passiv ging es darum, **wer** etwas tut. Jetzt geht es darum, wie nötig oder sicher etwas ist. „Ich
+muss heim“ und „Ich soll heim“ klingen ähnlich, aber mit deinen Freunden verhandelst du darüber ganz
+verschieden.
 
-„Ich **muss** mein Zimmer aufräumen“ und „Ich **soll** mein Zimmer aufräumen“: Ist das dasselbe? Probier
-zuerst: Was sagt das markierte Wort in diesem Satz?
+### Noch eine Runde?
 
-- Aufgabe `modal-einstieg` (unten)
+**Beispiel: Du willst weiterspielen, Nora will los (ausgedacht)**
+
+1. Nora: „Ich **muss** um sechs am Bahnhof sein, der Zug fährt dann ab.“
+
+2. Nora: „Ich **soll** um sechs zu Hause sein.“
+
+- Aufgabe `noch-eine-runde` (unten)
 
 ### Was ein Modalverb sagt
 
+„muss“ und „soll“ sind **Modalverben**. Die Frage ist immer: **Woher** kommt, was sie sagen? Noras Zug
+zwingt selbst. Hinter „soll“ steht eine Person, die etwas will.
+
 - **Modalverb**: Ein Verb wie können, dürfen, müssen, sollen, wollen oder mögen, das zu einem anderen Verb im Infinitiv gehört und sagt, wie es gemeint ist.
 
-Das Modalverb ist das gebeugte Verb und steht in der linken Klammer. Das andere Verb steht als Infinitiv am
-Satzende: „Mira **kann** gut **schwimmen**.“ Die Frage ist immer: **Woher** kommt das, was das Modalverb
-sagt?
-
-„**möchte**“ ist eine Form von „**mögen**“. „Ich mag Äpfel“ heißt: Ich habe Äpfel gern. „Ich **möchte**
-einen Apfel“ ist ein Wunsch. Er klingt höflicher als „Ich **will** einen Apfel“.
+Das Modalverb ist gebeugt und steht in der linken Klammer, das andere Verb als Infinitiv am Ende: „Mira
+**kann** gut **schwimmen**.“
 
 Wer oder was steckt hinter dem Modalverb?:
 - Modalverb | Woher kommt es? | Beispiel
 - können | ich habe die Fähigkeit | Ich kann tauchen.
-- dürfen | jemand erlaubt es | Du darfst mitkommen.
-- können | auch: jemand erlaubt es | Du bist fertig, du kannst gehen.
+- dürfen, auch können | jemand erlaubt es | Du darfst mitkommen.
 - müssen | es geht nicht anders | Ich muss niesen.
 - sollen | ein anderer will es | Ich soll Brot holen.
 - wollen / möchten | ich will es selbst | Ich will üben.
-- müssen | auch: ich vermute es aus Hinweisen | Du gähnst, du musst müde sein.
 
-Bei „**müssen**“ zwingt die Sache selbst: Ohne Schlüssel muss ich klingeln. Bei „**sollen**“ steht hinter dem
-Satz eine Person, die etwas von mir will. Du könntest es auch lassen.
+„**möchte**“ ist eine Form von „mögen“ und klingt höflicher als „will“. „nicht müssen“ heißt: Es ist nicht
+nötig. „nicht dürfen“ heißt: Es ist verboten.
 
-Dasselbe Wort kann also Verschiedenes heißen. Erst der Zusammenhang entscheidet. Eine **Vermutung** ist
-etwas, das du nicht weißt, aber aus Hinweisen schließt.
+Eine zweite Frage lautet: **Wie sicher** bin ich? Mit „Er **muss** zu Hause sein“ schließt du aus Hinweisen
+und bist fast sicher. „Er **kann** zu Hause sein“ ist nur möglich. „Er **soll** zu Hause sein“ hast du nur
+gehört. Dann steckt hinter „soll“ keine Forderung mehr.
 
-Modalverben zeigen auch, **wie sicher** du bist:
+**Merke: Frag bei jedem Modalverb zuerst, woher es kommt: aus der Sache, von einer Person oder aus deiner Vermutung.**
 
-Wie sicher ist die Aussage?:
-- Satz | So sicher bin ich
-- Er muss zu Hause sein. | fast sicher: Ich habe gute Gründe.
-- Er kann zu Hause sein. | nur möglich
-- Er soll zu Hause sein. | nur gehört: Jemand hat es mir erzählt.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„**Muss**“ und „**soll**“ sind nicht gleich. „nicht müssen“ heißt: Es ist nicht nötig. „nicht dürfen“
-heißt: Es ist verboten.
-
-### Übung
+### Bedeutung und Sicherheit begründen
 
 - Aufgabe `nicht-muessen` (unten)
+
+- Aufgabe `modal-einstieg` (unten)
 
 - Aufgabe `modal-bedeutung` (unten)
 
@@ -107,6 +101,30 @@ heißt: Es ist verboten.
 - Aufgabe `modal-felder` (unten)
 
 - Aufgabe `soll-wirkung` (unten)
+
+### Aufgabe noch-eine-runde
+
+- Aufgabe: Bei welcher Antwort lohnt es sich eher, um eine halbe Stunde mehr zu bitten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bei 1, denn „muss“ klingt strenger und wird deshalb leichter geändert. – Der Zug lässt sich nicht überreden.
+  - ✗ Bei beiden gleich, denn beide Wörter sagen dasselbe. – Frag: Wer oder was sorgt dafür, dass Nora um sechs fort sein muss?
+  - ✓ Bei 2, denn hinter „soll“ steht jemand, der es so will. – Wer etwas will, kann man fragen.
+- Lösung: Bei 2, denn hinter „soll“ steht jemand, der es so will.
+- Erklärung: Bei „muss“ zwingt hier die Sache selbst, bei „soll“ eine Person.
+- Link: [../?via=tutor#noch-eine-runde](../?via=tutor#noch-eine-runde)
+
+### Aufgabe nicht-muessen
+
+- Aufgabe: „Du musst das Fenster nicht schließen.“ Was heißt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es ist nicht nötig, du kannst es aber tun. – „nicht müssen“ nimmt nur den Zwang weg.
+  - ✗ Du darfst das Fenster nicht schließen. – Ein Verbot sagt man mit „nicht dürfen“. Hier geht es darum, ob etwas nötig ist.
+  - ✗ Jemand will, dass das Fenster offen bleibt. – Einen Wunsch eines anderen zeigt „sollen“, nicht „müssen“.
+- Lösung: Es ist nicht nötig, du kannst es aber tun.
+- Erklärung: „nicht müssen“ bedeutet: nicht nötig.
+- Link: [../?via=tutor#nicht-muessen](../?via=tutor#nicht-muessen)
 
 ### Aufgabe modal-einstieg
 
@@ -138,18 +156,6 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 15 | Was drückt das markierte Wort aus? | Ali kann auf den Händen laufen. | kann | Fähigkeit | Erlaubnis
 ```
 
-### Aufgabe nicht-muessen
-
-- Aufgabe: „Du musst das Fenster nicht schließen.“ Was heißt das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Du darfst das Fenster nicht schließen. – Ein Verbot sagt man mit „nicht dürfen“. Hier geht es darum, ob etwas nötig ist.
-  - ✓ Es ist nicht nötig, du kannst es aber tun. – „nicht müssen“ nimmt nur den Zwang weg.
-  - ✗ Jemand will, dass das Fenster offen bleibt. – Einen Wunsch eines anderen zeigt „sollen“, nicht „müssen“.
-- Lösung: Es ist nicht nötig, du kannst es aber tun.
-- Erklärung: „nicht müssen“ bedeutet: nicht nötig.
-- Link: [../?via=tutor#nicht-muessen](../?via=tutor#nicht-muessen)
-
 ### Aufgabe modal-bedeutung
 
 - Was zu tun ist: Ein Satz hat eine markierte Stelle. Das Kind wählt die passende Kategorie und drückt „Prüfen“.
@@ -163,31 +169,27 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Was drückt das markierte Wort aus? | Papa hat angerufen: Du sollst den Tisch decken. | sollst | Auftrag von jemand anderem | Fähigkeit
-2 | Was drückt das markierte Wort aus? | Der Arzt meint, Lina soll mehr trinken. | soll | Auftrag von jemand anderem | Fähigkeit
-3 | Was drückt das markierte Wort aus? | Der Papagei kann drei Wörter sprechen. | kann | Fähigkeit | Erlaubnis
-4 | Was drückt das markierte Wort aus? | Du gähnst dauernd, du musst sehr müde sein. | musst | Vermutung | Fähigkeit
-5 | Was drückt das markierte Wort aus? | Wir wollen am Samstag ein Baumhaus bauen. | wollen | Wunsch oder Absicht | Fähigkeit
-6 | Was drückt das markierte Wort aus? | Der Bus ist weg, jetzt müssen wir laufen. | müssen | Zwang oder Notwendigkeit | Fähigkeit
-7 | Was drückt das markierte Wort aus? | Ihr könnt mein Lineal gern haben. | könnt | Erlaubnis | Fähigkeit
-8 | Was drückt das markierte Wort aus? | Ohne Schlüssel kommt niemand hinein, also muss ich klingeln. | muss | Zwang oder Notwendigkeit | Fähigkeit
-9 | Was drückt das markierte Wort aus? | Das muss Toms Fahrrad sein, es hat den roten Korb. | muss | Vermutung | Fähigkeit
-10 | Was drückt das markierte Wort aus? | Mein kleiner Bruder kann seine Schuhe allein binden. | kann | Fähigkeit | Erlaubnis
-11 | Was drückt das markierte Wort aus? | Die Hausaufgaben sind fertig, jetzt kannst du spielen gehen. | kannst | Erlaubnis | Fähigkeit
-12 | Was drückt das markierte Wort aus? | Pflanzen müssen Wasser bekommen, sonst vertrocknen sie. | müssen | Zwang oder Notwendigkeit | Fähigkeit
-13 | Was drückt das markierte Wort aus? | In den Ferien will Jonas einen Roman lesen. | will | Wunsch oder Absicht | Fähigkeit
-14 | Was drückt das markierte Wort aus? | Der Akku ist leer, deshalb muss Tom das Handy laden. | muss | Zwang oder Notwendigkeit | Fähigkeit
-15 | Was drückt das markierte Wort aus? | Ich möchte heute draußen essen. | möchte | Wunsch oder Absicht | Fähigkeit
-16 | Was drückt das markierte Wort aus? | Bei Oma ist alles dunkel, sie muss schon schlafen. | muss | Vermutung | Fähigkeit
-17 | Was drückt das markierte Wort aus? | Ich soll noch Brot mitbringen. | soll | Auftrag von jemand anderem | Fähigkeit
-18 | Was drückt das markierte Wort aus? | Mit dieser Karte dürfen Kinder kostenlos ins Schwimmbad. | dürfen | Erlaubnis | Fähigkeit
-19 | Was drückt das markierte Wort aus? | Wer fertig ist, darf leise ein Buch lesen. | darf | Erlaubnis | Fähigkeit
-20 | Was drückt das markierte Wort aus? | Mira kann schon zwei Kilometer am Stück schwimmen. | kann | Fähigkeit | Erlaubnis
-21 | Was drückt das markierte Wort aus? | Ben hat den ganzen Tag trainiert, er muss erschöpft sein. | muss | Vermutung | Fähigkeit
-22 | Was drückt das markierte Wort aus? | Wir sollen die Hefte abgeben. | sollen | Auftrag von jemand anderem | Fähigkeit
-23 | Was drückt das markierte Wort aus? | Opa kann ohne Brille nicht lesen. | kann | Fähigkeit | Erlaubnis
-24 | Was drückt das markierte Wort aus? | Sofia möchte später Tierärztin werden. | möchte | Wunsch oder Absicht | Fähigkeit
-25 | Was drückt das markierte Wort aus? | Am Wochenende dürft ihr länger aufbleiben. | dürft | Erlaubnis | Fähigkeit
+1 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Der Akku zeigt ein Prozent, und Tom braucht gleich den Stadtplan. Er ___ das Handy laden. | ___ | Zwang oder Notwendigkeit | Fähigkeit
+2 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Lina hat gar keinen Durst, aber ihre Trainerin besteht darauf: Lina ___ mehr trinken. | ___ | Auftrag von jemand anderem | Fähigkeit
+3 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Nach wochenlangem Üben ist es so weit: Der Papagei ___ drei Wörter sprechen. | ___ | Fähigkeit | Erlaubnis
+4 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Jonas hat sich selbst etwas für die Ferien vorgenommen: Er ___ einen Roman lesen. | ___ | Wunsch oder Absicht | Fähigkeit
+5 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Der letzte Bus ist weg, ein Auto gibt es nicht. Wir ___ laufen. | ___ | Zwang oder Notwendigkeit | Fähigkeit
+6 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Nora fragt nach einem Lineal. Ich habe zwei und nichts dagegen: Du ___ eins haben. | ___ | Erlaubnis | Fähigkeit
+7 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Die Lehrerin hat nichts dagegen: Wer fertig ist, ___ leise lesen. | ___ | Erlaubnis | Fähigkeit
+8 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Die Tür ist zugefallen, der Schlüssel liegt drinnen. Ich ___ klingeln. | ___ | Zwang oder Notwendigkeit | Fähigkeit
+9 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Niemand hat es verlangt, die Idee kam von uns: Wir ___ ein Baumhaus bauen. | ___ | Wunsch oder Absicht | Fähigkeit
+10 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Früher hat Mama die Schleife gebunden. Heute ___ mein Bruder das allein. | ___ | Fähigkeit | Erlaubnis
+11 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Ohne Wasser vertrocknet jede Pflanze. Auch die Tomate ___ welches bekommen. | ___ | Zwang oder Notwendigkeit | Fähigkeit
+12 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Ich selbst brauche kein Brot, und nichts zwingt mich. Aber Mama möchte welches: Ich ___ eins mitbringen. | ___ | Auftrag von jemand anderem | Fähigkeit
+13 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Von uns aus hätten wir die Hefte behalten, aber Herr Groß hat darum gebeten: Wir ___ sie morgen abgeben. | ___ | Auftrag von jemand anderem | Fähigkeit
+14 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Drinnen ist es mir zu eng, und draußen scheint die Sonne. Heute ___ ich im Garten essen. | ___ | Wunsch oder Absicht | Fähigkeit
+15 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Seit Jahren träumt Sofia davon: Später ___ sie Tierärztin werden. | ___ | Wunsch oder Absicht | Fähigkeit
+16 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Papa hat angerufen und lässt dir etwas ausrichten: Du ___ den Tisch decken. | ___ | Auftrag von jemand anderem | Fähigkeit
+17 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Das Schwimmbad hat eine neue Regel: Mit dieser Karte ___ Kinder kostenlos hinein. | ___ | Erlaubnis | Fähigkeit
+18 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Mira hat den ganzen Winter trainiert. Jetzt ___ sie zwei Kilometer am Stück schwimmen. | ___ | Fähigkeit | Erlaubnis
+19 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Vorhin hat Papa noch Nein gesagt. Jetzt sind die Aufgaben fertig, und er nickt: Du ___ spielen gehen. | ___ | Erlaubnis | Fähigkeit
+20 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Ohne Brille sieht Opa nur graue Flecken. So ___ er keine Zeitung lesen. | ___ | Fähigkeit | Erlaubnis
+21 | Das Modalverb fehlt. Was muss es hier ausdrücken? | Morgen ist schulfrei, und die Eltern sind einverstanden: Ihr ___ länger aufbleiben. | ___ | Erlaubnis | Fähigkeit
 ```
 
 ### Aufgabe modal-sicher
@@ -203,28 +205,28 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Wie sicher ist sich der Sprecher? | Die Nachbarn erzählen, die alte Bäckerei soll schließen. | soll | Ich habe es nur gehört | Ich bin fast sicher
-2 | Wie sicher ist sich der Sprecher? | Du hast den ganzen Tag nichts gegessen, du musst Hunger haben. | musst | Ich bin fast sicher | Ich halte es für möglich
-3 | Wie sicher ist sich der Sprecher? | Frag mal bei Lina, sie kann den Schlüssel haben. | kann | Ich halte es für möglich | Ich bin fast sicher
-4 | Wie sicher ist sich der Sprecher? | Der neue Trainer soll früher Pilot gewesen sein. | soll | Ich habe es nur gehört | Ich bin fast sicher
-5 | Wie sicher ist sich der Sprecher? | Im Dorf soll bald ein Kino aufmachen. | soll | Ich habe es nur gehört | Ich bin fast sicher
-6 | Wie sicher ist sich der Sprecher? | Wer weiß, der Hund kann auch im Garten sein. | kann | Ich halte es für möglich | Ich bin fast sicher
-7 | Wie sicher ist sich der Sprecher? | Ich habe nichts gehört, aber Tom kann schon zu Hause sein. | kann | Ich halte es für möglich | Ich bin fast sicher
-8 | Wie sicher ist sich der Sprecher? | Das Licht brennt, und die Tasche steht da: Ben muss zu Hause sein. | muss | Ich bin fast sicher | Ich halte es für möglich
-9 | Wie sicher ist sich der Sprecher? | Tom ist seit Stunden unterwegs, er muss jetzt fast da sein. | muss | Ich bin fast sicher | Ich halte es für möglich
-10 | Wie sicher ist sich der Sprecher? | Vielleicht irre ich mich: Der Bus kann heute Verspätung haben. | kann | Ich halte es für möglich | Ich bin fast sicher
-11 | Wie sicher ist sich der Sprecher? | Ich kenne den Film nicht, aber er soll sehr spannend sein. | soll | Ich habe es nur gehört | Ich bin fast sicher
-12 | Wie sicher ist sich der Sprecher? | Nimm eine Jacke mit, es könnte später kühl werden. | könnte | Ich halte es für möglich | Ich bin fast sicher
-13 | Wie sicher ist sich der Sprecher? | Der Boden ist ganz nass, es muss geregnet haben. | muss | Ich bin fast sicher | Ich halte es für möglich
-14 | Wie sicher ist sich der Sprecher? | In der Zeitung steht: Der neue Park soll im Mai öffnen. | soll | Ich habe es nur gehört | Ich bin fast sicher
-15 | Wie sicher ist sich der Sprecher? | Die Kinder lachen so laut, das muss ein guter Witz sein. | muss | Ich bin fast sicher | Ich halte es für möglich
+1 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Die Nachbarn reden darüber, gesehen habe ich nichts: Die Bäckerei ___ schließen. | ___ | Ich habe es nur gehört | Ich bin fast sicher
+2 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Seit dem Frühstück hast du nichts gegessen, und dein Magen knurrt laut: Du ___ Hunger haben. | ___ | Ich bin fast sicher | Ich halte es für möglich
+3 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Den Schlüssel hat mal Lina, mal ihr Bruder. Frag sie ruhig: Sie ___ ihn haben. | ___ | Ich halte es für möglich | Ich bin fast sicher
+4 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Im Verein erzählt man sich etwas über den neuen Trainer: Er ___ früher Pilot gewesen sein. | ___ | Ich habe es nur gehört | Ich bin fast sicher
+5 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Im Laden hat jemand getuschelt, Genaueres weiß ich nicht: Im Dorf ___ ein Kino aufmachen. | ___ | Ich habe es nur gehört | Ich bin fast sicher
+6 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Der Hund ist irgendwo, in der Küche oder draußen. Er ___ im Garten sein. | ___ | Ich halte es für möglich | Ich bin fast sicher
+7 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Ich habe weder etwas gehört noch gesehen. Tom ___ schon zu Hause sein, oder auch nicht. | ___ | Ich halte es für möglich | Ich bin fast sicher
+8 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Bens Schuhe stehen da, in seinem Zimmer brennt Licht, und er singt: Er ___ zu Hause sein. | ___ | Ich bin fast sicher | Ich halte es für möglich
+9 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Tom ist vor drei Stunden losgefahren, und der Weg dauert nur eine Stunde: Er ___ längst angekommen sein. | ___ | Ich bin fast sicher | Ich halte es für möglich
+10 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Mal ist der Bus pünktlich, mal nicht. Er ___ heute Verspätung haben. | ___ | Ich halte es für möglich | Ich bin fast sicher
+11 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Ich kenne den Film nicht, eine Freundin hat davon erzählt: Er ___ spannend sein. | ___ | Ich habe es nur gehört | Ich bin fast sicher
+12 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Am Himmel steht nur eine kleine Wolke, aber nimm eine Jacke mit: Es ___ später kühl werden. | ___ | Ich halte es für möglich | Ich bin fast sicher
+13 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Die Straße ist nass, die Rinnen sind voll, und alle Autos tropfen: Es ___ geregnet haben. | ___ | Ich bin fast sicher | Ich halte es für möglich
+14 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Ich weiß es nur aus der Zeitung: Der neue Park ___ im Mai öffnen. | ___ | Ich habe es nur gehört | Ich bin fast sicher
+15 | Das Modalverb fehlt. Wie sicher ist die Person, die spricht? | Alle vier Kinder biegen sich vor Lachen: Das ___ ein guter Witz sein. | ___ | Ich bin fast sicher | Ich halte es für möglich
 ```
 
 ### Aufgabe sicher-zuordnen
 
-- Aufgabe: Vier Sätze über einen Spielplatz. Wie sicher ist die Person, die das schreibt? Ordne zu.
+- Aufgabe: Vier Sätze über einen Spielplatz, in dreien fehlt das Modalverb. Wie sicher ist die Person, die das schreibt? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Er soll im Mai öffnen. – nur gehört; Er muss schon offen sein, ich höre Kinder. – fast sicher (Anzeichen); Er kann schon offen sein. – nur möglich; Er ist seit gestern offen. – Tatsache
+- Lösung: So steht es auf einem Plakat, mehr weiß ich nicht. Er ___ im Mai öffnen. – nur gehört; Von dort rufen viele Kinder, und die Schaukel quietscht. Er ___ schon offen sein. – fast sicher (Anzeichen); Vielleicht ja, vielleicht nein. Er ___ schon offen sein. – nur möglich; Ich habe selbst dort geschaukelt. Er ist offen. – Tatsache
 - Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz wie eine Tatsache.
 - Link: [../?via=tutor#sicher-zuordnen](../?via=tutor#sicher-zuordnen)
 
@@ -356,8 +358,8 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Aufgabe: In der Zeitung steht: „Der Spielplatz soll im Mai öffnen.“ Warum steht dort nicht „Der Spielplatz öffnet im Mai“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde. – So verspricht sie nichts, was sie nicht sicher weiß.
   - ✗ Mit „soll“ fordert die Zeitung, dass der Spielplatz im Mai öffnen muss. – Ein Spielplatz bekommt keine Aufträge. Überleg, woher die Zeitung ihr Wissen hat.
+  - ✓ Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde. – So verspricht sie nichts, was sie nicht sicher weiß.
   - ✗ Mit „soll“ sagt die Zeitung, dass das Öffnen im Mai ganz sicher ist. – Vollständige Sicherheit klingt wie „öffnet“, nicht wie „soll öffnen“.
 - Lösung: Mit „soll“ zeigt die Zeitung, dass sie nur weitergibt, was gesagt wurde.
 - Erklärung: Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht.

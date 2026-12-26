@@ -43,38 +43,38 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den Konjunktiv II für Wünsche, gedachte Bedingungen und höfliche Bitten verwenden.
 
-### Nur gedacht
+Du kannst den Konjunktiv II bilden. Jetzt benutzt du ihn. Mit ihm bittest du höflich, wünschst dir etwas
+oder sagst, was wäre, wenn.
 
-„Hätte ich doch einen Hund!“ Niemand hat hier einen Hund. Probier zuerst: Wozu dient das markierte Verb?
+### Zwei Bitten am Fenster
 
-- Aufgabe `gebrauch-einstieg` (unten)
+**Beispiel: Am Fenster (ausgedacht)**
+
+1. „**Mach** das Fenster zu!“
+
+2. „**Könntest** du das Fenster zumachen?“
+
+- Aufgabe `fenster-bitte` (unten)
 
 ### Drei Aufgaben für den Konjunktiv II
 
-Wofür steht der Konjunktiv II?:
-- Aufgabe | Beispiel | So wäre es wirklich
-- Wunsch | Hätte ich doch Zeit! | Ich habe keine.
-- Bedingung | Wenn ich Zeit hätte, käme ich. | Ich habe keine, ich komme nicht.
-- Bitte | Könntest du mir helfen? | (Höflicher als „Kannst du mir helfen?“)
+Die höfliche **Bitte** ist eine von drei Aufgaben. In allen dreien ist etwas **nicht wirklich** oder noch
+offen: Beim **Wunsch** („Hätte ich doch Zeit!“) hast du keine, bei der **gedachten Bedingung** („Wenn ich
+Zeit hätte, käme ich.“) kommst du nicht, und bei der Bitte ist offen, ob die andere Person zustimmt.
 
-Die **gedachte Bedingung** hat zwei Teile: den „wenn“-Satz und den Hauptsatz. In beiden steht der Konjunktiv II
-(oder „würde“). Das Verb des „wenn“-Satzes steht am Ende, danach folgt sofort das Verb des Hauptsatzes:
-„**Wenn** ich Zeit **hätte**, **käme** ich.“
+Die gedachte Bedingung hat zwei Teile, den „wenn“-Satz und den Hauptsatz, und in beiden steht der
+Konjunktiv II oder „würde“. Steht der „wenn“-Satz vorn, folgt das Verb des Hauptsatzes sofort. Für
+**Vergangenes** nimmst du „hätte“ oder „wäre“ und das Partizip II: „Wenn Ben **geübt hätte**, **hätte** er
+**gewonnen**“ heißt: Er hat nicht geübt. Beim Wunsch ohne „wenn“ steht das Verb vorn: „**Wäre** doch
+Freitag!“
 
-Denkst du an **Vergangenes**, nimmst du „**hätte**“ oder „**wäre**“ und das Partizip II: „Wenn Ben **geübt
-hätte**, **hätte** er **gewonnen**.“ Das heißt: Er hat nicht geübt. „Wenn Ida früher **gekommen wäre**, …“
-heißt: Ida kam nicht früher.
+**Merke: „Wenn ich Zeit habe, komme ich“ ist möglich, „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe keine.**
 
-Beim **Wunsch** ohne „wenn“ steht das Verb vorn: „**Wäre** doch Freitag!“
+### Wünschen, bitten, begründen
 
-### Worauf du achten musst
+- Aufgabe `wirklich-oder-nicht` (unten)
 
-**Merke: Merke**
-
-Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. „Wenn ich Zeit habe, komme
-ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe keine.
-
-### Übung
+- Aufgabe `gebrauch-einstieg` (unten)
 
 - Aufgabe `wunsch-bauen` (unten)
 
@@ -84,9 +84,32 @@ ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe kein
 
 - Aufgabe `wuerde-felder` (unten)
 
-- Aufgabe `wirklich-oder-nicht` (unten)
+- Aufgabe `grenzfall-vergangen` (unten)
 
-- Aufgabe `bitte-wirkung` (unten)
+### Aufgabe fenster-bitte
+
+- Aufgabe: Warum klingt die zweite Fassung freundlicher?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie spricht die Person mit „du“ an, die erste tut das nicht. – Auch „Mach das Fenster zu!“ ist an „du“ gerichtet.
+  - ✓ Sie fragt nur vorsichtig und lässt ein Nein offen. – Mit „könntest“ wird aus der Aufforderung eine Frage.
+  - ✗ Sie tut so, als ob das Fenster nur in der Vorstellung offen wäre. – Das Fenster ist offen. Gefragt wird, ob du hilfst.
+- Lösung: Sie fragt nur vorsichtig und lässt ein Nein offen.
+- Erklärung: Der Konjunktiv II macht aus etwas Festem etwas Mögliches.
+- Link: [../?via=tutor#fenster-bitte](../?via=tutor#fenster-bitte)
+
+### Aufgabe wirklich-oder-nicht
+
+- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Lina hat nicht genug geschlafen. – „hätte … geschlafen“ zeigt: Es war nicht so.
+  - ✗ Lina hat lange geschlafen. – Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?
+  - ✓ Lina ist jetzt nicht so wach, wie sie sein könnte. – Auch „wäre … wacher“ ist nur gedacht.
+  - ✗ Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat. – Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung.
+- Lösung: Lina hat nicht genug geschlafen.; Lina ist jetzt nicht so wach, wie sie sein könnte.
+- Erklärung: Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist.
+- Link: [../?via=tutor#wirklich-oder-nicht](../?via=tutor#wirklich-oder-nicht)
 
 ### Aufgabe gebrauch-einstieg
 
@@ -102,7 +125,7 @@ ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe kein
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
 1 | Wozu steht das markierte Verb hier? | Hätten Sie vielleicht ein Glas Wasser für mich? | Hätten | höfliche Bitte | Wunsch
-2 | Wozu steht das markierte Verb hier? | Es wäre schön, wenn ihr leiser sprecht. | wäre | höfliche Bitte | Wunsch
+2 | Wozu steht das markierte Verb hier? | Würdet ihr bitte etwas leiser sprechen? | Würdet | höfliche Bitte | Wunsch
 3 | Wozu steht das markierte Verb hier? | Dürfte ich doch länger aufbleiben! | Dürfte | Wunsch | Bedingung (nur gedacht)
 4 | Wozu steht das markierte Verb hier? | Wenn es wärmer wäre, würden wir schwimmen gehen. | wäre | Bedingung (nur gedacht) | Wunsch
 5 | Wozu steht das markierte Verb hier? | Würden Sie uns den Weg zum Bahnhof zeigen? | Würden | höfliche Bitte | Wunsch
@@ -402,27 +425,15 @@ Nr. | Auftrag | Satz | Lösung | F13
 12 | Leg jede Karte in ihr Feld. | Ich würde lachen, wenn das passiert wäre. | ich: Vorfeld; würde: linke Klammer; lachen: rechte Klammer; wenn das passiert wäre: Nachfeld | –
 ```
 
-### Aufgabe wirklich-oder-nicht
+### Aufgabe grenzfall-vergangen
 
-- Aufgabe: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt.
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lina hat nicht genug geschlafen. – „hätte … geschlafen“ zeigt: Es war nicht so.
-  - ✗ Lina hat lange geschlafen. – Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?
-  - ✓ Lina ist jetzt nicht so wach, wie sie sein könnte. – Auch „wäre … wacher“ ist nur gedacht.
-  - ✗ Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat. – Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung.
-- Lösung: Lina hat nicht genug geschlafen.; Lina ist jetzt nicht so wach, wie sie sein könnte.
-- Erklärung: Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist.
-- Link: [../?via=tutor#wirklich-oder-nicht](../?via=tutor#wirklich-oder-nicht)
-
-### Aufgabe bitte-wirkung
-
-- Aufgabe: „Würden Sie das Fenster schließen?“ Was ändert sich für die angesprochene Person, verglichen mit „Schließen Sie das Fenster!“?
+- Aufgabe: Welcher Satz mit „wärst“ denkt sich eine Bedingung für etwas, das schon vorbei ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen. – Der Konjunktiv II macht aus der Aufforderung eine vorsichtige Frage.
-  - ✗ Sie soll sich das Schließen nur vorstellen, das Fenster kann offen bleiben. – Der Konjunktiv II steht nicht nur für Gedachtes. Überleg, welche der drei Aufgaben hier passt.
-  - ✗ Sie erfährt, dass eine andere Person um das Schließen gebeten hat. – Hier wird keine fremde Rede weitergegeben. Die Person wird direkt angesprochen.
-- Lösung: Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen.
-- Erklärung: Höflichkeit entsteht, weil die Bitte offenlässt, ob sie erfüllt wird.
-- Link: [../?via=tutor#bitte-wirkung](../?via=tutor#bitte-wirkung)
+  - ✗ Wärst du doch endlich da! – Was zeigt „doch“ zusammen mit dem Ausruf?
+  - ✓ Wenn du da gewesen wärst, hätte ich dich gesehen. – „gewesen wärst“ blickt zurück.
+  - ✗ Wärst du bitte so nett, mir die Tür aufzuhalten? – Hier soll jetzt jemand etwas tun.
+  - ✗ Wenn du jetzt da wärst, würde ich mich freuen. – Gedacht ja, aber wann gilt „jetzt“?
+- Lösung: Wenn du da gewesen wärst, hätte ich dich gesehen.
+- Erklärung: Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II.
+- Link: [../?via=tutor#grenzfall-vergangen](../?via=tutor#grenzfall-vergangen)

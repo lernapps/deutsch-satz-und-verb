@@ -43,40 +43,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Passiv verwenden, wenn der Täter unbekannt oder unwichtig ist, und merken, was es verschweigt.
 
-### Warum steht da niemand?
+Du kannst Passivsätze in vier Zeiten bilden. Jetzt entscheidest du, **wann** sie passen. Wer etwas
+kaputt gemacht hat, sagt gern: „Es wurde zerbrochen.“
 
-Im Passiv fehlt oft, wer etwas tut. Das hat Gründe. Lies genau und entscheide, welcher Grund passt.
+### Das Lineal
 
-- Aufgabe `gebrauch-einstieg` (unten)
+**Beispiel: Nachricht an Mia (ausgedacht)**
+
+„Dein Lineal ist leider zerbrochen worden.“
+
+- Aufgabe `lineal` (unten)
 
 ### Was das Passiv weglassen kann
 
-Im Passiv muss nicht stehen, wer etwas tut. Mit „**von**“ kannst du es sagen: „Das Lied wird von unserer
-Klasse gesungen.“ Oft lässt man es weg:
+Im Passiv muss nicht stehen, wer handelt. Das hat verschiedene Gründe. Manchmal weiß man es nicht („Im
+Park wurde eine Bank beschädigt“). Manchmal ist es unwichtig, weil nur der Vorgang zählt, so in
+**Anleitungen** („Zuerst wird der Teig geknetet“) und **Berichten** („Die Straße wurde gesperrt“). Und
+manchmal will jemand es nicht sagen, wie vielleicht beim Lineal: Dann klingt es, als wäre niemand schuld.
 
-- **Unbekannt:** „Im Park wurde eine Bank beschädigt.“ Niemand weiß, wer handelt.
-- **Unwichtig:** „Die Pakete werden am Vormittag zugestellt.“ Es zählt, dass und wann sie kommen.
-- **Verschwiegen:** „Leider wurde deine Tasse zerbrochen.“ So klingt es, als wäre niemand schuld.
+Ist gerade wichtig, **wer** es war, passt das Aktiv besser: „Unsere Klasse hat den ersten Preis gewonnen.“
+Mit „von“ geht es auch im Passiv: „Das Lied wird von unserer Klasse gesungen.“
 
-**Gegenbeispiel:** „Unsere Klasse hat den ersten Preis gewonnen.“ Hier ist gerade wichtig, **wer** es war.
-Deshalb passt das Aktiv.
+**Merke: Frag beim Passiv „Von wem?“ und überleg, ob der Leser die Antwort braucht.**
 
-Oft liest du das Passiv in zwei Textsorten:
+### Passiv oder Aktiv? Begründen
 
-- In **Anleitungen** (Rezept, Bastelbogen): „Zuerst wird der Teig geknetet.“ Gemeint ist jede Person, die
-  es nachmacht. Es zählt, was zu tun ist.
-- In **Berichten** (Zeitung, Unfallbericht): „Die Straße wurde gesperrt.“ Es zählt, was passiert ist.
+- Aufgabe `taeter-wichtig` (unten)
 
-**Probe:** Frag beim Passivsatz „**Von wem?**“. Steht die Antwort nicht da, überleg, ob du sie brauchst.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Passiv ist nicht automatisch unehrlich. Aber es **kann** verschweigen, wer etwas getan hat. Beim
-Lesen lohnt sich die Frage: Wer soll hier nicht vorkommen?
-
-### Übung
+- Aufgabe `gebrauch-einstieg` (unten)
 
 - Aufgabe `gebrauch-ueben` (unten)
 
@@ -86,19 +80,41 @@ Lesen lohnt sich die Frage: Wer soll hier nicht vorkommen?
 
 - Aufgabe `bestellung-verschweigt` (unten)
 
-- Aufgabe `taeter-wichtig` (unten)
-
-Zum Schluss alles durcheinander: ins Passiv oder zurück ins Aktiv, in allen vier Zeiten. Lies zuerst den
-Auftrag.
+Zum Schluss alles gemischt. Lies zuerst den Auftrag.
 
 - Aufgabe `alles-gemischt` (unten)
 
-- Aufgabe `paket-erklaeren` (unten)
+- Aufgabe `grenzfall-von` (unten)
+
+- Aufgabe `brief-hausmeister` (unten)
 
 ### Rückblick
 
-Du kannst jetzt Aktivsätze ins Passiv umbauen und zurück, in vier Zeiten, und du weißt, wann das Passiv
-passt und was es weglässt. Im Präsens und Präteritum hilft dir die Klammer dabei: „**werden**“ links, das Partizip rechts.
+Du kannst jetzt Aktivsätze ins Passiv umbauen und zurück, in vier Zeiten, und du weißt, wann das Passiv passt und was es weglässt. Im nächsten Kapitel fragst du, wie **sicher** oder **nötig** etwas ist.
+
+### Aufgabe lineal
+
+- Aufgabe: Mia schreibt sofort zurück: „Von wem?“ Warum muss sie fragen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil „leider“ offenlässt, ob das Lineal wirklich kaputt ist. – „leider“ sagt nur, dass es schade ist.
+  - ✓ Weil der Satz keine Person nennt, die es getan hat. – Das Passiv braucht niemanden, der handelt.
+  - ✗ Weil „worden“ zeigt, dass es erst noch passieren wird. – „ist … worden“ meldet etwas, das schon geschehen ist.
+- Lösung: Weil der Satz keine Person nennt, die es getan hat.
+- Erklärung: Der Satz lässt die Person weg.
+- Link: [../?via=tutor#lineal](../?via=tutor#lineal)
+
+### Aufgabe taeter-wichtig
+
+- Aufgabe: Bei welchem Satz würde am meisten fehlen, wenn man wegließe, wer es tut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Turnhalle wird jeden Morgen vom Hausmeister aufgeschlossen. – Dass die Halle offen ist, zählt. Wer aufschließt, ist meist nebensächlich.
+  - ✗ Der Müll wird am Montag von der Müllabfuhr abgeholt. – Wer Müll abholt, weiß man schon.
+  - ✓ Das Lied ist von meiner Schwester geschrieben worden. – Ohne „von meiner Schwester“ geht gerade das Besondere verloren.
+- Lösung: Das Lied ist von meiner Schwester geschrieben worden.
+- Erklärung: Ob „von …“ wichtig ist, hängt davon ab, was die Leserin erfahren will.
+- Link: [../?via=tutor#taeter-wichtig](../?via=tutor#taeter-wichtig)
 
 ### Aufgabe gebrauch-einstieg
 
@@ -160,7 +176,7 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie wird nicht mehr direkt angesprochen. Der Arbeitsschritt steht im Vordergrund. – „du“ ist weg, der Karton ist jetzt das Subjekt.
-  - ✗ Jemand anderes faltet den Karton, und sie muss nichts mehr tun. – In einer Anleitung ist weiter die Person gemeint, die sie befolgt. Sie wird nur nicht genannt.
+  - ✗ Jemand anderes faltet nun den Karton, und die Leserin muss selbst nichts mehr tun. – In einer Anleitung ist weiter die Person gemeint, die sie befolgt. Sie wird nur nicht genannt.
   - ✗ Der Schritt ist jetzt schon erledigt, bevor sie anfängt. – Schau auf die Zeit von „wird“.
 - Lösung: Sie wird nicht mehr direkt angesprochen. Der Arbeitsschritt steht im Vordergrund.
 - Erklärung: Anleitungen nutzen das Passiv, wenn es auf den Schritt ankommt und nicht auf die Person.
@@ -171,9 +187,9 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Aufgabe: In einem Bericht steht: „Am Samstag wurde der neue Spielplatz eröffnet. Als Erste rutschte die Bürgermeisterin.“ Warum passt nur beim ersten Satz das Passiv so gut?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer handelt. – Im zweiten Satz ist die Person die eigentliche Nachricht.
   - ✗ Beim ersten Satz ist nicht sicher, ob der Spielplatz wirklich eröffnet wurde. – Das Passiv sagt nichts über Zweifel. Der Satz stellt fest, was geschah.
-  - ✗ Der erste Satz spielt früher, deshalb braucht er das Passiv. – Beide Sätze stehen im Präteritum. Die Zeit entscheidet nicht über Aktiv oder Passiv.
+  - ✓ Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer handelt. – Im zweiten Satz ist die Person die eigentliche Nachricht.
+  - ✗ Der erste Satz spielt zeitlich früher, und für alles Frühere nimmt man stets das Passiv. – Beide Sätze stehen im Präteritum. Die Zeit entscheidet nicht über Aktiv oder Passiv.
 - Lösung: Beim Eröffnen zählt das Ereignis, beim Rutschen ist gerade spannend, wer handelt.
 - Erklärung: Ein Bericht nennt die Handelnden dort, wo sie für die Leserin wichtig sind.
 - Link: [../?via=tutor#bericht-spielplatz](../?via=tutor#bericht-spielplatz)
@@ -183,24 +199,12 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Aufgabe: In einer Nachricht steht: „Leider ist Ihre Bestellung verwechselt worden.“ Was verschweigt der Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer die Bestellung verwechselt hat. – Frag „Von wem?“: Der Satz antwortet nicht.
   - ✗ Dass überhaupt etwas schiefgegangen ist. – „Leider“ und „verwechselt“ sagen gerade, dass etwas schiefging.
   - ✗ Welche Bestellung gemeint ist. – „Ihre Bestellung“ steht da: Es ist das Subjekt.
+  - ✓ Wer die Bestellung verwechselt hat. – Frag „Von wem?“: Der Satz antwortet nicht.
 - Lösung: Wer die Bestellung verwechselt hat.
 - Erklärung: Das Passiv lässt den Täter weg. So klingt die Nachricht, als wäre niemand verantwortlich.
 - Link: [../?via=tutor#bestellung-verschweigt](../?via=tutor#bestellung-verschweigt)
-
-### Aufgabe taeter-wichtig
-
-- Aufgabe: Bei welchem Satz würde am meisten fehlen, wenn man wegließe, wer es tut?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Turnhalle wird jeden Morgen vom Hausmeister aufgeschlossen. – Dass die Halle offen ist, zählt. Wer aufschließt, ist meist nebensächlich.
-  - ✓ Das Lied ist von meiner Schwester geschrieben worden. – Ohne „von meiner Schwester“ geht gerade das Besondere verloren.
-  - ✗ Der Müll wird am Montag von der Müllabfuhr abgeholt. – Wer Müll abholt, weiß man schon.
-- Lösung: Das Lied ist von meiner Schwester geschrieben worden.
-- Erklärung: Ob „von …“ wichtig ist, hängt davon ab, was die Leserin erfahren will.
-- Link: [../?via=tutor#taeter-wichtig](../?via=tutor#taeter-wichtig)
 
 ### Aufgabe alles-gemischt
 
@@ -284,15 +288,27 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | geworden · von der Schule · ist · worden · war · das Turnier · hat · abgesagt | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
 ```
 
-### Aufgabe paket-erklaeren
+### Aufgabe grenzfall-von
 
-- Aufgabe: In einem Brief steht: „Leider wurde Ihr Paket falsch zugestellt.“ Schreib den Satz im Aktiv und erkläre in zwei bis drei Sätzen, was das Passiv verschweigt und warum der Absender so geschrieben haben könnte.
+- Aufgabe: „Das Tor ist von Emma geschossen worden.“ Jemand meint: „Ein Passivsatz verschweigt immer, wer es war.“ Stimmt das hier?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nein, „von Emma“ nennt die Person, das geht auch im Passiv. – Die Frage „Von wem?“ bekommt eine Antwort.
+  - ✗ Ja, denn im Passiv steht die handelnde Person nie dabei. – Lies den Satz noch einmal: Wer hat geschossen?
+  - ✗ Ja, denn „von Emma“ sagt nur, wem das Tor gehört. – Gehört ein geschossenes Tor zu der Frage „Wem?“ oder „Von wem?“
+- Lösung: Nein, „von Emma“ nennt die Person, das geht auch im Passiv.
+- Erklärung: Passiv kann die handelnde Person weglassen, muss aber nicht.
+- Link: [../?via=tutor#grenzfall-von](../?via=tutor#grenzfall-von)
+
+### Aufgabe brief-hausmeister
+
+- Aufgabe: Deine Gruppe hat beim Ballspielen ein Fenster der Turnhalle getroffen. Jemand hat diesen Brief an den Hausmeister Herrn Brandt entworfen (ausgedacht): „Lieber Herr Brandt, gestern **wurde** beim Ballspielen ein Fenster **zerbrochen**. Die Scherben **wurden** sofort **aufgefegt**. Die Scheibe **wird** am Montag **ersetzt**.“ Dazu weißt du: Es war **euer Ball**. Ihr wollt euch entschuldigen. Am Montag kommt eine Glaserei. Welcher Satz braucht Aktiv, wo passt Passiv? Schreib den Brief neu und begründe.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Im Aktivsatz steht, wer das Paket falsch zugestellt hat. „Ihr Paket“ ist darin das Akkusativobjekt. Quelle: [/passiv/umbauen/#erklaerung](../../../passiv/umbauen/#erklaerung)
-  - P2 (Inhalt) Der Aktivsatz steht in derselben Zeit wie der Passivsatz (Präteritum). Quelle: [/passiv/zeitformen/#erklaerung](../../../passiv/zeitformen/#erklaerung)
-  - P3 (Inhalt) Das Passiv lässt weg, wer handelt. So klingt es, als wäre niemand verantwortlich. Quelle: [/passiv/gebrauch/#erklaerung](../../../passiv/gebrauch/#erklaerung)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …, damit …).
-- Musterantwort: Zum Beispiel: „Leider stellte unser Fahrer Ihr Paket falsch zu.“ Das Passiv verschweigt, wer den Fehler gemacht hat. Vielleicht schreibt der Absender so, weil er niemandem die Schuld geben will, auch nicht sich selbst.
+  - P1 (Inhalt) Satz 1 steht im Aktiv und nennt uns, und ich entschuldige mich: Bei einer Entschuldigung muss Herr Brandt wissen, wer es war. Quelle: [/passiv/gebrauch/#erklaerung](../../../passiv/gebrauch/#erklaerung)
+  - P2 (Inhalt) Bei den Scherben habe ich meine Wahl begründet: Passiv passt, weil vor allem zählt, dass sie weg sind. Aktiv geht, wenn ich sage, warum das Wer wichtig ist. Quelle: [/passiv/gebrauch/#erklaerung](../../../passiv/gebrauch/#erklaerung)
+  - P3 (Inhalt) Bei der Scheibe habe ich meine Wahl begründet: Passiv passt, weil für die Entschuldigung unwichtig ist, wer sie einsetzt. Aktiv geht, wenn ich sage, warum Herr Brandt das wissen muss. Quelle: [/passiv/gebrauch/#erklaerung](../../../passiv/gebrauch/#erklaerung)
+  - P4 (Inhalt) Im neuen Aktivsatz ist „ein Fenster“ Akkusativobjekt, und der Satz steht in der Vergangenheit. Quelle: [/passiv/umbauen/#erklaerung](../../../passiv/umbauen/#erklaerung)
+- Musterantwort: „Lieber Herr Brandt, gestern zerbrachen wir beim Ballspielen ein Fenster. Das tut uns leid. Die Scherben wurden sofort aufgefegt. Die Scheibe wird am Montag ersetzt.“ Satz 1 nennt uns, weil wir uns entschuldigen. Bei den Scherben zählt, dass nichts mehr herumliegt. Wer die Scheibe einsetzt, braucht Herr Brandt für unsere Entschuldigung nicht zu wissen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#paket-erklaeren](../?via=tutor#paket-erklaeren)
+- Link: [../?via=tutor#brief-hausmeister](../?via=tutor#brief-hausmeister)
