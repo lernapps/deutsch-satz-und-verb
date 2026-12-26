@@ -66,14 +66,14 @@ Ein Gliedsatz und sein Ersatz:
 - Satz mit Gliedsatz | mit Satzglied | Frage
 - Dass Mia hilft, freut alle. | **Mias Hilfe** freut alle. | Wer oder was?
 - Ich höre, **dass Tom pfeift**. | Ich höre **Toms Pfeifen**. | Wen oder was?
-- Ich danke, **wem ich das verdanke**. | Ich danke **meiner Tante**. | Wem?
+- Ich helfe, **wem ich kann**. | Ich helfe **meinen Freunden**. | Wem?
 
 Solche Sätze beginnen nicht nur mit „dass“, sondern auch mit „**ob**“ (Ja oder Nein ist offen), „**wer**“,
 „**was**“ oder „**wie**“. Das Einleitungswort verrät die Rolle nicht: „Was du malst, **gefällt mir**“ hat
 einen Subjektsatz, „Was du malst, **sehe ich**“ einen Objektsatz. Steht der Subjektsatz hinten, hält oft
 „**es**“ vorn seinen Platz: „**Es** ärgert Emma, **dass ihr Rad fehlt**.“
 
-**Merke: Frag mit dem Verb des Hauptsatzes und prüf, ob dort schon ein Subjekt steht.**
+**Merke: Frag mit dem Verb des Hauptsatzes und prüf, ob dort schon ein Subjekt steht. Das Platzhalter-„es“ zählt nicht.**
 
 ### Rolle prüfen und begründen
 

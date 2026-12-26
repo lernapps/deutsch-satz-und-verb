@@ -89,7 +89,7 @@ Freitag!“
 - Aufgabe: Warum klingt die zweite Fassung freundlicher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie ist länger, und längere Sätze sind immer höflicher. – Auch „Mach sofort das Fenster zu!“ ist länger und nicht freundlicher.
+  - ✗ Sie spricht die Person mit „du“ an, die erste tut das nicht. – Auch „Mach das Fenster zu!“ ist an „du“ gerichtet.
   - ✓ Sie fragt nur vorsichtig und lässt ein Nein offen. – Mit „könntest“ wird aus der Aufforderung eine Frage.
   - ✗ Sie tut so, als ob das Fenster nur in der Vorstellung offen wäre. – Das Fenster ist offen. Gefragt wird, ob du hilfst.
 - Lösung: Sie fragt nur vorsichtig und lässt ein Nein offen.
@@ -123,7 +123,7 @@ Freitag!“
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
 1 | Wozu steht das markierte Verb hier? | Hätten Sie vielleicht ein Glas Wasser für mich? | Hätten | höfliche Bitte | Wunsch
-2 | Wozu steht das markierte Verb hier? | Es wäre schön, wenn ihr leiser sprecht. | wäre | höfliche Bitte | Wunsch
+2 | Wozu steht das markierte Verb hier? | Es wäre schön, wenn ihr leiser sprechen würdet. | wäre | höfliche Bitte | Wunsch
 3 | Wozu steht das markierte Verb hier? | Dürfte ich doch länger aufbleiben! | Dürfte | Wunsch | Bedingung (nur gedacht)
 4 | Wozu steht das markierte Verb hier? | Wenn es wärmer wäre, würden wir schwimmen gehen. | wäre | Bedingung (nur gedacht) | Wunsch
 5 | Wozu steht das markierte Verb hier? | Würden Sie uns den Weg zum Bahnhof zeigen? | Würden | höfliche Bitte | Wunsch

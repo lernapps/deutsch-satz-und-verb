@@ -67,12 +67,12 @@ Deshalb ist Oma gewickelt. Willst du das Baby meinen, brauchst du einen Nebensat
 ist: „Oma reicht dem Baby die Flasche, während **es** in eine Decke gewickelt **ist**.“
 
 Zum Prüfen fragst du „Wer?“ und baust um: „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia kommt
-herein, während **sie** laut **lacht**.“ Beim Partizip II ist mit der Person etwas geschehen: „Von der Reise
+herein, während **sie** laut **lacht**.“ Beim Partizip II ist oft mit der Person etwas geschehen: „Von der Reise
 erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise erschöpft **ist**.“ Vorn füllt die Gruppe
 das Vorfeld. Sie kann auch hinten stehen: „Mia kommt herein, laut lachend.“ In „Mia hat laut gelacht“ gehört
 „gelacht“ zum Prädikat, das ist keine Gruppe.
 
-**Merke: Die Partizipgruppe meint das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**
+**Merke: Die Partizipgruppe meint meist das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**
 
 ### Wer ist gemeint?
 
@@ -514,13 +514,13 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 
 ### Aufgabe zeitungsentwurf
 
-- Aufgabe: Tom schreibt für die Schülerzeitung über das Sportfest und fragt dich, ob sein Entwurf so bleiben kann (ausgedacht): A) „Auf der Tribüne sitzend, sah Herr Kern die Läuferinnen ins Ziel kommen.“ B) „Völlig erschöpft, reichte die Helferin Nina eine Wasserflasche.“ C) „Um die Urkunde zu bekommen, rief die Direktorin Ben nach vorn.“ Tom erzählt dazu: „Herr Kern saß oben. Nina war nach dem Lauf fix und fertig. Ben hat eine Urkunde gekriegt.“ Antworte Tom: Sag zu jedem Satz, wen die Gruppe **nach dem Bau** meint und ob das zu seiner Erzählung passt. Schreib die missverständlichen Sätze neu.
+- Aufgabe: Tom schreibt für die Schülerzeitung über das Sportfest und fragt dich, ob sein Entwurf so bleiben kann (ausgedacht): A) „Auf der Tribüne sitzend, sah Herr Kern die Läuferinnen ins Ziel kommen.“ B) „Völlig erschöpft, reichte die Helferin der Läuferin Nina eine Wasserflasche.“ C) „Um die Urkunde zu bekommen, rief die Direktorin den Schüler Ben nach vorn.“ Tom erzählt dazu: „Herr Kern saß oben. Nina war nach dem Lauf fix und fertig. Ben hat eine Urkunde gekriegt.“ Antworte Tom: Sag zu jedem Satz, wen die Gruppe **nach dem Bau** meint und ob das zu seiner Erzählung passt. Schreib die missverständlichen Sätze neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) A bleibt: Die Gruppe gehört zum Subjekt „Herr Kern“, und er saß ja oben. Quelle: [/gruppen/partizipgruppen/#erklaerung](../../../gruppen/partizipgruppen/#erklaerung)
   - P2 (Inhalt) B ist schief: Subjekt ist „die Helferin“, also wäre sie erschöpft. Im neuen Satz ist Nina erschöpft, zum Beispiel mit „weil Nina … war“. Quelle: [/gruppen/partizipgruppen/#erklaerung](../../../gruppen/partizipgruppen/#erklaerung)
-  - P3 (Inhalt) C ist schief: Subjekt ist „die Direktorin“, also bekäme sie die Urkunde. Die Subjekte sind verschieden, deshalb braucht es „damit er …“. Quelle: [/gruppen/infinitivgruppen/#erklaerung](../../../gruppen/infinitivgruppen/#erklaerung)
-  - P4 (Inhalt) In meinen neuen Nebensätzen stehen das eigene Subjekt und das gebeugte Verb am Ende. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
-- Musterantwort: „Satz A kannst du lassen: Herr Kern sitzt, und so war es. Bei B klingt es, als wäre die Helferin erschöpft, weil sie das Subjekt ist. Schreib: ‚Weil Nina völlig erschöpft war, reichte die Helferin ihr eine Wasserflasche.‘ Bei C bekommt nach dem Bau die Direktorin die Urkunde. Schreib: ‚Die Direktorin rief Ben nach vorn, damit er die Urkunde bekommt.‘“
+  - P3 (Inhalt) C ist schief: Subjekt ist „die Direktorin“, also bekäme sie die Urkunde. Das passt nicht, weil Ben sie bekommen soll, zum Beispiel: „damit er sie bekommt“ oder „um ihm die Urkunde zu geben“. Quelle: [/gruppen/infinitivgruppen/#erklaerung](../../../gruppen/infinitivgruppen/#erklaerung)
+  - P4 (Inhalt) Meine neuen Nebensätze haben ein eigenes Subjekt, und das gebeugte Verb steht am Ende. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
+- Musterantwort: „Satz A kannst du lassen: Herr Kern sitzt, und so war es. Bei B klingt es, als wäre die Helferin erschöpft, weil sie das Subjekt ist. Schreib: ‚Weil Nina völlig erschöpft war, reichte die Helferin ihr eine Wasserflasche.‘ Bei C bekommt nach dem Bau die Direktorin die Urkunde. Schreib: ‚Die Direktorin rief Ben nach vorn, damit er die Urkunde bekam.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zeitungsentwurf](../?via=tutor#zeitungsentwurf)

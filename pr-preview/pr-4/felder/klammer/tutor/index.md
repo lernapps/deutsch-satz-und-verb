@@ -60,10 +60,10 @@ antworten willst.
 Die Trainerin kann „Ich **sage** das Spiel am Samstag **ab**“ schreiben oder „… **an**“. „sage“ allein heißt
 noch nicht viel. Alles, was zum Verb gehört, ist zusammen das **Prädikat**: Es sagt, was jemand tut oder was
 passiert. In einem Aussagesatz (er endet mit einem Punkt) verteilt es sich auf zwei feste Stellen. Das
-**gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem Satzglied.
+**gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem **Satzglied** (den Wörtern, die beim Umstellen zusammenbleiben, zum Beispiel „am Abend“).
 Diese Stelle heißt **linke Klammer**. Der Rest des Prädikats steht am Satzende, in der **rechten Klammer**.
 
-- **Satzklammer**: Im Hauptsatz die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
+- **Satzklammer**: Die linke und die rechte feste Stelle im Satz. Im Hauptsatz stehen dort die Teile des Prädikats.
 
 Rechts kann ein abgetrennter Teil eines trennbaren Verbs stehen („Ich **rufe** dich **an**“), ein
 **Infinitiv**, also die Grundform („Jonas **will** eine Suppe **kochen**“), oder ein **Partizip II**

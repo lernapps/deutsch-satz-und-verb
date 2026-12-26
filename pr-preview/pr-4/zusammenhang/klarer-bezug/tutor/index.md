@@ -62,7 +62,7 @@ Numerus, und beide ergeben Sinn. Bei „Lina trifft ihren Onkel. Er hat einen Hu
 
 Dann änderst du den Satz. Du nennst das Wort noch einmal („**Sara** hat einen Hund“) oder nimmst ein Wort,
 das nur eine Person meint („Anna besucht ihre Tante. **Die Nichte** bringt Blumen mit.“). Oder du stellst um
-und hängst einen Relativsatz direkt an die Person: „Lina trifft Sara, **die** einen Hund hat.“ Beim Besitz
+und hängst einen **Relativsatz** (einen Nebensatz, der ein Nomen genauer beschreibt) direkt an die Person: „Lina trifft Sara, **die** einen Hund hat.“ Beim Besitz
 helfen „**dessen**“ und „**deren**“, sie zeigen auf die zuletzt genannte Person: „Ben ruft Jan und
 **dessen** Bruder an“ meint den Bruder von Jan.
 
@@ -651,9 +651,9 @@ Nr. | Text | Angebote | Lösung | F1
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Beim Kuchen steht klar, dass Frau Yilmaz gebacken hat, nicht nur „sie“: Beide Namen passen zu „sie“. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
-  - P2 (Inhalt) „deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Gegensatzwort wie „obwohl“ oder „trotzdem“ passt. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
-  - P3 (Inhalt) Beim Rad ist klar, dass Mira es zeigt und dass es Mira gehört, etwa mit „Mira hat … ihr neues Rad gezeigt“ und dem Namen. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
+  - P2 (Inhalt) „deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Gegensatzwort wie „aber“ oder „obwohl“ passt. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
+  - P3 (Inhalt) Beim Rad ist klar, dass Mira es zeigt und dass es Mira gehört, etwa mit „Miras neues Rad“. „ihr Rad“ allein reicht nicht. Quelle: [/zusammenhang/klarer-bezug/#erklaerung](../../../zusammenhang/klarer-bezug/#erklaerung)
   - P4 (Inhalt) Nach meinem neuen Verknüpfungswort steht das gebeugte Verb an der richtigen Stelle. Quelle: [/zusammenhang/verknuepfen/#erklaerung](../../../zusammenhang/verknuepfen/#erklaerung)
-- Musterantwort: „Lieber Opa, gestern war Mira bei Frau Yilmaz. Frau Yilmaz hatte für Mira einen Kuchen gebacken. Er war lecker, obwohl der Rand angebrannt war. Danach hat Mira der Nachbarin ihr eigenes neues Rad gezeigt.“ Geändert: Die Namen statt „sie“, „obwohl“ statt „deshalb“ und beim Rad, wem es gehört.
+- Musterantwort: „Lieber Opa, gestern war Mira bei Frau Yilmaz. Frau Yilmaz hatte für Mira einen Kuchen gebacken. Er war lecker, obwohl der Rand angebrannt war. Danach hat Mira Frau Yilmaz Miras neues Rad gezeigt.“ Geändert: Namen statt „sie“, weil beide Frauen zu „sie“ passen. „obwohl“ statt „deshalb“, weil ein angebrannter Rand kein Grund für „lecker“ ist. Beim Rad steht „Mira“, damit klar ist, wem es gehört.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachricht-opa](../?via=tutor#nachricht-opa)

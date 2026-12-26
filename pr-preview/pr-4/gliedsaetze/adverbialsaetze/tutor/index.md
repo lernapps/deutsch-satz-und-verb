@@ -63,6 +63,8 @@ Bedingung**?“. So ein Nebensatz tut, was sonst eine adverbiale Bestimmung tut,
 ist ein **Gliedsatz**, weil er an der Stelle eines Satzglieds steht, genauer ein **Adverbialsatz**. Was er
 bedeutet, findest du heraus, indem du mit dem Hauptsatz nach ihm fragst.
 
+- **Gliedsatz**: Ein Nebensatz, der an der Stelle eines Satzglieds steht.
+
 Welche Frage beantwortet der Nebensatz?:
 - Bedeutung und Frage | Konjunktionen
 - Zeit (temporal): Wann? Seit wann? Bis wann? | als, nachdem, bevor, bis, seit, wenn
@@ -130,7 +132,7 @@ trinkt mein Vater Kaffee“). Und „da“ meint als Konjunktion keinen Ort, son
 - Aufgabe: Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wo läuft Tom nach Hause? – Lies den ganzen Nebensatz: Er hat ein eigenes Verb. Nennt er einen Ort?
+  - ✗ Trotz welcher Umstände läuft Tom nach Hause? – Dann würde der fehlende Bus gegen das Laufen sprechen. Tut er das?
   - ✓ Warum läuft Tom nach Hause? – Als Konjunktion nennt „da“ einen Grund.
   - ✗ Wozu läuft Tom nach Hause? – Fragt der Satz nach einem Ziel, das Tom erreichen will? Der Bus ist kein Ziel des Laufens.
 - Lösung: Warum läuft Tom nach Hause?

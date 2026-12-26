@@ -50,9 +50,9 @@ ankommt, zum Beispiel wenn du im Gruppenchat auf eine Frage antwortest.
 
 **Beispiel: Frage: „Wann kannst du am Freitag?“ (ausgedacht)**
 
-1. „Ich **kann** am Freitag erst um fünf.“
-2. „Erst um fünf **kann** ich am Freitag.“
-3. „Am Freitag ich **kann** erst um fünf.“
+A: „Ich **kann** am Freitag erst um fünf.“
+B: „Erst um fünf **kann** ich am Freitag.“
+C: „Am Freitag ich **kann** erst um fünf.“
 
 - Aufgabe `drei-antworten` (unten)
 
@@ -61,14 +61,13 @@ ankommt, zum Beispiel wenn du im Gruppenchat auf eine Frage antwortest.
 Die linke Klammer ist fest, deshalb ergeben sich rundherum **Felder**. Vor ihr liegt das **Vorfeld**,
 zwischen den Klammern das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Die Stücke, die man
 als Ganzes verschieben kann, legst du als **Karten** hinein. Ins Vorfeld passt genau eine Karte, ins
-Mittelfeld passen mehrere. Deshalb ist Antwort 3 falsch: „Am Freitag“ und „ich“ stehen beide vorn.
+Mittelfeld passen mehrere. Deshalb ist Antwort C falsch: „Am Freitag“ und „ich“ stehen beide vorn.
 
 - **Feldermodell**: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
 
 Was zusammen eine Karte ist, zeigt die **Umstellprobe**: Stell den Satz um und schau, welche Wörter
 miteinander vor das gebeugte Verb wandern. Das Verb bleibt dabei an seinem Platz wie ein **Pfosten**. Bei
-„Wann kommt Ben?“ steht das Fragewort im Vorfeld. In der Frage ohne Fragewort und meist in der Aufforderung
-bleibt es leer: „Kommst du?“, „Koch heute eine Suppe!“
+„Wann kommt Ben?“ steht das Fragewort im Vorfeld. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer: „Kommst du?“, „Koch heute eine Suppe!“
 
 Derselbe Satz mit zwei verschiedenen Karten im Vorfeld:
 - Vorfeld | links | Mittelfeld | rechts
@@ -103,12 +102,12 @@ Mach jetzt die Umstellprobe.
 
 ### Aufgabe drei-antworten
 
-- Aufgabe: Antwort 3 ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
+- Aufgabe: Antwort C ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Vor „kann“ steht genau ein Satzglied. – „Ich“ oder „Erst um fünf“, aber nie zwei auf einmal.
-  - ✗ Am Satzanfang steht immer die Person, die etwas tut. – In Antwort 2 steht „ich“ erst hinter „kann“.
-  - ✗ Die Uhrzeit steht immer ganz am Ende des Satzes. – In Antwort 2 steht „Erst um fünf“ ganz vorn.
+  - ✗ Am Satzanfang steht immer die Person, die etwas tut. – In Antwort B steht „ich“ erst hinter „kann“.
+  - ✗ Die Uhrzeit steht immer ganz am Ende des Satzes. – In Antwort B steht „Erst um fünf“ ganz vorn.
 - Lösung: Vor „kann“ steht genau ein Satzglied.
 - Erklärung: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz. Welches, darfst du wählen.
 - Link: [../?via=tutor#drei-antworten](../?via=tutor#drei-antworten)

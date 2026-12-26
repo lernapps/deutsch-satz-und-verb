@@ -56,15 +56,16 @@ Wort klingt eine Entschuldigung schnell, als hättest du gar keine.
 
 ### Welches Wort für welche Beziehung?
 
-Bei Jan ist das Fieber der **Grund** fürs Fehlen, also eine **Folge** im zweiten Satz: „**Deshalb** komme ich
-nicht.“ „trotzdem“ zeigt dagegen einen **Gegensatz** zur Erwartung. Bevor du ein Wort wählst, frag: Was hat
+Bei Jan ist das Fieber der **Grund** fürs Fehlen, und der zweite Satz nennt die **Folge**: „**Deshalb** komme ich
+nicht.“ „trotzdem“ zeigt dagegen, dass etwas **gegen die Erwartung** passiert. Bevor du ein Wort wählst, frag: Was hat
 der zweite Satz mit dem ersten zu tun?
 
 Welche Beziehung nennt welches Wort?:
 - Beziehung | im Vorfeld eines Hauptsatzes | als Konjunktion
 - Grund | – | weil, denn
 - Folge | deshalb, darum | sodass
-- Gegensatz | trotzdem, dagegen | obwohl, aber
+- Gegensatz | dagegen | aber
+- Einräumung (trotz eines Gegengrunds) | trotzdem | obwohl
 - Zweck (Ziel) | – | damit
 - Zeit | vorher, danach | bevor, während, sobald, seit
 - Zusatz | außerdem | und
@@ -521,7 +522,7 @@ Nr. | Text | Angebote | Lösung | F1
 
 ```
 Nr. | Text | Angebote | Lösung | F1
-1 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · gerade der Opa schläft · der Opa gerade schläft · schläft der Opa gerade | der Opa schläft gerade | gerade der Opa schläft
+1 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · der Opa gerade schlafen · der Opa gerade schläft · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schlafen
 2 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | geht Mia langsam · Mia langsam geht · langsam Mia geht · Mia geht langsam | geht Mia langsam | Mia langsam geht
 3 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft ist heiß · ist heiß die Luft · die Luft heiß ist · ist die Luft heiß | die Luft heiß ist | die Luft ist heiß
 4 | Es ist schon spät. Trotzdem ……. Morgen ist keine Schule. | weiter Tim liest · liest Tim weiter · Tim liest weiter · Tim weiter liest | liest Tim weiter | weiter Tim liest
@@ -531,7 +532,7 @@ Nr. | Text | Angebote | Lösung | F1
 8 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | wir uns unter den Baum setzen · wir setzen uns unter den Baum · setzen wir uns unter den Baum · uns wir setzen unter den Baum | setzen wir uns unter den Baum | wir uns unter den Baum setzen
 9 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | setzen wir uns unter den Baum · uns wir setzen unter den Baum · wir uns unter den Baum setzen · wir setzen uns unter den Baum | setzen wir uns unter den Baum | uns wir setzen unter den Baum
 10 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia langsam geht · langsam Mia geht · Mia geht langsam · geht Mia langsam | geht Mia langsam | Mia langsam geht
-11 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa schläft gerade · gerade der Opa schläft · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schläft
+11 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa schläft gerade · der Opa gerade schlafen · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schläft
 12 | Jonas bleibt im Bett, weil ……. Er trinkt viel Tee. Morgen geht es ihm besser. | er hat Husten · er Husten hat · hat er Husten · hat Husten er | er Husten hat | er hat Husten
 13 | Nico trägt zwei Pullover, weil ……. Draußen liegt Schnee. Die Fenster sind vereist. | sehr er friert · er sehr friert · friert er sehr · er friert sehr | er sehr friert | sehr er friert
 14 | Im Flur ist es dunkel. Darum ……. Jetzt sieht man die Stufen. | Ole das Licht anmacht · macht Ole das Licht an · Ole macht das Licht an · das Licht Ole macht an | macht Ole das Licht an | Ole das Licht anmacht
@@ -548,7 +549,7 @@ Nr. | Text | Angebote | Lösung | F1
 25 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie zwei Körbe mitbringt · bringt sie zwei Körbe mit · zwei Körbe sie bringt mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 26 | Zuerst packt Emma den Koffer. Danach ……. Morgen geht die Reise los. | früh sie geht ins Bett · geht sie früh ins Bett · sie geht früh ins Bett · sie früh ins Bett geht | geht sie früh ins Bett | früh sie geht ins Bett
 27 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia geht langsam · langsam Mia geht · geht Mia langsam · Mia langsam geht | geht Mia langsam | Mia geht langsam
-28 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | schläft der Opa gerade · gerade der Opa schläft · der Opa schläft gerade · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
+28 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | schläft der Opa gerade · der Opa gerade schlafen · der Opa schläft gerade · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
 29 | Wir gehen heute nicht schwimmen, denn ……. Vielleicht klappt es morgen. Dann ist es wärmer. | das Bad geschlossen ist · ist das Bad geschlossen · geschlossen das Bad ist · das Bad ist geschlossen | das Bad ist geschlossen | das Bad geschlossen ist
 30 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft heiß ist · die Luft ist heiß · ist die Luft heiß · ist heiß die Luft | die Luft heiß ist | die Luft ist heiß
 31 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | bringt sie zwei Körbe mit · sie bringt zwei Körbe mit · sie zwei Körbe mitbringt · zwei Körbe sie bringt mit | bringt sie zwei Körbe mit | sie bringt zwei Körbe mit
@@ -558,7 +559,7 @@ Nr. | Text | Angebote | Lösung | F1
 35 | Wir gehen heute nicht schwimmen, denn ……. Vielleicht klappt es morgen. Dann ist es wärmer. | ist das Bad geschlossen · das Bad geschlossen ist · das Bad ist geschlossen · geschlossen das Bad ist | das Bad ist geschlossen | ist das Bad geschlossen
 36 | Es ist schon spät. Trotzdem ……. Morgen ist keine Schule. | Tim liest weiter · Tim weiter liest · liest Tim weiter · weiter Tim liest | liest Tim weiter | Tim liest weiter
 37 | Jonas bleibt im Bett, weil ……. Er trinkt viel Tee. Morgen geht es ihm besser. | hat er Husten · hat Husten er · er Husten hat · er hat Husten | er Husten hat | hat er Husten
-38 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · schläft der Opa gerade · gerade der Opa schläft · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
+38 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · schläft der Opa gerade · der Opa gerade schlafen · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
 39 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | langsam Mia geht · Mia langsam geht · geht Mia langsam · Mia geht langsam | geht Mia langsam | langsam Mia geht
 40 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie zwei Körbe mitbringt · zwei Körbe sie bringt mit · bringt sie zwei Körbe mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 41 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie bringt zwei Körbe mit · zwei Körbe sie bringt mit · sie zwei Körbe mitbringt · bringt sie zwei Körbe mit | bringt sie zwei Körbe mit | sie bringt zwei Körbe mit
@@ -568,7 +569,7 @@ Nr. | Text | Angebote | Lösung | F1
 45 | Nico trägt zwei Pullover, weil ……. Draußen liegt Schnee. Die Fenster sind vereist. | sehr er friert · er sehr friert · er friert sehr · friert er sehr | er sehr friert | sehr er friert
 46 | Zuerst packt Emma den Koffer. Danach ……. Morgen geht die Reise los. | sie früh ins Bett geht · geht sie früh ins Bett · früh sie geht ins Bett · sie geht früh ins Bett | geht sie früh ins Bett | sie früh ins Bett geht
 47 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft ist heiß · ist die Luft heiß · die Luft heiß ist · ist heiß die Luft | die Luft heiß ist | die Luft ist heiß
-48 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · gerade der Opa schläft · schläft der Opa gerade · der Opa schläft gerade | der Opa schläft gerade | der Opa gerade schläft
+48 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa gerade schlafen · schläft der Opa gerade · der Opa schläft gerade | der Opa schläft gerade | der Opa gerade schläft
 49 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | wir setzen uns unter den Baum · uns wir setzen unter den Baum · wir uns unter den Baum setzen · setzen wir uns unter den Baum | setzen wir uns unter den Baum | wir setzen uns unter den Baum
 50 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | bringt sie zwei Körbe mit · sie zwei Körbe mitbringt · zwei Körbe sie bringt mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 51 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia geht langsam · Mia langsam geht · langsam Mia geht · geht Mia langsam | geht Mia langsam | Mia geht langsam

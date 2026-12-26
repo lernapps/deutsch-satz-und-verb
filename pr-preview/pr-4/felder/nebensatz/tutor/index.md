@@ -71,7 +71,7 @@ Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfel
 bleibt Tom zu Hause“) oder im Nachfeld („Tom bleibt zu Hause, **weil es regnet**“). Steht er im Vorfeld, ist
 dieses voll, und das gebeugte Verb des Hauptsatzes folgt sofort.
 
-**Merke: Im Nebensatz mit Konjunktion steht das gebeugte Verb am Ende, und der ganze Nebensatz zählt im
+**Merke: Im Nebensatz mit „weil“, „wenn“ oder einer anderen unterordnenden Konjunktion steht das gebeugte Verb am Ende, und der ganze Nebensatz zählt im
 Hauptsatz als eine Karte.**
 
 ### Nebensätze legen und prüfen
@@ -439,13 +439,13 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ### Aufgabe nachricht-trainer
 
-- Aufgabe: Ida schickt ihrem Trainer diese Nachricht (ausgedacht): „Hallo Herr Wolf, ich komme am Freitag später, weil ich habe noch einen Zahnarzttermin. Heute ich bringe die Leibchen mit.“ Herr Wolf hatte gefragt: „Bringst du die Leibchen **heute** oder **am Freitag** mit?“ Schreib die Nachricht so um, dass sie richtig gebaut ist und seine Antwort gleich am Anfang ihres Satzes steht. Erkläre mit dem Feldermodell zu jeder Änderung, warum sie nötig ist.
+- Aufgabe: Ida schickt ihrem Trainer diese Nachricht (ausgedacht): „Hallo Herr Wolf, ich komme am Freitag später, weil ich habe noch einen Zahnarzttermin. Heute ich bringe die Leibchen mit.“ Herr Wolf hatte gefragt: „Bringst du die Leibchen **heute** oder **am Freitag** mit?“ Schreib die Nachricht so um, dass sie richtig gebaut ist und der Satz, mit dem Ida antwortet, gleich mit der erfragten Angabe beginnt. Erkläre mit dem Feldermodell zu jeder Änderung, warum sie nötig ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Im „weil“-Satz steht „habe“ ganz am Ende: „weil“ besetzt die linke Klammer, deshalb rückt das gebeugte Verb in die rechte. Quelle: [/felder/nebensatz/#erklaerung](../../../felder/nebensatz/#erklaerung)
   - P2 (Inhalt) „Heute ich bringe“ geht nicht, weil „Heute“ und „ich“ zwei Karten sind und ins Vorfeld nur eine passt. Quelle: [/felder/vorfeld-mittelfeld/#erklaerung](../../../felder/vorfeld-mittelfeld/#erklaerung)
   - P3 (Inhalt) „Heute“ steht im Vorfeld, weil es die Antwort auf die Frage ist. „ich“ rückt ins Mittelfeld. Quelle: [/felder/vorfeld-mittelfeld/#erklaerung](../../../felder/vorfeld-mittelfeld/#erklaerung)
   - P4 (Inhalt) „bringe … mit“ bleibt eine Klammer: „bringe“ links, „mit“ am Ende. Quelle: [/felder/klammer/#erklaerung](../../../felder/klammer/#erklaerung)
-- Musterantwort: „Hallo Herr Wolf, heute bringe ich die Leibchen mit. Am Freitag komme ich später, weil ich noch einen Zahnarzttermin habe.“ Im ersten Satz steht „Heute“ allein im Vorfeld, weil danach gefragt wurde. „ich“ steht im Mittelfeld, „bringe“ und „mit“ bilden die Klammer. Im „weil“-Satz steht „habe“ in der rechten Klammer.
+- Musterantwort: „Hallo Herr Wolf, heute bringe ich die Leibchen mit. Am Freitag komme ich später, weil ich noch einen Zahnarzttermin habe.“ „Heute ich bringe“ war falsch, weil ins Vorfeld nur eine Karte passt. Jetzt steht „Heute“ allein dort, weil danach gefragt wurde. „ich“ steht im Mittelfeld, „bringe“ und „mit“ bilden die Klammer. Im „weil“-Satz steht „habe“ in der rechten Klammer, weil „weil“ die linke besetzt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachricht-trainer](../?via=tutor#nachricht-trainer)

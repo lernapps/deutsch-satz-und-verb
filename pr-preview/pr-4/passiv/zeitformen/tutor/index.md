@@ -58,7 +58,7 @@ zum Beispiel ab, ob du jetzt losfahren kannst, um etwas abzuholen.
 
 ### Nur „werden“ ändert sich
 
-In beiden Nachrichten steht „repariert“. Die Zeit zeigt die Form von „werden“. Im Präsens und Präteritum
+In beiden Nachrichten steht „repariert“. Die Zeit zeigt das gebeugte Verb: „wird“, „wurde“, „ist“ oder „war“. Im Präsens und Präteritum
 steht sie allein links („wird“, „wurde“). Im Perfekt und Plusquamperfekt steht links „ist“ oder „war“ und
 ganz rechts „**worden**“.
 
@@ -72,7 +72,7 @@ Der Salat wird gewaschen, in vier Zeiten:
 „geworden“ gehört dagegen zum Verb „werden“, wenn es allein steht: „Mia ist Ärztin **geworden**“. Dort gibt
 es kein zweites Partizip, also auch kein Passiv.
 
-**Merke: Die Zeit steckt in „werden“, und im Passiv heißt es „worden“, nie „geworden“.**
+**Merke: Die Zeit zeigt das gebeugte Verb links, und im Passiv heißt es „worden“, nie „geworden“.**
 
 ### Zeiten erkennen und bilden
 
@@ -103,7 +103,7 @@ Jetzt gemischt: Die vier Zeiten kommen durcheinander, mal ist das neue Subjekt E
   - ✓ Bei der zweiten, denn sie meldet eine fertige Arbeit. – „ist … worden“ ist Perfekt: Die Reparatur ist vorbei.
   - ✗ Bei beiden, denn in beiden steht das Partizip „repariert“. – Das Partizip ist gleich. Schau, was sich sonst noch ändert.
 - Lösung: Bei der zweiten, denn sie meldet eine fertige Arbeit.
-- Erklärung: Das Partizip „repariert“ bleibt. Nur „werden“ verrät die Zeit.
+- Erklärung: Das Partizip „repariert“ bleibt. Die Zeit verrät das gebeugte Verb davor.
 - Link: [../?via=tutor#werkstatt](../?via=tutor#werkstatt)
 
 ### Aufgabe saal-deuten

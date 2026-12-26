@@ -82,7 +82,7 @@ Karte im Vorfeld, und das gebeugte Verb folgt sofort: „Um fit zu bleiben, **jo
 Infinitiv bildet eine Gruppe: In „Lina will ihren Opa **anrufen**“ gehört er mit „will“ zum Prädikat, ebenso
 in „Er scheint **zu schlafen**“. Und „um“ allein macht keine Gruppe: „Der Zug fährt um acht Uhr.“
 
-**Merke: Vor dem Kürzen fragst du „Wer tut es?“. Sind es zwei verschiedene, bleibt der Nebensatz.**
+**Merke: Vor dem Kürzen fragst du „Wer tut es?“. Sind es zwei verschiedene, bleibt der Nebensatz, außer der Hauptsatz nennt die Person wie bei „bitten“ oder „raten“.**
 
 ### Erkennen, umbauen, begründen
 
