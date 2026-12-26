@@ -306,6 +306,20 @@ blocks:
                 - 8
                 - 4
               seed: 1
+      - type: single-choice
+        id: grenzfall-sofa
+        text: "„Der Hund beobachtet die Katze, auf dem Sofa liegend.“ Warum solltest du den Satz umschreiben?"
+        options:
+          - text: "Eine Gruppe ohne gebeugtes Verb darf nicht am Satzende stehen."
+            correct: false
+            info: "Partizipgruppen dürfen hinten stehen."
+          - text: "Das Partizip I „liegend“ passt nur zu etwas, das sich bewegt."
+            correct: false
+            info: "Auch wer schläft, kann „schlafend“ sein."
+          - text: "Beim Lesen bleibt unsicher, ob der Hund oder die Katze liegt."
+            correct: true
+            info: "Nach der Regel meist der Hund, gemeint sein kann aber die Katze."
+        explanation: "Eine Gruppe ohne eigenes Subjekt ist nur klar, wenn man nicht raten muss, zu wem sie gehört."
       - type: open-task
         id: zeitungsentwurf
         task: >-

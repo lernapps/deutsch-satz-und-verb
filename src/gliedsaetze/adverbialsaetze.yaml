@@ -85,6 +85,7 @@ blocks:
           Zeit nennen („**Während** du schläfst, schneit es“) oder zwei Dinge vergleichen („**Während** ich Tee mag,
 
           trinkt mein Vater Kaffee“). Und „da“ meint als Konjunktion keinen Ort, sondern einen Grund.
+          Fehlt das Einleitungswort ganz, verrät dir die Lage, welche Frage passt.
 
 
           **Merke: Frag mit dem Hauptsatz nach dem Nebensatz, dann erst benenn die Bedeutung.**
@@ -183,7 +184,7 @@ blocks:
           art: bedeutung
           saetze:
             data: gliedsaetze-einordnen
-          frage: Was sagt der markierte Nebensatz?
+          frage: Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen?
           kategorien:
             - Zeit (temporal)
             - Grund (kausal)
@@ -275,7 +276,7 @@ blocks:
           art: bedeutung-schwer
           saetze:
             data: gliedsaetze-einordnen
-          frage: Was sagt der markierte Nebensatz?
+          frage: Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen?
           kategorien:
             - Zeit (temporal)
             - Grund (kausal)

@@ -382,3 +382,17 @@ blocks:
                 - 7
                 - 10
               seed: 2
+      - type: single-choice
+        id: grenzfall-bitten
+        text: "„Ben bittet Mia, leise zu sein.“ Wer soll leise sein, und warum?"
+        options:
+          - text: "Ben, denn eine Infinitivgruppe gehört immer zum Subjekt."
+            correct: false
+            info: "„Meist“ ist nicht „immer“: Um wessen Verhalten geht eine Bitte?"
+          - text: "Mia, denn bei „bitten“ sagt das Objekt, wer etwas tun soll."
+            correct: true
+            info: "Wer gebeten wird, soll handeln."
+          - text: "Beide, denn die Gruppe nennt selbst keine Person."
+            correct: false
+            info: "Gerade weil sie keine nennt, holt man sie aus dem Hauptsatz."
+        explanation: "Meist sagt das Subjekt, wer etwas tut. Bei Verben wie „bitten“ ist es das Objekt."

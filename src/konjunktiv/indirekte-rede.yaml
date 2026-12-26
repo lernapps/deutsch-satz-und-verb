@@ -243,3 +243,20 @@ blocks:
                 ergebnis: er gebe
                 schluss: gleich
               seed: 5
+      - type: single-choice
+        id: grenzfall-koennen
+        text: "Nora sagt: „Ich kann nicht kommen.“ Welche Wiedergabe ist richtig gebildet und behauptet nichts selbst?"
+        options:
+          - text: "Nora sagt, sie könne nicht kommen."
+            correct: true
+            info: "Konjunktiv I von „können“, und „ich“ wird „sie“."
+          - text: "Nora sagt, sie kann nicht kommen."
+            correct: false
+            info: "Sieht man am Verb, dass du nur weitergibst?"
+          - text: "Nora sagt, sie könnte nicht kommen."
+            correct: false
+            info: "Ist der Konjunktiv I hier eindeutig? Dann braucht es keine andere Form."
+          - text: "Nora sagt, ich könne nicht kommen."
+            correct: false
+            info: "Wer ist „ich“, wenn du den Satz sagst?"
+        explanation: "Ist die Form des Konjunktiv I eindeutig, nimmst du sie, und du passt das Pronomen an."

@@ -207,6 +207,20 @@ blocks:
                 - 5
                 - 4
               seed: 3
+      - type: single-choice
+        id: grenzfall-spielen
+        text: "Die Nachbarn sagen: „Wir spielen morgen hier.“ Eine Woche später berichtest du anderswo. Welche Verbform passt?"
+        options:
+          - text: "„sie spielen“, denn das ist bei „sie“ schon der Konjunktiv I."
+            correct: false
+            info: "Kann man daran sehen, dass du nur weitergibst?"
+          - text: "„sie spielten“, denn der Konjunktiv II reicht hier schon aus."
+            correct: false
+            info: "Woran unterscheidet man diese Form von der Vergangenheit?"
+          - text: "„sie würden spielen“, denn die beiden anderen Formen täuschen."
+            correct: true
+            info: "„spielen“ klingt wie der Indikativ, „spielten“ wie die Vergangenheit."
+        explanation: "Prüf der Reihe nach: Konjunktiv I, dann Konjunktiv II, dann „würde“."
       - type: open-task
         id: bericht-kletterwand
         task: >-

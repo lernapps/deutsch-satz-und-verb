@@ -224,3 +224,20 @@ blocks:
                 - 2
                 - 3
               seed: 5
+      - type: single-choice
+        id: grenzfall-vergangen
+        text: "Welcher Satz mit „wärst“ denkt sich eine Bedingung für etwas, das schon vorbei ist?"
+        options:
+          - text: "Wärst du doch endlich da!"
+            correct: false
+            info: "Was zeigt „doch“ zusammen mit dem Ausruf?"
+          - text: "Wenn du da gewesen wärst, hätte ich dich gesehen."
+            correct: true
+            info: "„gewesen wärst“ blickt zurück."
+          - text: "Wärst du bitte so nett, mir die Tür aufzuhalten?"
+            correct: false
+            info: "Hier soll jetzt jemand etwas tun."
+          - text: "Wenn du jetzt da wärst, würde ich mich freuen."
+            correct: false
+            info: "Gedacht ja, aber wann gilt „jetzt“?"
+        explanation: "Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II."

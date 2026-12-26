@@ -211,3 +211,17 @@ blocks:
                 - 0
                 - 1
               seed: 1
+      - type: single-choice
+        id: grenzfall-vor
+        text: "„Der Trainer stellt die Mannschaft am Freitag vor dem Spiel auf.“ Was steht in der rechten Klammer?"
+        options:
+          - text: "„vor … auf“, denn beide Wörter stehen ohne Verb da und gehören zu „stellt“."
+            correct: false
+            info: "Lies „vor dem Spiel“ zusammen: Was sagen diese drei Wörter?"
+          - text: "Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht."
+            correct: true
+            info: "Das Verb heißt „aufstellen“."
+          - text: "Nichts, denn im Aussagesatz steht das ganze Verb an zweiter Stelle."
+            correct: false
+            info: "Streich alles außer den Verbteilen und lies, ob „stellt“ allein hier reicht."
+        explanation: "Nicht jedes kleine Wort am Ende einer Gruppe ist ein Verbteil. Entscheidend ist, zu welchem Verb es gehört."

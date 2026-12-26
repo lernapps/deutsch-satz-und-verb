@@ -290,3 +290,17 @@ blocks:
             correct: true
             info: Alle vier Wörter wandern zusammen. Sie sind eine Karte.
         explanation: Vor der linken Klammer steht genau eine Karte. Sie kann aus vielen Wörtern bestehen.
+      - type: single-choice
+        id: grenzfall-vorfeld
+        text: "Welcher Satz hat zu viel im Vorfeld?"
+        options:
+          - text: "Nach dem Essen Tom spült das Geschirr."
+            correct: true
+            info: "„Nach dem Essen“ und „Tom“ sind zwei Karten."
+          - text: "Der kleine Hund von nebenan bellt laut."
+            correct: false
+            info: "Lässt sich „von nebenan“ allein nach vorn stellen und der Rest bleibt, wo er ist? Es ist eine Karte."
+          - text: "Am Morgen nach dem großen Fest schlafen alle lang."
+            correct: false
+            info: "Frag „Wann?“: Die ganze lange Gruppe antwortet."
+        explanation: "Nicht die Länge zählt, sondern ob es eine Karte ist. Die Umstellprobe zeigt es."

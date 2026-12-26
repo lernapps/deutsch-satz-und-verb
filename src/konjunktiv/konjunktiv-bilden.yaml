@@ -184,3 +184,17 @@ blocks:
                 ergebnis: er lachte
                 schluss: eindeutig
               seed: 3
+      - type: single-choice
+        id: grenzfall-wollen
+        text: "„Wenn er wirklich wollte, käme er.“ Warum hat „käme“ einen Umlaut, „wollte“ aber nicht?"
+        options:
+          - text: "„wollte“ ist hier kein Konjunktiv, denn nach „wenn“ steht der Indikativ."
+            correct: false
+            info: "Der Satz denkt sich etwas nur aus. Gilt das nicht für beide Teile?"
+          - text: "„wollen“ bekommt keinen Umlaut, die Form gleicht dem Präteritum."
+            correct: true
+            info: "Wie bei „sollen“."
+          - text: "Der Satz hat einen Fehler, es muss wie bei „könnte“ „wöllte“ heißen."
+            correct: false
+            info: "Nicht jedes Modalverb bekommt einen Umlaut."
+        explanation: "Gleiche Form heißt nicht gleiche Zeit: Hier zeigt der Zusammenhang, dass es nur gedacht ist."

@@ -62,6 +62,10 @@ Die Übungen je Seite stehen mit ihren ids in den Seitendateien `src/<kapitel>/<
   `zusammenhang/klarer-bezug#misch-text`, `passiv/gebrauch#alles-gemischt`, `konjunktiv/rede-anpassen#alles-gemischt-k6`.
 - Einfachauswahl: die richtige Option nicht allein die längste, ihre Stelle wechselt (`Antworten.test.ts`).
 
+- Die letzte geschlossene Übung jeder Seite ist die schwerste: ein Grenzfall oder eine Begründung.
+- Einordnen zu Bedeutung (außer der ersten, leichten Runde) und Modalverben: Das Einleitungswort oder Modalverb fehlt (`___`), der Zusammenhang im Satz davor entscheidet eindeutig.
+- Ein Konjunktiv II steht erst ab der Seite, die ihn einführt (`konjunktiv/konjunktiv-bilden`).
+
 ## Terminology
 
 „du“, Einfache Sprache, Fachwörter beim ersten Auftreten erklärt. KMK-Begriffe: Nomen (nicht Substantiv), Verb,

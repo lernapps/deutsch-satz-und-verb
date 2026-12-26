@@ -211,6 +211,20 @@ blocks:
             - answer:
                 - 2
               seed: 1
+      - type: single-choice
+        id: grenzfall-fall
+        text: "„Was du vorschlägst, gefällt mir.“ und „Was du vorschlägst, mache ich.“ Welches Paar ersetzt beide Gliedsätze richtig?"
+        options:
+          - text: "„Dein Vorschlag gefällt mir.“ und „Dein Vorschlag setze ich um.“"
+            correct: false
+            info: "Frag im zweiten Satz „Wen oder was setze ich um?“."
+          - text: "„Deinen Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“"
+            correct: false
+            info: "Frag im ersten Satz „Wer oder was gefällt mir?“."
+          - text: "„Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“"
+            correct: true
+            info: "Oben Subjekt, unten Akkusativobjekt."
+        explanation: "Derselbe Gliedsatz kann verschiedene Rollen haben. Das Satzglied zeigt die Rolle am Fall."
       - type: open-task
         id: aushang-fuer-lea
         task: >-

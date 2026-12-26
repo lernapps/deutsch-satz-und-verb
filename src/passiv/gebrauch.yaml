@@ -185,6 +185,20 @@ blocks:
                 - 1
                 - 4
               seed: 3
+      - type: single-choice
+        id: grenzfall-von
+        text: "„Das Tor ist von Emma geschossen worden.“ Jemand meint: „Ein Passivsatz verschweigt immer, wer es war.“ Stimmt das hier?"
+        options:
+          - text: "Nein, „von Emma“ nennt die Person, das geht auch im Passiv."
+            correct: true
+            info: "Die Frage „Von wem?“ bekommt eine Antwort."
+          - text: "Ja, denn im Passiv steht die handelnde Person nie dabei."
+            correct: false
+            info: "Lies den Satz noch einmal: Wer hat geschossen?"
+          - text: "Ja, denn „von Emma“ sagt nur, wem das Tor gehört."
+            correct: false
+            info: "Gehört ein geschossenes Tor zu der Frage „Wem?“ oder „Von wem?“"
+        explanation: "Passiv kann die handelnde Person weglassen, muss aber nicht."
       - type: open-task
         id: brief-hausmeister
         task: >-

@@ -253,6 +253,20 @@ blocks:
                 - 3
                 - 4
               seed: 1
+      - type: single-choice
+        id: grenzfall-nachsatz
+        text: "„Wenn du willst, ich komme mit.“ Warum ist der Satz falsch gebaut?"
+        options:
+          - text: "Im Teil mit „wenn“ müsste „willst“ an der zweiten Stelle stehen."
+            correct: false
+            info: "Welches Wort sitzt dort schon in der linken Klammer?"
+          - text: "Nach dem Komma darf kein neues Subjekt wie „ich“ mehr kommen."
+            correct: false
+            info: "„Weil er friert, hole ich Tee“ hat nach dem Komma auch eins."
+          - text: "Der wenn-Teil füllt das Vorfeld, also muss gleich „komme“ folgen."
+            correct: true
+            info: "„Wenn du willst, komme ich mit.“"
+        explanation: "Der ganze Nebensatz ist eine Karte. Vor dem gebeugten Verb ist danach kein Platz mehr."
       - type: open-task
         id: nachricht-trainer
         task: >-

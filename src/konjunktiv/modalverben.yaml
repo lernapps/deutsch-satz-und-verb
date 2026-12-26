@@ -145,7 +145,7 @@ blocks:
         props:
           art: bedeutung
           runde: 4
-          frage: Was drückt das markierte Wort aus?
+          frage: Das Modalverb fehlt. Was muss es hier ausdrücken?
           kategorien:
             - Fähigkeit
             - Erlaubnis
@@ -169,7 +169,7 @@ blocks:
         props:
           art: sicher
           runde: 2
-          frage: Wie sicher ist sich der Sprecher?
+          frage: Das Modalverb fehlt. Wie sicher ist die Person, die spricht?
           kategorien:
             - Ich bin fast sicher
             - Ich halte es für möglich
@@ -187,15 +187,15 @@ blocks:
               seed: 2
       - type: matching
         id: sicher-zuordnen
-        text: Vier Sätze über einen Spielplatz. Wie sicher ist die Person, die das schreibt? Ordne zu.
+        text: Vier Sätze über einen Spielplatz, in dreien fehlt das Modalverb. Wie sicher ist die Person, die das schreibt? Ordne zu.
         pairs:
-          - left: Er soll im Mai öffnen.
+          - left: So steht es auf einem Plakat, mehr weiß ich nicht. Er ___ im Mai öffnen.
             right: nur gehört
-          - left: Er muss schon offen sein, ich höre Kinder.
+          - left: Von dort rufen viele Kinder, und die Schaukel quietscht. Er ___ schon offen sein.
             right: fast sicher (Anzeichen)
-          - left: Er kann schon offen sein.
+          - left: Vielleicht ja, vielleicht nein. Er ___ schon offen sein.
             right: nur möglich
-          - left: Er ist seit gestern offen.
+          - left: Ich habe selbst dort geschaukelt. Er ist offen.
             right: Tatsache
         explanation:
           Ein Modalverb kann zeigen, wie sehr jemand für eine Aussage einsteht. Ohne Modalverb klingt der Satz

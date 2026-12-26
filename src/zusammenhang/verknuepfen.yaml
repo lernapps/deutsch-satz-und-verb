@@ -308,3 +308,17 @@ blocks:
                 - 6
                 - 5
               seed: 1
+      - type: single-choice
+        id: grenzfall-richtung
+        text: "Aus „Der Boden ist nass, denn es hat geregnet.“ macht jemand „Der Boden ist nass, deshalb hat es geregnet.“ Was ist passiert?"
+        options:
+          - text: "Nichts, denn beide Wörter nennen den Grund und sind tauschbar."
+            correct: false
+            info: "Sag beide Sätze als Antwort auf „Warum?“."
+          - text: "Grund und Folge sind vertauscht, der Satz sagt nun Unsinn."
+            correct: true
+            info: "Nach „deshalb“ steht die Folge, nach „denn“ der Grund."
+          - text: "Nur der Satzbau stimmt nicht, weil das Verb ans Ende müsste."
+            correct: false
+            info: "Steht nach „deshalb“ ein Nebensatz?"
+        explanation: "Ein Verknüpfungswort legt die Richtung fest. Wer es tauscht, muss die Sätze tauschen."

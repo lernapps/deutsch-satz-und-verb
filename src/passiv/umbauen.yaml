@@ -206,3 +206,17 @@ blocks:
                 - 0
                 - 2
               seed: 1
+      - type: single-choice
+        id: grenzfall-dativ
+        text: "„Die Trainerin gibt dem Torwart den Ball.“ Welcher Passivsatz ist richtig?"
+        options:
+          - text: "Der Torwart wird von der Trainerin den Ball gegeben."
+            correct: false
+            info: "Welches Wort war im Aktiv mit „Wen oder was?“ erfragt? Nur das wird Subjekt."
+          - text: "Den Ball wird dem Torwart von der Trainerin gegeben."
+            correct: false
+            info: "In welchem Fall steht das neue Subjekt?"
+          - text: "Dem Torwart wird von der Trainerin der Ball gegeben."
+            correct: true
+            info: "„der Ball“ ist das neue Subjekt, „dem Torwart“ bleibt."
+        explanation: "Nur das Akkusativobjekt wird zum Subjekt. Das Dativobjekt behält seinen Fall, auch vorn im Satz."

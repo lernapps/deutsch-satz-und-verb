@@ -79,7 +79,7 @@ blocks:
           - text: „er“ steht nur für Sachen, für Personen nimmt man den Namen.
             correct: false
             info: „er“ kann für Personen stehen, etwa in „Ole kommt. Er lacht.“
-          - text: „er“ könnte auch Tim meinen, dann lachte der Erzähler selbst.
+          - text: „er“ kann auch Tim meinen, dann lacht der Erzähler selbst.
             correct: true
             info: Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu.
           - text: „er“ darf nach einem Punkt nicht auf den Satz davor zeigen.
@@ -273,6 +273,20 @@ blocks:
                 - während
                 - Trotzdem
               seed: 1
+      - type: single-choice
+        id: grenzfall-dessen
+        text: "„Jan leiht Max sein Rad, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?"
+        options:
+          - text: "Der Bus von Jan, denn Jan ist das Subjekt des Satzes."
+            correct: false
+            info: "Für das Subjekt stünde „sein“. Warum steht hier ein anderes Wort?"
+          - text: "Das bleibt genauso offen wie bei „sein Bus“."
+            correct: false
+            info: "„dessen“ ist gerade dafür da, eine Wahl zu treffen."
+          - text: "Der Bus von Max, der zuletzt genannten Person."
+            correct: true
+            info: "„dessen“ zeigt nicht auf das Subjekt."
+        explanation: "„sein“ kann hier beide meinen, „dessen“ meint die zuletzt genannte Person."
       - type: open-task
         id: nachricht-opa
         task: >-

@@ -261,3 +261,17 @@ blocks:
                 - 0
                 - 3
               seed: 1
+      - type: single-choice
+        id: grenzfall-koch
+        text: "„Mein Cousin ist Koch geworden.“ Welche Aussage stimmt?"
+        options:
+          - text: "Es ist Passiv im Perfekt, denn „ist“ und „geworden“ stehen da."
+            correct: false
+            info: "Welches Partizip nennt hier, was mit ihm getan wird?"
+          - text: "Es ist kein Passiv, denn „geworden“ ist hier das einzige Partizip."
+            correct: true
+            info: "Es gehört zum Verb „werden“ allein."
+          - text: "Es ist Passiv im Präsens, denn „ist“ steht in der Gegenwart."
+            correct: false
+            info: "Passiv im Präsens bildet man mit „wird“ und einem Partizip."
+        explanation: "Passiv braucht „werden“ und das Partizip eines zweiten Verbs."
