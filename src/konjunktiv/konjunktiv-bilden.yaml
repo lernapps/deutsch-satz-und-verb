@@ -186,7 +186,7 @@ blocks:
               seed: 3
       - type: single-choice
         id: grenzfall-wollen
-        text: "„Wenn er wirklich wollte, käme er.“ Warum hat „käme“ einen Umlaut, „wollte“ aber nicht?"
+        text: "„Wenn er wirklich wollte, käme er.“ Warum hat „wollte“ hier keinen Umlaut, obwohl es Konjunktiv II ist?"
         options:
           - text: "„wollte“ ist hier kein Konjunktiv, denn nach „wenn“ steht der Indikativ."
             correct: false

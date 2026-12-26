@@ -275,7 +275,7 @@ blocks:
               seed: 1
       - type: single-choice
         id: grenzfall-dessen
-        text: "„Jan leiht Max sein Rad, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?"
+        text: "„Jan besucht Max, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?"
         options:
           - text: "Der Bus von Jan, denn Jan ist das Subjekt des Satzes."
             correct: false

@@ -253,9 +253,6 @@ blocks:
           - text: "Nora sagt, sie kann nicht kommen."
             correct: false
             info: "Sieht man am Verb, dass du nur weitergibst?"
-          - text: "Nora sagt, sie könnte nicht kommen."
-            correct: false
-            info: "Ist der Konjunktiv I hier eindeutig? Dann braucht es keine andere Form."
           - text: "Nora sagt, ich könne nicht kommen."
             correct: false
             info: "Wer ist „ich“, wenn du den Satz sagst?"

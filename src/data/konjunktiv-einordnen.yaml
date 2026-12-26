@@ -107,7 +107,7 @@
 - {
     id: m13,
     art: bedeutung,
-    satz: "Lust hatte ich keine, aber Mama hat mir Geld in die Hand gedrückt und „Brot!“ gerufen. Ich ___ welches mitbringen.",
+    satz: "Ich selbst brauche kein Brot, und nichts zwingt mich. Aber Mama möchte welches: Ich ___ eins mitbringen.",
     stelle: "___",
     loesung: "Auftrag von jemand anderem",
     hinweis: "Setz ein Modalverb ein, das zur Lage passt: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person oder will jemand es selbst?",
@@ -123,7 +123,7 @@
 - {
     id: m15,
     art: bedeutung,
-    satz: "Der Arzt hat Lina einen Rat mitgegeben: Sie ___ mehr trinken.",
+    satz: "Lina hat gar keinen Durst, aber ihre Trainerin besteht darauf: Lina ___ mehr trinken.",
     stelle: "___",
     loesung: "Auftrag von jemand anderem",
     hinweis: "Setz ein Modalverb ein, das zur Lage passt: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person oder will jemand es selbst?",
@@ -131,7 +131,7 @@
 - {
     id: m16,
     art: bedeutung,
-    satz: "Herr Groß hat es in der Stunde angesagt: Wir ___ morgen die Hefte abgeben.",
+    satz: "Von uns aus hätten wir die Hefte behalten, aber Herr Groß hat darum gebeten: Wir ___ sie morgen abgeben.",
     stelle: "___",
     loesung: "Auftrag von jemand anderem",
     hinweis: "Setz ein Modalverb ein, das zur Lage passt: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person oder will jemand es selbst?",
@@ -315,7 +315,7 @@
 - {
     id: s3,
     art: sicher,
-    satz: "Tom ist vor drei Stunden losgefahren, und der Weg dauert genau drei Stunden: Er ___ jetzt fast da sein.",
+    satz: "Tom ist vor drei Stunden losgefahren, und der Weg dauert nur eine Stunde: Er ___ längst angekommen sein.",
     stelle: "___",
     loesung: "Ich bin fast sicher",
     hinweis: "Woher weiß die Person das: Sieht sie deutliche Anzeichen, ist beides denkbar, oder gibt sie nur weiter, was andere sagen?",
