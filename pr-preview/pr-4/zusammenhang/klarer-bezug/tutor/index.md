@@ -649,7 +649,7 @@ Nr. | Text | Angebote | Lösung | F1
 
 ### Aufgabe grenzfall-dessen
 
-- Aufgabe: „Jan leiht Max sein Rad, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?
+- Aufgabe: „Jan besucht Max, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Bus von Jan, denn Jan ist das Subjekt des Satzes. – Für das Subjekt stünde „sein“. Warum steht hier ein anderes Wort?

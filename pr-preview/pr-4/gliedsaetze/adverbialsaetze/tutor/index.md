@@ -211,7 +211,7 @@ Nr. | Auftrag | Teile | Lösung | F1
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
 1 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Pflanze soll groß werden. ___ sie wachsen kann, gießt Jonas sie jeden Tag. | ___ sie wachsen kann | Zweck (final) | Zeit (temporal)
-2 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Um vier ist der Unterricht aus. ___ es läutet, packen wir ein. | ___ es läutet | Zeit (temporal) | Grund (kausal)
+2 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Jeden Tag läutet es pünktlich um vier. ___ es läutet, packen wir ein. | ___ es läutet | Zeit (temporal) | Grund (kausal)
 3 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Draußen stürmt es heftig. Opa geht spazieren, ___ der Wind ihn fast umweht. | ___ der Wind ihn fast umweht | Einräumung (konzessiv) | Zeit (temporal)
 4 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Sofias Rad hat einen Platten. Sie geht zu Fuß, ___ sie nicht fahren kann. | ___ sie nicht fahren kann | Grund (kausal) | Zeit (temporal)
 5 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Mia ist erst acht. ___ sie so jung ist, schlägt sie ihren Onkel im Schach. | ___ sie so jung ist | Einräumung (konzessiv) | Zeit (temporal)
@@ -332,16 +332,16 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 5 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Ob es am Samstag regnet, weiß keiner. Wir zelten, ___ es trocken bleibt. | ___ es trocken bleibt | Bedingung (konditional) | Zeit (temporal)
 6 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Jonas hat die ganze Nacht nicht geschlafen. Er gähnt im Bus, ___ er so müde ist. | ___ er so müde ist | Grund (kausal) | Zeit (temporal)
 7 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Noch hat niemand entschieden, was es zu essen gibt. ___ du Lust hast, kochen wir Nudeln. | ___ du Lust hast | Bedingung (konditional) | Zeit (temporal)
-8 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Spinat spaltet die Familie. Jonas mag ihn, ___ seine Schwester ihn hasst. | ___ seine Schwester ihn hasst | Gegensatz (adversativ) | Zeit (temporal)
+8 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Zwillinge sind ganz verschieden: Jonas ist morgens hellwach, ___ seine Schwester kaum die Augen aufbekommt. | ___ seine Schwester kaum die Augen aufbekommt | Gegensatz (adversativ) | Zeit (temporal)
 9 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Omas Nickerchen dauert eine Stunde, unser Puzzle auch. ___ Oma schläft, legen wir Teil um Teil. | ___ Oma schläft | Zeit (temporal) | Grund (kausal)
 10 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Tom hat die Jacke vergessen, draußen sind es drei Grad. Er zittert, ___ er nur ein Hemd trägt. | ___ er nur ein Hemd trägt | Grund (kausal) | Zeit (temporal)
 11 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Der Bus fällt manchmal aus. ___ er heute fährt, sind wir pünktlich. | ___ er heute fährt | Bedingung (konditional) | Zeit (temporal)
-12 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Katze soll endlich etwas fressen. Er stellt den Napf hin, ___ sie ihn findet. | ___ sie ihn findet | Zweck (final) | Zeit (temporal)
+12 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Katze soll endlich etwas fressen. Tom stellt den Napf hin, ___ sie ihn findet. | ___ sie ihn findet | Zweck (final) | Zeit (temporal)
 13 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Im Zimmer ist es stickig. Öffne das Fenster, ___ frische Luft hereinkommt. | ___ frische Luft hereinkommt | Zweck (final) | Zeit (temporal)
 14 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Beim Essen sind sie sich nie einig. ___ Nils Nudeln liebt, mag seine Schwester lieber Reis. | ___ Nils Nudeln liebt | Gegensatz (adversativ) | Zeit (temporal)
-15 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Es ist schon elf. ___ ihr die Augen zufallen, liest Mia weiter. | ___ ihr die Augen zufallen | Einräumung (konzessiv) | Zeit (temporal)
+15 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Es ist schon elf. ___ ihr die Augen brennen, legt Mia das spannende Buch nicht weg. | ___ ihr die Augen brennen | Einräumung (konzessiv) | Zeit (temporal)
 16 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Am Telefon hörte Herr Braun nur Rauschen. Er legte auf, ___ er nichts verstehen konnte. | ___ er nichts verstehen konnte | Grund (kausal) | Zeit (temporal)
-17 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Du kannst betteln, so lange du magst, meine Antwort bleibt. ___ du auf die Knie fällst, gebe ich nicht nach. | ___ du auf die Knie fällst | Einräumung (konzessiv) | Zeit (temporal)
+17 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Meine Antwort steht fest. ___ du noch so sehr bettelst, gebe ich nicht nach. | ___ du noch so sehr bettelst | Einräumung (konzessiv) | Zeit (temporal)
 18 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Uhr steht kurz vor zwölf, gegessen wird immer beim letzten Schlag. ___ es zwölf schlägt, setzen wir uns. | ___ es zwölf schlägt | Zeit (temporal) | Grund (kausal)
 ```
 

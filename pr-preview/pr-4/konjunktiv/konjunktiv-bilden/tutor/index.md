@@ -220,7 +220,7 @@ sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“
 
 ### Aufgabe grenzfall-wollen
 
-- Aufgabe: „Wenn er wirklich wollte, käme er.“ Warum hat „käme“ einen Umlaut, „wollte“ aber nicht?
+- Aufgabe: „Wenn er wirklich wollte, käme er.“ Warum hat „wollte“ hier keinen Umlaut, obwohl es Konjunktiv II ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „wollte“ ist hier kein Konjunktiv, denn nach „wenn“ steht der Indikativ. – Der Satz denkt sich etwas nur aus. Gilt das nicht für beide Teile?

@@ -322,7 +322,7 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 
 ### Aufgabe grenzfall-spielen
 
-- Aufgabe: Die Nachbarn sagen: „Wir spielen morgen hier.“ Eine Woche später berichtest du anderswo. Welche Verbform passt?
+- Aufgabe: Die Nachbarn sagen: „Wir spielen jeden Freitag Karten.“ Mit welcher Verbform erkennt man, dass du nur weitergibst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „sie spielen“, denn das ist bei „sie“ schon der Konjunktiv I. – Kann man daran sehen, dass du nur weitergibst?

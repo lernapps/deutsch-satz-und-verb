@@ -394,7 +394,6 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nora sagt, sie könne nicht kommen. – Konjunktiv I von „können“, und „ich“ wird „sie“.
   - ✗ Nora sagt, sie kann nicht kommen. – Sieht man am Verb, dass du nur weitergibst?
-  - ✗ Nora sagt, sie könnte nicht kommen. – Ist der Konjunktiv I hier eindeutig? Dann braucht es keine andere Form.
   - ✗ Nora sagt, ich könne nicht kommen. – Wer ist „ich“, wenn du den Satz sagst?
 - Lösung: Nora sagt, sie könne nicht kommen.
 - Erklärung: Ist die Form des Konjunktiv I eindeutig, nimmst du sie, und du passt das Pronomen an.
