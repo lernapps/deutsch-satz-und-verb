@@ -89,6 +89,8 @@ Wo steckt das Passiv? Lies zuerst den ganzen Text. Nicht jeder Satz mit „werde
 
 - Aufgabe `zurueck-ins-aktiv` (unten)
 
+- Aufgabe `grenzfall-dativ` (unten)
+
 ### Aufgabe zettel-kuchen
 
 - Aufgabe: Oma liest nur den zweiten Zettel. Warum weiß sie nicht, ob für sie etwas übrig bleibt?
@@ -396,3 +398,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Apfel wird von Mia geschält. | den Apfel · der Apfel · schält · Mia · geschält · schälen | Mia schält den Apfel. | Den Apfel Mia schält.
 67 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Torte wird vom Bäcker verziert. | wird · verziert · die Torte · den Bäcker · verzieren · der Bäcker | Der Bäcker verziert die Torte. | Die Torte der Bäcker verziert.
 ```
+
+### Aufgabe grenzfall-dativ
+
+- Aufgabe: „Die Trainerin gibt dem Torwart den Ball.“ Welcher Passivsatz ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Torwart wird von der Trainerin den Ball gegeben. – Welches Wort war im Aktiv mit „Wen oder was?“ erfragt? Nur das wird Subjekt.
+  - ✗ Den Ball wird dem Torwart von der Trainerin gegeben. – In welchem Fall steht das neue Subjekt?
+  - ✓ Dem Torwart wird von der Trainerin der Ball gegeben. – „der Ball“ ist das neue Subjekt, „dem Torwart“ bleibt.
+- Lösung: Dem Torwart wird von der Trainerin der Ball gegeben.
+- Erklärung: Nur das Akkusativobjekt wird zum Subjekt. Das Dativobjekt behält seinen Fall, auch vorn im Satz.
+- Link: [../?via=tutor#grenzfall-dativ](../?via=tutor#grenzfall-dativ)

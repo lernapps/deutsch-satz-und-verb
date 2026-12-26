@@ -89,6 +89,8 @@ Tag davor“, aus „morgen“ „am nächsten Tag“, aus „hier“ „dort“
 
 - Aufgabe `alles-gemischt-k6` (unten)
 
+- Aufgabe `grenzfall-spielen` (unten)
+
 - Aufgabe `bericht-kletterwand` (unten)
 
 ### Rückblick
@@ -317,6 +319,18 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Mach daraus einen Wunsch, ohne „wenn“. | Wir wissen das Ergebnis nicht. | wissen · doch · wenn · wir · wüssten · das Ergebnis · wussten | Wüssten wir doch das Ergebnis! | Das Ergebnis wüssten wir doch!
 67 | Gib die Rede indirekt wieder. Beginne mit „Jonas sagt“. Nach dem Komma kommt zuerst, um wen es geht. | „Ich lerne Polnisch“, sagt Jonas. | lerne · er · , · Jonas · lernte · sagt · lernt · ich · Polnisch | Jonas sagt, er lerne Polnisch. | Polnisch Jonas sagt, er lerne.
 ```
+
+### Aufgabe grenzfall-spielen
+
+- Aufgabe: Die Nachbarn sagen: „Wir spielen morgen hier.“ Eine Woche später berichtest du anderswo. Welche Verbform passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „sie spielen“, denn das ist bei „sie“ schon der Konjunktiv I. – Kann man daran sehen, dass du nur weitergibst?
+  - ✗ „sie spielten“, denn der Konjunktiv II reicht hier schon aus. – Woran unterscheidet man diese Form von der Vergangenheit?
+  - ✓ „sie würden spielen“, denn die beiden anderen Formen täuschen. – „spielen“ klingt wie der Indikativ, „spielten“ wie die Vergangenheit.
+- Lösung: „sie würden spielen“, denn die beiden anderen Formen täuschen.
+- Erklärung: Prüf der Reihe nach: Konjunktiv I, dann Konjunktiv II, dann „würde“.
+- Link: [../?via=tutor#grenzfall-spielen](../?via=tutor#grenzfall-spielen)
 
 ### Aufgabe bericht-kletterwand
 

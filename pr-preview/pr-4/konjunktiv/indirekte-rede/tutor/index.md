@@ -93,6 +93,8 @@ hätten“, „ich käme“). Sieht auch der wie das Präteritum aus, nimmst du 
 
 - Aufgabe `k1-eigen` (unten)
 
+- Aufgabe `grenzfall-koennen` (unten)
+
 ### Aufgabe wer-behauptet
 
 - Aufgabe: Du hast Tom nicht gesehen. Welcher Satz passt dazu?
@@ -384,3 +386,16 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
   - F2: Die Probe richtig, aber den falschen Schluss gezogen, oft nach dem Sinn des Wortes statt nach der Probe.
 - Link zu Nummer n: `../?k1-eigen=n&via=tutor#k1-eigen`
 - Die Nummern dieser Aufgabe passen nicht auf diese Seite. Was das Kind dort tut, erfährst du aus seinen Zeilen von „Hilfe“ und „Zurück“.
+
+### Aufgabe grenzfall-koennen
+
+- Aufgabe: Nora sagt: „Ich kann nicht kommen.“ Welche Wiedergabe ist richtig gebildet und behauptet nichts selbst?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nora sagt, sie könne nicht kommen. – Konjunktiv I von „können“, und „ich“ wird „sie“.
+  - ✗ Nora sagt, sie kann nicht kommen. – Sieht man am Verb, dass du nur weitergibst?
+  - ✗ Nora sagt, sie könnte nicht kommen. – Ist der Konjunktiv I hier eindeutig? Dann braucht es keine andere Form.
+  - ✗ Nora sagt, ich könne nicht kommen. – Wer ist „ich“, wenn du den Satz sagst?
+- Lösung: Nora sagt, sie könne nicht kommen.
+- Erklärung: Ist die Form des Konjunktiv I eindeutig, nimmst du sie, und du passt das Pronomen an.
+- Link: [../?via=tutor#grenzfall-koennen](../?via=tutor#grenzfall-koennen)

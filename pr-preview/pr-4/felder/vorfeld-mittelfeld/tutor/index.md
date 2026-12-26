@@ -100,6 +100,8 @@ Mach jetzt die Umstellprobe.
 
 - Aufgabe `vorfeld-zwei` (unten)
 
+- Aufgabe `grenzfall-vorfeld` (unten)
+
 ### Aufgabe drei-antworten
 
 - Aufgabe: Antwort C ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
@@ -555,3 +557,15 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Lösung: Die Freundin meiner Schwester
 - Erklärung: Vor der linken Klammer steht genau eine Karte. Sie kann aus vielen Wörtern bestehen.
 - Link: [../?via=tutor#vorfeld-zwei](../?via=tutor#vorfeld-zwei)
+
+### Aufgabe grenzfall-vorfeld
+
+- Aufgabe: Welcher Satz hat zu viel im Vorfeld?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nach dem Essen Tom spült das Geschirr. – „Nach dem Essen“ und „Tom“ sind zwei Karten.
+  - ✗ Der kleine Hund von nebenan bellt laut. – Lässt sich „von nebenan“ allein nach vorn stellen und der Rest bleibt, wo er ist? Es ist eine Karte.
+  - ✗ Am Morgen nach dem großen Fest schlafen alle lang. – Frag „Wann?“: Die ganze lange Gruppe antwortet.
+- Lösung: Nach dem Essen Tom spült das Geschirr.
+- Erklärung: Nicht die Länge zählt, sondern ob es eine Karte ist. Die Umstellprobe zeigt es.
+- Link: [../?via=tutor#grenzfall-vorfeld](../?via=tutor#grenzfall-vorfeld)

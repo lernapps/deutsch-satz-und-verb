@@ -112,6 +112,8 @@ in „Er scheint **zu schlafen**“. Und „um“ allein macht keine Gruppe: „
 
 - Aufgabe `zum-nebensatz` (unten)
 
+- Aufgabe `grenzfall-bitten` (unten)
+
 ### Aufgabe wer-steht-auf
 
 - Aufgabe: Wer steht im zweiten Satz auf?
@@ -581,3 +583,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen. | Mia lernt, um die Prüfung zu bestehen. | besteht · damit · bestehen · die Prüfung · sie · lernt · zu bestehen · , · Mia · um | Mia lernt, damit sie die Prüfung besteht. | Besteht Mia lernt, damit sie die Prüfung.
 67 | Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen. | Mia lernt, um die Prüfung zu bestehen. | Mia · zu bestehen · sie · die Prüfung · bestehen · lernt · damit · besteht · , · um | Mia lernt, damit sie die Prüfung besteht. | Besteht Mia lernt, damit sie die Prüfung.
 ```
+
+### Aufgabe grenzfall-bitten
+
+- Aufgabe: „Ben bittet Mia, leise zu sein.“ Wer soll leise sein, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben, denn eine Infinitivgruppe gehört immer zum Subjekt. – „Meist“ ist nicht „immer“: Um wessen Verhalten geht eine Bitte?
+  - ✓ Mia, denn bei „bitten“ sagt das Objekt, wer etwas tun soll. – Wer gebeten wird, soll handeln.
+  - ✗ Beide, denn die Gruppe nennt selbst keine Person. – Gerade weil sie keine nennt, holt man sie aus dem Hauptsatz.
+- Lösung: Mia, denn bei „bitten“ sagt das Objekt, wer etwas tun soll.
+- Erklärung: Meist sagt das Subjekt, wer etwas tut. Bei Verben wie „bitten“ ist es das Objekt.
+- Link: [../?via=tutor#grenzfall-bitten](../?via=tutor#grenzfall-bitten)

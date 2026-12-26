@@ -96,6 +96,8 @@ Zum Schluss alles gemischt: Verweiswörter, Verknüpfungswörter und klare Bezü
 
 - Aufgabe `misch-text` (unten)
 
+- Aufgabe `grenzfall-dessen` (unten)
+
 - Aufgabe `nachricht-opa` (unten)
 
 ### Das kannst du jetzt
@@ -121,9 +123,9 @@ Du findest zu einem Verweiswort das Bezugswort und prüfst es mit der Ersatzprob
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „er“ würde immer die zuerst genannte Person meinen, also Tim. – Eine solche Regel gibt es nicht: Probier beide Namen aus.
   - ✗ „er“ steht nur für Sachen, für Personen nimmt man den Namen. – „er“ kann für Personen stehen, etwa in „Ole kommt. Er lacht.“
-  - ✓ „er“ könnte auch Tim meinen, dann lachte der Erzähler selbst. – Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu.
+  - ✓ „er“ kann auch Tim meinen, dann lacht der Erzähler selbst. – Beide Namen passen zu „er“. Der Name lässt nur eine Deutung zu.
   - ✗ „er“ darf nach einem Punkt nicht auf den Satz davor zeigen. – Verweiswörter verbinden gerade Sätze miteinander.
-- Lösung: „er“ könnte auch Tim meinen, dann lachte der Erzähler selbst.
+- Lösung: „er“ kann auch Tim meinen, dann lacht der Erzähler selbst.
 - Erklärung: Eine Wiederholung ist gut, wenn ein Verweiswort zweideutig wäre.
 - Link: [../?via=tutor#warum-wiederholen](../?via=tutor#warum-wiederholen)
 
@@ -644,6 +646,18 @@ Nr. | Text | Angebote | Lösung | F1
 66 | Lina besucht Sara in deren Garten. (1) …… pflückt dort schon seit dem Morgen Kirschen. Lina hilft sofort mit, (2) …… sie eigentlich nur kurz bleiben wollte. (3) …… ist der Korb schnell voll. | (1) Lina · Sara · Er / (2) weil · obwohl · damit / (3) Vorher · Deshalb · Trotzdem | (1) Sara, (2) obwohl, (3) Deshalb | (1) Lina, (2) obwohl, (3) Deshalb
 67 | Im Schuppen steht eine Leiter. (1) …… ist sehr lang. Opa braucht (2) …… für die Kirschen. (3) …… hält Lea sie gut fest. | (1) Sie · Er · Es / (2) es · sie · ihn / (3) Darin · Davor · Dabei | (1) Sie, (2) sie, (3) Dabei | (1) Er, (2) sie, (3) Dabei
 ```
+
+### Aufgabe grenzfall-dessen
+
+- Aufgabe: „Jan leiht Max sein Rad, bevor dessen Bus kommt.“ Wessen Bus ist gemeint?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Bus von Jan, denn Jan ist das Subjekt des Satzes. – Für das Subjekt stünde „sein“. Warum steht hier ein anderes Wort?
+  - ✗ Das bleibt genauso offen wie bei „sein Bus“. – „dessen“ ist gerade dafür da, eine Wahl zu treffen.
+  - ✓ Der Bus von Max, der zuletzt genannten Person. – „dessen“ zeigt nicht auf das Subjekt.
+- Lösung: Der Bus von Max, der zuletzt genannten Person.
+- Erklärung: „sein“ kann hier beide meinen, „dessen“ meint die zuletzt genannte Person.
+- Link: [../?via=tutor#grenzfall-dessen](../?via=tutor#grenzfall-dessen)
 
 ### Aufgabe nachricht-opa
 

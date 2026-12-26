@@ -92,6 +92,8 @@ Jetzt gemischt: Die vier Zeiten kommen durcheinander, mal ist das neue Subjekt E
 
 - Aufgabe `zeit-gemischt` (unten)
 
+- Aufgabe `grenzfall-koch` (unten)
+
 ### Aufgabe werkstatt
 
 - Aufgabe: Bei welcher Nachricht kannst du gleich losfahren und das Rad holen?
@@ -527,3 +529,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Der Hausmeister schließt die Türen ab. | werden · vom Hausmeister · die Türen · sind · abgeschlossen · wird · wurden | Die Türen werden vom Hausmeister abgeschlossen. | Abgeschlossen die Türen werden vom Hausmeister.
 67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Die Jury verleiht den Preis. | von der Jury · werden · wird · verliehen · der Preis · wurde · ist | Der Preis wird von der Jury verliehen. | Verliehen der Preis wird von der Jury.
 ```
+
+### Aufgabe grenzfall-koch
+
+- Aufgabe: „Mein Cousin ist Koch geworden.“ Welche Aussage stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Es ist Passiv im Perfekt, denn „ist“ und „geworden“ stehen da. – Welches Partizip nennt hier, was mit ihm getan wird?
+  - ✓ Es ist kein Passiv, denn „geworden“ ist hier das einzige Partizip. – Es gehört zum Verb „werden“ allein.
+  - ✗ Es ist Passiv im Präsens, denn „ist“ steht in der Gegenwart. – Passiv im Präsens bildet man mit „wird“ und einem Partizip.
+- Lösung: Es ist kein Passiv, denn „geworden“ ist hier das einzige Partizip.
+- Erklärung: Passiv braucht „werden“ und das Partizip eines zweiten Verbs.
+- Link: [../?via=tutor#grenzfall-koch](../?via=tutor#grenzfall-koch)

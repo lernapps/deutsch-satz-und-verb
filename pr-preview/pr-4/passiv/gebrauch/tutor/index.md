@@ -84,6 +84,8 @@ Zum Schluss alles gemischt. Lies zuerst den Auftrag.
 
 - Aufgabe `alles-gemischt` (unten)
 
+- Aufgabe `grenzfall-von` (unten)
+
 - Aufgabe `brief-hausmeister` (unten)
 
 ### Rückblick
@@ -285,6 +287,18 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Der Zaun wurde von Opa repariert. | reparierte · repariert · wurde · den Zaun · Opa · der Zaun | Opa reparierte den Zaun. | Den Zaun Opa reparierte.
 67 | Bau den Satz ins Passiv um. Die Zeitform bleibt gleich. Sag mit „von“, wer es tut. Beginne nicht mit dem Partizip. Nach der rechten Klammer kommt nichts mehr. | Die Schule hat das Turnier abgesagt. | geworden · von der Schule · ist · worden · war · das Turnier · hat · abgesagt | Das Turnier ist von der Schule abgesagt worden. | Worden das Turnier ist von der Schule abgesagt.
 ```
+
+### Aufgabe grenzfall-von
+
+- Aufgabe: „Das Tor ist von Emma geschossen worden.“ Jemand meint: „Ein Passivsatz verschweigt immer, wer es war.“ Stimmt das hier?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nein, „von Emma“ nennt die Person, das geht auch im Passiv. – Die Frage „Von wem?“ bekommt eine Antwort.
+  - ✗ Ja, denn im Passiv steht die handelnde Person nie dabei. – Lies den Satz noch einmal: Wer hat geschossen?
+  - ✗ Ja, denn „von Emma“ sagt nur, wem das Tor gehört. – Gehört ein geschossenes Tor zu der Frage „Wem?“ oder „Von wem?“
+- Lösung: Nein, „von Emma“ nennt die Person, das geht auch im Passiv.
+- Erklärung: Passiv kann die handelnde Person weglassen, muss aber nicht.
+- Link: [../?via=tutor#grenzfall-von](../?via=tutor#grenzfall-von)
 
 ### Aufgabe brief-hausmeister
 

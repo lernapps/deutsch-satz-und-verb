@@ -96,6 +96,8 @@ Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wör
 
 - Aufgabe `klammer-ueben` (unten)
 
+- Aufgabe `grenzfall-vor` (unten)
+
 ### Aufgabe halbe-nachricht
 
 - Aufgabe: Ida will schon antworten. Warum weiß sie noch nicht, ob sie am Samstag spielt?
@@ -288,3 +290,15 @@ Nr. | Auftrag | Teile | Lösung | F1
 13 | Tippe alle Teile des Prädikats an. | Jonas · sitzt · auf · dem · Balkon. | sitzt | Jonas · sitzt
 14 | Tippe alle Teile des Prädikats an. | Der · Zug · hält · an · der · Ampel · an. | hält · an. | Der · hält · an.
 ```
+
+### Aufgabe grenzfall-vor
+
+- Aufgabe: „Der Trainer stellt die Mannschaft am Freitag vor dem Spiel auf.“ Was steht in der rechten Klammer?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „vor … auf“, denn beide Wörter stehen ohne Verb da und gehören zu „stellt“. – Lies „vor dem Spiel“ zusammen: Was sagen diese drei Wörter?
+  - ✓ Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht. – Das Verb heißt „aufstellen“.
+  - ✗ Nichts, denn im Aussagesatz steht das ganze Verb an zweiter Stelle. – Streich alles außer den Verbteilen und lies, ob „stellt“ allein hier reicht.
+- Lösung: Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht.
+- Erklärung: Nicht jedes kleine Wort am Ende einer Gruppe ist ein Verbteil. Entscheidend ist, zu welchem Verb es gehört.
+- Link: [../?via=tutor#grenzfall-vor](../?via=tutor#grenzfall-vor)

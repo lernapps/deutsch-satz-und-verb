@@ -93,6 +93,8 @@ erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise ersch�
 
 - Aufgabe `alles-umbauen` (unten)
 
+- Aufgabe `grenzfall-sofa` (unten)
+
 - Aufgabe `zeitungsentwurf` (unten)
 
 ### Rückblick
@@ -510,6 +512,18 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Mach aus dem Nebensatz eine Infinitivgruppe. Beginne mit dem Namen. | Nele hofft, dass sie bald zurückkommt. | bald · Nele · zurückkommt · zu · , · hofft · zurückzukommen · zurückkommen | Nele hofft, bald zurückzukommen. | Zurückzukommen Nele hofft, bald.
 67 | Mach aus der Partizipgruppe einen Nebensatz mit „weil“. Beginne mit dem Hauptsatz und seinem Subjekt. | Vom Sport erhitzt, trinkt Emma viel Wasser. | trinkt · hat · , · sie · weil · Emma · erhitzt · viel Wasser · erhitzend · ist · vom Sport | Emma trinkt viel Wasser, weil sie vom Sport erhitzt ist. | Ist Emma trinkt viel Wasser, weil sie vom Sport erhitzt.
 ```
+
+### Aufgabe grenzfall-sofa
+
+- Aufgabe: „Der Hund beobachtet die Katze, auf dem Sofa liegend.“ Warum solltest du den Satz umschreiben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Eine Gruppe ohne gebeugtes Verb darf nicht am Satzende stehen. – Partizipgruppen dürfen hinten stehen.
+  - ✗ Das Partizip I „liegend“ passt nur zu etwas, das sich bewegt. – Auch wer schläft, kann „schlafend“ sein.
+  - ✓ Beim Lesen bleibt unsicher, ob der Hund oder die Katze liegt. – Nach der Regel meist der Hund, gemeint sein kann aber die Katze.
+- Lösung: Beim Lesen bleibt unsicher, ob der Hund oder die Katze liegt.
+- Erklärung: Eine Gruppe ohne eigenes Subjekt ist nur klar, wenn man nicht raten muss, zu wem sie gehört.
+- Link: [../?via=tutor#grenzfall-sofa](../?via=tutor#grenzfall-sofa)
 
 ### Aufgabe zeitungsentwurf
 

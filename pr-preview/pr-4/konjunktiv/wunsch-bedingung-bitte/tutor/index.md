@@ -84,6 +84,8 @@ Freitag!“
 
 - Aufgabe `wuerde-felder` (unten)
 
+- Aufgabe `grenzfall-vergangen` (unten)
+
 ### Aufgabe fenster-bitte
 
 - Aufgabe: Warum klingt die zweite Fassung freundlicher?
@@ -422,3 +424,16 @@ Nr. | Auftrag | Satz | Lösung | F13
 11 | Leg jede Karte in ihr Feld. | Wenn es warm wäre, würden wir baden gehen. | wenn es warm wäre: Vorfeld; würden: linke Klammer; wir: Mittelfeld; baden gehen: rechte Klammer | wenn es warm wäre: Vorfeld; würden: linke Klammer; wir: Vorfeld; baden gehen: rechte Klammer
 12 | Leg jede Karte in ihr Feld. | Ich würde lachen, wenn das passiert wäre. | ich: Vorfeld; würde: linke Klammer; lachen: rechte Klammer; wenn das passiert wäre: Nachfeld | –
 ```
+
+### Aufgabe grenzfall-vergangen
+
+- Aufgabe: Welcher Satz mit „wärst“ denkt sich eine Bedingung für etwas, das schon vorbei ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wärst du doch endlich da! – Was zeigt „doch“ zusammen mit dem Ausruf?
+  - ✓ Wenn du da gewesen wärst, hätte ich dich gesehen. – „gewesen wärst“ blickt zurück.
+  - ✗ Wärst du bitte so nett, mir die Tür aufzuhalten? – Hier soll jetzt jemand etwas tun.
+  - ✗ Wenn du jetzt da wärst, würde ich mich freuen. – Gedacht ja, aber wann gilt „jetzt“?
+- Lösung: Wenn du da gewesen wärst, hätte ich dich gesehen.
+- Erklärung: Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II.
+- Link: [../?via=tutor#grenzfall-vergangen](../?via=tutor#grenzfall-vergangen)

@@ -94,6 +94,8 @@ Zum Schluss alles gemischt, mit Fragen, Aufforderungen, Nachfeld und Nebensatz.
 
 - Aufgabe `alles-gemischt` (unten)
 
+- Aufgabe `grenzfall-nachsatz` (unten)
+
 - Aufgabe `nachricht-trainer` (unten)
 
 ### Rückblick
@@ -436,6 +438,18 @@ Nr. | Auftrag | Satz | Lösung | F13
 12 | Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte. | Nachdem er gegessen hat, geht Paul mit dem Hund raus. | Nachdem er gegessen hat: Vorfeld; geht: linke Klammer; Paul: Mittelfeld; mit dem Hund: Mittelfeld; raus: rechte Klammer | Nachdem er gegessen hat: Vorfeld; geht: linke Klammer; Paul: Vorfeld; mit dem Hund: Mittelfeld; raus: rechte Klammer
 13 | Leg den Satz ins Feldermodell. Ein Nebensatz ist eine einzige Karte. | Wenn die Sonne scheint, gießt Ali die Blumen nicht. | Wenn die Sonne scheint: Vorfeld; gießt: linke Klammer; Ali: Mittelfeld; die Blumen: Mittelfeld; nicht: Mittelfeld | Wenn die Sonne scheint: Vorfeld; gießt: linke Klammer; Ali: Vorfeld; die Blumen: Mittelfeld; nicht: Mittelfeld
 ```
+
+### Aufgabe grenzfall-nachsatz
+
+- Aufgabe: „Wenn du willst, ich komme mit.“ Warum ist der Satz falsch gebaut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Im Teil mit „wenn“ müsste „willst“ an der zweiten Stelle stehen. – Welches Wort sitzt dort schon in der linken Klammer?
+  - ✗ Nach dem Komma darf kein neues Subjekt wie „ich“ mehr kommen. – „Weil er friert, hole ich Tee“ hat nach dem Komma auch eins.
+  - ✓ Der wenn-Teil füllt das Vorfeld, also muss gleich „komme“ folgen. – „Wenn du willst, komme ich mit.“
+- Lösung: Der wenn-Teil füllt das Vorfeld, also muss gleich „komme“ folgen.
+- Erklärung: Der ganze Nebensatz ist eine Karte. Vor dem gebeugten Verb ist danach kein Platz mehr.
+- Link: [../?via=tutor#grenzfall-nachsatz](../?via=tutor#grenzfall-nachsatz)
 
 ### Aufgabe nachricht-trainer
 

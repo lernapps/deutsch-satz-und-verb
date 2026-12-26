@@ -92,6 +92,8 @@ sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“
 
 - Aufgabe `k2-eigen` (unten)
 
+- Aufgabe `grenzfall-wollen` (unten)
+
 ### Aufgabe rad-kauf
 
 - Aufgabe: Sein Freund fragt: „Hast du es schon?“ Woran liegt das Missverständnis?
@@ -214,5 +216,16 @@ sein und den Modalverben bleibt meist die eigene Form („hätte“, „wäre“
   - Nr. 19: Schreib die Form selbst. Vergleich sie dann mit dem Indikativ. Wir **mussten** warten. Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „müssen“ für „wir“, noch ohne Ersatzform? Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: wir würden müssen · wir mussten · wir werden müssen · wir müssen → Lösung: Probe: wir müssten. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „wir müssten“ ist anders als der Indikativ „wir mussten“. Die Form ist eindeutig.
   - Nr. 20: Schreib die Form selbst. Vergleich sie dann mit dem Indikativ. Er **gab** mir einen Tipp. Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „geben“ für „er“, noch ohne Ersatzform? Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: er gibt · er gab · er wird geben · er würde geben → Lösung: Probe: er gäbe. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „er gäbe“ ist anders als der Indikativ „er gab“. Die Form ist eindeutig.
   - Nr. 21: Schreib die Form selbst. Vergleich sie dann mit dem Indikativ. Wir **durften** mitkommen. Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „dürfen“ für „wir“, noch ohne Ersatzform? Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: wir dürfen · wir würden dürfen · wir werden dürfen · wir durften → Lösung: Probe: wir dürften. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „wir dürften“ ist anders als der Indikativ „wir durften“. Die Form ist eindeutig.
-  - Nr. 22: Schreib die Form selbst. Vergleich sie dann mit dem Indikativ. Sie **wusste** die Antwort. Im Satz steht das Präteritum. Wie heißt der Konjunktiv II von „wissen“ für „sie (eine Person)“, noch ohne Ersatzform? Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: sie weiß · sie wusste · sie würde wissen · sie wird wissen → Lösung: Probe: sie wüsste. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „sie wüsste“ ist anders als der Indikativ „sie wusste“. Die Form ist eindeutig.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe grenzfall-wollen
+
+- Aufgabe: „Wenn er wirklich wollte, käme er.“ Warum hat „käme“ einen Umlaut, „wollte“ aber nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „wollte“ ist hier kein Konjunktiv, denn nach „wenn“ steht der Indikativ. – Der Satz denkt sich etwas nur aus. Gilt das nicht für beide Teile?
+  - ✓ „wollen“ bekommt keinen Umlaut, die Form gleicht dem Präteritum. – Wie bei „sollen“.
+  - ✗ Der Satz hat einen Fehler, es muss wie bei „könnte“ „wöllte“ heißen. – Nicht jedes Modalverb bekommt einen Umlaut.
+- Lösung: „wollen“ bekommt keinen Umlaut, die Form gleicht dem Präteritum.
+- Erklärung: Gleiche Form heißt nicht gleiche Zeit: Hier zeigt der Zusammenhang, dass es nur gedacht ist.
+- Link: [../?via=tutor#grenzfall-wollen](../?via=tutor#grenzfall-wollen)

@@ -84,6 +84,8 @@ richtigen Fall.**
 
 - Aufgabe `ersatzprobe-gemischt` (unten)
 
+- Aufgabe `grenzfall-fall` (unten)
+
 - Aufgabe `aushang-fuer-lea` (unten)
 
 ### Rückblick
@@ -479,6 +481,18 @@ Nr. | Auftrag | Satz | Gliedsatz | Angebote | Lösung | F15
 66 | Welches Satzglied kann an die Stelle des markierten Gliedsatzes treten? Es muss auf dieselbe Frage antworten. | Wir bemerken, dass der Hund fehlt. | dass der Hund fehlt | beim Fehlen des Hundes · das Fehlen des Hundes · dem Fehlen des Hundes · das Bellen des Hundes | das Fehlen des Hundes | dem Fehlen des Hundes
 67 | Welches Satzglied kann an die Stelle des markierten Gliedsatzes treten? Es muss auf dieselbe Frage antworten. | Ich erwarte, dass du antwortest. | dass du antwortest | deine Frage · deiner Antwort · nach deiner Antwort · deine Antwort | deine Antwort | deine Frage
 ```
+
+### Aufgabe grenzfall-fall
+
+- Aufgabe: „Was du vorschlägst, gefällt mir.“ und „Was du vorschlägst, mache ich.“ Welches Paar ersetzt beide Gliedsätze richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Dein Vorschlag gefällt mir.“ und „Dein Vorschlag setze ich um.“ – Frag im zweiten Satz „Wen oder was setze ich um?“.
+  - ✗ „Deinen Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“ – Frag im ersten Satz „Wer oder was gefällt mir?“.
+  - ✓ „Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“ – Oben Subjekt, unten Akkusativobjekt.
+- Lösung: „Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“
+- Erklärung: Derselbe Gliedsatz kann verschiedene Rollen haben. Das Satzglied zeigt die Rolle am Fall.
+- Link: [../?via=tutor#grenzfall-fall](../?via=tutor#grenzfall-fall)
 
 ### Aufgabe aushang-fuer-lea
 

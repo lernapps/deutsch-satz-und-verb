@@ -102,6 +102,8 @@ Wo steht das Verknüpfungswort im Feldermodell? Leg die Karten in die Felder.
 
 - Aufgabe `saetze-verbinden` (unten)
 
+- Aufgabe `grenzfall-richtung` (unten)
+
 ### Aufgabe trotzdem-fieber
 
 - Aufgabe: Die Trainerin ist verwundert. Was sagt Jan mit diesem Wort?
@@ -754,3 +756,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. | Mein Vater trinkt gern Kaffee. Meine Mutter mag lieber Tee. | mag · lieber Tee · meine Mutter · deshalb · danach · dagegen | Dagegen mag meine Mutter lieber Tee. | Lieber Tee dagegen mag meine Mutter.
 67 | Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. | Mein Vater trinkt gern Kaffee. Meine Mutter mag lieber Tee. | meine Mutter · lieber Tee · mag · dagegen · danach · deshalb | Dagegen mag meine Mutter lieber Tee. | Lieber Tee dagegen mag meine Mutter.
 ```
+
+### Aufgabe grenzfall-richtung
+
+- Aufgabe: Aus „Der Boden ist nass, denn es hat geregnet.“ macht jemand „Der Boden ist nass, deshalb hat es geregnet.“ Was ist passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts, denn beide Wörter nennen den Grund und sind tauschbar. – Sag beide Sätze als Antwort auf „Warum?“.
+  - ✓ Grund und Folge sind vertauscht, der Satz sagt nun Unsinn. – Nach „deshalb“ steht die Folge, nach „denn“ der Grund.
+  - ✗ Nur der Satzbau stimmt nicht, weil das Verb ans Ende müsste. – Steht nach „deshalb“ ein Nebensatz?
+- Lösung: Grund und Folge sind vertauscht, der Satz sagt nun Unsinn.
+- Erklärung: Ein Verknüpfungswort legt die Richtung fest. Wer es tauscht, muss die Sätze tauschen.
+- Link: [../?via=tutor#grenzfall-richtung](../?via=tutor#grenzfall-richtung)
