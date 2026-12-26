@@ -8,6 +8,8 @@ scope: >-
 blocks:
   - type: text
     text: |
+      Kurz schreiben, ohne die falsche Person zu meinen: Darum geht es in diesem Kapitel.
+
       In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Satzreihen und Satzgefüge unterscheiden und
       selbst bilden.**
 

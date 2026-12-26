@@ -169,38 +169,6 @@
     hinweis: "Lies die ganze Lage: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person, will jemand es selbst, oder vermutet der Sprecher nur?",
   }
 - {
-    id: m21,
-    art: bedeutung,
-    satz: "Du gähnst dauernd, du musst sehr müde sein.",
-    stelle: "musst",
-    loesung: "Vermutung",
-    hinweis: "Lies die ganze Lage: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person, will jemand es selbst, oder vermutet der Sprecher nur?",
-  }
-- {
-    id: m22,
-    art: bedeutung,
-    satz: "Bei Oma ist alles dunkel, sie muss schon schlafen.",
-    stelle: "muss",
-    loesung: "Vermutung",
-    hinweis: "Lies die ganze Lage: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person, will jemand es selbst, oder vermutet der Sprecher nur?",
-  }
-- {
-    id: m23,
-    art: bedeutung,
-    satz: "Das muss Toms Fahrrad sein, es hat den roten Korb.",
-    stelle: "muss",
-    loesung: "Vermutung",
-    hinweis: "Lies die ganze Lage: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person, will jemand es selbst, oder vermutet der Sprecher nur?",
-  }
-- {
-    id: m24,
-    art: bedeutung,
-    satz: "Ben hat den ganzen Tag trainiert, er muss erschöpft sein.",
-    stelle: "muss",
-    loesung: "Vermutung",
-    hinweis: "Lies die ganze Lage: Kann jemand etwas selbst, erlaubt es jemand, geht es nicht anders, verlangt es eine Person, will jemand es selbst, oder vermutet der Sprecher nur?",
-  }
-- {
     id: ms0,
     art: bedeutung-start,
     satz: "Ali kann auf den Händen laufen.",

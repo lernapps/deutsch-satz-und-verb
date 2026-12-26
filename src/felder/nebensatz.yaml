@@ -1,21 +1,99 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Nebensatz im Feldermodell
-description: "Nebensätze mit Konjunktion ins Feldermodell legen und als Ganzes im Vorfeld oder Nachfeld unterbringen."
-competencies: [feldermodell]
-scope: >-
-  Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht in der
-  linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz ist eine
-  Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist. Steht er im Vorfeld, folgt das gebeugte Verb des
-  Hauptsatzes sofort: „Weil Opa Geburtstag hat, backt meine Schwester einen Kuchen.“ Typischer Fehler: das gebeugte
-  Verb im Nebensatz wie im Hauptsatz an die zweite Stelle setzen.
+description: Nebensätze mit Konjunktion ins Feldermodell legen und als Ganzes im Vorfeld oder Nachfeld unterbringen.
+competencies:
+  - feldermodell
+scope: "Die Seite zeigt Nebensätze mit unterordnender Konjunktion (weil, obwohl, wenn, bevor): Die Konjunktion steht
+  in der linken Klammer, alle Verbteile stehen in der rechten Klammer, das Vorfeld bleibt leer. Der ganze Nebensatz
+  ist eine Karte im Hauptsatz und steht meist im Vorfeld oder im Nachfeld, auch wenn die rechte Klammer leer ist.
+  Steht er im Vorfeld, folgt das gebeugte Verb des Hauptsatzes sofort: „Weil Opa Geburtstag hat, backt meine
+  Schwester einen Kuchen.“ Typischer Fehler: das gebeugte Verb im Nebensatz wie im Hauptsatz an die zweite Stelle
+  setzen."
 blocks:
+  - type: text
+    text: |
+      Vorfeld und Klammern kennst du aus dem Hauptsatz. Mit einem Nebensatz sagst du, **warum** du absagst oder
+      **wann** du kommst. Beim schnellen Tippen gerät er oft durcheinander.
   - type: section
     id: einstieg
-    title: Wohin mit „weil“?
+    title: Ein Verb zieht um
+    blocks:
+      - type: example
+        title: Zwei Sätze aus einer Absage (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „Ich **habe** Husten.“
+
+              „Ich komme nicht, weil ich Husten **habe**.“
+      - type: single-choice
+        id: verb-zieht-um
+        text: Warum steht „habe“ im zweiten Teil an einer anderen Stelle?
+        options:
+          - text: Weil „weil“ die linke Klammer besetzt und das Verb deshalb ans Ende rückt.
+            correct: true
+            info: Die linke Stelle ist vergeben, alle Verbteile sammeln sich am Ende.
+          - text: Weil nach einem Komma das gebeugte Verb immer ganz hinten im Satz steht.
+            correct: false
+            info: „Ich komme, aber ich habe wenig Zeit.“ hat auch ein Komma, und „habe“ bleibt vorn.
+          - text: Weil „Husten“ als Nomen wichtiger ist und deshalb vor das Verb gezogen wird.
+            correct: false
+            info: Ohne „weil“ steht „Husten“ hinter dem Verb, obwohl es genauso wichtig ist.
+        explanation: Nach „weil“ als Konjunktion steht das gebeugte Verb am Ende. Beim Sprechen hörst du oft „weil ich
+          habe“, geschrieben gilt „weil ich … habe“.
+  - type: section
+    id: erklaerung
+    title: Die Klammer im Nebensatz
     blocks:
       - type: text
         text: |
-          Du kennst die Klammer im Hauptsatz. Probier, wie sie im **Nebensatz** aussieht, bevor du weiterliest.
+          „weil“ ist eine **Konjunktion**, ein Wort, das Sätze verbindet. Im Nebensatz steht sie in der linken
+          Klammer. Damit ist der Platz vergeben, an dem sonst das gebeugte Verb steht: Alle Verbteile rücken in die
+          rechte Klammer, und das Vorfeld bleibt leer. Genauso ist es mit „obwohl“, „wenn“ oder „bevor“.
+      - type: table
+        caption: Ein Nebensatz im Feldermodell
+        header:
+          - links
+          - Mittelfeld
+          - rechts
+        rows:
+          - - weil
+            - Opa Geburtstag
+            - gehabt hat
+          - - obwohl
+            - er keine Lust
+            - hat
+      - type: text
+        text: >
+          Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfeld („**Weil es regnet**,
+
+          bleibt Tom zu Hause“) oder im Nachfeld („Tom bleibt zu Hause, **weil es regnet**“). Steht er im Vorfeld,
+          ist
+
+          dieses voll, und das gebeugte Verb des Hauptsatzes folgt sofort.
+
+
+          **Merke: Im Nebensatz mit Konjunktion steht das gebeugte Verb am Ende, und der ganze Nebensatz zählt im
+
+          Hauptsatz als eine Karte.**
+  - type: section
+    id: uebung
+    title: Nebensätze legen und prüfen
+    blocks:
+      - type: single-choice
+        id: nebensatz-stellung
+        text: „Bevor der Film beginnt, kauft Mia noch Popcorn.“ Was steht im Vorfeld des Hauptsatzes?
+        options:
+          - text: kauft Mia noch Popcorn
+            correct: false
+            info: "„kauft“ steht in der linken Klammer, der Rest dahinter. Das Vorfeld liegt davor."
+          - text: Bevor der Film beginnt
+            correct: true
+            info: Der ganze Nebensatz ist eine Karte vor „kauft“.
+          - text: Bevor
+            correct: false
+            info: „Bevor“ steht links im Nebensatz. Gefragt ist der Hauptsatz.
+        explanation: Der Nebensatz ist eine Karte. Steht sie im Vorfeld, folgt sofort das gebeugte Verb.
       - type: vue-component
         id: neben-einstieg
         component: SatzKarten
@@ -23,49 +101,25 @@ blocks:
           runde: 9
           modus: felder
           variante: nebensatz
-          saetze: { data: saetze }
-          texte: { data: meldungen }
+          saetze:
+            data: saetze
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 2, 2, 3], seed: 1 }
+            - answer:
+                - 1
+                - 2
+                - 2
+                - 3
+              seed: 1
           rejected:
-            - { answer: [1, 2, 2, 1], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Die Klammer im Nebensatz
-    blocks:
-      - type: text
-        text: |
-          Im Nebensatz steht die **Konjunktion** (weil, obwohl, wenn, bevor …) in der linken Klammer. Alle Verbteile
-          rutschen ans Ende in die rechte Klammer, auch das gebeugte Verb. Bei einem Nebensatz mit
-          Konjunktion bleibt das Vorfeld leer.
-      - type: table
-        caption: Ein Nebensatz im Feldermodell
-        header: [links, Mittelfeld, rechts]
-        rows:
-          - [weil, Opa Geburtstag, gehabt hat]
-          - [obwohl, er keine Lust, hat]
-      - type: text
-        text: |
-          Der ganze Nebensatz ist **eine Karte** des Hauptsatzes. Er steht meist im Vorfeld oder im Nachfeld: „**Weil** es
-          regnet, bleibt Tom zu Hause.“ Oder: „Tom bleibt zu Hause, **weil** es regnet.“ Steht er im Vorfeld, folgt
-          das gebeugte Verb sofort. Im Nachfeld steht er auch dann,
-          wenn die rechte Klammer leer ist: „Tom bleibt zu Hause“ hat nur „bleibt“, der Nebensatz kommt danach.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Im Nebensatz steht das gebeugte Verb **am Ende**, nicht an zweiter Stelle: „weil er keine Lust **hat**“,
-              nicht „weil er hat keine Lust“.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 1
+                - 2
+                - 2
+                - 1
+              seed: 1
       - type: vue-component
         id: neben-ueben
         component: SatzKarten
@@ -73,13 +127,27 @@ blocks:
           modus: felder
           variante: fest
           art: neben
-          feste: { data: felder }
-          texte: { data: meldungen }
+          feste:
+            data: felder
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 2, 2, 2, 3], seed: 1 }
+            - answer:
+                - 1
+                - 2
+                - 2
+                - 2
+                - 3
+              seed: 1
           rejected:
-            - { answer: [1, 0, 2, 2, 3], seed: 1 }
+            - answer:
+                - 1
+                - 0
+                - 2
+                - 2
+                - 3
+              seed: 1
       - type: vue-component
         id: gefuege-ueben
         component: SatzKarten
@@ -87,59 +155,74 @@ blocks:
           runde: 11
           modus: felder
           variante: gefuege
-          saetze: { data: saetze }
-          texte: { data: meldungen }
+          saetze:
+            data: saetze
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 2, 2, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+                - 2
+                - 2
+                - 3
+              seed: 1
           rejected:
-            - { answer: [0, 1, 0, 2, 2, 2, 3], seed: 1 }
-      - type: single-choice
-        id: nebensatz-stellung
-        text: "„Bevor der Film beginnt, kauft Mia noch Popcorn.“ Was steht im Vorfeld des Hauptsatzes?"
-        options:
-          - text: Mia
-            correct: false
-            info: "Wo steht „Mia“: vor oder hinter dem gebeugten Verb „kauft“?"
-          - text: Bevor
-            correct: false
-            info: "„Bevor“ steht links im Nebensatz. Gefragt ist der Hauptsatz."
-          - text: Bevor der Film beginnt
-            correct: true
-            info: "Der ganze Nebensatz ist eine Karte vor „kauft“."
-        explanation: Der Nebensatz ist eine Karte. Steht sie im Vorfeld, folgt sofort das gebeugte Verb.
+            - answer:
+                - 0
+                - 1
+                - 0
+                - 2
+                - 2
+                - 2
+                - 3
+              seed: 1
       - type: single-choice
         id: nebensatz-wirkung
-        text: "„Weil es in Strömen regnet, fällt das Schulfest aus.“ Was ändert sich für die Leserin gegenüber „Das Schulfest fällt aus, weil es in Strömen regnet“?"
+        text:
+          „Weil es in Strömen regnet, fällt das Schulfest aus.“ Was ändert sich für die Leserin gegenüber „Das Schulfest
+          fällt aus, weil es in Strömen regnet“?
         options:
-          - text: Sie erfährt zuerst den Grund und erst danach die Folge.
-            correct: true
-            info: "Der Nebensatz im Vorfeld stellt den Grund an den Anfang."
           - text: Der Regen wird zur Folge und das ausgefallene Fest zum Grund, weil die Reihenfolge getauscht ist.
             correct: false
-            info: "Was Grund ist, zeigt das Wort „weil“, nicht die Stelle im Satz."
+            info: Was Grund ist, zeigt das Wort „weil“, nicht die Stelle im Satz.
           - text: Der Teil mit „weil“ wird zum Hauptsatz, weil er jetzt am Anfang steht.
             correct: false
-            info: "Schau, wo in diesem Teil das gebeugte Verb steht."
+            info: Schau, wo in diesem Teil das gebeugte Verb steht.
+          - text: Sie erfährt zuerst den Grund und erst danach die Folge.
+            correct: true
+            info: Der Nebensatz im Vorfeld stellt den Grund an den Anfang.
         explanation: Vorfeld oder Nachfeld ändert nicht den Inhalt, sondern was zuerst kommt.
       - type: text
-        text: Jetzt prüfst du fertige Sätze. Nicht jeder ist falsch.
+        text: |
+          Jetzt prüfst du fertige Sätze. Nicht jeder ist falsch.
       - type: vue-component
         id: fehler-finden
         component: Finden
         props:
-          saetze: { data: felder-finden }
+          saetze:
+            data: felder-finden
           art: fehler
           suche: fehler
           keine: true
-          texte: { data: meldungen }
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
           rejected:
-            - { answer: [0, 2], seed: 1 }
+            - answer:
+                - 0
+                - 2
+              seed: 1
       - type: text
-        text: Zum Schluss alles gemischt, mit Fragen, Aufforderungen, Nachfeld und Nebensatz.
+        text: |
+          Zum Schluss alles gemischt, mit Fragen, Aufforderungen, Nachfeld und Nebensatz.
       - type: vue-component
         id: alles-gemischt
         component: SatzKarten
@@ -147,47 +230,70 @@ blocks:
           modus: felder
           variante: fest
           art: gemischt
-          feste: { data: felder }
-          texte: { data: meldungen }
+          feste:
+            data: felder
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 2, 3, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+                - 3
+                - 4
+              seed: 1
           rejected:
-            - { answer: [0, 1, 0, 2, 3, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 0
+                - 2
+                - 3
+                - 4
+              seed: 1
       - type: open-task
-        id: eigener-satz-felder
-        task: "Schreib zwei eigene Sätze mit je einem Nebensatz (weil, obwohl, wenn oder bevor): einmal mit dem Nebensatz im Vorfeld, einmal im Nachfeld. Mindestens ein Hauptsatz hat beide Klammern. Zeichne dann zu einem Satz die fünf Felder und trag die Wörter ein."
-        material:
-          - type: text
-            text: |
-              **Vorlage für deine Sätze:** „Weil …, … .“ (Nebensatz im Vorfeld) und „… , weil … .“ (Nebensatz im
-              Nachfeld). Du darfst auch „obwohl“, „wenn“ oder „bevor“ nehmen.
-          - type: table
-            caption: Vorlage für die fünf Felder, mit einem Beispiel
-            header: [Feld, Beispiel, Dein Satz]
-            rows:
-              - [Vorfeld, Am Abend, "…"]
-              - [linke Klammer, will, "…"]
-              - [Mittelfeld, Mia noch, "…"]
-              - [rechte Klammer, lesen, "…"]
-              - [Nachfeld, "–", "…"]
+        id: nachricht-trainer
+        task: >-
+          Ida schickt ihrem Trainer diese Nachricht (ausgedacht):
+
+
+          „Hallo Herr Wolf, ich komme am Freitag später, weil ich habe noch einen Zahnarzttermin. Heute ich bringe
+          die
+
+          Leibchen mit.“
+
+
+          Herr Wolf hatte gefragt: „Bringst du die Leibchen **heute** oder **am Freitag** mit?“ Schreib die
+          Nachricht so
+
+          um, dass sie richtig gebaut ist und seine Antwort gleich am Anfang ihres Satzes steht. Erkläre mit dem
+
+          Feldermodell zu jeder Änderung, warum sie nötig ist.
         points:
-          - {
-              text: "Vor der linken Klammer steht genau eine Karte, auch wenn diese Karte ein ganzer Nebensatz ist.",
-              source: /felder/vorfeld-mittelfeld/#erklaerung,
-            }
-          - { text: "Alle Teile des Prädikats stehen in der Klammer.", source: /felder/klammer/#erklaerung }
-          - {
-              text: "Im Nebensatz steht die Konjunktion links und das gebeugte Verb ganz am Ende.",
-              source: /felder/nebensatz/#erklaerung,
-            }
-          - { text: "Zwischen Haupt- und Nebensatz steht ein Komma.", kind: form }
-        solution: "Zum Beispiel: „Weil es regnet, will ich heute zu Hause bleiben.“ (Vorfeld: Nebensatz; links: will; Mittelfeld: ich heute zu Hause; rechts: bleiben.) Und: „Ich bleibe zu Hause, weil es regnet.“"
+          - text:
+              "Im „weil“-Satz steht „habe“ ganz am Ende: „weil“ besetzt die linke Klammer, deshalb rückt das gebeugte Verb
+              in die rechte."
+            source: /felder/nebensatz/#erklaerung
+          - text: „Heute ich bringe“ geht nicht, weil „Heute“ und „ich“ zwei Karten sind und ins Vorfeld nur eine passt.
+            source: /felder/vorfeld-mittelfeld/#erklaerung
+          - text: „Heute“ steht im Vorfeld, weil es die Antwort auf die Frage ist. „ich“ rückt ins Mittelfeld.
+            source: /felder/vorfeld-mittelfeld/#erklaerung
+          - text: "„bringe … mit“ bleibt eine Klammer: „bringe“ links, „mit“ am Ende."
+            source: /felder/klammer/#erklaerung
+        solution: >-
+          „Hallo Herr Wolf, heute bringe ich die Leibchen mit. Am Freitag komme ich später, weil ich noch einen
+
+          Zahnarzttermin habe.“ Im ersten Satz steht „Heute“ allein im Vorfeld, weil danach gefragt wurde. „ich“
+          steht im
+
+          Mittelfeld, „bringe“ und „mit“ bilden die Klammer. Im „weil“-Satz steht „habe“ in der rechten Klammer.
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Du findest jetzt die Klammer, das Vorfeld und das Nachfeld, auch mit Nebensatz. Im nächsten Kapitel wird ein
-          Nebensatz zu einem **Satzglied**.
+        text: >
+          Du findest jetzt die Klammer, das Vorfeld und das Nachfeld, auch mit Nebensatz. Im nächsten Kapitel fragst
+          du, was so ein Nebensatz **bedeutet** und welches Satzglied er ersetzt.

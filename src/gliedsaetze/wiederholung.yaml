@@ -3,13 +3,15 @@ title: Das brauchst du hier
 description: "Kurz wiederholt: adverbiale Bestimmungen, Objekte und Satzgefüge erkennen."
 recap: [deutsch/adverbiale, deutsch/objekte, deutsch/satzreihe-und-satzgefuege]
 scope: >-
-  Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art und Weise oder Grund an (Frage: Wann?
-  Wo? Wie? Warum?). Objekte erfragt man mit „Wen oder was?“ (Akkusativ), „Wem?“ (Dativ) oder „Wessen?“ (Genitiv). Ein
-  Satzgefüge besteht aus Hauptsatz und Nebensatz, eine Satzreihe aus zwei Hauptsätzen. Beispiel: „Lina liest, weil sie
-  Zeit hat.“
+  Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art und Weise oder Grund an (Frage:
+  Wann? Wo? Wie? Warum?). Objekte erfragt man mit „Wen oder was?“ (Akkusativ), „Wem?“ (Dativ) oder „Wessen?“
+  (Genitiv). Ein Satzgefüge besteht aus Hauptsatz und Nebensatz, eine Satzreihe aus zwei Hauptsätzen. Beispiel:
+  „Lina liest, weil sie Zeit hat.“
 blocks:
   - type: text
     text: |
+      „Ich komme, wenn …“ oder „weil …“: In diesem Kapitel findest du heraus, was solche Nebensätze sagen und wofür sie stehen.
+
       In diesem Kapitel brauchst du drei Dinge:
 
       - **Ich kann adverbiale Bestimmungen der Zeit, des Ortes, der Art und Weise und des Grundes bestimmen.**
@@ -24,12 +26,12 @@ blocks:
     id: adverbiale-erkennen
     text: "„Nach der Schule repariert Tom sein Rad im Keller.“ Welches Satzglied nennt die Zeit?"
     options:
-      - text: im Keller
-        correct: false
-        info: "„im Keller“ antwortet auf „Wo?“."
       - text: Nach der Schule
         correct: true
         info: "„Wann repariert Tom sein Rad?“ Nach der Schule."
+      - text: im Keller
+        correct: false
+        info: "„im Keller“ antwortet auf „Wo?“."
       - text: sein Rad
         correct: false
         info: "„sein Rad“ antwortet auf „Wen oder was?“."
@@ -41,10 +43,10 @@ blocks:
       - text: Mia singt, und Jonas spielt Flöte.
         correct: false
         info: "„und“ verbindet hier zwei Hauptsätze: Das ist eine Satzreihe."
-      - text: Mia singt heute besonders laut.
-        correct: false
-        info: "Hier steht nur ein gebeugtes Verb: ein einzelner Satz."
       - text: Mia singt, weil sie gute Laune hat.
         correct: true
         info: "Im Nebensatz mit „weil“ steht „hat“ am Ende."
+      - text: Mia singt heute besonders laut.
+        correct: false
+        info: "Hier steht nur ein gebeugtes Verb: ein einzelner Satz."
     explanation: Im Satzgefüge steht neben dem Hauptsatz ein Nebensatz.

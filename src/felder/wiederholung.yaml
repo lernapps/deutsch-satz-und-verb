@@ -8,6 +8,8 @@ scope: >-
 blocks:
   - type: text
     text: |
+      Wenn du eine Nachricht tippst, entscheidet die Stellung des Verbs mit, ob man dich versteht. Darum geht es in diesem Kapitel.
+
       In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Hauptsätze und Nebensätze an der Stellung
       des Verbs unterscheiden.**
 
@@ -15,15 +17,16 @@ blocks:
       „weil“, „obwohl“ oder „wenn“ steht es am Ende: „…, weil sie singen **will**.“
   - type: single-choice
     id: nebensatz-erkennen
-    text: "„Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem Komma ein Nebensatz steht?"
+    text: "„Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem
+      Komma ein Nebensatz steht?"
     options:
+      - text: regnet
+        correct: true
+        info: "Das gebeugte Verb steht am Ende."
       - text: bleibt
         correct: false
         info: "„bleibt“ steht an zweiter Stelle. Das ist der Platz im Hauptsatz."
       - text: den
         correct: false
         info: "„den“ begleitet nur „Tag“. Such das gebeugte Verb nach dem Komma."
-      - text: regnet
-        correct: true
-        info: "Das gebeugte Verb steht am Ende."
     explanation: Im Nebensatz steht das gebeugte Verb am Ende.

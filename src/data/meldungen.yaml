@@ -705,7 +705,6 @@
 - { id: "ein.k.Zwang oder Notwendigkeit", text: "Bei „Zwang“ geht es nicht anders." }
 - { id: "ein.k.Auftrag von jemand anderem", text: "Bei „Auftrag“ hat eine andere Person das verlangt." }
 - { id: "ein.k.Wunsch oder Absicht", text: "Bei „Wunsch oder Absicht“ hat die Person das selbst vor." }
-- { id: "ein.k.Vermutung", text: "Bei „Vermutung“ weiß man es nicht sicher und schließt nur darauf." }
 - { id: "ein.k.Ich bin fast sicher", text: "„Fast sicher“ heißt: Alles spricht dafür." }
 - { id: "ein.k.Ich halte es für möglich", text: "„Möglich“ heißt: Es kann so sein oder auch nicht." }
 - { id: "ein.k.Ich habe es nur gehört", text: "„Nur gehört“ heißt: Jemand anderes hat es erzählt." }

@@ -4,11 +4,13 @@ description: "Kurz wiederholt: Subjekt und Prädikat bestimmen, Perfekt und Plus
 recap: [deutsch/subjekt-und-praedikat, deutsch/tempus-perfekt-plusquamperfekt]
 scope: >-
   Die Wiederholungsseite frischt auf: Das Subjekt antwortet auf „Wer oder was?“, das Prädikat sind die Verbteile.
-  Perfekt und Plusquamperfekt bildet man mit einer Form von „haben“ oder „sein“ und dem Partizip II. Beispiel:
-  „Emma hat gelesen“ (Perfekt), „Emma hatte gelesen“ (Plusquamperfekt).
+  Perfekt und Plusquamperfekt bildet man mit einer Form von „haben“ oder „sein“ und dem Partizip II. Beispiel: „Emma
+  hat gelesen“ (Perfekt), „Emma hatte gelesen“ (Plusquamperfekt).
 blocks:
   - type: text
     text: |
+      Auf Schildern und in Berichten steht oft nicht, wer etwas tut. In diesem Kapitel lernst du, das zu merken und selbst zu entscheiden.
+
       Für dieses Kapitel brauchst du zwei Dinge. **Ich kann in einem Satz Subjekt und Prädikat bestimmen.** Und:
       **Ich kann Perfekt und Plusquamperfekt mit haben oder sein bilden und richtig verwenden.**
 
@@ -20,12 +22,12 @@ blocks:
     id: subjekt-finden
     text: "Was ist das Subjekt? „Am Morgen weckt den Hund ein lautes Geräusch.“"
     options:
-      - text: den Hund
-        correct: false
-        info: "Frag „Wer oder was weckt?“. „den Hund“ antwortet auf „Wen oder was?“."
       - text: ein lautes Geräusch
         correct: true
         info: "Es antwortet auf „Wer oder was weckt?“."
+      - text: den Hund
+        correct: false
+        info: "Frag „Wer oder was weckt?“. „den Hund“ antwortet auf „Wen oder was?“."
       - text: Am Morgen
         correct: false
         info: "Diese Wörter antworten auf „Wann?“."

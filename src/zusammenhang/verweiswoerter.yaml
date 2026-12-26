@@ -1,23 +1,98 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Verweiswörter
-description: "Herausfinden, worauf sich er, sie, es, ihr, dort und damit beziehen."
-competencies: [textzusammenhang]
-scope: >-
-  Die Seite zeigt, wie Verweiswörter Sätze verbinden: Personalpronomen (er, sie, es), Possessivpronomen (sein, ihr),
-  Demonstrativpronomen (dieser, diese) und Wörter wie dort, damit, darin verweisen auf ein Bezugswort, das meist davor
-  steht. Probe: Setz das Bezugswort für das Verweiswort ein und lies, ob Genus, Numerus und Sinn passen. Beispiel:
-  „Der Rucksack liegt auf der Bank. Er ist neu.“ „er“ bezieht sich auf „der Rucksack“, nicht auf „die Bank“. Typischer
-  Fehler: einfach das nächste Nomen nehmen.
+description: Herausfinden, worauf sich er, sie, es, ihr, dort und damit beziehen.
+competencies:
+  - textzusammenhang
+scope: "Die Seite zeigt, wie Verweiswörter Sätze verbinden: Personalpronomen (er, sie, es), Possessivpronomen (sein,
+  ihr), Demonstrativpronomen (dieser, diese) und Wörter wie dort, damit, darin verweisen auf ein Bezugswort, das
+  meist davor steht. Probe: Setz das Bezugswort für das Verweiswort ein und lies, ob Genus, Numerus und Sinn passen.
+  Beispiel: „Der Rucksack liegt auf der Bank. Er ist neu.“ „er“ bezieht sich auf „der Rucksack“, nicht auf „die
+  Bank“. Typischer Fehler: einfach das nächste Nomen nehmen."
 blocks:
+  - type: text
+    text: |
+      Bisher hast du einzelne Sätze gebaut. Jetzt hängst du sie aneinander. Wenn du in einer Nachricht „er“ oder
+      „sie“ schreibst, muss die Person am anderen Ende wissen, wen du meinst.
   - type: section
     id: einstieg
-    title: Wer oder was ist gemeint?
+    title: Was ist nass?
+    blocks:
+      - type: example
+        title: Nachricht an einen Freund (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „Dein Rucksack liegt draußen auf der Bank. **Er** ist klatschnass.“
+      - type: single-choice
+        id: was-ist-nass
+        text: Woran merkst du sicher, was nass ist?
+        options:
+          - text: "Am Abstand: „Bank“ steht näher an „Er“, also ist die Bank gemeint."
+            correct: false
+            info: Der Abstand entscheidet nicht. Passt „er“ denn zu „die Bank“?
+          - text: "Am Regen: Draußen wird alles nass, also sind beide Dinge gemeint."
+            correct: false
+            info: „Er ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
+          - text: "Am Wort „Er“: Es passt zu „der Rucksack“, nicht zu „die Bank“."
+            correct: true
+            info: „er“ und „der Rucksack“ sind beide männlich und Einzahl.
+        explanation: „Er“ zeigt zurück auf genau ein Wort, und das Wort verrät sich durch sein Geschlecht und seine Zahl.
+  - type: section
+    id: erklaerung
+    title: Verweiswort und Bezugswort
     blocks:
       - type: text
-        text: |
-          Ein Text ist mehr als eine Reihe von Sätzen. Wörter wie „er“ oder „sie“ zeigen zurück auf etwas, das schon
-          genannt wurde. Probier zuerst: Tippe an, was das markierte Wort meint. Am Ende dieser Seite weißt du, wie du
-          das sicher prüfst.
+        text: >
+          „Er“ ist in der Nachricht ein Wort, das zurückzeigt. Es erspart die Wiederholung von „Rucksack“ und hält
+          so
+
+          die beiden Sätze zusammen.
+      - type: definition
+        term: Verweiswort
+        explanation: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
+      - type: definition
+        term: Bezugswort
+        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor.
+      - type: text
+        text: >
+          Personalpronomen (er, sie, es) haben dasselbe **Genus** (grammatisches Geschlecht: der, die, das) und
+
+          denselben **Numerus** (Einzahl oder Mehrzahl) wie ihr Bezugswort. Bei „sein“ und „ihr“ fragst du, wem
+          etwas
+
+          gehört: „sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“ (eine oder mehrere). „dieser“ zeigt auf etwas
+
+          Bestimmtes davor, „dort“, „damit“ und „darin“ zeigen auf einen Ort oder eine Sache.
+
+
+          Prüfen kannst du mit der **Ersatzprobe**: Setz das Bezugswort für das Verweiswort ein. „Der Rucksack ist
+
+          klatschnass“ ergibt Sinn.
+
+
+          **Merke: Das nächste Nomen ist nicht immer das Bezugswort. Prüf Genus, Numerus und Sinn.**
+  - type: section
+    id: uebung
+    title: Bezug finden und begründen
+    blocks:
+      - type: single-choice
+        id: ersatz-probe
+        text: „Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die
+          richtige Ersatzprobe für „Sie“?
+        options:
+          - text: Das Tor ist frisch gestrichen.
+            correct: false
+            info: „das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“.
+          - text: Der Roller ist frisch gestrichen.
+            correct: false
+            info: Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“.
+          - text: Der Roller und das Tor sind frisch gestrichen.
+            correct: false
+            info: „Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
+          - text: Die Mauer ist frisch gestrichen.
+            correct: true
+            info: „die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn.
+        explanation: Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand.
       - type: vue-component
         id: bezug-einstieg
         component: Textfaden
@@ -25,76 +100,17 @@ blocks:
           modus: bezug
           art: einstieg
           runde: 1
-          aufgaben: { data: zusammenhang }
-          texte: { data: zusammenhang-meldungen }
+          aufgaben:
+            data: zusammenhang
+          texte:
+            data: zusammenhang-meldungen
         examples:
           accepted:
-            - { answer: 4, seed: 1 }
+            - answer: 4
+              seed: 1
           rejected:
-            - { answer: 8, seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Verweiswort und Bezugswort
-    blocks:
-      - type: definition
-        term: Verweiswort
-        explanation: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
-      - type: definition
-        term: Bezugswort
-        explanation: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal mehrere Sätze vorher.
-      - type: text
-        text: |
-          **Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches
-          Geschlecht: der, die, das) und denselben **Numerus** (Einzahl oder Mehrzahl).
-
-          **Beispiel:** „Der Rucksack liegt auf der Bank. **Er** ist neu.“ „Er“ passt zu „der Rucksack“.
-
-          **Gegenbeispiel:** „die Bank“ steht näher, ist aber weiblich. Zu ihr würde „sie“ passen, nicht „er“.
-      - type: table
-        caption: Welches Verweiswort verweist worauf?
-        header: [Verweiswort, verweist auf, Beispiel]
-        rows:
-          - ["er, sie, es", "eine Person oder Sache", "Der Zug hält. **Er** ist voll."]
-          - ["sein, ihr", "den Besitzer", "Mia ruft. **Ihr** Hund kommt."]
-          - ["dieser, diese", "etwas Bestimmtes davor", "Er hat eine Katze. **Diese** ist klein."]
-          - ["dort, damit, darin", "Ort oder Sache", "Da ist ein See. **Dort** baden wir."]
-      - type: text
-        text: |
-          **Ersatzprobe:** Setz das Bezugswort für das Verweiswort ein. „Der Rucksack ist neu“ ergibt Sinn, „Die Bank
-          ist neu“ passt nicht zu „Er“. Bei „sein“ und „ihr“ fragst du: Wem gehört es? „sein“ gehört zu „er“ oder
-          „es“, „ihr“ zu „sie“ (eine oder mehrere).
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das nächste Nomen ist nicht immer das Bezugswort. Prüf **Genus**, **Numerus** und **Sinn** mit der
-              Ersatzprobe.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: single-choice
-        id: ersatz-probe
-        text: "„Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die richtige Ersatzprobe für „Sie“?"
-        options:
-          - text: "Die Mauer ist frisch gestrichen."
-            correct: true
-            info: "„die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn."
-          - text: "Das Tor ist frisch gestrichen."
-            correct: false
-            info: "„das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“."
-          - text: "Der Roller ist frisch gestrichen."
-            correct: false
-            info: "Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“."
-          - text: "Der Roller und das Tor sind frisch gestrichen."
-            correct: false
-            info: "„Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache."
-        explanation: "Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand."
+            - answer: 8
+              seed: 1
       - type: vue-component
         id: bezug-pronomen
         component: Textfaden
@@ -102,30 +118,34 @@ blocks:
           modus: bezug
           art: pronomen
           runde: 2
-          aufgaben: { data: zusammenhang }
-          texte: { data: zusammenhang-meldungen }
+          aufgaben:
+            data: zusammenhang
+          texte:
+            data: zusammenhang-meldungen
         examples:
           accepted:
-            - { answer: 3, seed: 1 }
+            - answer: 3
+              seed: 1
           rejected:
-            - { answer: 18, seed: 1 }
+            - answer: 18
+              seed: 1
       - type: single-choice
         id: ihr-besitzer
-        text: "„Lina und ihr Bruder räumen ihr Zimmer auf. Seine Sachen liegen überall.“ Wem gehören die Sachen?"
+        text: „Lina und ihr Bruder räumen ihr Zimmer auf. Seine Sachen liegen überall.“ Wem gehören die Sachen?
         options:
-          - text: "dem Bruder"
+          - text: dem Bruder
             correct: true
-            info: "„Seine“ passt zu „er“, also zum Bruder."
-          - text: "Lina"
+            info: „Seine“ passt zu „er“, also zum Bruder.
+          - text: Lina
             correct: false
-            info: "Zu „sie“ passt „ihre“, nicht „seine“."
-          - text: "beiden Kindern"
+            info: Zu „sie“ passt „ihre“, nicht „seine“.
+          - text: beiden Kindern
             correct: false
-            info: "Zu mehreren passt „ihre“. „Seine“ meint nur eine männliche oder sächliche Person oder Sache."
-          - text: "dem Zimmer"
+            info: Zu mehreren passt „ihre“. „Seine“ meint nur eine männliche oder sächliche Person oder Sache.
+          - text: dem Zimmer
             correct: false
-            info: "„das Zimmer“ passt zum Genus, aber ein Zimmer besitzt keine Sachen."
-        explanation: "„sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“."
+            info: „das Zimmer“ passt zum Genus, aber ein Zimmer besitzt keine Sachen.
+        explanation: „sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“.
       - type: vue-component
         id: bezug-verweis
         component: Textfaden
@@ -133,37 +153,42 @@ blocks:
           modus: bezug
           art: verweis
           runde: 3
-          aufgaben: { data: zusammenhang }
-          texte: { data: zusammenhang-meldungen }
+          aufgaben:
+            data: zusammenhang
+          texte:
+            data: zusammenhang-meldungen
         examples:
           accepted:
-            - { answer: 10, seed: 1 }
+            - answer: 10
+              seed: 1
           rejected:
-            - { answer: 8, seed: 1 }
+            - answer: 8
+              seed: 1
       - type: ordering
         id: satzfolge
-        text: "Bring die Sätze in die richtige Reihenfolge. Die Verweiswörter zeigen dir den Weg."
+        text: Bring die Sätze in die richtige Reihenfolge. Die Verweiswörter zeigen dir den Weg.
         items:
           - Nina findet im Keller eine Kiste.
           - Sie ist voller alter Fotos.
           - Auf einem davon steht ihr Opa als kleiner Junge.
           - Er lacht und hält stolz einen Fisch in die Kamera.
           - Den hat er damals selbst gefangen.
-        explanation: "Jedes Verweiswort braucht sein Bezugswort davor: „Sie“ die Kiste, „davon“ die Fotos, „Er“ den Opa, „Den“ den Fisch."
+        explanation: "Jedes Verweiswort braucht sein Bezugswort davor: „Sie“ die Kiste, „davon“ die Fotos, „Er“ den Opa,
+          „Den“ den Fisch."
       - type: single-choice
         id: warum-dort
-        text: "Warum schreibt man „Am Stadtrand liegt ein See. Dort baden wir.“ und nicht „… Am See baden wir.“?"
+        text: Warum schreibt man „Am Stadtrand liegt ein See. Dort baden wir.“ und nicht „… Am See baden wir.“?
         options:
-          - text: "„Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen."
+          - text: „Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt.
+            correct: false
+            info: „baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz.
+          - text: „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen.
             correct: true
             info: "Die Leserin merkt: Es geht weiter um denselben Ort."
-          - text: "„Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt."
+          - text: „Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt.
             correct: false
-            info: "„baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz."
-          - text: "„Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt."
-            correct: false
-            info: "Ein Verweiswort zeigt auf etwas, das schon genannt wurde."
-          - text: "„Dort“ kündigt einen Ort an, den erst der nächste Satz mit seinem Namen nennt."
+            info: Ein Verweiswort zeigt auf etwas, das schon genannt wurde.
+          - text: „Dort“ kündigt einen Ort an, den erst der nächste Satz mit seinem Namen nennt.
             correct: false
             info: "Schau, was vor „Dort“ steht: Der Ort ist schon genannt."
-        explanation: "Verweiswörter vermeiden Wiederholungen und halten den Text zusammen."
+        explanation: Verweiswörter vermeiden Wiederholungen und halten den Text zusammen.
