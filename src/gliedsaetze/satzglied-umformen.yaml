@@ -21,7 +21,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „**Die Abgabe der Bücher** erfolgt am Freitag.“
+              „**Die Abgabe der Bücher** am Freitag ist Pflicht.“
       - type: single-choice
         id: abgabe-wer
         text: Was erfährst du aus diesem Satz **nicht**?
@@ -35,7 +35,7 @@ blocks:
           - text: An welchem Tag abgegeben wird.
             correct: false
             info: „am Freitag“ sagt es.
-        explanation: „Gebt die Bücher ab“ oder „dass ihr die Bücher abgebt“ nennt die Handelnden. Das Nomen lässt sie weg.
+        explanation: „Dass ihr die Bücher am Freitag abgebt, ist Pflicht“ nennt die Handelnden. Das Nomen lässt sie weg.
   - type: section
     id: erklaerung
     title: Nomen oder ganzer Satz
@@ -69,9 +69,7 @@ blocks:
     blocks:
       - type: single-choice
         id: umform-wirkung-so
-        text:
-          "In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat
-          die Miete.“?"
+        text: "In einem Brief steht: „Der Vermieter erwartet die Zahlung der Miete.“ Was ändert sich mit „Der Vermieter erwartet, dass du die Miete zahlst.“?"
         options:
           - text: Die zweite Fassung nennt den Grund, warum man Miete zahlen muss.
             correct: false
@@ -222,15 +220,10 @@ blocks:
           „**Bei Regen** findet der Sporttag in der Halle statt. **Wegen Bauarbeiten** ist der Eingang am Hof
           gesperrt.
 
-          **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da
-          sein.“
+          **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da sein. **Die Teilnahme aller Klassen** ist Pflicht.“
 
 
-          Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der
-          vier
-
-          fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der vier
-          Sachen
+          Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der fünf fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der fünf Sachen
 
           noch nicht sicher passiert, und warum.
         points:
@@ -240,10 +233,10 @@ blocks:
             source: /gliedsaetze/adverbiale-umformen/#erklaerung
           - text: "Aus „Nach dem Ende der Wettkämpfe“ wird zum Beispiel „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit."
             source: /gliedsaetze/adverbialsaetze/#erklaerung
-          - text:
-              "Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung. In allen Gliedsätzen steht
-              das gebeugte Verb am Ende."
+          - text: "Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung."
             source: /gliedsaetze/adverbiale-umformen/#erklaerung
+          - text: "Aus „Die Teilnahme aller Klassen“ wird zum Beispiel „Dass alle Klassen teilnehmen“: ein Subjektsatz. In allen Gliedsätzen steht das gebeugte Verb am Ende."
+            source: /gliedsaetze/subjekt-objektsatz/#erklaerung
         solution: >-
           „Hallo Lea! Wenn es regnet, ist der Sporttag in der Halle (Bedingung: Ob es regnet, weiß noch keiner).
           Weil
@@ -251,7 +244,7 @@ blocks:
           gerade gebaut wird, kannst du nicht über den Hof rein (Grund). Nachdem die Wettkämpfe zu Ende sind, werden
           die
 
-          Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung).“
+          Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung). Dass alle Klassen teilnehmen, ist Pflicht (Subjektsatz).“
   - type: section
     id: rueckblick
     title: Rückblick

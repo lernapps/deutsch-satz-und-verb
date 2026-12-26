@@ -116,7 +116,7 @@ blocks:
           - text: Das Gewinnen wird überraschend, weil man es nicht erwartet.
             correct: true
             info: „trotzdem“ stellt das Gewinnen gegen die Erwartung.
-        explanation: „trotzdem“ zeigt einen Gegensatz zur Erwartung.
+        explanation: „trotzdem“ zeigt, dass etwas gegen die Erwartung passiert (Einräumung).
       - type: vue-component
         id: wahl-einstieg
         component: Textfaden

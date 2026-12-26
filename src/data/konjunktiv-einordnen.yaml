@@ -499,8 +499,8 @@
 - {
     id: g11,
     art: gebrauch,
-    satz: "Es wäre nett, wenn du mir helfen würdest.",
-    stelle: "wäre",
+    satz: "Würdest du mir bitte beim Tragen helfen?",
+    stelle: "Würdest",
     loesung: "höfliche Bitte",
     hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene und achte nicht nur auf das Satzzeichen: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
   }
@@ -595,8 +595,8 @@
 - {
     id: gs11,
     art: gebrauch-start,
-    satz: "Es wäre schön, wenn ihr leiser sprechen würdet.",
-    stelle: "wäre",
+    satz: "Würdet ihr bitte etwas leiser sprechen?",
+    stelle: "Würdet",
     loesung: "höfliche Bitte",
     hinweis: "Ist etwas wirklich so? Lies den Satz wie eine Szene und achte nicht nur auf das Satzzeichen: Träumt jemand, stellt jemand sich eine Lage vor, oder bittet jemand um etwas?",
   }

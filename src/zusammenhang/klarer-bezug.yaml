@@ -285,9 +285,7 @@ blocks:
           er am Rand angebrannt. Dann hat sie ihr ihr neues Rad gezeigt.“
 
 
-          Auf deinem Notizzettel steht: **Frau Yilmaz hat den Kuchen gebacken. Er war lecker, der Rand war aber
-
-          angebrannt. Das neue Rad gehört Mira, und Mira hat es gezeigt.**
+          Auf deinem Notizzettel steht: **Frau Yilmaz hat den Kuchen gebacken. Er war lecker. Der Rand war angebrannt. Das neue Rad gehört Mira, und Mira hat es gezeigt.**
 
 
           Schreib die Nachricht so um, dass Opa alles richtig versteht. Schreib unter deinen Text, was du geändert
@@ -297,7 +295,7 @@ blocks:
         points:
           - text: "Beim Kuchen steht klar, dass Frau Yilmaz gebacken hat, nicht nur „sie“: Beide Namen passen zu „sie“."
             source: /zusammenhang/klarer-bezug/#erklaerung
-          - text: "„deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Gegensatzwort wie „aber“ oder „obwohl“ passt."
+          - text: "„deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Wort wie „aber“ oder „obwohl“ passt."
             source: /zusammenhang/verknuepfen/#erklaerung
           - text: Beim Rad ist klar, dass Mira es zeigt und dass es Mira gehört, etwa mit „Miras neues Rad“. „ihr Rad“ allein reicht nicht.
             source: /zusammenhang/klarer-bezug/#erklaerung

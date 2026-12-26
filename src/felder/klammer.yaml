@@ -25,7 +25,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Deine Trainerin: Ich **sage** das Spiel am Samstag nach dem …“
+              „Herr Wolf: Ich **sage** für das Spiel am Samstag nach dem …“
       - type: single-choice
         id: halbe-nachricht
         text: Ida will schon antworten. Warum weiß sie noch nicht, ob sie am Samstag spielt?
@@ -33,9 +33,9 @@ blocks:
           - text: Weil „sage“ noch nicht gebeugt ist und erst am Ende eine Person bekommt.
             correct: false
             info: „sage“ passt schon zu „ich“. Es ist gebeugt und steht an seinem Platz.
-          - text: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „an“.
+          - text: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“.
             correct: true
-            info: Erst dieser Teil sagt, ob das Spiel abgesagt oder angesagt wird.
+            info: Erst dieser Teil sagt, ob abgesagt oder zugesagt wird.
           - text: Weil der Samstag erst am Satzende einer bestimmten Woche zugeordnet wird.
             correct: false
             info: Welcher Samstag gemeint ist, ändert nichts daran, ob gespielt wird.
@@ -46,7 +46,7 @@ blocks:
     blocks:
       - type: text
         text: >
-          Die Trainerin kann „Ich **sage** das Spiel am Samstag **ab**“ schreiben oder „… **an**“. „sage“ allein
+          Herr Wolf kann „Ich **sage** für das Spiel am Samstag **ab**“ schreiben oder „… **zu**“. „sage“ allein
           heißt
 
           noch nicht viel. Alles, was zum Verb gehört, ist zusammen das **Prädikat**: Es sagt, was jemand tut oder

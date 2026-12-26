@@ -709,12 +709,12 @@
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
 - id: "so-satz-8"
   art: "so-satz"
-  ausgang: "Wir gratulieren dem Sieger."
-  auftrag: "Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
-  ziel: ["wir", "gratulieren,", "wem", "der Sieg", "gehört"]
-  ablenker: ["wer", "gehören"]
+  ausgang: "Wir helfen dem Verlierer."
+  auftrag: "Mach aus „dem Verlierer“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes."
+  ziel: ["wir", "helfen,", "wem", "etwas", "misslingt"]
+  ablenker: ["wer", "misslingen"]
   auch: []
-  klammer: ["gratulieren", "gehört"]
+  klammer: ["helfen", "misslingt"]
   hinweis: "Der Gliedsatz braucht ein Einleitungswort (dass, ob, wer, was, wem, wann, wie). Das gebeugte Verb steht in ihm ganz am Ende."
 - id: "so-satz-9"
   art: "so-satz"
