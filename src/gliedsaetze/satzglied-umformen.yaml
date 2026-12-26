@@ -56,10 +56,7 @@ blocks:
           Das neue Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort“ (Wen
           oder
 
-          was?), „Ich helfe **deinem** Freund“ (Wem?). Ein Gliedsatz, der einen Grund nennt, lässt sich dagegen
-          nicht
-
-          in ein Objekt umbauen.
+          was?), „Ich helfe **deinem** Freund“ (Wem?). Ein „weil“-Satz, der einen Grund nennt, lässt sich dagegen nicht in ein Objekt umbauen.
 
 
           **Merke: Beim Tauschen bleibt die Frage gleich, der Gliedsatz braucht ein Verb am Ende und das Satzglied
@@ -237,14 +234,14 @@ blocks:
 
           noch nicht sicher passiert, und warum.
         points:
-          - text: "Aus „Bei Regen“ wird „Wenn es regnet“: eine Bedingung. Nur hier ist offen, ob es passiert."
+          - text: "Aus „Bei Regen“ wird zum Beispiel „Wenn es regnet“: eine Bedingung. Nur hier ist offen, ob es passiert."
             source: /gliedsaetze/adverbialsaetze/#erklaerung
-          - text: "Aus „Wegen Bauarbeiten“ wird „Weil gebaut wird“: ein Grund."
+          - text: "Aus „Wegen Bauarbeiten“ wird zum Beispiel „Weil gebaut wird“: ein Grund."
             source: /gliedsaetze/adverbiale-umformen/#erklaerung
-          - text: "Aus „Nach dem Ende der Wettkämpfe“ wird „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit."
+          - text: "Aus „Nach dem Ende der Wettkämpfe“ wird zum Beispiel „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit."
             source: /gliedsaetze/adverbialsaetze/#erklaerung
           - text:
-              "Aus „Trotz des Ferienbeginns“ wird „Obwohl die Ferien beginnen“: eine Einräumung. In allen Gliedsätzen steht
+              "Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung. In allen Gliedsätzen steht
               das gebeugte Verb am Ende."
             source: /gliedsaetze/adverbiale-umformen/#erklaerung
         solution: >-

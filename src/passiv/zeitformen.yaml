@@ -37,14 +37,14 @@ blocks:
           - text: Bei beiden, denn in beiden steht das Partizip „repariert“.
             correct: false
             info: Das Partizip ist gleich. Schau, was sich sonst noch ändert.
-        explanation: Das Partizip „repariert“ bleibt. Nur „werden“ verrät die Zeit.
+        explanation: Das Partizip „repariert“ bleibt. Die Zeit verrät das gebeugte Verb davor.
   - type: section
     id: erklaerung
     title: Nur „werden“ ändert sich
     blocks:
       - type: text
         text: |
-          In beiden Nachrichten steht „repariert“. Die Zeit zeigt die Form von „werden“. Im Präsens und Präteritum
+          In beiden Nachrichten steht „repariert“. Die Zeit zeigt das gebeugte Verb: „wird“, „wurde“, „ist“ oder „war“. Im Präsens und Präteritum
           steht sie allein links („wird“, „wurde“). Im Perfekt und Plusquamperfekt steht links „ist“ oder „war“ und
           ganz rechts „**worden**“.
       - type: table
@@ -74,7 +74,7 @@ blocks:
           es kein zweites Partizip, also auch kein Passiv.
 
 
-          **Merke: Die Zeit steckt in „werden“, und im Passiv heißt es „worden“, nie „geworden“.**
+          **Merke: Die Zeit zeigt das gebeugte Verb links, und im Passiv heißt es „worden“, nie „geworden“.**
   - type: section
     id: uebung
     title: Zeiten erkennen und bilden

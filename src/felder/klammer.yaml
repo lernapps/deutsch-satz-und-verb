@@ -61,7 +61,7 @@ blocks:
           Klammer**.
       - type: definition
         term: Satzklammer
-        explanation: Im Hauptsatz die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
+        explanation: Die linke und die rechte Stelle im Satz, an denen vor allem die Teile des Prädikats stehen.
       - type: text
         text: >
           Rechts kann ein abgetrennter Teil eines trennbaren Verbs stehen („Ich **rufe** dich **an**“), ein

@@ -297,9 +297,7 @@ blocks:
         points:
           - text: "Beim Kuchen steht klar, dass Frau Yilmaz gebacken hat, nicht nur „sie“: Beide Namen passen zu „sie“."
             source: /zusammenhang/klarer-bezug/#erklaerung
-          - text:
-              "„deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Gegensatzwort wie „obwohl“ oder „trotzdem“
-              passt."
+          - text: "„deshalb“ ist ersetzt: Angebrannt ist kein Grund für lecker. Ein Gegensatzwort wie „aber“ oder „obwohl“ passt."
             source: /zusammenhang/verknuepfen/#erklaerung
           - text:
               Beim Rad ist klar, dass Mira es zeigt und dass es Mira gehört, etwa mit „Mira hat … ihr neues Rad gezeigt“ und
@@ -309,8 +307,8 @@ blocks:
             source: /zusammenhang/verknuepfen/#erklaerung
         solution: |-
           „Lieber Opa, gestern war Mira bei Frau Yilmaz. Frau Yilmaz hatte für Mira einen Kuchen gebacken. Er war
-          lecker, obwohl der Rand angebrannt war. Danach hat Mira der Nachbarin ihr eigenes neues Rad gezeigt.“
-          Geändert: Die Namen statt „sie“, „obwohl“ statt „deshalb“ und beim Rad, wem es gehört.
+          lecker, obwohl der Rand angebrannt war. Danach hat Mira Frau Yilmaz ihr neues Rad gezeigt.“
+          Geändert: Namen statt „sie“, weil beide Frauen zu „sie“ passen. „obwohl“ statt „deshalb“, weil ein angebrannter Rand kein Grund für „lecker“ ist. Beim Rad steht „Mira“, damit klar ist, wem es gehört.
   - type: section
     id: rueckblick
     title: Das kannst du jetzt

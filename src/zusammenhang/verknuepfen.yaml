@@ -43,10 +43,10 @@ blocks:
     blocks:
       - type: text
         text: >
-          Bei Jan ist das Fieber der **Grund** fürs Fehlen, also eine **Folge** im zweiten Satz: „**Deshalb** komme
+          Bei Jan ist das Fieber der **Grund** fürs Fehlen, und der zweite Satz nennt die **Folge**: „**Deshalb** komme
           ich
 
-          nicht.“ „trotzdem“ zeigt dagegen einen **Gegensatz** zur Erwartung. Bevor du ein Wort wählst, frag: Was
+          nicht.“ „trotzdem“ zeigt dagegen, dass etwas **gegen die Erwartung** passiert. Bevor du ein Wort wählst, frag: Was
           hat
 
           der zweite Satz mit dem ersten zu tun?
@@ -64,8 +64,11 @@ blocks:
             - deshalb, darum
             - sodass
           - - Gegensatz
-            - trotzdem, dagegen
-            - obwohl, aber
+            - dagegen
+            - aber
+          - - Einräumung (trotz eines Gegengrunds)
+            - trotzdem
+            - obwohl
           - - Zweck (Ziel)
             - –
             - damit

@@ -206,18 +206,14 @@ blocks:
         points:
           - text: "Satz 1 steht im Aktiv und nennt uns: Bei einer Entschuldigung muss Herr Brandt wissen, wer es war."
             source: /passiv/gebrauch/#erklaerung
-          - text:
-              "Bei den Scherben habe ich begründet: Passiv passt, weil vor allem zählt, dass sie weg sind. (Aktiv geht, wenn
-              ich begründe, warum das Wer hier wichtig ist.)"
+          - text: "Bei den Scherben habe ich meine Wahl begründet: Passiv passt, weil vor allem zählt, dass sie weg sind. Aktiv geht, wenn ich sage, warum das Wer wichtig ist."
             source: /passiv/gebrauch/#erklaerung
-          - text:
-              "Bei der Scheibe habe ich begründet, warum das Passiv passt: Wer sie einsetzt, ist für die Entschuldigung
-              unwichtig."
+          - text: "Bei der Scheibe habe ich meine Wahl begründet: Passiv passt, weil für die Entschuldigung unwichtig ist, wer sie einsetzt. Aktiv geht, wenn ich sage, warum Herr Brandt das wissen muss."
             source: /passiv/gebrauch/#erklaerung
-          - text: Im neuen Aktivsatz ist „ein Fenster“ Akkusativobjekt, und die Zeit ist dieselbe wie im Entwurf.
+          - text: Im neuen Aktivsatz ist „ein Fenster“ Akkusativobjekt, und der Satz steht in der Vergangenheit.
             source: /passiv/umbauen/#erklaerung
         solution: |-
-          „Lieber Herr Brandt, gestern haben wir beim Ballspielen ein Fenster zerbrochen. Das tut uns leid. Die
+          „Lieber Herr Brandt, gestern zerbrachen wir beim Ballspielen ein Fenster. Das tut uns leid. Die
           Scherben wurden sofort aufgefegt. Die Scheibe wird am Montag ersetzt.“ Satz 1 nennt uns, weil wir uns
           entschuldigen. Bei den Scherben zählt, dass nichts mehr herumliegt. Wer die Scheibe einsetzt, braucht Herr
           Brandt für unsere Entschuldigung nicht zu wissen.

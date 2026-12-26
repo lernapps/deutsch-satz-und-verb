@@ -107,9 +107,9 @@ blocks:
         id: frage-waehlen
         text: Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“
         options:
-          - text: Wo läuft Tom nach Hause?
+          - text: Trotz welcher Umstände läuft Tom nach Hause?
             correct: false
-            info: "Lies den ganzen Nebensatz: Er hat ein eigenes Verb. Nennt er einen Ort?"
+            info: "Dann würde der fehlende Bus gegen das Laufen sprechen. Tut er das?"
           - text: Warum läuft Tom nach Hause?
             correct: true
             info: Als Konjunktion nennt „da“ einen Grund.

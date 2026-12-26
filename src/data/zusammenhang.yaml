@@ -721,7 +721,7 @@
     id: "o12",
     art: "stellung",
     text: "Die Kinder sind leise, denn ___. Sie schleichen durch den Flur. Niemand will stören.",
-    angebote: ["der Opa schläft gerade", "der Opa gerade schläft", "schläft der Opa gerade", "gerade der Opa schläft"],
+    angebote: ["der Opa schläft gerade", "der Opa gerade schläft", "schläft der Opa gerade", "der Opa gerade schlafen"],
     loesung: "der Opa schläft gerade",
     hinweis: "„denn“ verbindet zwei Hauptsätze. Wo steht im Hauptsatz das gebeugte Verb?",
   }

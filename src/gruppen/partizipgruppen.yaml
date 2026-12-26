@@ -68,7 +68,7 @@ blocks:
           Zum Prüfen fragst du „Wer?“ und baust um: „Laut lachend, kommt Mia herein.“ Wer lacht? Mia. Also: „Mia
           kommt
 
-          herein, während **sie** laut **lacht**.“ Beim Partizip II ist mit der Person etwas geschehen: „Von der
+          herein, während **sie** laut **lacht**.“ Beim Partizip II ist oft mit der Person etwas geschehen: „Von der
           Reise
 
           erschöpft, schläft Ali“ heißt „Ali schläft, weil er von der Reise erschöpft **ist**.“ Vorn füllt die
@@ -80,7 +80,7 @@ blocks:
           „gelacht“ zum Prädikat, das ist keine Gruppe.
 
 
-          **Merke: Die Partizipgruppe meint das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**
+          **Merke: Die Partizipgruppe meint meist das Subjekt des Hauptsatzes. Passt das nicht, nimm einen Nebensatz.**
   - type: section
     id: uebung
     title: Wer ist gemeint?
@@ -320,10 +320,10 @@ blocks:
           A) „Auf der Tribüne sitzend, sah Herr Kern die Läuferinnen ins Ziel kommen.“
 
 
-          B) „Völlig erschöpft, reichte die Helferin Nina eine Wasserflasche.“
+          B) „Völlig erschöpft, reichte die Helferin der Läuferin Nina eine Wasserflasche.“
 
 
-          C) „Um die Urkunde zu bekommen, rief die Direktorin Ben nach vorn.“
+          C) „Um die Urkunde zu bekommen, rief die Direktorin den Schüler Ben nach vorn.“
 
 
           Tom erzählt dazu: „Herr Kern saß oben. Nina war nach dem Lauf fix und fertig. Ben hat eine Urkunde
@@ -341,11 +341,9 @@ blocks:
               "B ist schief: Subjekt ist „die Helferin“, also wäre sie erschöpft. Im neuen Satz ist Nina erschöpft, zum
               Beispiel mit „weil Nina … war“."
             source: /gruppen/partizipgruppen/#erklaerung
-          - text:
-              "C ist schief: Subjekt ist „die Direktorin“, also bekäme sie die Urkunde. Die Subjekte sind verschieden,
-              deshalb braucht es „damit er …“."
+          - text: "C ist schief: Subjekt ist „die Direktorin“, also bekäme sie die Urkunde. Das passt nicht, weil Ben sie bekommen soll, zum Beispiel: „damit er sie bekommt“ oder „um ihm die Urkunde zu geben“."
             source: /gruppen/infinitivgruppen/#erklaerung
-          - text: In meinen neuen Nebensätzen stehen das eigene Subjekt und das gebeugte Verb am Ende.
+          - text: Meine neuen Nebensätze haben ein eigenes Subjekt, und das gebeugte Verb steht am Ende.
             source: /felder/nebensatz/#erklaerung
         solution: >-
           „Satz A kannst du lassen: Herr Kern sitzt, und so war es. Bei B klingt es, als wäre die Helferin
@@ -356,7 +354,7 @@ blocks:
           Wasserflasche.‘ Bei C bekommt nach dem Bau die Direktorin die Urkunde. Schreib: ‚Die Direktorin rief Ben
           nach
 
-          vorn, damit er die Urkunde bekommt.‘“
+          vorn, damit er die Urkunde bekam.‘“
   - type: section
     id: rueckblick
     title: Rückblick
