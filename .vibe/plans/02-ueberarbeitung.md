@@ -166,34 +166,37 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Gemergt (PR #4). (Orchestrator, mit dem stehenden Ja des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Katalogeintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: nie auf main pushen: Plan geht als kleiner PR) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Katalogeintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Gemergt (PR #4). Leg noch Checkpoint und Rückschau als kleinen PR an, dann bist du fertig. Danke.
+- [x] (skipped: nie auf main pushen: Plan geht als kleiner PR) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
 ### Phases reached
 
-Code abgeschlossen, Pull Request mit Vorschau. Bestätigt: Recherche und Plan. Offen: Ja zum Veröffentlichen. Die Musterseite wurde nicht einzeln gezeigt (Vorgabe: ohne Zwischenstopp).
+Commit, veröffentlicht. Bestätigt: Recherche und Plan, Veröffentlichen. Die Musterseite wurde nicht einzeln gezeigt (Vorgabe: ohne Zwischenstopp).
 
 ### Creator turns after the plan
 
-Beim Ausfüllen: eine Nachricht (nach einem Nutzungslimit weitermachen). Alle Antworten kamen von der Orchestrator-Sitzung.
+Alle Antworten kamen von der Orchestrator-Sitzung: nach einem Nutzungslimit weitermachen; drei Nachbesserungen nach „Fertig“ (Signalwörter, früher Konjunktiv II, leichte Schlussübungen); Merge und dieser Abschluss.
 
 ### Where I had to guess
 
 - „Vermutung“ aus der Modalbedeutung genommen (bestätigt).
 - Offene Aufgaben: Lagen, Personen und Material ausgedacht.
-- Nach den Korrekturen aus der letzten Prüfung keine zweite Runde von Lernenden- und Fach-Check.
-- Offen gelassen: manche Zuordnungsrunden sind am Signalwort lösbar; „anstatt … zu“ fehlt bei den umbaubaren Sätzen; „könnte“ kommt vor der Einführung des Konjunktiv II vor; einige letzte Übungen sind leicht.
+- Die ersten, leichten Zuordnungsrunden behalten Einleitungs- und Modalwort als Stufe davor.
+- Die nach dem Blind-Durchgang geschärften Lückensätze und Grenzfälle wurden nicht erneut gegengelesen.
+- Offen gelassen: „anstatt … zu“ fehlt bei den umbaubaren Sätzen; Modalverben fehlen in der offenen Aufgabe von Kapitel 6; einzelne du-Formen wirken künstlich.
