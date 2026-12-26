@@ -43,17 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ersatzformen wählen, wenn der Konjunktiv I wie der Indikativ aussieht, und Pronomen und Zeitangaben anpassen.
 
-### Wenn man den Unterschied nicht hört
+Den Konjunktiv I kannst du bilden. Beim Weitererzählen ändert sich aber mehr: die Person, die Zeit, und
+manchmal sieht man den Konjunktiv gar nicht.
 
-„Wir **haben** Hunger“, sagen die Kinder. Wenn du schreibst „Die Kinder sagen, sie **haben** Hunger“, merkt
-niemand, dass es eine Wiedergabe ist. Probier zuerst an diesen Formen, was du dann tust.
+### Hunger auf dem Ausflug
 
-- Aufgabe `anpassen-einstieg` (unten)
+**Beispiel: Beim Ausflug (ausgedacht)**
 
-### Ersatzformen, Pronomen und Zeit
+Die Kinder rufen: „Wir **haben** Hunger!“
 
-**Schritt 1:** Bilde den Konjunktiv I. **Schritt 2:** Sieht er genauso aus wie der Indikativ? Dann nimm die
-**Ersatzform** Konjunktiv II. **Schritt 3:** Sieht auch der wie das Präteritum aus, nimm „würde“ mit dem
+Du schreibst: „Die Kinder sagen, sie **haben** Hunger.“
+
+- Aufgabe `hunger` (unten)
+
+### Ersatzformen, Person und Zeit
+
+Geh bei „sie haben“ der Reihe nach vor: Konjunktiv I bilden, mit dem Indikativ vergleichen, und wenn beide
+gleich aussehen, den Konjunktiv II nehmen. Sieht auch der wie das Präteritum aus, nimm „würde“ mit dem
 Infinitiv.
 
 Welche Form für „sie“ (mehrere)?:
@@ -62,23 +68,18 @@ Welche Form für „sie“ (mehrere)?:
 - sie gehen | sie gehen (gleich) | sie würden gehen
 - sie sind | sie seien | sie seien
 
-**Pronomen und Angaben** gehören jetzt zu dir als Erzähler. Aus „ich“ wird „er“ oder „sie“, aus „wir“ wird
-„sie“, aus „mein“ wird „sein“ oder „ihr“. Erzählst du **später**, wird aus „heute“ „an diesem Tag“, aus
-„gestern“ „am Tag davor“, aus „morgen“ „am nächsten Tag“, aus „hier“ „dort“.
+Auch **Pronomen** gehören jetzt zu dir als Berichtender: „ich“ wird „er“ oder „sie“, „wir“ wird „sie“ (oder „sie und ihr Team“),
+„mein“ wird „sein“ oder „ihr“. Erzählst du **später**, wird aus „heute“ „an diesem Tag“, aus „gestern“ „am
+Tag davor“, aus „morgen“ „am nächsten Tag“, aus „hier“ „dort“. Etwas **Vergangenes** gibst du mit „sei“ oder
+„habe“ und dem Partizip II wieder: „Ich war krank“ wird zu „er sei krank gewesen“.
 
-Etwas **Vergangenes** gibst du mit „sei“ oder „habe“ und dem Partizip II wieder: „Ich war krank“, sagte Ole.
-Ole sagte, er **sei** krank **gewesen**.
+**Merke: Sieht der Konjunktiv I wie der Indikativ aus, nimm die Ersatzform, und frag, wer „ich“ und wann „heute“ ist.**
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Ist der Konjunktiv I **gleich dem Indikativ**, nimm die Ersatzform. Frag auch immer: Wer ist „ich“ und wann
-ist „heute“?
-
-### Übung
+### Anpassen und begründen
 
 - Aufgabe `ersatz-noetig` (unten)
+
+- Aufgabe `anpassen-einstieg` (unten)
 
 - Aufgabe `pronomen-zeit` (unten)
 
@@ -88,12 +89,37 @@ ist „heute“?
 
 - Aufgabe `alles-gemischt-k6` (unten)
 
-- Aufgabe `interview-wiedergeben` (unten)
+- Aufgabe `grenzfall-spielen` (unten)
+
+- Aufgabe `bericht-kletterwand` (unten)
 
 ### Rückblick
 
-Du kannst jetzt mit Modalverben sagen, wie sicher oder nötig etwas ist, mit dem Konjunktiv II Wünsche,
-Bedingungen und Bitten formulieren und Rede mit dem Konjunktiv I wiedergeben.
+Du kannst jetzt mit Modalverben sagen, wie sicher oder nötig etwas ist, mit dem Konjunktiv II Wünsche, Bedingungen und Bitten formulieren und Rede mit dem Konjunktiv I wiedergeben.
+
+### Aufgabe hunger
+
+- Aufgabe: Am Verb „haben“ kann deine Lehrerin nicht sehen, dass du nur weitergibst. Woran liegt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nach „sagen“ steht in der Rede immer der Indikativ. – Nach „sagen“ ist der Konjunktiv üblich: „er sagt, er habe …“.
+  - ✓ „sie haben“ sieht im Konjunktiv I aus wie im Indikativ. – Beide Formen heißen „sie haben“.
+  - ✗ „Hunger“ ist ein Nomen, und Nomen haben keinen Konjunktiv. – Der Konjunktiv betrifft das Verb, nicht das Nomen.
+- Lösung: „sie haben“ sieht im Konjunktiv I aus wie im Indikativ.
+- Erklärung: Deshalb nimmst du hier eine Form, die man erkennt: „sie **hätten** Hunger“.
+- Link: [../?via=tutor#hunger](../?via=tutor#hunger)
+
+### Aufgabe ersatz-noetig
+
+- Aufgabe: In welchem Satz zeigt auch das Verb der Rede, dass hier jemand etwas wiedergibt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Eltern sagen, sie kommen später. – „sie kommen“ ist auch Indikativ. Man hört keine Wiedergabe.
+  - ✗ Die Eltern sagen, sie kamen später. – „kamen“ ist Präteritum. Das klingt nach Vergangenheit.
+  - ✓ Die Eltern sagen, sie kämen später. – „kämen“ ist anders als „kommen“ und „kamen“.
+- Lösung: Die Eltern sagen, sie kämen später.
+- Erklärung: Die Ersatzform muss sich vom Indikativ unterscheiden.
+- Link: [../?via=tutor#ersatz-noetig](../?via=tutor#ersatz-noetig)
 
 ### Aufgabe anpassen-einstieg
 
@@ -104,30 +130,15 @@ Bedingungen und Bitten formulieren und Rede mit dem Konjunktiv I wiedergeben.
   - F1: Die Probe falsch ausgeführt, zum Beispiel einen Artikel vor ein Verb gesetzt.
   - F2: Die Probe richtig, aber den falschen Schluss gezogen, oft nach dem Sinn des Wortes statt nach der Probe.
 - Link zu Nummer n: `../?anpassen-einstieg=n&via=tutor#anpassen-einstieg`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Bilde die Form. Vergleich sie dann mit dem Indikativ. „Du **hast** Pech“, sagt Jonas zu mir. Wie heißt der Konjunktiv I von „haben“ für „ich“? (ich habe · ich hätte · ich würde haben · ich hat) Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: ich hätte · ich habe · ich werde haben · ich würde haben → Lösung: Probe: ich habe. Schluss: Gleich dem Indikativ: also nehme ich eine Ersatzform. „ich habe“ ist gleich dem Indikativ „ich habe“. Ersatzform: „ich hätte“.
-  - Nr. 2: Bilde die Form. Vergleich sie dann mit dem Indikativ. „Ich **weiß** Bescheid“, sagt Paul. Wie heißt der Konjunktiv I von „wissen“ für „er“? (er weiß · er wisse · er wüsste · er würde wissen) Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. · Gleich dem Indikativ: also nehme ich eine Ersatzform. · Anders als der Indikativ: trotzdem nehme ich eine Ersatzform. Bei „gleich“, Ersatzform: er würde wissen · er weiß · er wird wissen · er wüsste → Lösung: Probe: er wisse. Schluss: Anders als der Indikativ: eindeutig, ich nehme diese Form. „er wisse“ ist anders als der Indikativ „er weiß“. Die Form ist eindeutig.
-- Hier stehen die Nummern 1 bis 2 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe ersatz-noetig
-
-- Aufgabe: Welcher Satz zeigt klar, dass hier jemand etwas wiedergibt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Eltern sagen, sie kommen später. – „sie kommen“ ist auch Indikativ. Man hört keine Wiedergabe.
-  - ✓ Die Eltern sagen, sie kämen später. – „kämen“ ist anders als „kommen“ und „kamen“.
-  - ✗ Die Eltern sagen, sie kamen später. – „kamen“ ist Präteritum. Das klingt nach Vergangenheit.
-- Lösung: Die Eltern sagen, sie kämen später.
-- Erklärung: Die Ersatzform muss sich vom Indikativ unterscheiden.
-- Link: [../?via=tutor#ersatz-noetig](../?via=tutor#ersatz-noetig)
+- Die Nummern dieser Aufgabe passen nicht auf diese Seite. Was das Kind dort tut, erfährst du aus seinen Zeilen von „Hilfe“ und „Zurück“.
 
 ### Aufgabe pronomen-zeit
 
 - Aufgabe: Am Montag sagte Ida zu Ben: „Ich bringe dir morgen mein Buch.“ Ben erzählt es eine Woche später. Welcher Satz stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ida sagte, ich bringe ihr morgen mein Buch. – „ich“ und „mein“ gehören zu Ida. Wer spricht jetzt?
   - ✓ Ida sagte, sie bringe mir am nächsten Tag ihr Buch. – Aus „ich“ wird „sie“, aus „dir“ wird „mir“, aus „morgen“ wird „am nächsten Tag“.
+  - ✗ Ida sagte, ich bringe ihr morgen mein Buch. – „ich“ und „mein“ gehören zu Ida. Wer spricht jetzt?
   - ✗ Ida sagte, sie bringe mir morgen ihr Buch. – Eine Woche später ist „morgen“ ein anderer Tag.
 - Lösung: Ida sagte, sie bringe mir am nächsten Tag ihr Buch.
 - Erklärung: Pronomen und Zeitangaben gehören zum Sprecher, der jetzt berichtet.
@@ -220,8 +231,8 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Aufgabe: „Der Trainer sagte, die Spieler hätten gut trainiert.“ Warum schreibt die Reporterin „hätten“ statt „haben“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sonst könnte man „haben“ für ihre eigene Behauptung halten. – „sie haben“ sieht wie der Indikativ aus. „hätten“ macht die Wiedergabe sichtbar.
   - ✗ Sie will sagen, dass die Spieler nicht trainiert haben. – Hier ist „hätten“ eine Ersatzform. Sie sagt nichts darüber, ob es stimmt.
+  - ✓ Sonst könnte man „haben“ für ihre eigene Behauptung halten. – „sie haben“ sieht wie der Indikativ aus. „hätten“ macht die Wiedergabe sichtbar.
   - ✗ Sie wünscht sich, dass die Spieler trainieren. – Ein Wunsch klingt wie „Hätten sie doch trainiert!“.
 - Lösung: Sonst könnte man „haben“ für ihre eigene Behauptung halten.
 - Erklärung: Die Ersatzform trennt die Rede anderer von der eigenen Aussage.
@@ -309,16 +320,27 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 67 | Gib die Rede indirekt wieder. Beginne mit „Jonas sagt“. Nach dem Komma kommt zuerst, um wen es geht. | „Ich lerne Polnisch“, sagt Jonas. | lerne · er · , · Jonas · lernte · sagt · lernt · ich · Polnisch | Jonas sagt, er lerne Polnisch. | Polnisch Jonas sagt, er lerne.
 ```
 
-### Aufgabe interview-wiedergeben
+### Aufgabe grenzfall-spielen
 
-- Aufgabe: Denk dir ein kurzes Gespräch aus, in dem zwei Personen etwas sagen (zum Beispiel über ein Fest). Schreib drei Aussagen in wörtlicher Rede. Gib sie dann in indirekter Rede wieder, als würdest du eine Woche später berichten. Schreib am Ende einen Wunsch oder eine gedachte Bedingung im Konjunktiv II dazu.
+- Aufgabe: Die Nachbarn sagen: „Wir spielen jeden Freitag Karten.“ Mit welcher Verbform erkennt man, dass du nur weitergibst?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „sie spielen“, denn das ist bei „sie“ schon der Konjunktiv I. – Kann man daran sehen, dass du nur weitergibst?
+  - ✗ „sie spielten“, denn der Konjunktiv II reicht hier schon aus. – Woran unterscheidet man diese Form von der Vergangenheit?
+  - ✓ „sie würden spielen“, denn die beiden anderen Formen täuschen. – „spielen“ klingt wie der Indikativ, „spielten“ wie die Vergangenheit.
+- Lösung: „sie würden spielen“, denn die beiden anderen Formen täuschen.
+- Erklärung: Prüf der Reihe nach: Konjunktiv I, dann Konjunktiv II, dann „würde“.
+- Link: [../?via=tutor#grenzfall-spielen](../?via=tutor#grenzfall-spielen)
+
+### Aufgabe bericht-kletterwand
+
+- Aufgabe: Am **Montag** hast du die Trainerin Frau Demir befragt. Deine Mitschrift (ausgedacht): A) „**Wir eröffnen morgen** die neue Kletterwand.“ B) „**Die Kinder haben** lange darauf gewartet.“ C) „**Ich bin** sehr stolz.“ Am **Freitag** schreibst du für die Schülerzeitung. Gib die drei Aussagen in indirekter Rede wieder („Frau Demir sagte …“) und erkläre zu jedem Verb, warum es diese Form hat. Schreib ihr danach einen höflichen Satz, mit dem du um ein Foto der Kletterwand bittest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Verben der indirekten Rede stehen im Konjunktiv I. Quelle: [/konjunktiv/indirekte-rede/#erklaerung](../../../konjunktiv/indirekte-rede/#erklaerung)
-  - P2 (Inhalt) Wo der Konjunktiv I wie der Indikativ aussieht, steht eine Ersatzform. Quelle: [/konjunktiv/rede-anpassen/#erklaerung](../../../konjunktiv/rede-anpassen/#erklaerung)
-  - P3 (Inhalt) Pronomen und Zeitangaben passen zu dir als Berichtender. Quelle: [/konjunktiv/rede-anpassen/#erklaerung](../../../konjunktiv/rede-anpassen/#erklaerung)
-  - P4 (Inhalt) Der Wunsch oder die Bedingung steht im Konjunktiv II. Quelle: [/konjunktiv/wunsch-bedingung-bitte/#erklaerung](../../../konjunktiv/wunsch-bedingung-bitte/#erklaerung)
-  - P5 (Form) Vor der indirekten Rede steht ein Komma.
-- Musterantwort: Zum Beispiel: „Ich komme heute“, sagt Mira. „Wir bringen Kuchen mit“, sagen die Nachbarn. „Mein Bruder ist krank“, sagt Tom. Eine Woche später: Mira sagte, sie komme an diesem Tag. Die Nachbarn sagten, sie brächten Kuchen mit. Tom sagte, sein Bruder sei krank. Wunsch: Wäre doch bald wieder ein Fest!
+  - P1 (Inhalt) A wird zu „sie würden am nächsten Tag eröffnen“: „wir“ wird „sie“, „morgen“ wird „am nächsten Tag“ (oder „am Dienstag“), und „sie eröffnen“ und „sie eröffneten“ sehen wie Indikativ aus. Quelle: [/konjunktiv/rede-anpassen/#erklaerung](../../../konjunktiv/rede-anpassen/#erklaerung)
+  - P2 (Inhalt) B braucht den Konjunktiv II: „die Kinder hätten gewartet“, denn „die Kinder haben“ ist im Konjunktiv I gleich dem Indikativ. Quelle: [/konjunktiv/rede-anpassen/#erklaerung](../../../konjunktiv/rede-anpassen/#erklaerung)
+  - P3 (Inhalt) C braucht den Konjunktiv I: „sie sei stolz“. „sei“ sieht anders aus als „ist“. Quelle: [/konjunktiv/indirekte-rede/#erklaerung](../../../konjunktiv/indirekte-rede/#erklaerung)
+  - P4 (Inhalt) Meine Bitte steht im Konjunktiv II, zum Beispiel mit „könnten“ oder „würden“. Quelle: [/konjunktiv/wunsch-bedingung-bitte/#erklaerung](../../../konjunktiv/wunsch-bedingung-bitte/#erklaerung)
+- Musterantwort: „Frau Demir sagte am Montag, sie und ihr Team würden am nächsten Tag die neue Kletterwand eröffnen. Die Kinder hätten lange darauf gewartet. Sie sei sehr stolz.“ A: „sie eröffnen“ sieht aus wie der Indikativ und „sie eröffneten“ wie die Vergangenheit, deshalb „würden“. B: „haben“ wäre nicht zu unterscheiden, deshalb „hätten“. C: „sei“ ist eindeutig. Bitte: „Könnten Sie uns ein Foto der Kletterwand schicken?“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#interview-wiedergeben](../?via=tutor#interview-wiedergeben)
+- Link: [../?via=tutor#bericht-kletterwand](../?via=tutor#bericht-kletterwand)

@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Subjekt und Prädikat bestimmen, Perfekt und Plusquamperfekt bilden.
 
+Auf Schildern und in Berichten steht oft nicht, wer etwas tut. In diesem Kapitel lernst du, das zu merken und selbst zu entscheiden.
+
 Für dieses Kapitel brauchst du zwei Dinge. **Ich kann in einem Satz Subjekt und Prädikat bestimmen.** Und:
 **Ich kann Perfekt und Plusquamperfekt mit haben oder sein bilden und richtig verwenden.**
 
@@ -62,8 +64,8 @@ das **Plusquamperfekt** „hatte“ oder „war“. Das **Akkusativobjekt** antw
 - Aufgabe: Was ist das Subjekt? „Am Morgen weckt den Hund ein lautes Geräusch.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ den Hund – Frag „Wer oder was weckt?“. „den Hund“ antwortet auf „Wen oder was?“.
   - ✓ ein lautes Geräusch – Es antwortet auf „Wer oder was weckt?“.
+  - ✗ den Hund – Frag „Wer oder was weckt?“. „den Hund“ antwortet auf „Wen oder was?“.
   - ✗ Am Morgen – Diese Wörter antworten auf „Wann?“.
 - Lösung: ein lautes Geräusch
 - Erklärung: Das Subjekt steht nicht immer am Anfang. Die Frage „Wer oder was?“ findet es.

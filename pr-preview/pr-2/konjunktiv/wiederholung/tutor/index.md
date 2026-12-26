@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Verben konjugieren, Präsens und Präteritum, wörtliche Rede.
 
+Muss ich oder soll ich? Habe ich oder hätte ich? Wer hat das gesagt? In diesem Kapitel hörst du diese Unterschiede.
+
 Drei Dinge brauchst du in diesem Kapitel.
 
 **Ich kann Verben konjugieren und Grundform (Infinitiv) und Personalform unterscheiden.** Der Infinitiv ist

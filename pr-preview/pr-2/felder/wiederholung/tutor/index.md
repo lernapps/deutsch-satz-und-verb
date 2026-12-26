@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Hauptsatz und Nebensatz an der Stellung des Verbs unterscheiden.
 
+Wenn du eine Nachricht tippst, entscheidet die Stellung des Verbs mit, ob man dich versteht. Darum geht es in diesem Kapitel.
+
 In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Hauptsätze und Nebensätze an der Stellung
 des Verbs unterscheiden.**
 
@@ -58,9 +60,9 @@ Im **Hauptsatz** steht das gebeugte Verb an zweiter Stelle: „Emma **übt** heu
 - Aufgabe: „Tom bleibt zu Hause, weil es den ganzen Tag regnet.“ Welches Wort zeigt durch seine Stellung, dass nach dem Komma ein Nebensatz steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ regnet – Das gebeugte Verb steht am Ende.
   - ✗ bleibt – „bleibt“ steht an zweiter Stelle. Das ist der Platz im Hauptsatz.
   - ✗ den – „den“ begleitet nur „Tag“. Such das gebeugte Verb nach dem Komma.
-  - ✓ regnet – Das gebeugte Verb steht am Ende.
 - Lösung: regnet
 - Erklärung: Im Nebensatz steht das gebeugte Verb am Ende.
 - Link: [../?via=tutor#nebensatz-erkennen](../?via=tutor#nebensatz-erkennen)

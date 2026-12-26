@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: adverbiale Bestimmungen, Objekte und Satzgefüge erkennen.
 
+„Ich komme, wenn …“ oder „weil …“: In diesem Kapitel findest du heraus, was solche Nebensätze sagen und wofür sie stehen.
+
 In diesem Kapitel brauchst du drei Dinge:
 
 - **Ich kann adverbiale Bestimmungen der Zeit, des Ortes, der Art und Weise und des Grundes bestimmen.**
@@ -65,8 +67,8 @@ Ein **Satzglied** ist ein Teil des Satzes, der beim Umstellen zusammen wandert, 
 - Aufgabe: „Nach der Schule repariert Tom sein Rad im Keller.“ Welches Satzglied nennt die Zeit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ im Keller – „im Keller“ antwortet auf „Wo?“.
   - ✓ Nach der Schule – „Wann repariert Tom sein Rad?“ Nach der Schule.
+  - ✗ im Keller – „im Keller“ antwortet auf „Wo?“.
   - ✗ sein Rad – „sein Rad“ antwortet auf „Wen oder was?“.
 - Lösung: Nach der Schule
 - Erklärung: Die adverbiale Bestimmung der Zeit antwortet auf „Wann?“.
@@ -78,8 +80,8 @@ Ein **Satzglied** ist ein Teil des Satzes, der beim Umstellen zusammen wandert, 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia singt, und Jonas spielt Flöte. – „und“ verbindet hier zwei Hauptsätze: Das ist eine Satzreihe.
-  - ✗ Mia singt heute besonders laut. – Hier steht nur ein gebeugtes Verb: ein einzelner Satz.
   - ✓ Mia singt, weil sie gute Laune hat. – Im Nebensatz mit „weil“ steht „hat“ am Ende.
+  - ✗ Mia singt heute besonders laut. – Hier steht nur ein gebeugtes Verb: ein einzelner Satz.
 - Lösung: Mia singt, weil sie gute Laune hat.
 - Erklärung: Im Satzgefüge steht neben dem Hauptsatz ein Nebensatz.
 - Link: [../?via=tutor#satzgefuege-erkennen](../?via=tutor#satzgefuege-erkennen)

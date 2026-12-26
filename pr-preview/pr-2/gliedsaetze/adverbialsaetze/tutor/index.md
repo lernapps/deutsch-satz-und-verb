@@ -43,22 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Adverbialsätze nach ihrer Bedeutung unterscheiden: Zeit, Grund, Bedingung, Einräumung, Zweck und Gegensatz.
 
-### Was sagt der Nebensatz?
+Ein ganzer Nebensatz ist eine Karte, das weißt du. Jetzt fragst du, was diese Karte sagt. Das brauchst du,
+wenn dir jemand etwas „wenn …“ verspricht und du wissen willst, ob du dich darauf verlassen kannst.
 
-Manche Nebensätze sagen dir, **wann**, **warum** oder **unter welcher Bedingung** etwas geschieht. Probier es
-zuerst aus: Was sagt der markierte Nebensatz? Die Wörter in Klammern heißen so: **temporal** (Zeit),
-**kausal** (Grund), **konditional** (Bedingung), **konzessiv** (Einräumung: etwas geschieht trotz eines
-Gegengrunds) und **final** (Zweck: wozu jemand etwas tut).
+### Zweimal „wenn“
 
-- Aufgabe `bedeutung-einstieg` (unten)
+**Beispiel: Zwei Nachrichten von Jonas an Emma (ausgedacht)**
 
-### Der Adverbialsatz
+1. „**Wenn** das Training vorbei ist, rufe ich dich an.“
 
-Ein **Gliedsatz** ist ein Nebensatz, der an der Stelle eines Satzglieds steht. Ein **Adverbialsatz** ist ein
-Gliedsatz, der wie eine adverbiale Bestimmung arbeitet. Du fragst nach ihm mit dem Hauptsatz:
-„**Warum** bleibt Ben zu Hause?“ – „**Weil er Husten hat.**“
+2. „**Wenn** ich Zeit habe, rufe ich dich an.“
 
-Sechs Bedeutungen:
+- Aufgabe `zweimal-wenn` (unten)
+
+### Was ein Adverbialsatz sagt
+
+Jonas’ erster Nebensatz beantwortet die Frage „**Wann** rufe ich an?“, der zweite „**Unter welcher
+Bedingung**?“. So ein Nebensatz tut, was sonst eine adverbiale Bestimmung tut, etwa „nach dem Training“. Er
+ist ein **Gliedsatz**, weil er an der Stelle eines Satzglieds steht, genauer ein **Adverbialsatz**. Was er
+bedeutet, findest du heraus, indem du mit dem Hauptsatz nach ihm fragst.
+
+- **Gliedsatz**: Ein Nebensatz, der an der Stelle eines Satzglieds steht.
+
+Welche Frage beantwortet der Nebensatz?:
 - Bedeutung und Frage | Konjunktionen
 - Zeit (temporal): Wann? Seit wann? Bis wann? | als, nachdem, bevor, bis, seit, wenn
 - Grund (kausal): Warum? | weil, da
@@ -67,40 +74,24 @@ Sechs Bedeutungen:
 - Zweck (final): Wozu? Mit welchem Ziel? | damit
 - Gegensatz (adversativ): Was ist im Vergleich anders? | während
 
-**Vorsicht bei „wenn“.** Es kann eine Bedingung oder einen Zeitpunkt nennen.
+Die Konjunktion allein reicht nicht immer. Bei „wenn“ hilft die **Ersatzprobe** mit „falls“: „Falls ich Zeit
+habe“ geht, „falls das Training vorbei ist“ klingt seltsam, weil es sicher vorbeigeht. „während“ kann eine
+Zeit nennen („**Während** du schläfst, schneit es“) oder zwei Dinge vergleichen („**Während** ich Tee mag,
+trinkt mein Vater Kaffee“). Und „da“ meint als Konjunktion keinen Ort, sondern einen Grund. Fehlt das Einleitungswort ganz, verrät dir die Lage, welche Frage passt.
 
-Beispiel Bedingung: „**Wenn** du Zeit hast, komm vorbei.“ Du weißt nicht, ob die Person Zeit hat. Die
-**Ersatzprobe** mit „falls“ geht: „**Falls** du Zeit hast …“
+**Merke: Frag mit dem Hauptsatz nach dem Nebensatz, dann erst benenn die Bedeutung.**
 
-Gegenbeispiel Zeit: „**Wenn** der Winter kommt, ziehen wir die dicken Jacken an.“ Der Winter kommt sicher.
-„Falls der Winter kommt“ klingt seltsam. Gefragt wird: **Wann?**
+### Fragen, prüfen, begründen
 
-**Vorsicht bei „während“.** Es kann eine Zeit oder einen Gegensatz nennen. Zeit: „**Während** du schläfst,
-schneit es.“ (Wann?) Gegensatz: „**Während** ich Tee mag, trinkt mein Vater Kaffee.“ Hier passiert nichts
-„in der Zeit“, zwei Dinge werden verglichen.
-
-„**da**“ nennt als Konjunktion einen Grund, ähnlich wie „weil“: „**Da** es dunkel wird, gehen wir.“ Es meint
-dann keinen Ort.
-
-„**Auch wenn**“ und „**selbst wenn**“ räumen etwas ein: Trotz dieses Umstands passiert etwas anderes als
-erwartet.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Schau nicht nur auf die Konjunktion. Stell die Frage, die der Nebensatz beantwortet. „wenn“ ist **nicht
-immer** eine Bedingung.
-
-### Übung
+- Aufgabe `wenn-probe` (unten)
 
 - Aufgabe `frage-waehlen` (unten)
+
+- Aufgabe `bedeutung-einstieg` (unten)
 
 - Aufgabe `adverbialsatz-finden` (unten)
 
 - Aufgabe `bedeutung-ueben` (unten)
-
-- Aufgabe `wenn-probe` (unten)
 
 - Aufgabe `wenn-ueben` (unten)
 
@@ -111,6 +102,42 @@ immer** eine Bedingung.
 - Aufgabe `bedeutung-schwer` (unten)
 
 - Aufgabe `adv-wirkung` (unten)
+
+### Aufgabe zweimal-wenn
+
+- Aufgabe: Bei welcher Nachricht kann Emma sicher mit einem Anruf rechnen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bei der zweiten, denn wer „ich“ sagt, verspricht den Anruf fest. – „ich“ steht in beiden Nachrichten. Schau darauf, was jeweils eintreten muss.
+  - ✗ Bei beiden gleich, denn beide beginnen mit demselben Wort. – Dasselbe Wort kann Verschiedenes heißen. Ob Jonas Zeit hat, ist offen.
+  - ✓ Bei der ersten, denn das Training geht sicher zu Ende. – Der Nebensatz nennt nur den Zeitpunkt.
+- Lösung: Bei der ersten, denn das Training geht sicher zu Ende.
+- Erklärung: Einmal sagt „wenn“, **wann** angerufen wird, einmal, **unter welcher Bedingung**.
+- Link: [../?via=tutor#zweimal-wenn](../?via=tutor#zweimal-wenn)
+
+### Aufgabe wenn-probe
+
+- Aufgabe: In welchem Satz nennt „wenn“ einen Zeitpunkt und keine Bedingung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wenn die Glocke läutet, ist die Pause zu Ende. – Die Glocke läutet sicher: Gefragt wird „Wann?“.
+  - ✗ Wenn das Wetter mitspielt, essen wir draußen. – Ob das Wetter mitspielt, ist offen. „falls“ passt.
+  - ✗ Wenn du willst, leihe ich dir das Buch. – Ob die Person will, ist offen. „falls“ passt.
+- Lösung: Wenn die Glocke läutet, ist die Pause zu Ende.
+- Erklärung: Bei Zeit ist sicher, dass es passiert. Bei Bedingung ist es offen.
+- Link: [../?via=tutor#wenn-probe](../?via=tutor#wenn-probe)
+
+### Aufgabe frage-waehlen
+
+- Aufgabe: Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Trotz welcher Umstände läuft Tom nach Hause? – Dann würde der fehlende Bus gegen das Laufen sprechen. Tut er das?
+  - ✓ Warum läuft Tom nach Hause? – Als Konjunktion nennt „da“ einen Grund.
+  - ✗ Wozu läuft Tom nach Hause? – Fragt der Satz nach einem Ziel, das Tom erreichen will? Der Bus ist kein Ziel des Laufens.
+- Lösung: Warum läuft Tom nach Hause?
+- Erklärung: Die Frage zeigt die Bedeutung des Gliedsatzes.
+- Link: [../?via=tutor#frage-waehlen](../?via=tutor#frage-waehlen)
 
 ### Aufgabe bedeutung-einstieg
 
@@ -141,18 +168,6 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 14 | Was sagt der markierte Nebensatz? | Nachdem Ben aufgeräumt hat, liest er. | Nachdem Ben aufgeräumt hat | Zeit (temporal) | Grund (kausal)
 15 | Was sagt der markierte Nebensatz? | Bevor Lina isst, wäscht sie die Hände. | Bevor Lina isst | Zeit (temporal) | Grund (kausal)
 ```
-
-### Aufgabe frage-waehlen
-
-- Aufgabe: Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wo läuft Tom nach Hause? – Lies den ganzen Nebensatz: Er hat ein eigenes Verb. Nennt er einen Ort?
-  - ✓ Warum läuft Tom nach Hause? – Als Konjunktion nennt „da“ einen Grund.
-  - ✗ Wozu läuft Tom nach Hause? – Fragt der Satz nach einem Ziel, das Tom erreichen will? Der Bus ist kein Ziel des Laufens.
-- Lösung: Warum läuft Tom nach Hause?
-- Erklärung: Die Frage zeigt die Bedeutung des Gliedsatzes.
-- Link: [../?via=tutor#frage-waehlen](../?via=tutor#frage-waehlen)
 
 ### Aufgabe adverbialsatz-finden
 
@@ -195,38 +210,26 @@ Nr. | Auftrag | Teile | Lösung | F1
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Was sagt der markierte Nebensatz? | Damit die Pflanze wächst, gießt Jonas sie jeden Tag. | Damit die Pflanze wächst | Zweck (final) | Zeit (temporal)
-2 | Was sagt der markierte Nebensatz? | Ben bleibt am Fenster, bis der Bus kommt. | bis der Bus kommt | Zeit (temporal) | Grund (kausal)
-3 | Was sagt der markierte Nebensatz? | Opa geht spazieren, obwohl es stürmt. | obwohl es stürmt | Einräumung (konzessiv) | Zeit (temporal)
-4 | Was sagt der markierte Nebensatz? | Da ihr Fahrrad kaputt ist, geht Sofia zu Fuß. | Da ihr Fahrrad kaputt ist | Grund (kausal) | Zeit (temporal)
-5 | Was sagt der markierte Nebensatz? | Obgleich Mia erst acht ist, spielt sie sehr gut Schach. | Obgleich Mia erst acht ist | Einräumung (konzessiv) | Zeit (temporal)
-6 | Was sagt der markierte Nebensatz? | Sofern niemand etwas dagegen hat, lüfte ich kurz. | Sofern niemand etwas dagegen hat | Bedingung (konditional) | Zeit (temporal)
-7 | Was sagt der markierte Nebensatz? | Falls der Zug Verspätung hat, rufe ich dich an. | Falls der Zug Verspätung hat | Bedingung (konditional) | Zeit (temporal)
-8 | Was sagt der markierte Nebensatz? | Sofia spricht laut, damit alle sie verstehen. | damit alle sie verstehen | Zweck (final) | Zeit (temporal)
-9 | Was sagt der markierte Nebensatz? | Der Ausflug fällt aus, weil der Fahrer krank ist. | weil der Fahrer krank ist | Grund (kausal) | Zeit (temporal)
-10 | Was sagt der markierte Nebensatz? | Tom trägt eine Mütze, weil ihm kalt ist. | weil ihm kalt ist | Grund (kausal) | Zeit (temporal)
-11 | Was sagt der markierte Nebensatz? | Seit wir den Hund haben, stehen wir früher auf. | Seit wir den Hund haben | Zeit (temporal) | Grund (kausal)
-12 | Was sagt der markierte Nebensatz? | Du darfst mitfahren, wenn du deinen Helm trägst. | wenn du deinen Helm trägst | Bedingung (konditional) | Zeit (temporal)
-13 | Was sagt der markierte Nebensatz? | Als der Wecker klingelte, war es noch dunkel. | Als der Wecker klingelte | Zeit (temporal) | Grund (kausal)
-14 | Was sagt der markierte Nebensatz? | Obwohl die Aufgabe schwer war, gab Emma nicht auf. | Obwohl die Aufgabe schwer war | Einräumung (konzessiv) | Zeit (temporal)
-15 | Was sagt der markierte Nebensatz? | Ich stelle den Wecker, damit ich rechtzeitig aufstehe. | damit ich rechtzeitig aufstehe | Zweck (final) | Zeit (temporal)
-16 | Was sagt der markierte Nebensatz? | Nachdem Lina geduscht hatte, frühstückte sie. | Nachdem Lina geduscht hatte | Zeit (temporal) | Grund (kausal)
-17 | Was sagt der markierte Nebensatz? | Da es schon spät ist, gehen wir nach Hause. | Da es schon spät ist | Grund (kausal) | Zeit (temporal)
-18 | Was sagt der markierte Nebensatz? | Wenn der Unterricht endet, packen wir ein. | Wenn der Unterricht endet | Zeit (temporal) | Grund (kausal)
-19 | Was sagt der markierte Nebensatz? | Während Papa kocht, deckt Emma den Tisch. | Während Papa kocht | Zeit (temporal) | Grund (kausal)
+1 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Pflanze soll groß werden. ___ sie wachsen kann, gießt Jonas sie jeden Tag. | ___ sie wachsen kann | Zweck (final) | Zeit (temporal)
+2 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Jeden Tag läutet es pünktlich um vier. ___ es läutet, packen wir ein. | ___ es läutet | Zeit (temporal) | Grund (kausal)
+3 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Draußen stürmt es heftig. Opa geht spazieren, ___ der Wind ihn fast umweht. | ___ der Wind ihn fast umweht | Einräumung (konzessiv) | Zeit (temporal)
+4 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Sofias Rad hat einen Platten. Sie geht zu Fuß, ___ sie nicht fahren kann. | ___ sie nicht fahren kann | Grund (kausal) | Zeit (temporal)
+5 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Mia ist erst acht. ___ sie so jung ist, schlägt sie ihren Onkel im Schach. | ___ sie so jung ist | Einräumung (konzessiv) | Zeit (temporal)
+6 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Vielleicht stört es jemanden, vielleicht nicht. Ich lüfte kurz, ___ niemand etwas dagegen hat. | ___ niemand etwas dagegen hat | Bedingung (konditional) | Zeit (temporal)
+7 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Noch weiß niemand, ob der Zug pünktlich ist. ___ er Verspätung hat, rufe ich dich an. | ___ er Verspätung hat | Bedingung (konditional) | Zeit (temporal)
+8 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Auch ganz hinten soll man alles hören. Sofia spricht laut, ___ die letzte Reihe sie versteht. | ___ die letzte Reihe sie versteht | Zweck (final) | Zeit (temporal)
+9 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Der Fahrer liegt mit Fieber im Bett. Der Ausflug fällt aus, ___ er nicht fahren kann. | ___ er nicht fahren kann | Grund (kausal) | Zeit (temporal)
+10 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Tom hat eiskalte Ohren. Er setzt eine Mütze auf, ___ er friert. | ___ er friert | Grund (kausal) | Zeit (temporal)
+11 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Beide wollen gleichzeitig fertig sein: ___ Papa kocht, deckt Emma den Tisch. | ___ Papa kocht | Zeit (temporal) | Grund (kausal)
+12 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Opa erlaubt das Mitfahren nur mit Helm. Du darfst mit, ___ du ihn aufsetzt. | ___ du ihn aufsetzt | Bedingung (konditional) | Zeit (temporal)
+13 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Lina stand um sieben unter der Dusche, um halb acht saß sie beim Essen. ___ sie geduscht hatte, frühstückte sie. | ___ sie geduscht hatte | Zeit (temporal) | Grund (kausal)
+14 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Aufgabe war wirklich schwer. ___ sie so schwer war, gab Emma nicht auf. | ___ sie so schwer war | Einräumung (konzessiv) | Zeit (temporal)
+15 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Ich will nicht verschlafen. Ich stelle den Wecker, ___ ich rechtzeitig aufwache. | ___ ich rechtzeitig aufwache | Zweck (final) | Zeit (temporal)
+16 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Der Bus kommt erst um drei. ___ er um die Ecke biegt, bleibt Ben am Fenster. | ___ er um die Ecke biegt | Zeit (temporal) | Grund (kausal)
+17 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Uhr zeigt halb elf, und morgen ist Schule. ___ es so spät ist, gehen wir heim. | ___ es so spät ist | Grund (kausal) | Zeit (temporal)
+18 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Erst ging das Licht aus, dann begann der Film. ___ der Film begann, wurde es still. | ___ der Film begann | Zeit (temporal) | Grund (kausal)
+19 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Der Kuchen braucht vierzig Minuten. Rühr nichts an, ___ die Uhr piept. | ___ die Uhr piept | Zeit (temporal) | Grund (kausal)
 ```
-
-### Aufgabe wenn-probe
-
-- Aufgabe: In welchem Satz nennt „wenn“ einen Zeitpunkt und keine Bedingung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wenn das Wetter mitspielt, essen wir draußen. – Ob das Wetter mitspielt, ist offen. „falls“ passt.
-  - ✓ Wenn die Glocke läutet, ist die Pause zu Ende. – Die Glocke läutet sicher: Gefragt wird „Wann?“.
-  - ✗ Wenn du willst, leihe ich dir das Buch. – Ob die Person will, ist offen. „falls“ passt.
-- Lösung: Wenn die Glocke läutet, ist die Pause zu Ende.
-- Erklärung: Bei Zeit ist sicher, dass es passiert. Bei Bedingung ist es offen.
-- Link: [../?via=tutor#wenn-probe](../?via=tutor#wenn-probe)
 
 ### Aufgabe wenn-ueben
 
@@ -322,24 +325,24 @@ Nr. | Auftrag | Satz | Lösung | F13
 
 ```
 Nr. | Frage | Satz | Stelle | Lösung | F1
-1 | Was sagt der markierte Nebensatz? | Obgleich er wenig übt, spielt Ben gut. | Obgleich er wenig übt | Einräumung (konzessiv) | Zeit (temporal)
-2 | Was sagt der markierte Nebensatz? | Seit die Ampel dort steht, gibt es weniger Unfälle. | Seit die Ampel dort steht | Zeit (temporal) | Grund (kausal)
-3 | Was sagt der markierte Nebensatz? | Während Ben gern liest, spielt Mia lieber Fußball. | Während Ben gern liest | Gegensatz (adversativ) | Zeit (temporal)
-4 | Was sagt der markierte Nebensatz? | Damit wir nichts vergessen, schreiben wir eine Liste. | Damit wir nichts vergessen | Zweck (final) | Zeit (temporal)
-5 | Was sagt der markierte Nebensatz? | Wir zelten, wenn es trocken bleibt. | wenn es trocken bleibt | Bedingung (konditional) | Zeit (temporal)
-6 | Was sagt der markierte Nebensatz? | Alles ist weiß, weil es geschneit hat. | weil es geschneit hat | Grund (kausal) | Zeit (temporal)
-7 | Was sagt der markierte Nebensatz? | Wenn du willst, kochen wir Nudeln. | Wenn du willst | Bedingung (konditional) | Zeit (temporal)
-8 | Was sagt der markierte Nebensatz? | Jonas mag Spinat, während seine Schwester ihn hasst. | während seine Schwester ihn hasst | Gegensatz (adversativ) | Zeit (temporal)
-9 | Was sagt der markierte Nebensatz? | Während Oma schläft, sind wir leise. | Während Oma schläft | Zeit (temporal) | Grund (kausal)
-10 | Was sagt der markierte Nebensatz? | Tom friert, da er keine Jacke trägt. | da er keine Jacke trägt | Grund (kausal) | Zeit (temporal)
-11 | Was sagt der markierte Nebensatz? | Sofern der Bus fährt, kommen wir pünktlich. | Sofern der Bus fährt | Bedingung (konditional) | Zeit (temporal)
-12 | Was sagt der markierte Nebensatz? | Er stellt den Napf hin, damit die Katze frisst. | damit die Katze frisst | Zweck (final) | Zeit (temporal)
-13 | Was sagt der markierte Nebensatz? | Öffne das Fenster, damit frische Luft hereinkommt. | damit frische Luft hereinkommt | Zweck (final) | Zeit (temporal)
-14 | Was sagt der markierte Nebensatz? | Während es im Norden regnet, scheint im Süden die Sonne. | Während es im Norden regnet | Gegensatz (adversativ) | Zeit (temporal)
-15 | Was sagt der markierte Nebensatz? | Auch wenn es spät ist, liest Mia noch. | Auch wenn es spät ist | Einräumung (konzessiv) | Zeit (temporal)
-16 | Was sagt der markierte Nebensatz? | Da niemand antwortet, legt er auf. | Da niemand antwortet | Grund (kausal) | Zeit (temporal)
-17 | Was sagt der markierte Nebensatz? | Selbst wenn du bettelst, gebe ich nicht nach. | Selbst wenn du bettelst | Einräumung (konzessiv) | Zeit (temporal)
-18 | Was sagt der markierte Nebensatz? | Wenn es zwölf schlägt, essen wir. | Wenn es zwölf schlägt | Zeit (temporal) | Grund (kausal)
+1 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Ben übt fast nie. ___ er so wenig tut, spielt er erstaunlich gut. | ___ er so wenig tut | Einräumung (konzessiv) | Zeit (temporal)
+2 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Opa wohnt schon lange hier. ___ er eingezogen ist, hat er dreimal die Haustür gestrichen. | ___ er eingezogen ist | Zeit (temporal) | Grund (kausal)
+3 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Geschwister sind sehr verschieden. ___ Ben am liebsten liest, tobt Mia lieber im Garten. | ___ Ben am liebsten liest | Gegensatz (adversativ) | Zeit (temporal)
+4 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Auf der Reise soll nichts fehlen. ___ wir nichts vergessen, schreiben wir eine Liste. | ___ wir nichts vergessen | Zweck (final) | Zeit (temporal)
+5 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Ob es am Samstag regnet, weiß keiner. Wir zelten, ___ es trocken bleibt. | ___ es trocken bleibt | Bedingung (konditional) | Zeit (temporal)
+6 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Jonas hat die ganze Nacht nicht geschlafen. Er gähnt im Bus, ___ er so müde ist. | ___ er so müde ist | Grund (kausal) | Zeit (temporal)
+7 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Noch hat niemand entschieden, was es zu essen gibt. ___ du Lust hast, kochen wir Nudeln. | ___ du Lust hast | Bedingung (konditional) | Zeit (temporal)
+8 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Zwillinge sind ganz verschieden: Jonas ist morgens hellwach, ___ seine Schwester kaum die Augen aufbekommt. | ___ seine Schwester kaum die Augen aufbekommt | Gegensatz (adversativ) | Zeit (temporal)
+9 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Omas Nickerchen dauert eine Stunde, unser Puzzle auch. ___ Oma schläft, legen wir Teil um Teil. | ___ Oma schläft | Zeit (temporal) | Grund (kausal)
+10 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Tom hat die Jacke vergessen, draußen sind es drei Grad. Er zittert, ___ er nur ein Hemd trägt. | ___ er nur ein Hemd trägt | Grund (kausal) | Zeit (temporal)
+11 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Der Bus fällt manchmal aus. ___ er heute fährt, sind wir pünktlich. | ___ er heute fährt | Bedingung (konditional) | Zeit (temporal)
+12 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Katze soll endlich etwas fressen. Tom stellt den Napf hin, ___ sie ihn findet. | ___ sie ihn findet | Zweck (final) | Zeit (temporal)
+13 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Im Zimmer ist es stickig. Öffne das Fenster, ___ frische Luft hereinkommt. | ___ frische Luft hereinkommt | Zweck (final) | Zeit (temporal)
+14 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Beim Essen sind sie sich nie einig. ___ Nils Nudeln liebt, mag seine Schwester lieber Reis. | ___ Nils Nudeln liebt | Gegensatz (adversativ) | Zeit (temporal)
+15 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Es ist schon elf. ___ ihr die Augen brennen, legt Mia das spannende Buch nicht weg. | ___ ihr die Augen brennen | Einräumung (konzessiv) | Zeit (temporal)
+16 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Am Telefon hörte Herr Braun nur Rauschen. Er legte auf, ___ er nichts verstehen konnte. | ___ er nichts verstehen konnte | Grund (kausal) | Zeit (temporal)
+17 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Meine Antwort steht fest. ___ du noch so sehr bettelst, gebe ich nicht nach. | ___ du noch so sehr bettelst | Einräumung (konzessiv) | Zeit (temporal)
+18 | Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen? | Die Uhr steht kurz vor zwölf, gegessen wird immer beim letzten Schlag. ___ es zwölf schlägt, setzen wir uns. | ___ es zwölf schlägt | Zeit (temporal) | Grund (kausal)
 ```
 
 ### Aufgabe adv-wirkung
@@ -347,9 +350,9 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Aufgabe: „Mia übt Geige, obwohl ihr Arm wehtut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt. – „weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben.
   - ✗ Sie erfährt, dass der Arm erst vom Üben wehtut und Mia danach aufhören will. – Ein Zeitpunkt wird mit „weil“ nicht genannt.
   - ✗ Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm wehtut. – Eine Bedingung wäre „wenn“ oder „falls“.
+  - ✓ Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt. – „weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben.
 - Lösung: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
 - Erklärung: Die Konjunktion sagt, wie der Umstand zum Üben steht.
 - Link: [../?via=tutor#adv-wirkung](../?via=tutor#adv-wirkung)

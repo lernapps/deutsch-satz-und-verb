@@ -43,35 +43,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus einem Subjekt- oder Objektsatz ein Satzglied machen und umgekehrt.
 
-### Vom Satzglied zum Gliedsatz
+Du erkennst Subjekt- und Objektsätze. Jetzt tauschst du sie gegen ein Satzglied und zurück. Aushänge klingen
+oft amtlich, und wer sie in normale Sätze übersetzt, merkt, was darin nicht gesagt wird.
 
-Ein Nomen kann oft einen ganzen Gliedsatz ersetzen. Probier es aus: Bau um.
+### Der Zettel an der Bücherei
+
+**Beispiel: Aushang (ausgedacht)**
+
+„**Die Abgabe der Bücher** am Freitag ist Pflicht.“
+
+- Aufgabe `abgabe-wer` (unten)
+
+### Nomen oder ganzer Satz
+
+Im Aushang steckt ein Verb in einem Nomen: „abgeben“ in „Abgabe“. Deshalb kann man beides ineinander
+umbauen. **Vom Satzglied zum Gliedsatz** machst du aus dem Nomen wieder ein gebeugtes Verb, stellst es ans
+Ende und wählst ein Einleitungswort: „dass“, „ob“, „wer“, „wem“, „was“, „wann“ oder „wie“. Aus „Ich sehe
+**den Fehler**“ wird „Ich sehe, **was falsch ist**“. **Zurück** wird aus dem Verb oder Adjektiv ein Nomen:
+„Dass Jonas **ankommt**, freut uns“ wird zu „**Jonas’ Ankunft** freut uns“. Die Rolle bleibt dabei gleich.
+
+Das neue Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort“ (Wen oder
+was?), „Ich helfe **deinem** Freund“ (Wem?). Ein „weil“-Satz, der einen Grund nennt, lässt sich dagegen nicht in ein Objekt umbauen.
+
+**Merke: Beim Tauschen bleibt die Frage gleich, der Gliedsatz braucht ein Verb am Ende und das Satzglied den
+richtigen Fall.**
+
+### Tauschen und prüfen
+
+- Aufgabe `umform-wirkung-so` (unten)
 
 - Aufgabe `so-einstieg` (unten)
-
-### Beide Richtungen
-
-**Vom Gliedsatz zum Satzglied:** Such das Verb oder Adjektiv im Gliedsatz und mach daraus ein **Nomen**.
-„Dass Jonas **ankommt**, freut uns.“ → „**Jonas’ Ankunft** freut uns.“ Die Rolle bleibt: Subjekt.
-
-**Vom Satzglied zum Gliedsatz:** Aus dem Nomen wird wieder ein gebeugtes Verb, das am Ende steht. Du
-brauchst ein **Einleitungswort**: „dass“, „ob“ (ja oder nein ist offen), „wer“ (eine Person, die handelt),
-„wem“ (eine Person, der etwas gilt), „was“ (eine Sache), „wann“ (ein Zeitpunkt) oder „wie“ (Art oder Maß:
-„wie groß“, „wie schnell“).
-
-Beispiel: „Ich sehe **den Fehler**.“ → „Ich sehe, **was falsch ist**.“
-
-Gegenbeispiel: „Ich sehe den Fehler, **weil ich suche**.“ Dieser Gliedsatz nennt einen Grund. Er lässt sich nicht
-in ein Objekt umbauen.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort.“ (Wen oder
-was?), „Ich helfe **deinem** Freund.“ (Wem?)
-
-### Übung
 
 - Aufgabe `so-glied-ueben` (unten)
 
@@ -81,16 +82,39 @@ was?), „Ich helfe **deinem** Freund.“ (Wem?)
 
 - Aufgabe `fall-pruefen` (unten)
 
-- Aufgabe `umform-wirkung-so` (unten)
-
 - Aufgabe `ersatzprobe-gemischt` (unten)
 
-- Aufgabe `eigener-gliedsatz` (unten)
+- Aufgabe `grenzfall-fall` (unten)
+
+- Aufgabe `aushang-fuer-lea` (unten)
 
 ### Rückblick
 
-Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du kannst ihn gegen ein Satzglied
-tauschen. Im nächsten Kapitel werden Sätze noch kürzer: mit Infinitiv- und Partizipgruppen.
+Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du kannst ihn gegen ein Satzglied tauschen. Im nächsten Kapitel werden Sätze noch kürzer: mit Infinitiv- und Partizipgruppen.
+
+### Aufgabe abgabe-wer
+
+- Aufgabe: Was erfährst du aus diesem Satz **nicht**?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer die Bücher abgibt. – Im Nomen „Abgabe“ kommt niemand vor, der etwas tut.
+  - ✗ Was abgegeben wird. – „der Bücher“ sagt es.
+  - ✗ An welchem Tag abgegeben wird. – „am Freitag“ sagt es.
+- Lösung: Wer die Bücher abgibt.
+- Erklärung: „Dass ihr die Bücher am Freitag abgebt, ist Pflicht“ nennt die Handelnden. Das Nomen lässt sie weg.
+- Link: [../?via=tutor#abgabe-wer](../?via=tutor#abgabe-wer)
+
+### Aufgabe umform-wirkung-so
+
+- Aufgabe: In einem Brief steht: „Der Vermieter erwartet die Zahlung der Miete.“ Was ändert sich mit „Der Vermieter erwartet, dass du die Miete zahlst.“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die zweite Fassung nennt den Grund, warum man Miete zahlen muss. – Ein Grund wird in keiner Fassung genannt.
+  - ✓ Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen. – Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar.
+  - ✗ Die zweite Fassung klingt amtlicher und lässt offen, wer zahlt. – Beide sagen, dass gezahlt wird.
+- Lösung: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
+- Erklärung: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.
+- Link: [../?via=tutor#umform-wirkung-so](../?via=tutor#umform-wirkung-so)
 
 ### Aufgabe so-einstieg
 
@@ -273,9 +297,9 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 2 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | schlafen · ob · wann · Lena · ich · schläft · weiß · , | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
 3 | Mach aus „der Bericht des Mannes“ einen Gliedsatz. Er steht vorn. | Der Bericht des Mannes klingt seltsam. | berichtet · des Mannes · , · was · klingt · berichten · der Mann · seltsam | Was der Mann berichtet, klingt seltsam. | Seltsam was der Mann berichtet, klingt.
 4 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | , · wann · weiß · ob · ich · Lena · schlafen · schläft | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
-5 | Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir gratulieren dem Sieger. | der Sieg · gelingen · wem · wir · gratulieren · wer · gelingt · , | Wir gratulieren, wem der Sieg gelingt. | Gelingt wir gratulieren, wem der Sieg.
+5 | Mach aus „dem Verlierer“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir helfen dem Verlierer. | etwas · misslingen · wem · wir · helfen · wer · misslingt · , | Wir helfen, wem etwas misslingt. | Misslingt wir helfen, wem etwas.
 6 | Mach aus „sein Geschenk“ einen Gliedsatz. Er steht vorn. | Sein Geschenk gefällt Oma. | dass · , · schenken · Oma · er · gefällt · was · schenkt | Was er schenkt, gefällt Oma. | Oma was er schenkt, gefällt.
-7 | Mach aus „dem Sieger“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir gratulieren dem Sieger. | der Sieg · wem · gelingen · gratulieren · gelingt · wir · , · wer | Wir gratulieren, wem der Sieg gelingt. | Gelingt wir gratulieren, wem der Sieg.
+7 | Mach aus „dem Verlierer“ einen Gliedsatz. Er steht hinten. Beginne mit dem Subjekt des Hauptsatzes. | Wir helfen dem Verlierer. | etwas · wem · misslingen · helfen · misslingt · wir · , · wer | Wir helfen, wem etwas misslingt. | Misslingt wir helfen, wem etwas.
 8 | Mach aus „Lenas Schlafenszeit“ einen Gliedsatz. Er steht hinten. Nimm statt „kenne“ jetzt „weiß“. Beginne mit dem Subjekt des Hauptsatzes. | Ich kenne Lenas Schlafenszeit. | ob · Lena · ich · schlafen · weiß · schläft · wann · , | Ich weiß, wann Lena schläft. | Schläft ich weiß, wann Lena.
 9 | Mach aus „Jonas’ Hilfe“ einen Gliedsatz. Er steht vorn. | Jonas’ Hilfe freut den Trainer. | freut · Jonas’ · hilft · Jonas · dass · helfen · den Trainer · , | Dass Jonas hilft, freut den Trainer. | Den Trainer dass Jonas hilft, freut.
 10 | Mach aus „das Fehlen des Schlüssels“ einen Gliedsatz. Er steht vorn. | Das Fehlen des Schlüssels ärgert Papa. | der Schlüssel · ärgert · fehlt · fehlen · , · dass · Papa · des Schlüssels | Dass der Schlüssel fehlt, ärgert Papa. | Papa dass der Schlüssel fehlt, ärgert.
@@ -344,35 +368,23 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Was im See tief ist, erstaunt Ben. – „was“ fragt nach einer Sache. Geht es um eine Sache im See?
-  - ✓ Wie tief der See ist, erstaunt Ben. – „wie“ fragt nach dem Maß.
   - ✗ Ob der See tief ist, erstaunt Ben. – „ob“ lässt Ja oder Nein offen. Ist hier offen, ob der See tief ist?
+  - ✓ Wie tief der See ist, erstaunt Ben. – „wie“ fragt nach dem Maß.
 - Lösung: Wie tief der See ist, erstaunt Ben.
 - Erklärung: Das Einleitungswort muss zu dem passen, was das Nomen nennt.
 - Link: [../?via=tutor#wie-was](../?via=tutor#wie-was)
 
 ### Aufgabe fall-pruefen
 
-- Aufgabe: „Wir danken, wem wir das Fest verdanken.“ Welcher Satz mit Satzglied ist richtig?
+- Aufgabe: „Ich gratuliere, wem das gelungen ist.“ Welcher Satz mit Satzglied ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wir danken den Veranstalter des Festes. – Sprich die Frage zu „danken“ und achte auf den Artikel.
-  - ✗ Wir danken der Veranstalter des Festes. – Sieh dir den Artikel an: Wer handelt in diesem Satz schon?
-  - ✓ Wir danken dem Veranstalter des Festes. – „danken“ verlangt den Dativ: Wem danken wir?
-- Lösung: Wir danken dem Veranstalter des Festes.
+  - ✓ Ich gratuliere dem Gewinner. – „gratulieren“ verlangt den Dativ: Wem gratulierst du?
+  - ✗ Ich gratuliere den Gewinner. – Sprich die Frage zu „gratulieren“ und achte auf den Artikel.
+  - ✗ Ich gratuliere der Gewinner. – Sieh dir den Artikel an: Wer handelt in diesem Satz schon?
+- Lösung: Ich gratuliere dem Gewinner.
 - Erklärung: Das Satzglied braucht den Fall, den das Verb verlangt.
 - Link: [../?via=tutor#fall-pruefen](../?via=tutor#fall-pruefen)
-
-### Aufgabe umform-wirkung-so
-
-- Aufgabe: In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat die Miete.“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen. – Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar.
-  - ✗ Die zweite Fassung nennt den Grund, warum man Miete zahlen muss. – Ein Grund wird in keiner Fassung genannt.
-  - ✗ Die zweite Fassung klingt amtlicher und lässt offen, wer zahlt. – Beide sagen, dass gezahlt wird.
-- Lösung: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
-- Erklärung: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.
-- Link: [../?via=tutor#umform-wirkung-so](../?via=tutor#umform-wirkung-so)
 
 ### Aufgabe ersatzprobe-gemischt
 
@@ -470,16 +482,28 @@ Nr. | Auftrag | Satz | Gliedsatz | Angebote | Lösung | F15
 67 | Welches Satzglied kann an die Stelle des markierten Gliedsatzes treten? Es muss auf dieselbe Frage antworten. | Ich erwarte, dass du antwortest. | dass du antwortest | deine Frage · deiner Antwort · nach deiner Antwort · deine Antwort | deine Antwort | deine Frage
 ```
 
-### Aufgabe eigener-gliedsatz
+### Aufgabe grenzfall-fall
 
-- Aufgabe: Schreib einen eigenen Satz mit einem Adverbialsatz (Grund, Zeit, Bedingung, Einräumung oder Zweck) und einen mit einem Subjekt- oder Objektsatz. Schreib zu jedem die Frage, die der Gliedsatz beantwortet. Bau dann einen der beiden so um, dass an der Stelle des Gliedsatzes ein Satzglied steht.
+- Aufgabe: „Was du vorschlägst, gefällt mir.“ und „Was du vorschlägst, mache ich.“ Welches Paar ersetzt beide Gliedsätze richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Dein Vorschlag gefällt mir.“ und „Dein Vorschlag setze ich um.“ – Frag im zweiten Satz „Wen oder was setze ich um?“.
+  - ✗ „Deinen Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“ – Frag im ersten Satz „Wer oder was gefällt mir?“.
+  - ✓ „Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“ – Oben Subjekt, unten Akkusativobjekt.
+- Lösung: „Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“
+- Erklärung: Derselbe Gliedsatz kann verschiedene Rollen haben. Das Satzglied zeigt die Rolle am Fall.
+- Link: [../?via=tutor#grenzfall-fall](../?via=tutor#grenzfall-fall)
+
+### Aufgabe aushang-fuer-lea
+
+- Aufgabe: An der Turnhalle hängt dieser Aushang (ausgedacht): „**Bei Regen** findet der Sporttag in der Halle statt. **Wegen Bauarbeiten** ist der Eingang am Hof gesperrt. **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da sein. **Die Teilnahme aller Klassen** ist Pflicht.“ Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der fünf fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der fünf Sachen noch nicht sicher passiert, und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Frage passt zur Bedeutung oder Rolle des Gliedsatzes. Quelle: [/gliedsaetze/adverbialsaetze/#erklaerung](../../../gliedsaetze/adverbialsaetze/#erklaerung)
-  - P2 (Inhalt) Der Subjektsatz antwortet auf „Wer oder was?“, der Objektsatz auf „Wen oder was?“ oder „Wem?“. Quelle: [/gliedsaetze/subjekt-objektsatz/#erklaerung](../../../gliedsaetze/subjekt-objektsatz/#erklaerung)
-  - P3 (Inhalt) Im Gliedsatz steht das gebeugte Verb am Ende. Quelle: [/gliedsaetze/adverbiale-umformen/#merke](../../../gliedsaetze/adverbiale-umformen/#merke)
-  - P4 (Inhalt) Das neue Satzglied antwortet auf dieselbe Frage. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
-  - P5 (Form) Zwischen Gliedsatz und Hauptsatz steht ein Komma.
-- Musterantwort: Zum Beispiel: „Weil der Schnee so tief ist, gehen wir zu Fuß.“ (Warum?) und „Ich hoffe, dass du kommst.“ (Wen oder was?) Umbau: „Wegen des tiefen Schnees gehen wir zu Fuß.“
+  - P1 (Inhalt) Aus „Bei Regen“ wird zum Beispiel „Wenn es regnet“: eine Bedingung. Nur hier ist offen, ob es passiert. Quelle: [/gliedsaetze/adverbialsaetze/#erklaerung](../../../gliedsaetze/adverbialsaetze/#erklaerung)
+  - P2 (Inhalt) Aus „Wegen Bauarbeiten“ wird zum Beispiel „Weil gebaut wird“: ein Grund. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
+  - P3 (Inhalt) Aus „Nach dem Ende der Wettkämpfe“ wird zum Beispiel „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit. Quelle: [/gliedsaetze/adverbialsaetze/#erklaerung](../../../gliedsaetze/adverbialsaetze/#erklaerung)
+  - P4 (Inhalt) Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung. Quelle: [/gliedsaetze/adverbiale-umformen/#erklaerung](../../../gliedsaetze/adverbiale-umformen/#erklaerung)
+  - P5 (Inhalt) Aus „Die Teilnahme aller Klassen“ wird zum Beispiel „Dass alle Klassen teilnehmen“: ein Subjektsatz. In allen Gliedsätzen steht das gebeugte Verb am Ende. Quelle: [/gliedsaetze/subjekt-objektsatz/#erklaerung](../../../gliedsaetze/subjekt-objektsatz/#erklaerung)
+- Musterantwort: „Hallo Lea! Wenn es regnet, ist der Sporttag in der Halle (Bedingung: Ob es regnet, weiß noch keiner). Weil gerade gebaut wird, kannst du nicht über den Hof rein (Grund). Nachdem die Wettkämpfe zu Ende sind, werden die Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung). Dass alle Klassen teilnehmen, ist Pflicht (Subjektsatz).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-gliedsatz](../?via=tutor#eigener-gliedsatz)
+- Link: [../?via=tutor#aushang-fuer-lea](../?via=tutor#aushang-fuer-lea)

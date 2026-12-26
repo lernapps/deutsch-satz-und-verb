@@ -43,49 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verknüpfungswörter wählen, die zur Beziehung passen, und das Verb an die richtige Stelle setzen.
 
-### Das passende Wort
+Verweiswörter zeigen zurück. **Verknüpfungswörter** sagen, wie zwei Sätze zusammenhängen. Mit dem falschen
+Wort klingt eine Entschuldigung schnell, als hättest du gar keine.
 
-Wie hängen zwei Sätze zusammen? Ein **Verknüpfungswort** sagt es: Grund, Folge, Gegensatz oder Reihenfolge.
-Probier zuerst: Welches Wort passt in die Lücke?
+### Jans Entschuldigung
 
-- Aufgabe `wahl-einstieg` (unten)
+**Beispiel: Jan an seine Trainerin (ausgedacht)**
+
+„Ich hatte gestern Fieber. **Trotzdem** komme ich heute nicht zum Training.“
+
+- Aufgabe `trotzdem-fieber` (unten)
 
 ### Welches Wort für welche Beziehung?
 
-Lies die Sätze davor und danach. Frag: Was hat der zweite mit dem ersten zu tun?
+Bei Jan ist das Fieber der **Grund** fürs Fehlen, und der zweite Satz nennt die **Folge**: „**Deshalb** komme ich
+nicht.“ „trotzdem“ zeigt dagegen, dass etwas **gegen die Erwartung** passiert. Bevor du ein Wort wählst, frag: Was hat
+der zweite Satz mit dem ersten zu tun?
 
 Welche Beziehung nennt welches Wort?:
 - Beziehung | im Vorfeld eines Hauptsatzes | als Konjunktion
 - Grund | – | weil, denn
 - Folge | deshalb, darum | sodass
-- Gegensatz | trotzdem, dagegen | obwohl, aber
+- Gegensatz | dagegen | aber
+- Einräumung (trotz eines Gegengrunds) | trotzdem | obwohl
 - Zweck (Ziel) | – | damit
 - Zeit | vorher, danach | bevor, während, sobald, seit
 - Zusatz | außerdem | und
 - Wahl oder Ersatz | – | oder, sondern
 
-**Gleiche Gedanken, drei Bauweisen:**
+Die Art des Wortes entscheidet, wo das Verb steht. „deshalb“ ist ein Verbindungsadverb, eine Karte: Steht
+sie im Vorfeld, folgt sofort das Verb („Mia ist krank. **Deshalb bleibt** sie zu Hause“). Nach „denn“, einer
+nebenordnenden Konjunktion, kommt ein Hauptsatz („…, **denn** sie **ist** krank“). Nach „weil“, einer
+unterordnenden, steht das Verb am Ende („…, **weil** sie krank **ist**“).
 
-- Verbindungsadverb: „Mia ist krank. **Deshalb bleibt** sie zu Hause.“ Das Adverb steht im Vorfeld (vor dem
-  gebeugten Verb), dann folgt sofort das Verb. Es kann auch im Mittelfeld stehen: „Mia bleibt **deshalb**
-  zu Hause.“
-- Nebenordnende Konjunktion: „Mia bleibt zu Hause, **denn** sie **ist** krank.“ Nach „denn“ bleibt der Satz
-  ein Hauptsatz.
-- Unterordnende Konjunktion: „Mia bleibt zu Hause, **weil** sie krank **ist**.“ Das Verb steht am Ende.
+**Merke: Erst die Beziehung bestimmen, dann das Wort wählen, dann das Verb an seinen Platz stellen.**
 
-**„trotzdem“ ist kein Grund:** „Es regnet. Trotzdem spielen wir.“ Der Regen spricht gegen das Spielen. Mit
-„deshalb“ würde er zum Grund fürs Spielen.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Nach „deshalb“, „trotzdem“ oder „außerdem“ am Satzanfang kommt das gebeugte Verb: „Deshalb **bleibt**
-sie zu Hause.“ Nicht „Deshalb sie bleibt“.
-
-### Übung
+### Verknüpfen und begründen
 
 - Aufgabe `trotzdem-oder-deshalb` (unten)
+
+- Aufgabe `wahl-einstieg` (unten)
 
 - Aufgabe `wahl-adverb` (unten)
 
@@ -104,6 +101,33 @@ Wo steht das Verknüpfungswort im Feldermodell? Leg die Karten in die Felder.
 - Aufgabe `verbinden-neu` (unten)
 
 - Aufgabe `saetze-verbinden` (unten)
+
+- Aufgabe `grenzfall-richtung` (unten)
+
+### Aufgabe trotzdem-fieber
+
+- Aufgabe: Die Trainerin ist verwundert. Was sagt Jan mit diesem Wort?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dass man nach dem Fieber eigentlich sein Kommen erwarten würde. – „trotzdem“ stellt das Folgende gegen die Erwartung aus dem Satz davor.
+  - ✗ Dass er wegen des Fiebers von gestern heute noch zu Hause bleibt. – Das wäre ein Grund. Dafür braucht man ein anderes Wort als „trotzdem“.
+  - ✗ Dass er nach dem Training, das er heute auslässt, Fieber bekam. – Eine Zeit nennt „trotzdem“ nicht.
+- Lösung: Dass man nach dem Fieber eigentlich sein Kommen erwarten würde.
+- Erklärung: Jan wollte wohl „deshalb“ sagen. Ein einziges Wort dreht die Beziehung zwischen den Sätzen um.
+- Link: [../?via=tutor#trotzdem-fieber](../?via=tutor#trotzdem-fieber)
+
+### Aufgabe trotzdem-oder-deshalb
+
+- Aufgabe: Was ändert sich für den Leser, wenn aus „Er hat kaum geübt. Deshalb gewinnt er.“ „Er hat kaum geübt. Trotzdem gewinnt er.“ wird?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das wenige Üben wird jetzt zum Grund dafür, dass er gewinnt. – Einen Grund nennt „trotzdem“ nicht.
+  - ✗ Das Gewinnen passiert jetzt zeitlich erst nach dem Üben. – „trotzdem“ sagt nichts über die Zeit.
+  - ✗ Der Leser erfährt jetzt, dass er am Ende doch nicht gewinnt. – Lies den zweiten Satz: „gewinnt er“ steht weiterhin da.
+  - ✓ Das Gewinnen wird überraschend, weil man es nicht erwartet. – „trotzdem“ stellt das Gewinnen gegen die Erwartung.
+- Lösung: Das Gewinnen wird überraschend, weil man es nicht erwartet.
+- Erklärung: „trotzdem“ zeigt, dass etwas gegen die Erwartung passiert (Einräumung).
+- Link: [../?via=tutor#trotzdem-oder-deshalb](../?via=tutor#trotzdem-oder-deshalb)
 
 ### Aufgabe wahl-einstieg
 
@@ -186,19 +210,6 @@ Nr. | Text | Angebote | Lösung | F1
 66 | Die Ampel ist rot. …… wartet Tom am Rand. Dann darf er gehen. | Vorher · Trotzdem · Deshalb · Außerdem | Deshalb | Vorher
 67 | Sara hat wenig geschlafen. …… ist sie hellwach. Alle wundern sich. | Vorher · Trotzdem · Dagegen · Deshalb | Trotzdem | Vorher
 ```
-
-### Aufgabe trotzdem-oder-deshalb
-
-- Aufgabe: Was ändert sich für den Leser, wenn aus „Er hat kaum geübt. Deshalb gewinnt er.“ „Er hat kaum geübt. Trotzdem gewinnt er.“ wird?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Gewinnen wird überraschend, weil man es nicht erwartet. – „trotzdem“ stellt das Gewinnen gegen die Erwartung.
-  - ✗ Das wenige Üben wird jetzt zum Grund dafür, dass er gewinnt. – Einen Grund nennt „trotzdem“ nicht.
-  - ✗ Das Gewinnen passiert jetzt zeitlich erst nach dem Üben. – „trotzdem“ sagt nichts über die Zeit.
-  - ✗ Der Leser erfährt jetzt, dass er am Ende doch nicht gewinnt. – Lies den zweiten Satz: „gewinnt er“ steht weiterhin da.
-- Lösung: Das Gewinnen wird überraschend, weil man es nicht erwartet.
-- Erklärung: „trotzdem“ zeigt einen Gegensatz zur Erwartung.
-- Link: [../?via=tutor#trotzdem-oder-deshalb](../?via=tutor#trotzdem-oder-deshalb)
 
 ### Aufgabe wahl-adverb
 
@@ -492,8 +503,8 @@ Nr. | Text | Angebote | Lösung | F1
 - Aufgabe: Du willst „Jan lacht. Der Witz war gut.“ mit einem Grund verbinden. Welcher Satz ist richtig gebaut?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jan lacht, weil der Witz war gut. – Nach „weil“ steht das gebeugte Verb am Ende.
   - ✓ Jan lacht, denn der Witz war gut. – „denn“ lässt das Verb an zweiter Stelle.
+  - ✗ Jan lacht, weil der Witz war gut. – Nach „weil“ steht das gebeugte Verb am Ende.
   - ✗ Jan lacht, denn der Witz gut war. – Nach „denn“ kommt ein Hauptsatz.
   - ✗ Jan lacht, denn war der Witz gut. – „denn“ ist kein Adverb im Vorfeld: Danach kommt nicht gleich das Verb.
 - Lösung: Jan lacht, denn der Witz war gut.
@@ -513,7 +524,7 @@ Nr. | Text | Angebote | Lösung | F1
 
 ```
 Nr. | Text | Angebote | Lösung | F1
-1 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · gerade der Opa schläft · der Opa gerade schläft · schläft der Opa gerade | der Opa schläft gerade | gerade der Opa schläft
+1 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · der Opa gerade schlafen · der Opa gerade schläft · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schlafen
 2 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | geht Mia langsam · Mia langsam geht · langsam Mia geht · Mia geht langsam | geht Mia langsam | Mia langsam geht
 3 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft ist heiß · ist heiß die Luft · die Luft heiß ist · ist die Luft heiß | die Luft heiß ist | die Luft ist heiß
 4 | Es ist schon spät. Trotzdem ……. Morgen ist keine Schule. | weiter Tim liest · liest Tim weiter · Tim liest weiter · Tim weiter liest | liest Tim weiter | weiter Tim liest
@@ -523,7 +534,7 @@ Nr. | Text | Angebote | Lösung | F1
 8 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | wir uns unter den Baum setzen · wir setzen uns unter den Baum · setzen wir uns unter den Baum · uns wir setzen unter den Baum | setzen wir uns unter den Baum | wir uns unter den Baum setzen
 9 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | setzen wir uns unter den Baum · uns wir setzen unter den Baum · wir uns unter den Baum setzen · wir setzen uns unter den Baum | setzen wir uns unter den Baum | uns wir setzen unter den Baum
 10 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia langsam geht · langsam Mia geht · Mia geht langsam · geht Mia langsam | geht Mia langsam | Mia langsam geht
-11 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa schläft gerade · gerade der Opa schläft · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schläft
+11 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa schläft gerade · der Opa gerade schlafen · schläft der Opa gerade | der Opa schläft gerade | der Opa gerade schläft
 12 | Jonas bleibt im Bett, weil ……. Er trinkt viel Tee. Morgen geht es ihm besser. | er hat Husten · er Husten hat · hat er Husten · hat Husten er | er Husten hat | er hat Husten
 13 | Nico trägt zwei Pullover, weil ……. Draußen liegt Schnee. Die Fenster sind vereist. | sehr er friert · er sehr friert · friert er sehr · er friert sehr | er sehr friert | sehr er friert
 14 | Im Flur ist es dunkel. Darum ……. Jetzt sieht man die Stufen. | Ole das Licht anmacht · macht Ole das Licht an · Ole macht das Licht an · das Licht Ole macht an | macht Ole das Licht an | Ole das Licht anmacht
@@ -540,7 +551,7 @@ Nr. | Text | Angebote | Lösung | F1
 25 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie zwei Körbe mitbringt · bringt sie zwei Körbe mit · zwei Körbe sie bringt mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 26 | Zuerst packt Emma den Koffer. Danach ……. Morgen geht die Reise los. | früh sie geht ins Bett · geht sie früh ins Bett · sie geht früh ins Bett · sie früh ins Bett geht | geht sie früh ins Bett | früh sie geht ins Bett
 27 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia geht langsam · langsam Mia geht · geht Mia langsam · Mia langsam geht | geht Mia langsam | Mia geht langsam
-28 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | schläft der Opa gerade · gerade der Opa schläft · der Opa schläft gerade · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
+28 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | schläft der Opa gerade · der Opa gerade schlafen · der Opa schläft gerade · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
 29 | Wir gehen heute nicht schwimmen, denn ……. Vielleicht klappt es morgen. Dann ist es wärmer. | das Bad geschlossen ist · ist das Bad geschlossen · geschlossen das Bad ist · das Bad ist geschlossen | das Bad ist geschlossen | das Bad geschlossen ist
 30 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft heiß ist · die Luft ist heiß · ist die Luft heiß · ist heiß die Luft | die Luft heiß ist | die Luft ist heiß
 31 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | bringt sie zwei Körbe mit · sie bringt zwei Körbe mit · sie zwei Körbe mitbringt · zwei Körbe sie bringt mit | bringt sie zwei Körbe mit | sie bringt zwei Körbe mit
@@ -550,7 +561,7 @@ Nr. | Text | Angebote | Lösung | F1
 35 | Wir gehen heute nicht schwimmen, denn ……. Vielleicht klappt es morgen. Dann ist es wärmer. | ist das Bad geschlossen · das Bad geschlossen ist · das Bad ist geschlossen · geschlossen das Bad ist | das Bad ist geschlossen | ist das Bad geschlossen
 36 | Es ist schon spät. Trotzdem ……. Morgen ist keine Schule. | Tim liest weiter · Tim weiter liest · liest Tim weiter · weiter Tim liest | liest Tim weiter | Tim liest weiter
 37 | Jonas bleibt im Bett, weil ……. Er trinkt viel Tee. Morgen geht es ihm besser. | hat er Husten · hat Husten er · er Husten hat · er hat Husten | er Husten hat | hat er Husten
-38 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · schläft der Opa gerade · gerade der Opa schläft · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
+38 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa schläft gerade · schläft der Opa gerade · der Opa gerade schlafen · der Opa gerade schläft | der Opa schläft gerade | schläft der Opa gerade
 39 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | langsam Mia geht · Mia langsam geht · geht Mia langsam · Mia geht langsam | geht Mia langsam | langsam Mia geht
 40 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie zwei Körbe mitbringt · zwei Körbe sie bringt mit · bringt sie zwei Körbe mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 41 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | sie bringt zwei Körbe mit · zwei Körbe sie bringt mit · sie zwei Körbe mitbringt · bringt sie zwei Körbe mit | bringt sie zwei Körbe mit | sie bringt zwei Körbe mit
@@ -560,7 +571,7 @@ Nr. | Text | Angebote | Lösung | F1
 45 | Nico trägt zwei Pullover, weil ……. Draußen liegt Schnee. Die Fenster sind vereist. | sehr er friert · er sehr friert · er friert sehr · friert er sehr | er sehr friert | sehr er friert
 46 | Zuerst packt Emma den Koffer. Danach ……. Morgen geht die Reise los. | sie früh ins Bett geht · geht sie früh ins Bett · früh sie geht ins Bett · sie geht früh ins Bett | geht sie früh ins Bett | sie früh ins Bett geht
 47 | Das Eis schmilzt schnell, weil ……. Wir essen es sofort. Sonst tropft es. | die Luft ist heiß · ist die Luft heiß · die Luft heiß ist · ist heiß die Luft | die Luft heiß ist | die Luft ist heiß
-48 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · gerade der Opa schläft · schläft der Opa gerade · der Opa schläft gerade | der Opa schläft gerade | der Opa gerade schläft
+48 | Die Kinder sind leise, denn ……. Sie schleichen durch den Flur. Niemand will stören. | der Opa gerade schläft · der Opa gerade schlafen · schläft der Opa gerade · der Opa schläft gerade | der Opa schläft gerade | der Opa gerade schläft
 49 | Die Sonne brennt. Deshalb ……. Im Schatten ist es kühl. | wir setzen uns unter den Baum · uns wir setzen unter den Baum · wir uns unter den Baum setzen · setzen wir uns unter den Baum | setzen wir uns unter den Baum | wir setzen uns unter den Baum
 50 | Pia holt eine Leiter. Außerdem ……. Dann beginnt die Ernte. | bringt sie zwei Körbe mit · sie zwei Körbe mitbringt · zwei Körbe sie bringt mit · sie bringt zwei Körbe mit | bringt sie zwei Körbe mit | sie zwei Körbe mitbringt
 51 | Der Weg ist glatt. Deshalb ……. So fällt niemand hin. | Mia geht langsam · Mia langsam geht · langsam Mia geht · geht Mia langsam | geht Mia langsam | Mia geht langsam
@@ -745,3 +756,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. | Mein Vater trinkt gern Kaffee. Meine Mutter mag lieber Tee. | mag · lieber Tee · meine Mutter · deshalb · danach · dagegen | Dagegen mag meine Mutter lieber Tee. | Lieber Tee dagegen mag meine Mutter.
 67 | Verbinde die beiden Sätze: Beginne den zweiten Satz mit dem passenden Verknüpfungswort. | Mein Vater trinkt gern Kaffee. Meine Mutter mag lieber Tee. | meine Mutter · lieber Tee · mag · dagegen · danach · deshalb | Dagegen mag meine Mutter lieber Tee. | Lieber Tee dagegen mag meine Mutter.
 ```
+
+### Aufgabe grenzfall-richtung
+
+- Aufgabe: Aus „Der Boden ist nass, denn es hat geregnet.“ macht jemand „Der Boden ist nass, deshalb hat es geregnet.“ Was ist passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts, denn beide Wörter nennen den Grund und sind tauschbar. – Sag beide Sätze als Antwort auf „Warum?“.
+  - ✓ Grund und Folge sind vertauscht, der Satz sagt nun Unsinn. – Nach „deshalb“ steht die Folge, nach „denn“ der Grund.
+  - ✗ Nur der Satzbau stimmt nicht, weil das Verb ans Ende müsste. – Steht nach „deshalb“ ein Nebensatz?
+- Lösung: Grund und Folge sind vertauscht, der Satz sagt nun Unsinn.
+- Erklärung: Ein Verknüpfungswort legt die Richtung fest. Wer es tauscht, muss die Sätze tauschen.
+- Link: [../?via=tutor#grenzfall-richtung](../?via=tutor#grenzfall-richtung)

@@ -43,48 +43,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Herausfinden, worauf sich er, sie, es, ihr, dort und damit beziehen.
 
-### Wer oder was ist gemeint?
+Bisher hast du einzelne Sätze gebaut. Jetzt hängst du sie aneinander. Wenn du in einer Nachricht „er“ oder
+„sie“ schreibst, muss die Person am anderen Ende wissen, wen du meinst.
 
-Ein Text ist mehr als eine Reihe von Sätzen. Wörter wie „er“ oder „sie“ zeigen zurück auf etwas, das schon
-genannt wurde. Probier zuerst: Tippe an, was das markierte Wort meint. Am Ende dieser Seite weißt du, wie du
-das sicher prüfst.
+### Was ist nass?
 
-- Aufgabe `bezug-einstieg` (unten)
+**Beispiel: Nachricht an einen Freund (ausgedacht)**
+
+„Dein Rucksack liegt draußen auf der Bank. **Er** ist klatschnass.“
+
+- Aufgabe `was-ist-nass` (unten)
 
 ### Verweiswort und Bezugswort
 
+„Er“ ist in der Nachricht ein Wort, das zurückzeigt. Es erspart die Wiederholung von „Rucksack“ und hält so
+die beiden Sätze zusammen.
+
 - **Verweiswort**: Ein Wort wie „er“, „ihr“, „diese“, „dort“ oder „damit“, das auf etwas verweist, das im Text genannt wird.
 
-- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor, manchmal mehrere Sätze vorher.
+- **Bezugswort**: Das Nomen oder der Name, auf den sich ein Verweiswort bezieht. Meist steht es davor.
 
-**Personalpronomen** (er, sie, es) stehen für ein Nomen. Sie haben dasselbe **Genus** (grammatisches
-Geschlecht: der, die, das) und denselben **Numerus** (Einzahl oder Mehrzahl).
+Personalpronomen (er, sie, es) haben dasselbe **Genus** (grammatisches Geschlecht: der, die, das) und
+denselben **Numerus** (Einzahl oder Mehrzahl) wie ihr Bezugswort. Bei „sein“ und „ihr“ fragst du, wem etwas
+gehört: „sein“ gehört zu „er“ oder „es“, „ihr“ zu „sie“ (eine oder mehrere). „dieser“ zeigt auf etwas
+Bestimmtes davor, „dort“, „damit“ und „darin“ zeigen auf einen Ort oder eine Sache.
 
-**Beispiel:** „Der Rucksack liegt auf der Bank. **Er** ist neu.“ „Er“ passt zu „der Rucksack“.
+Prüfen kannst du mit der **Ersatzprobe**: Setz das Bezugswort für das Verweiswort ein. „Der Rucksack ist
+klatschnass“ ergibt Sinn.
 
-**Gegenbeispiel:** „die Bank“ steht näher, ist aber weiblich. Zu ihr würde „sie“ passen, nicht „er“.
+**Merke: Das nächste Nomen ist nicht immer das Bezugswort. Prüf Genus, Numerus und Sinn.**
 
-Welches Verweiswort verweist worauf?:
-- Verweiswort | verweist auf | Beispiel
-- er, sie, es | eine Person oder Sache | Der Zug hält. **Er** ist voll.
-- sein, ihr | den Besitzer | Mia ruft. **Ihr** Hund kommt.
-- dieser, diese | etwas Bestimmtes davor | Er hat eine Katze. **Diese** ist klein.
-- dort, damit, darin | Ort oder Sache | Da ist ein See. **Dort** baden wir.
-
-**Ersatzprobe:** Setz das Bezugswort für das Verweiswort ein. „Der Rucksack ist neu“ ergibt Sinn, „Die Bank
-ist neu“ passt nicht zu „Er“. Bei „sein“ und „ihr“ fragst du: Wem gehört es? „sein“ gehört zu „er“ oder
-„es“, „ihr“ zu „sie“ (eine oder mehrere).
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das nächste Nomen ist nicht immer das Bezugswort. Prüf **Genus**, **Numerus** und **Sinn** mit der
-Ersatzprobe.
-
-### Übung
+### Bezug finden und begründen
 
 - Aufgabe `ersatz-probe` (unten)
+
+- Aufgabe `bezug-einstieg` (unten)
 
 - Aufgabe `bezug-pronomen` (unten)
 
@@ -95,6 +88,31 @@ Ersatzprobe.
 - Aufgabe `satzfolge` (unten)
 
 - Aufgabe `warum-dort` (unten)
+
+### Aufgabe was-ist-nass
+
+- Aufgabe: Woran merkst du sicher, was nass ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Am Abstand: „Bank“ steht näher an „Er“, also ist die Bank gemeint. – Der Abstand entscheidet nicht. Passt „er“ denn zu „die Bank“?
+  - ✗ Am Regen: Draußen wird alles nass, also sind beide Dinge gemeint. – „Er ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
+  - ✓ Am Wort „Er“: Es passt zu „der Rucksack“, nicht zu „die Bank“. – „er“ und „der Rucksack“ sind beide männlich und Einzahl.
+- Lösung: Am Wort „Er“: Es passt zu „der Rucksack“, nicht zu „die Bank“.
+- Erklärung: „Er“ zeigt zurück auf genau ein Wort, und das Wort verrät sich durch sein Geschlecht und seine Zahl.
+- Link: [../?via=tutor#was-ist-nass](../?via=tutor#was-ist-nass)
+
+### Aufgabe ersatz-probe
+
+- Aufgabe: „Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die richtige Ersatzprobe für „Sie“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das Tor ist frisch gestrichen. – „das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“.
+  - ✗ Der Roller ist frisch gestrichen. – Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“.
+  - ✗ Der Roller und das Tor sind frisch gestrichen. – „Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
+  - ✓ Die Mauer ist frisch gestrichen. – „die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn.
+- Lösung: Die Mauer ist frisch gestrichen.
+- Erklärung: Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand.
+- Link: [../?via=tutor#ersatz-probe](../?via=tutor#ersatz-probe)
 
 ### Aufgabe bezug-einstieg
 
@@ -122,19 +140,6 @@ Nr. | Wort | Text | Lösung | F1
 11 | Er | Neben der Schule wächst ein Baum. Er trägt viele Äpfel. Die Kinder staunen. | Baum | Äpfel
 12 | Sie | Jan kauft eine Melone. Sie ist sehr schwer. Der Korb wackelt. | Melone | Jan
 ```
-
-### Aufgabe ersatz-probe
-
-- Aufgabe: „Das Kind stellt den Roller an die Mauer neben dem Tor. Sie ist frisch gestrichen.“ Welcher Satz ist die richtige Ersatzprobe für „Sie“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Mauer ist frisch gestrichen. – „die Mauer“ und „sie“ sind beide weiblich und Einzahl, und der Satz ergibt Sinn.
-  - ✗ Das Tor ist frisch gestrichen. – „das Tor“ steht am nächsten, ist aber sächlich. Zu ihm passt „es“.
-  - ✗ Der Roller ist frisch gestrichen. – Ein Roller kann gestrichen sein, aber „der Roller“ ist männlich. Zu ihm passt „er“.
-  - ✗ Der Roller und das Tor sind frisch gestrichen. – „Sie ist“ steht in der Einzahl. Gemeint ist nur eine Sache.
-- Lösung: Die Mauer ist frisch gestrichen.
-- Erklärung: Die Ersatzprobe prüft Genus, Numerus und Sinn, nicht den Abstand.
-- Link: [../?via=tutor#ersatz-probe](../?via=tutor#ersatz-probe)
 
 ### Aufgabe bezug-pronomen
 
@@ -216,8 +221,8 @@ Nr. | Wort | Text | Lösung | F1
 - Aufgabe: Warum schreibt man „Am Stadtrand liegt ein See. Dort baden wir.“ und nicht „… Am See baden wir.“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen. – Die Leserin merkt: Es geht weiter um denselben Ort.
   - ✗ „Dort“ macht den zweiten Satz zu einem Nebensatz, der den ersten Satz genauer erklärt. – „baden“ steht an zweiter Stelle. Es bleibt ein Hauptsatz.
+  - ✓ „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen. – Die Leserin merkt: Es geht weiter um denselben Ort.
   - ✗ „Dort“ nennt einen neuen, anderen Ort, damit der Text abwechslungsreicher klingt. – Ein Verweiswort zeigt auf etwas, das schon genannt wurde.
   - ✗ „Dort“ kündigt einen Ort an, den erst der nächste Satz mit seinem Namen nennt. – Schau, was vor „Dort“ steht: Der Ort ist schon genannt.
 - Lösung: „Dort“ greift den Ort auf, ohne ihn zu wiederholen, und bindet die Sätze zusammen.

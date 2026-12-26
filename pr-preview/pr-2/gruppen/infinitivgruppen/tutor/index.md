@@ -43,53 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Infinitivgruppen erkennen und prüfen, wann man einen Nebensatz zu einer Gruppe umbauen kann.
 
-### Welches Verb steckt darin?
+Ein Gliedsatz hat ein eigenes Verb am Ende. Oft geht es kürzer: „…, um fit zu bleiben.“ Beim Kürzen kann
+aber leicht die falsche Person gemeint sein, etwa in einer Nachricht an deine Eltern.
 
-Ein **gebeugtes Verb** richtet sich nach dem Subjekt: „sie joggt“. Der **Infinitiv** ist die Grundform:
-„joggen“. Schau genau hin und wähle für jeden markierten Teil.
+### Wer steht auf?
 
-- Aufgabe `verbform-einstieg` (unten)
+**Beispiel: Zwei Sätze (ausgedacht)**
 
-### Eine Gruppe ist kein Nebensatz mit gebeugtem Verb
+1. „Papa stellt den Wecker, **damit Tom aufsteht**.“
 
-Nebensatz und Infinitivgruppe im Vergleich:
-- Satz | gebeugte Verben
-- Emma joggt, **damit sie fit bleibt**. | joggt, bleibt (zwei)
-- Emma joggt, **um fit zu bleiben**. | joggt (eins)
+2. „Papa stellt den Wecker, **um aufzustehen**.“
 
-- **Infinitivgruppe**: Ein Infinitiv mit „zu“ und alles, was zu ihm gehört: „um fit zu bleiben“.
+- Aufgabe `wer-steht-auf` (unten)
 
-„um“ allein macht keine Gruppe: „Der Zug fährt um acht Uhr.“ Ein Nebensatz kann auch mit „wer“, „wo“ oder
-„wie“ beginnen: „Ich weiß, **wo** er wohnt.“
+### Eine Gruppe ohne eigenes Subjekt
 
-Die Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**.
+Der erste Satz hat zwei gebeugte Verben, „stellt“ und „aufsteht“, und jedes hat sein Subjekt. Im zweiten
+steht nur noch „stellt“. „aufzustehen“ ist ein **Infinitiv** (die Grundform) mit „zu“: Er richtet sich nach
+niemandem.
 
-**Probe: Zähl die gebeugten Verben.**
+- **Infinitivgruppe**: Ein Infinitiv mit „zu“ und alles, was zu ihm gehört, zum Beispiel „um fit zu bleiben“.
 
-Bei trennbaren Verben steht „zu“ mitten im Wort: „anrufen“ wird „an**zu**rufen“. Am Anfang der Gruppe steht
-oft ein Wort, das die Beziehung zeigt: **um … zu** (Zweck: wozu?), **ohne … zu** (etwas passiert nicht),
-**anstatt … zu** (etwas anderes passiert).
-
-Steht die Gruppe vorn, ist sie eine Karte im Vorfeld. Danach kommt sofort das gebeugte Verb: „Um fit zu
-bleiben, **joggt** Emma.“
-
-- Aufgabe `verben-zaehlen` (unten)
-
-**Nicht jeder Infinitiv bildet eine Gruppe.** In „Lina will ihren Opa **anrufen**“ bilden „will“ und
-„anrufen“ zusammen das Prädikat. So ist es auch bei „Du brauchst nicht **zu kochen**“ und „Er scheint
-**zu schlafen**“: Hier hängt der Infinitiv fest an „brauchst“ und „scheint“.
-
-### Wer tut es? Die Subjektprobe
-
-Einen Nebensatz baust du nur um, wenn **beide Teile dasselbe Subjekt** haben.
-
-Ja: „Emma joggt, damit **sie** fit bleibt.“ Sie ist Emma, also: „Emma joggt, um fit zu bleiben.“
-
-Nein: „Papa stellt den Wecker, damit **Tom** aufsteht.“ Aus „Papa stellt den Wecker, um aufzustehen“ würde
-Papa, der aufsteht. Der Sinn wäre falsch.
-
-Achte auf Pronomen wie „sie“: Sie können jemand anderen meinen, zum Beispiel „Lina gießt die Blumen, damit
-sie nicht vertrocknen“. Hier sind „sie“ die Blumen.
+Die Gruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. Deshalb gilt: Umbauen darfst du einen
+Nebensatz nur, wenn beide Teile **dasselbe Subjekt** haben. „Emma joggt, damit **sie** fit bleibt“ wird zu
+„Emma joggt, um fit zu bleiben“. Bei „bitten“ oder „raten“ tut allerdings die angesprochene Person, was in
+der Gruppe steht: „Ich bitte **dich**, leise zu sein.“ Nach „versprechen“ bleibt es beim Subjekt: „Ich
+verspreche dir, leise zu sein.“
 
 Aus dem Nebensatz wird die Gruppe (nur bei gleichem Subjekt):
 - Nebensatz mit | Gruppe mit
@@ -98,26 +77,26 @@ Aus dem Nebensatz wird die Gruppe (nur bei gleichem Subjekt):
 - anstatt dass | anstatt … zu
 - dass | zu
 
-Nach einigen Verben wie „bitten“ oder „raten“ tut nicht das Subjekt das, was in der Gruppe steht, sondern
-die angesprochene Person: „Ich bitte **dich**, leise zu sein“ heißt: Du sollst leise sein. Nach „versprechen“
-dagegen bleibt es beim Subjekt: „Ich verspreche dir, leise zu sein.“
+Bei trennbaren Verben rutscht „zu“ mitten ins Wort: „auf**zu**stehen“. Steht die Gruppe vorn, ist sie eine
+Karte im Vorfeld, und das gebeugte Verb folgt sofort: „Um fit zu bleiben, **joggt** Emma.“ Nicht jeder
+Infinitiv bildet eine Gruppe: In „Lina will ihren Opa **anrufen**“ gehört er mit „will“ zum Prädikat, ebenso
+in „Er scheint **zu schlafen**“. Und „um“ allein macht keine Gruppe: „Der Zug fährt um acht Uhr.“
 
-### Worauf du achten musst
+**Merke: Vor dem Kürzen fragst du „Wer tut es?“. Sind es zwei verschiedene, bleibt der Nebensatz, außer der Hauptsatz nennt die Person wie bei „bitten“ oder „raten“.**
 
-**Merke: Merke**
+### Erkennen, umbauen, begründen
 
-Eine Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. Bevor du umbaust, frag:
-**Wer tut es in beiden Teilen?** Sind es zwei verschiedene, bleibt der Nebensatz.
+- Aufgabe `komisch` (unten)
 
-### Übung
+- Aufgabe `verbform-einstieg` (unten)
+
+- Aufgabe `verben-zaehlen` (unten)
 
 - Aufgabe `gruppe-oder` (unten)
 
 - Aufgabe `gruppe-finden` (unten)
 
 - Aufgabe `wer-giesst` (unten)
-
-- Aufgabe `komisch` (unten)
 
 - Aufgabe `umbaubar` (unten)
 
@@ -132,6 +111,32 @@ Eine Infinitivgruppe hat **kein gebeugtes Verb** und **kein eigenes Subjekt**. B
 - Aufgabe `zur-gruppe` (unten)
 
 - Aufgabe `zum-nebensatz` (unten)
+
+- Aufgabe `grenzfall-bitten` (unten)
+
+### Aufgabe wer-steht-auf
+
+- Aufgabe: Wer steht im zweiten Satz auf?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Tom, denn um ihn ging es ja schon im ersten Satz. – Der erste Satz hilft beim zweiten nicht. Dort kommt Tom gar nicht vor.
+  - ✗ Jeder, der ihn hört, denn es steht keine Person dabei. – Der Satz lässt das nicht offen: Er hat schon eine Person, die etwas tut.
+  - ✓ Papa, denn der zweite Teil nennt selbst niemanden. – Ohne eigene Person gilt die aus dem ersten Teil.
+- Lösung: Papa, denn der zweite Teil nennt selbst niemanden.
+- Erklärung: Wer kürzt, verliert die eigene Person des Nebensatzes. Dann rutscht die Person des Hauptsatzes an ihre Stelle.
+- Link: [../?via=tutor#wer-steht-auf](../?via=tutor#wer-steht-auf)
+
+### Aufgabe komisch
+
+- Aufgabe: „Die Lehrerin gibt viele Übungen auf, um sicherer zu werden.“ Warum liest sich der Satz seltsam?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden. – Gemeint sind wohl die Kinder. Dafür braucht man einen Nebensatz mit eigenem Subjekt.
+  - ✗ Nach „um“ muss ein gebeugtes Verb stehen. Weil hier nur ein Infinitiv steht, weiß man nicht, wann geübt wird. – „um … zu“ steht gerade mit dem Infinitiv.
+  - ✗ Die Gruppe ist ein Nebensatz. Er muss vor dem Hauptsatz stehen, damit klar ist, dass die Kinder gemeint sind. – Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
+- Lösung: Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden.
+- Erklärung: Besser: „…, damit die Kinder sicherer werden.“
+- Link: [../?via=tutor#komisch](../?via=tutor#komisch)
 
 ### Aufgabe verbform-einstieg
 
@@ -240,18 +245,6 @@ Nr. | Auftrag | Teile | Lösung | F1
 - Erklärung: Nach „bitten“ meint die Gruppe das Objekt, nach „versprechen“ das Subjekt.
 - Link: [../?via=tutor#wer-giesst](../?via=tutor#wer-giesst)
 
-### Aufgabe komisch
-
-- Aufgabe: „Die Lehrerin gibt viele Übungen auf, um sicherer zu werden.“ Warum liest sich der Satz seltsam?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden. – Gemeint sind wohl die Kinder. Dafür braucht man einen Nebensatz mit eigenem Subjekt.
-  - ✗ Nach „um“ muss ein gebeugtes Verb stehen. Weil hier nur ein Infinitiv steht, weiß man nicht, wann geübt wird. – „um … zu“ steht gerade mit dem Infinitiv.
-  - ✗ Die Gruppe ist ein Nebensatz. Er muss vor dem Hauptsatz stehen, damit klar ist, dass die Kinder gemeint sind. – Es fehlen Konjunktion, Subjekt und gebeugtes Verb. Die Stellung ist nicht das Problem.
-- Lösung: Die Gruppe hat kein Subjekt, also gehört sie zur Lehrerin. Dann will die Lehrerin selbst sicherer werden.
-- Erklärung: Besser: „…, damit die Kinder sicherer werden.“
-- Link: [../?via=tutor#komisch](../?via=tutor#komisch)
-
 ### Aufgabe umbaubar
 
 - Was zu tun ist: Ein Satz hat eine markierte Stelle. Das Kind wählt die passende Kategorie und drückt „Prüfen“.
@@ -338,9 +331,9 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Aufgabe: „Um den letzten Zug noch zu erwischen, rennt Jana los.“ Was ist anders als bei „Jana rennt los, um den letzten Zug noch zu erwischen“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut. – Die Gruppe im Vorfeld stellt das Ziel an den Anfang und macht neugierig.
   - ✗ Im ersten Satz rennt Jana, weil sie den Zug schon sicher erwischt hat. – In beiden Sätzen ist Jana das Subjekt. Die Gruppe hat kein eigenes.
   - ✗ Im zweiten Satz ist das Erwischen der Grund, im ersten nur eine Vermutung. – Beide Sätze nennen nur das Ziel. Ob es klappt, sagt keiner.
+  - ✓ Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut. – Die Gruppe im Vorfeld stellt das Ziel an den Anfang und macht neugierig.
 - Lösung: Zuerst erfährst du das Ziel, erst danach, was Jana dafür tut.
 - Erklärung: Die Stellung ändert nicht den Inhalt, sondern was zuerst kommt.
 - Link: [../?via=tutor#gruppe-wirkung](../?via=tutor#gruppe-wirkung)
@@ -590,3 +583,15 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 66 | Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen. | Mia lernt, um die Prüfung zu bestehen. | besteht · damit · bestehen · die Prüfung · sie · lernt · zu bestehen · , · Mia · um | Mia lernt, damit sie die Prüfung besteht. | Besteht Mia lernt, damit sie die Prüfung.
 67 | Mach aus der Infinitivgruppe einen Nebensatz mit „damit“. Beginne mit dem Namen. | Mia lernt, um die Prüfung zu bestehen. | Mia · zu bestehen · sie · die Prüfung · bestehen · lernt · damit · besteht · , · um | Mia lernt, damit sie die Prüfung besteht. | Besteht Mia lernt, damit sie die Prüfung.
 ```
+
+### Aufgabe grenzfall-bitten
+
+- Aufgabe: „Ben bittet Mia, leise zu sein.“ Wer soll leise sein, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben, denn eine Infinitivgruppe gehört immer zum Subjekt. – „Meist“ ist nicht „immer“: Um wessen Verhalten geht eine Bitte?
+  - ✓ Mia, denn bei „bitten“ sagt das Objekt, wer etwas tun soll. – Wer gebeten wird, soll handeln.
+  - ✗ Beide, denn die Gruppe nennt selbst keine Person. – Gerade weil sie keine nennt, holt man sie aus dem Hauptsatz.
+- Lösung: Mia, denn bei „bitten“ sagt das Objekt, wer etwas tun soll.
+- Erklärung: Meist sagt das Subjekt, wer etwas tut. Bei Verben wie „bitten“ ist es das Objekt.
+- Link: [../?via=tutor#grenzfall-bitten](../?via=tutor#grenzfall-bitten)

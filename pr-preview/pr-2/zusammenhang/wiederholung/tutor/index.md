@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Pronomen erkennen und Konjunktionen unterscheiden.
 
+Damit jemand deine Nachricht versteht, ohne nachzufragen, müssen die Sätze zusammenhängen. Darum geht es hier.
+
 In diesem Kapitel brauchst du zwei Dinge aus „Wortarten“.
 
 **Ich kann Personal-, Possessiv-, Demonstrativ- und Relativpronomen unterscheiden.** Ein **Pronomen** steht für

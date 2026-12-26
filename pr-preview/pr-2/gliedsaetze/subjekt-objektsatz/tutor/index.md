@@ -43,53 +43,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erkennen, ob ein Gliedsatz als Subjekt oder als Objekt arbeitet, mit der Ersatzprobe.
 
-### Was ist der Nebensatz im Satz?
+Bisher sagten Gliedsätze wann, warum oder wozu. Manche sagen auch, **wer oder was** gemeint ist. Das musst du
+heraushören, wenn es darum geht, wer sich freut und wer nur Bescheid weiß.
 
-Ein Nebensatz kann auch die Aufgabe des **Subjekts** (wer oder was etwas tut oder ist) oder eines **Objekts**
-(wen, was oder wem es betrifft) übernehmen. Probier zuerst: Ist es ein **Subjektsatz**, ein **Objektsatz**
-oder ein **Adverbialsatz** wie auf der Seite davor?
+### Gleicher Anfang
 
-- Aufgabe `rolle-einstieg` (unten)
+**Beispiel: Zwei Sätze über Mia (ausgedacht)**
 
-### Die Ersatzprobe
+1. „**Dass Mia hilft**, freut Ben.“
 
-Ein **Subjektsatz** ist ein Gliedsatz, nach dem du mit „**Wer oder was?**“ fragst. Ein **Objektsatz** ist ein
-Gliedsatz, nach dem du mit „**Wen oder was?**“ oder „**Wem?**“ fragst.
+2. „**Dass Mia hilft**, weiß Ben.“
 
-**Ersatzprobe:** Setz an die Stelle des Gliedsatzes ein Satzglied, das auf dieselbe Frage antwortet.
+- Aufgabe `gleicher-anfang` (unten)
+
+### Gliedsatz als Subjekt oder Objekt
+
+Im ersten Satz ist „Dass Mia hilft“ das **Subjekt**, im zweiten das **Objekt**. Ein **Subjektsatz** antwortet
+auf „**Wer oder was?**“, ein **Objektsatz** auf „**Wen oder was?**“ oder „**Wem?**“. Sicher wirst du mit der
+**Ersatzprobe**: Setz an die Stelle des Nebensatzes ein Satzglied, das auf dieselbe Frage antwortet.
 
 Ein Gliedsatz und sein Ersatz:
 - Satz mit Gliedsatz | mit Satzglied | Frage
 - Dass Mia hilft, freut alle. | **Mias Hilfe** freut alle. | Wer oder was?
 - Ich höre, **dass Tom pfeift**. | Ich höre **Toms Pfeifen**. | Wen oder was?
-- Ich danke, **wem ich das verdanke**. | Ich danke **meiner Tante**. | Wem?
+- Ich helfe, **wem ich kann**. | Ich helfe **meinen Freunden**. | Wem?
 
-Ein Gliedsatz kann mit verschiedenen **Einleitungswörtern** beginnen. „**dass**“ nennt etwas als Tatsache oder
-Inhalt, „**ob**“ lässt Ja oder Nein offen. „**wer**“ meint eine Person, die handelt („**Wer** ruft, wird
-gehört.“), „**wem**“ die Person, der etwas gilt („Ich helfe, **wem** ich kann.“). „**was**“ meint eine Sache
-(„**Was** du malst, gefällt mir.“), „**wie**“ die Art oder das Maß („Ich sehe, **wie** du malst.“). Das
-Einleitungswort allein verrät die Rolle nicht: „Was du malst, **gefällt mir**“ ist ein Subjektsatz, „Was du
-malst, **sehe ich**“ ein Objektsatz.
+Solche Sätze beginnen nicht nur mit „dass“, sondern auch mit „**ob**“ (Ja oder Nein ist offen), „**wer**“,
+„**was**“ oder „**wie**“. Das Einleitungswort verrät die Rolle nicht: „Was du malst, **gefällt mir**“ hat
+einen Subjektsatz, „Was du malst, **sehe ich**“ einen Objektsatz. Steht der Subjektsatz hinten, hält oft
+„**es**“ vorn seinen Platz: „**Es** ärgert Emma, **dass ihr Rad fehlt**.“
 
-Oft steht der Subjektsatz **hinten**, und vorn steht der Platzhalter „**es**“: „**Es** ärgert Emma, **dass ihr
-Rad fehlt**.“ Frag: „Wer oder was ärgert Emma?“ – „Dass ihr Rad fehlt.“ Beim Ersatz fällt „es“ weg: „Das
-Fehlen ihres Rades ärgert Emma.“
+**Merke: Frag mit dem Verb des Hauptsatzes und prüf, ob dort schon ein Subjekt steht. Das Platzhalter-„es“ zählt nicht.**
 
-Gegenbeispiel: „Emma sieht, **dass ihr Rad fehlt**.“ Wer oder was sieht? Emma. Der Gliedsatz antwortet auf
-„Wen oder was sieht Emma?“: Er ist ein Objektsatz.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Ein Satz mit „dass“ ist **nicht automatisch** ein Objektsatz. Frag mit dem Hauptsatz, und prüf, ob schon
-ein Subjekt da ist.
-
-### Übung
-
-- Aufgabe `gliedsatz-finden` (unten)
+### Rolle prüfen und begründen
 
 - Aufgabe `dass-rolle` (unten)
+
+- Aufgabe `rolle-einstieg` (unten)
+
+- Aufgabe `gliedsatz-finden` (unten)
 
 - Aufgabe `ersatzprobe-subjekt` (unten)
 
@@ -104,6 +96,30 @@ ein Subjekt da ist.
 - Aufgabe `rolle-schwer` (unten)
 
 - Aufgabe `es-wirkung` (unten)
+
+### Aufgabe gleicher-anfang
+
+- Aufgabe: Beide beginnen gleich. Mit welcher Frage findest du den dass-Satz im ersten Satz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer oder was freut Ben? – Der dass-Satz ist das, was Freude macht: das Subjekt.
+  - ✗ Wen oder was freut Ben? – Ben freut hier niemanden. Ihm passiert etwas.
+  - ✗ Warum freut sich Ben? – Der Satz heißt „… freut Ben“, nicht „Ben freut sich, weil …“.
+- Lösung: Wer oder was freut Ben?
+- Erklärung: Im zweiten Satz weiß Ben etwas: „Wen oder was weiß Ben?“ Dort ist derselbe Nebensatz ein Objekt.
+- Link: [../?via=tutor#gleicher-anfang](../?via=tutor#gleicher-anfang)
+
+### Aufgabe dass-rolle
+
+- Aufgabe: In welchem Satz ist der dass-Satz das Subjekt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben merkt, dass er friert. – „Ben“ ist schon Subjekt. Der dass-Satz antwortet auf „Wen oder was merkt Ben?“.
+  - ✓ Mich freut, dass Lina mitkommt. – „Wer oder was freut mich?“ Dass Lina mitkommt. „mich“ ist das Objekt.
+  - ✗ Oma sagt, dass der Kuchen fertig ist. – „Oma“ ist das Subjekt. Der dass-Satz ist das, was sie sagt.
+- Lösung: Mich freut, dass Lina mitkommt.
+- Erklärung: Ein Subjektsatz antwortet auf „Wer oder was?“.
+- Link: [../?via=tutor#dass-rolle](../?via=tutor#dass-rolle)
 
 ### Aufgabe rolle-einstieg
 
@@ -160,18 +176,6 @@ Nr. | Auftrag | Teile | Lösung | F1
 13 | Tippe alle Wörter des Subjektsatzes an. | Wer · viel · übt, · lernt · schnell. | Wer · viel · übt, | Wer · viel · übt, · lernt
 14 | Tippe alle Wörter des Objektsatzes an. | Ben · weiß, · dass · der · Laden · zu · ist. | dass · der · Laden · zu · ist. | Ben · dass · der · Laden · zu · ist.
 ```
-
-### Aufgabe dass-rolle
-
-- Aufgabe: In welchem Satz ist der dass-Satz das Subjekt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ben merkt, dass er friert. – „Ben“ ist schon Subjekt. Der dass-Satz antwortet auf „Wen oder was merkt Ben?“.
-  - ✓ Mich freut, dass Lina mitkommt. – „Wer oder was freut mich?“ Dass Lina mitkommt. „mich“ ist das Objekt.
-  - ✗ Oma sagt, dass der Kuchen fertig ist. – „Oma“ ist das Subjekt. Der dass-Satz ist das, was sie sagt.
-- Lösung: Mich freut, dass Lina mitkommt.
-- Erklärung: Ein Subjektsatz antwortet auf „Wer oder was?“.
-- Link: [../?via=tutor#dass-rolle](../?via=tutor#dass-rolle)
 
 ### Aufgabe ersatzprobe-subjekt
 
@@ -478,9 +482,9 @@ Nr. | Frage | Satz | Stelle | Lösung | F1
 - Aufgabe: „Es ist großartig, dass ihr alle gekommen seid.“ Warum wählt jemand „es“ vorn statt „Dass ihr alle gekommen seid, ist großartig.“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Freude steht zuerst, und der lange Gliedsatz kommt am Ende, wo man ihm gut folgen kann. – „es“ hält den Platz vorn frei, die Wertung kommt sofort.
   - ✗ Mit „es“ wird aus dem Gliedsatz ein Objektsatz, der auf „wen oder was?“ antwortet. – Er antwortet weiter auf „Wer oder was?“.
   - ✗ Mit „es“ klingt der Satz wie eine Vermutung: Vielleicht sind gar nicht alle gekommen. – Beides sind Aussagen.
+  - ✓ Die Freude steht zuerst, und der lange Gliedsatz kommt am Ende, wo man ihm gut folgen kann. – „es“ hält den Platz vorn frei, die Wertung kommt sofort.
 - Lösung: Die Freude steht zuerst, und der lange Gliedsatz kommt am Ende, wo man ihm gut folgen kann.
 - Erklärung: Die Stellung ändert die Betonung, nicht die Rolle des Gliedsatzes.
 - Link: [../?via=tutor#es-wirkung](../?via=tutor#es-wirkung)

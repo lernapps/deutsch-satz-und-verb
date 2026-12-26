@@ -45,6 +45,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Satzreihe und Satzgefüge unterscheiden.
 
+Kurz schreiben, ohne die falsche Person zu meinen: Darum geht es in diesem Kapitel.
+
 In diesem Kapitel brauchst du etwas aus „Sätze bauen“: **Ich kann Satzreihen und Satzgefüge unterscheiden und
 selbst bilden.**
 

@@ -43,57 +43,48 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Jede Karte hat ihr Feld: eine ins Vorfeld, die anderen ins Mittelfeld. Was tun, wenn ein Feld leer bleibt?
 
-### Was passt vor das gebeugte Verb?
+Die Klammer kennst du. Jetzt geht es um den Platz davor. Er entscheidet, was bei deinem Gegenüber zuerst
+ankommt, zum Beispiel wenn du im Gruppenchat auf eine Frage antwortest.
 
-Du kennst die Klammer. Jetzt geht es um den Platz davor. Dieser Satz ist falsch gebaut. Repariere ihn.
-Es gibt mehr als eine richtige Lösung.
+### Drei Antworten an den Trainer
 
-- Aufgabe `vorfeld-einstieg` (unten)
+**Beispiel: Frage: „Wann kannst du am Freitag?“ (ausgedacht)**
 
-### Die fünf Felder
+A: „Ich **kann** am Freitag erst um fünf.“
+B: „Erst um fünf **kann** ich am Freitag.“
+C: „Am Freitag ich **kann** erst um fünf.“
 
-Die Klammer teilt den Satz in Felder. Vor der linken Klammer liegt das **Vorfeld**, zwischen den Klammern
-das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Ins Vorfeld passt genau **eine** Karte,
-ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen. Stellst du die Karten um und
-prüfst, was zusammen vor das gebeugte Verb wandert, machst du die **Umstellprobe**. Das gebeugte Verb bleibt
-dabei an seinem Platz wie ein **Pfosten**.
-Bei einer Frage mit Fragewort („Wann kommt Ben?“) steht das Fragewort im Vorfeld.
+- Aufgabe `drei-antworten` (unten)
+
+### Die Klammer teilt den Satz in Felder
+
+Die linke Klammer ist fest, deshalb ergeben sich rundherum **Felder**. Vor ihr liegt das **Vorfeld**,
+zwischen den Klammern das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Die Stücke, die man
+als Ganzes verschieben kann, legst du als **Karten** hinein. Ins Vorfeld passt genau eine Karte, ins
+Mittelfeld passen mehrere. Deshalb ist Antwort C falsch: „Am Freitag“ und „ich“ stehen beide vorn.
+
+- **Feldermodell**: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
+
+Was zusammen eine Karte ist, zeigt die **Umstellprobe**: Stell den Satz um und schau, welche Wörter
+miteinander vor das gebeugte Verb wandern. Das Verb bleibt dabei an seinem Platz wie ein **Pfosten**. Bei
+„Wann kommt Ben?“ steht das Fragewort im Vorfeld. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer: „Kommst du?“, „Koch heute eine Suppe!“
 
 Derselbe Satz mit zwei verschiedenen Karten im Vorfeld:
 - Vorfeld | links | Mittelfeld | rechts
 - Heute | will | Jonas in der Küche eine Suppe | kochen
 - Eine Suppe | will | Jonas heute in der Küche | kochen
 
-Das **Nachfeld** ist meist leer. Dort steht zum Beispiel ein Vergleich mit „als“ oder „wie“, der hinter den
-zweiten Verbteil rückt.
+Das Nachfeld ist meist leer. Manchmal rückt ein Vergleich mit „als“ oder „wie“ dorthin: „Ben ist schneller
+gerannt **als ich**.“ Richtig ist auch „Ben ist schneller **als ich** gerannt“, dann steht der Vergleich im
+Mittelfeld.
 
-Ein Vergleich im Nachfeld und einer im Mittelfeld:
-- Feld | Satz 1 | Satz 2
-- Vorfeld | Ben | Ben
-- linke Klammer | ist | ist
-- Mittelfeld | schneller | schneller als ich
-- rechte Klammer | gerannt | gerannt
-- Nachfeld | als ich | –
+**Merke: Ins Vorfeld kommt genau eine Karte, und was dort steht, fällt auf oder knüpft an den Satz davor an.**
 
-Beide Sätze sind richtig. Entscheidend ist, wo der Vergleich im Satz steht: vor oder hinter dem zweiten
-Verbteil.
+### Felder belegen und begründen
 
-- **Feldermodell**: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
+- Aufgabe `vorfeld-wirkung` (unten)
 
-Manche Felder bleiben leer. In der **Frage** ohne Fragewort und meist in der **Aufforderung** steht vorn
-keine Karte: „| Will | Jonas heute eine Suppe | kochen?“ und „| Koch | heute eine Suppe | !“.
-
-Was bringt die Wahl? Was im Vorfeld steht, fällt auf. „**Heute** kocht Jonas“ betont den Tag. Oft greift
-das Vorfeld auch auf, was gerade gesagt wurde: „Ich suche meinen Schlüssel. **Den** habe ich gestern noch
-gehabt.“
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Heute die Ente will …“ geht nicht: Vor dem gebeugten Verb hat nur **eine** Karte Platz.
-
-### Übung
+- Aufgabe `vorfeld-einstieg` (unten)
 
 - Aufgabe `felder-zuordnen` (unten)
 
@@ -109,7 +100,31 @@ Mach jetzt die Umstellprobe.
 
 - Aufgabe `vorfeld-zwei` (unten)
 
-- Aufgabe `vorfeld-wirkung` (unten)
+- Aufgabe `grenzfall-vorfeld` (unten)
+
+### Aufgabe drei-antworten
+
+- Aufgabe: Antwort C ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Vor „kann“ steht genau ein Satzglied. – „Ich“ oder „Erst um fünf“, aber nie zwei auf einmal.
+  - ✗ Am Satzanfang steht immer die Person, die etwas tut. – In Antwort B steht „ich“ erst hinter „kann“.
+  - ✗ Die Uhrzeit steht immer ganz am Ende des Satzes. – In Antwort B steht „Erst um fünf“ ganz vorn.
+- Lösung: Vor „kann“ steht genau ein Satzglied.
+- Erklärung: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz. Welches, darfst du wählen.
+- Link: [../?via=tutor#drei-antworten](../?via=tutor#drei-antworten)
+
+### Aufgabe vorfeld-wirkung
+
+- Aufgabe: Mia sagt: „Diesen Film will ich nie wieder sehen.“ Was hebt sie damit hervor, anders als bei „Ich will diesen Film nie wieder sehen“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie hebt hervor, wer den Film nicht sehen will. – Dafür stünde „Ich“ im Vorfeld. Hier steht es im Mittelfeld.
+  - ✓ Sie hebt hervor, dass es um genau diesen Film geht. – „Diesen Film“ steht im Vorfeld und fällt dadurch auf.
+  - ✗ Sie macht aus der Aussage eine Frage. – Es bleibt eine Aussage: Das gebeugte Verb steht an zweiter Stelle.
+- Lösung: Sie hebt hervor, dass es um genau diesen Film geht.
+- Erklärung: Die Umstellung ändert nicht, was passiert. Sie ändert, was auffällt.
+- Link: [../?via=tutor#vorfeld-wirkung](../?via=tutor#vorfeld-wirkung)
 
 ### Aufgabe vorfeld-einstieg
 
@@ -536,21 +551,21 @@ Nr. | Auftrag | Satz | Lösung | F13
 - Aufgabe: „Die Freundin meiner Schwester hat gestern angerufen.“ Was steht im Vorfeld?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die – Das Vorfeld ist kein Platz für nur ein Wort. Frag: Was wandert beim Umstellen zusammen?
+  - ✗ Die Freundin meiner Schwester hat – „hat“ ist das gebeugte Verb. Es steht in der linken Klammer, nicht im Vorfeld.
   - ✗ Die Freundin – Stell um: „Gestern hat … angerufen.“ Was muss dann zusammenbleiben?
   - ✓ Die Freundin meiner Schwester – Alle vier Wörter wandern zusammen. Sie sind eine Karte.
 - Lösung: Die Freundin meiner Schwester
 - Erklärung: Vor der linken Klammer steht genau eine Karte. Sie kann aus vielen Wörtern bestehen.
 - Link: [../?via=tutor#vorfeld-zwei](../?via=tutor#vorfeld-zwei)
 
-### Aufgabe vorfeld-wirkung
+### Aufgabe grenzfall-vorfeld
 
-- Aufgabe: Mia sagt: „Diesen Film will ich nie wieder sehen.“ Was hebt sie damit hervor, anders als bei „Ich will diesen Film nie wieder sehen“?
+- Aufgabe: Welcher Satz hat zu viel im Vorfeld?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie hebt hervor, wer den Film nicht sehen will. – Dafür stünde „Ich“ im Vorfeld. Hier steht es im Mittelfeld.
-  - ✓ Sie hebt hervor, dass es um genau diesen Film geht. – „Diesen Film“ steht im Vorfeld und fällt dadurch auf.
-  - ✗ Sie macht aus der Aussage eine Frage. – Es bleibt eine Aussage: Das gebeugte Verb steht an zweiter Stelle.
-- Lösung: Sie hebt hervor, dass es um genau diesen Film geht.
-- Erklärung: Die Umstellung ändert nicht, was passiert. Sie ändert, was auffällt.
-- Link: [../?via=tutor#vorfeld-wirkung](../?via=tutor#vorfeld-wirkung)
+  - ✓ Nach dem Essen Tom spült das Geschirr. – „Nach dem Essen“ und „Tom“ sind zwei Karten.
+  - ✗ Der kleine Hund von nebenan bellt laut. – Lässt sich „von nebenan“ allein nach vorn stellen und der Rest bleibt, wo er ist? Es ist eine Karte.
+  - ✗ Am Morgen nach dem großen Fest schlafen alle lang. – Frag „Wann?“: Die ganze lange Gruppe antwortet.
+- Lösung: Nach dem Essen Tom spült das Geschirr.
+- Erklärung: Nicht die Länge zählt, sondern ob es eine Karte ist. Die Umstellprobe zeigt es.
+- Link: [../?via=tutor#grenzfall-vorfeld](../?via=tutor#grenzfall-vorfeld)

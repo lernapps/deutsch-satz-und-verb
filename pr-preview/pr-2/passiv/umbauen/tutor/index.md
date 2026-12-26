@@ -43,49 +43,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus einem Aktivsatz einen Passivsatz bauen: Das Objekt wird Subjekt, „werden“ und das Partizip bilden die Klammer.
 
-### Wer kommt nach vorn?
+Bisher hast du Sätze verbunden. Jetzt baust du um, **wer im Mittelpunkt steht**. Auf Zetteln und Schildern
+fehlt nämlich oft, wer etwas tut, und das solltest du beim Lesen merken.
 
-„Oma backt den Kuchen.“ Hier geht es vor allem um Oma. Manchmal ist aber wichtiger, was mit dem Kuchen
-geschieht. Dann baut man den Satz um. Probier es mit dem Satz in der Aufgabe: Wähle die Karten, die du
-brauchst, und leg sie in die Reihenfolge. Manche Karten bleiben übrig. Überleg,
-was in die **linke** und was in die **rechte Klammer** gehört.
+### Der Zettel am Kühlschrank
 
-- Aufgabe `passiv-einstieg` (unten)
+**Beispiel: Zwei Zettel (ausgedacht)**
+
+1. „**Papa** isst heute Abend den Kuchen.“
+
+2. „**Der Kuchen** wird heute Abend gegessen.“
+
+- Aufgabe `zettel-kuchen` (unten)
 
 ### Aktiv und Passiv
 
-Im **Aktiv** sagt der Satz, wer etwas tut: „Der Koch wäscht den Salat.“ Im **Passiv** sagt er, was mit
-jemandem oder etwas geschieht: „Der Salat wird vom Koch gewaschen.“ Das Passiv baust du in drei Schritten:
-
-1. Das **Akkusativobjekt** („den Salat“) wird zum **Subjekt** und steht jetzt im Nominativ („der Salat“).
-2. In die **linke Klammer** kommt eine Form von „**werden**“. Sie richtet sich nach dem neuen Subjekt.
-3. In die **rechte Klammer** kommt das **Partizip II** des Verbs („gewaschen“).
-
-Wer es tut, kannst du mit „**von**“ anhängen („vom Koch“) oder weglassen.
-
-Derselbe Vorgang im Aktiv und im Passiv:
-- Satz | Satzklammer
-- Der Koch wäscht den Salat. | wäscht
-- Der Salat wird vom Koch gewaschen. | wird … gewaschen
-- Die Salate werden vom Koch gewaschen. | werden … gewaschen
+Zettel 1 ist **Aktiv**: Er sagt, wer etwas tut. Zettel 2 ist **Passiv**: Er sagt, was mit etwas geschieht.
 
 - **Passiv**: Eine Verbform, die sagt, was mit jemandem oder etwas geschieht: eine Form von „werden“ plus Partizip II.
 
-**Gegenbeispiel:** „Der Koch wird den Salat waschen.“ Hier steht am Ende die Grundform („waschen“), nicht
-das Partizip. Das ist **Futur** im Aktiv: Der Koch tut es selbst, nur später.
+Beim Umbau wird das **Akkusativobjekt** („den Kuchen“) zum **Subjekt** im Nominativ („der Kuchen“). In die
+linke Klammer kommt eine Form von „**werden**“, die sich nach dem neuen Subjekt richtet, in die rechte das
+**Partizip II**: „Der Salat **wird gewaschen**“, „Die Salate **werden gewaschen**“. Wer es tut, kannst du mit
+„**von**“ anhängen („vom Koch“) oder weglassen. Ein **Dativobjekt** (Wem?) bleibt, wie es ist: „Den Nachbarn
+wird ein Paket gebracht.“
 
-### Worauf du achten musst
+Nicht jeder Satz mit „werden“ ist Passiv: „Der Koch **wird** den Salat **waschen**“ hat am Ende die
+Grundform. Das ist Futur im Aktiv.
 
-**Merke: Merke**
+**Merke: Im Passiv wird aus dem Akkusativobjekt das Subjekt, und wer etwas tut, darf fehlen.**
 
-Das Partizip II beginnt oft mit „ge-“, trotzdem ist „wird gewaschen“ **keine** Vergangenheit und **kein**
-Futur. Es ist Passiv in der Gegenwart. Und: Aus „den Salat“ wird im Passiv „**der** Salat“. Ein **Dativobjekt** (Wem?)
-bleibt, wie es ist: „Den Nachbarn wird ein Paket gebracht.“
+### Umbauen und erklären
 
-### Übung
+- Aufgabe `schild-rasen` (unten)
 
-Wo steckt das Passiv? Lies zuerst den ganzen Text. Nicht jeder Satz mit „werden“ ist Passiv, und manchmal
-gibt es gar keins.
+- Aufgabe `passiv-einstieg` (unten)
+
+Wo steckt das Passiv? Lies zuerst den ganzen Text. Nicht jeder Satz mit „werden“ ist Passiv, und manchmal gibt es gar keins.
 
 - Aufgabe `erkennen` (unten)
 
@@ -95,7 +89,31 @@ gibt es gar keins.
 
 - Aufgabe `zurueck-ins-aktiv` (unten)
 
-- Aufgabe `schild-rasen` (unten)
+- Aufgabe `grenzfall-dativ` (unten)
+
+### Aufgabe zettel-kuchen
+
+- Aufgabe: Oma liest nur den zweiten Zettel. Warum weiß sie nicht, ob für sie etwas übrig bleibt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil „wird“ zeigt, dass noch niemand an den Kuchen gedacht hat. – Der Satz sagt gerade, dass gegessen wird.
+  - ✗ Weil „gegessen“ sagt, dass der Kuchen gestern schon alle war. – „heute Abend“ zeigt, dass es erst noch passiert.
+  - ✓ Weil der Kuchen jetzt Subjekt ist und niemand genannt wird, der isst. – Wer isst, fehlt. Das kann Papa allein sein oder die ganze Familie.
+- Lösung: Weil der Kuchen jetzt Subjekt ist und niemand genannt wird, der isst.
+- Erklärung: Zettel 2 rückt den Kuchen nach vorn und lässt den Esser weg.
+- Link: [../?via=tutor#zettel-kuchen](../?via=tutor#zettel-kuchen)
+
+### Aufgabe schild-rasen
+
+- Aufgabe: Am Park steht: „Der Rasen wird täglich gemäht.“ Ein Nachbar sagt: „Herr Sommer mäht den Rasen täglich.“ Was rückt der Satz auf dem Schild in den Vordergrund?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Den Rasen und was mit ihm geschieht. – Der Rasen ist das Subjekt. Wer mäht, fehlt.
+  - ✗ Herrn Sommer und was er täglich tut. – Herr Sommer kommt auf dem Schild gar nicht vor.
+  - ✗ Dass das Mähen schon länger vorbei ist. – „wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder.
+- Lösung: Den Rasen und was mit ihm geschieht.
+- Erklärung: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.
+- Link: [../?via=tutor#schild-rasen](../?via=tutor#schild-rasen)
 
 ### Aufgabe passiv-einstieg
 
@@ -381,14 +399,14 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 67 | Bau den Satz ins Aktiv um. Die Zeitform bleibt gleich. | Die Torte wird vom Bäcker verziert. | wird · verziert · die Torte · den Bäcker · verzieren · der Bäcker | Der Bäcker verziert die Torte. | Die Torte der Bäcker verziert.
 ```
 
-### Aufgabe schild-rasen
+### Aufgabe grenzfall-dativ
 
-- Aufgabe: Am Park steht: „Der Rasen wird täglich gemäht.“ Ein Nachbar sagt: „Herr Sommer mäht den Rasen täglich.“ Was rückt der Satz auf dem Schild in den Vordergrund?
+- Aufgabe: „Die Trainerin gibt dem Torwart den Ball.“ Welcher Passivsatz ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Den Rasen und was mit ihm geschieht. – Der Rasen ist das Subjekt. Wer mäht, fehlt.
-  - ✗ Herrn Sommer und was er täglich tut. – Herr Sommer kommt auf dem Schild gar nicht vor.
-  - ✗ Dass das Mähen schon länger vorbei ist. – „wird gemäht“ steht in der Gegenwart, und „täglich“ sagt: Es passiert immer wieder.
-- Lösung: Den Rasen und was mit ihm geschieht.
-- Erklärung: Das Passiv schiebt das Ziel der Handlung nach vorn und lässt den Täter oft weg.
-- Link: [../?via=tutor#schild-rasen](../?via=tutor#schild-rasen)
+  - ✗ Der Torwart wird von der Trainerin den Ball gegeben. – Welches Wort war im Aktiv mit „Wen oder was?“ erfragt? Nur das wird Subjekt.
+  - ✗ Den Ball wird dem Torwart von der Trainerin gegeben. – In welchem Fall steht das neue Subjekt?
+  - ✓ Dem Torwart wird von der Trainerin der Ball gegeben. – „der Ball“ ist das neue Subjekt, „dem Torwart“ bleibt.
+- Lösung: Dem Torwart wird von der Trainerin der Ball gegeben.
+- Erklärung: Nur das Akkusativobjekt wird zum Subjekt. Das Dativobjekt behält seinen Fall, auch vorn im Satz.
+- Link: [../?via=tutor#grenzfall-dativ](../?via=tutor#grenzfall-dativ)

@@ -43,18 +43,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörtliche Rede mit dem Konjunktiv I wiedergeben.
 
-### Wer sagt das?
+Mit dem Konjunktiv II sprichst du über Gedachtes. Mit dem **Konjunktiv I** gibst du weiter, was jemand
+gesagt hat. So denkt niemand, du behauptest es selbst.
 
-Tom sagt: „Ich bin krank.“ Du erzählst es weiter, ohne Anführungszeichen. Probier zuerst, den Satz zu
-bauen: Welche Karten passen?
+### Ist Tom wirklich krank?
 
-- Aufgabe `rede-einstieg` (unten)
+**Beispiel: Weitererzählt (ausgedacht)**
+
+1. „Tom ist krank.“
+
+2. „Tom sagt, er **sei** krank.“
+
+- Aufgabe `wer-behauptet` (unten)
 
 ### Der Konjunktiv I
 
-- **Indirekte Rede**: Du gibst wieder, was jemand gesagt hat, ohne Anführungszeichen. Die Person passt du an, und das Verb steht im Konjunktiv I.
+Satz 2 ist **indirekte Rede**: Er gibt Toms Worte wieder, ohne Anführungszeichen. Dabei passt du die Person
+an („ich“ wird „er“ oder „sie“) und setzt das Verb in den **Konjunktiv I**. Vor der wiedergegebenen Rede
+steht ein Komma.
 
-- **Konjunktiv I**: Eine Verbform für die Wiedergabe fremder Rede. Man nimmt den Stamm des Infinitivs und hängt an -e, -est, -e, -en, -et, -en. „sein“ ist besonders (ich sei, er sei, sie seien).
+- **Konjunktiv I**: Eine Verbform für die Wiedergabe fremder Rede. Man nimmt den Stamm des Infinitivs und hängt -e, -est, -e, -en, -et, -en an. „sein“ ist besonders (ich sei, er sei, sie seien).
 
 Indikativ und Konjunktiv I in der 3. Person Einzahl:
 - Infinitiv | Indikativ | Konjunktiv I
@@ -65,23 +73,17 @@ Indikativ und Konjunktiv I in der 3. Person Einzahl:
 - wissen | er weiß | er wisse
 - sein | er ist | er sei
 
-Der Konjunktiv I nimmt den Stamm vom Infinitiv, deshalb „er **fahre**“, nicht „er fähre“. So wird aus
-„Ich komme“, sagt Tom: **Tom sagt, er komme.** Vor der wiedergegebenen Rede steht ein Komma.
+Der Stamm kommt vom Infinitiv, deshalb „er **fahre**“, nicht „er fähre“. Manchmal sieht der Konjunktiv I
+aus wie der Indikativ („sie haben“, „ich komme“). Dann braucht es eine **Ersatzform**, den Konjunktiv II („sie
+hätten“, „ich käme“). Sieht auch der wie das Präteritum aus, nimmst du „würde“ mit dem Infinitiv.
 
-Der Konjunktiv I zeigt: **Das hat jemand gesagt.** Ob es stimmt, behauptet der Sprecher nicht.
+**Merke: In der indirekten Rede zeigt das Verb, dass die Worte von jemand anderem stammen.**
 
-Manchmal sieht der Konjunktiv I genauso aus wie der Indikativ, zum Beispiel „sie haben“ oder „ich komme“.
-Dann brauchst du eine **Ersatzform**: den Konjunktiv II („sie hätten“, „ich käme“). Sieht auch der wie das
-Präteritum aus („sie spielten“), nimmst du „würde“ und den Infinitiv („sie würden spielen“).
+### Weitergeben und begründen
 
-### Worauf du achten musst
+- Aufgabe `rede-abstand` (unten)
 
-**Merke: Merke**
-
-Aus „ich“ wird „er“ oder „sie“. Der Stamm kommt vom Infinitiv: „er sehe“, „er gebe“, nicht „er siehe“ oder
-„er gibe“.
-
-### Übung
+- Aufgabe `rede-einstieg` (unten)
 
 - Aufgabe `k1-probe` (unten)
 
@@ -91,7 +93,31 @@ Aus „ich“ wird „er“ oder „sie“. Der Stamm kommt vom Infinitiv: „er
 
 - Aufgabe `k1-eigen` (unten)
 
-- Aufgabe `rede-abstand` (unten)
+- Aufgabe `grenzfall-koennen` (unten)
+
+### Aufgabe wer-behauptet
+
+- Aufgabe: Du hast Tom nicht gesehen. Welcher Satz passt dazu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Satz 1, denn er ist kürzer und deshalb weniger verbindlich. – Kurz oder lang: Satz 1 behauptet die Sache selbst.
+  - ✗ Beide gleich, denn in beiden steht „krank“. – Schau, wer in Satz 1 für die Aussage einsteht.
+  - ✓ Satz 2, denn er zeigt, dass die Aussage von Tom stammt. – „sagt“ und „sei“ lassen offen, ob es stimmt.
+- Lösung: Satz 2, denn er zeigt, dass die Aussage von Tom stammt.
+- Erklärung: Der Konjunktiv I heißt: Das hat jemand gesagt. Ob es stimmt, behauptest du nicht.
+- Link: [../?via=tutor#wer-behauptet](../?via=tutor#wer-behauptet)
+
+### Aufgabe rede-abstand
+
+- Aufgabe: In einem Bericht steht: „Die Trainerin sagt, das Team sei bereit.“ Warum steht „sei“ und nicht „ist“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Bericht gibt nur weiter, was die Trainerin sagt, und behauptet es nicht selbst. – Der Konjunktiv I hält Abstand: Es ist ihre Aussage.
+  - ✗ Der Bericht will damit sagen, dass das Team in Wahrheit noch nicht bereit ist. – Der Konjunktiv I sagt nichts darüber, ob die Aussage falsch ist.
+  - ✗ „sei“ ist die Vergangenheit von „ist“ und zeigt, dass das Gespräch schon vorbei ist. – Die Vergangenheit von „ist“ heißt „war“.
+- Lösung: Der Bericht gibt nur weiter, was die Trainerin sagt, und behauptet es nicht selbst.
+- Erklärung: Der Konjunktiv I zeigt, wessen Aussage es ist.
+- Link: [../?via=tutor#rede-abstand](../?via=tutor#rede-abstand)
 
 ### Aufgabe rede-einstieg
 
@@ -361,14 +387,14 @@ Nr. | Auftrag | Satz | Karten | Lösung | F1
 - Link zu Nummer n: `../?k1-eigen=n&via=tutor#k1-eigen`
 - Die Nummern dieser Aufgabe passen nicht auf diese Seite. Was das Kind dort tut, erfährst du aus seinen Zeilen von „Hilfe“ und „Zurück“.
 
-### Aufgabe rede-abstand
+### Aufgabe grenzfall-koennen
 
-- Aufgabe: In einem Bericht steht: „Die Trainerin sagt, das Team sei bereit.“ Warum steht „sei“ und nicht „ist“?
+- Aufgabe: Nora sagt: „Ich kann nicht kommen.“ Welche Wiedergabe ist richtig gebildet und behauptet nichts selbst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Bericht gibt nur weiter, was die Trainerin sagt, und behauptet es nicht selbst. – Der Konjunktiv I hält Abstand: Es ist ihre Aussage.
-  - ✗ Der Bericht will damit sagen, dass das Team in Wahrheit noch nicht bereit ist. – Der Konjunktiv I sagt nichts darüber, ob die Aussage falsch ist.
-  - ✗ „sei“ ist die Vergangenheit von „ist“ und zeigt, dass das Gespräch schon vorbei ist. – Die Vergangenheit von „ist“ heißt „war“.
-- Lösung: Der Bericht gibt nur weiter, was die Trainerin sagt, und behauptet es nicht selbst.
-- Erklärung: Der Konjunktiv I zeigt, wessen Aussage es ist.
-- Link: [../?via=tutor#rede-abstand](../?via=tutor#rede-abstand)
+  - ✓ Nora sagt, sie könne nicht kommen. – Konjunktiv I von „können“, und „ich“ wird „sie“.
+  - ✗ Nora sagt, sie kann nicht kommen. – Sieht man am Verb, dass du nur weitergibst?
+  - ✗ Nora sagt, ich könne nicht kommen. – Wer ist „ich“, wenn du den Satz sagst?
+- Lösung: Nora sagt, sie könne nicht kommen.
+- Erklärung: Ist die Form des Konjunktiv I eindeutig, nimmst du sie, und du passt das Pronomen an.
+- Link: [../?via=tutor#grenzfall-koennen](../?via=tutor#grenzfall-koennen)
