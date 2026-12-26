@@ -25,22 +25,22 @@ blocks:
         blocks:
           - type: text
             text: |
-              1. „Ich **kann** am Freitag erst um fünf.“
-              2. „Erst um fünf **kann** ich am Freitag.“
-              3. „Am Freitag ich **kann** erst um fünf.“
+              A: „Ich **kann** am Freitag erst um fünf.“
+              B: „Erst um fünf **kann** ich am Freitag.“
+              C: „Am Freitag ich **kann** erst um fünf.“
       - type: single-choice
         id: drei-antworten
-        text: Antwort 3 ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
+        text: Antwort C ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
         options:
           - text: Vor „kann“ steht genau ein Satzglied.
             correct: true
             info: „Ich“ oder „Erst um fünf“, aber nie zwei auf einmal.
           - text: Am Satzanfang steht immer die Person, die etwas tut.
             correct: false
-            info: In Antwort 2 steht „ich“ erst hinter „kann“.
+            info: In Antwort B steht „ich“ erst hinter „kann“.
           - text: Die Uhrzeit steht immer ganz am Ende des Satzes.
             correct: false
-            info: In Antwort 2 steht „Erst um fünf“ ganz vorn.
+            info: In Antwort B steht „Erst um fünf“ ganz vorn.
         explanation: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz. Welches, darfst du wählen.
   - type: section
     id: erklaerung
@@ -51,7 +51,7 @@ blocks:
           Die linke Klammer ist fest, deshalb ergeben sich rundherum **Felder**. Vor ihr liegt das **Vorfeld**,
           zwischen den Klammern das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Die Stücke, die man
           als Ganzes verschieben kann, legst du als **Karten** hinein. Ins Vorfeld passt genau eine Karte, ins
-          Mittelfeld passen mehrere. Deshalb ist Antwort 3 falsch: „Am Freitag“ und „ich“ stehen beide vorn.
+          Mittelfeld passen mehrere. Deshalb ist Antwort C falsch: „Am Freitag“ und „ich“ stehen beide vorn.
       - type: definition
         term: Feldermodell
         explanation: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
