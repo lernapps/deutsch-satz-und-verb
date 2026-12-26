@@ -2,12 +2,18 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Verben konjugieren, Präsens und Präteritum, wörtliche Rede."
 recap: [deutsch/verb-konjugieren, deutsch/tempus-praesens-praeteritum, deutsch/woertliche-rede-zeichensetzen]
+recapTitles:
+  deutsch/verb-konjugieren: "Verben konjugieren"
+  deutsch/tempus-praesens-praeteritum: "Präsens und Präteritum"
+  deutsch/woertliche-rede-zeichensetzen: "Zeichen bei wörtlicher Rede"
 scope: >-
   Die Wiederholungsseite frischt auf: Infinitiv (Grundform) und gebeugtes Verb (Personalform), Präsens und
   Präteritum sowie die wörtliche Rede mit Anführungszeichen und Redebegleitsatz. Beispiel: Tom rief: „Ich komme!“
 blocks:
   - type: text
     text: |
+      Muss ich oder soll ich? Habe ich oder hätte ich? Wer hat das gesagt? In diesem Kapitel hörst du diese Unterschiede.
+
       Drei Dinge brauchst du in diesem Kapitel.
 
       **Ich kann Verben konjugieren und Grundform (Infinitiv) und Personalform unterscheiden.** Der Infinitiv ist

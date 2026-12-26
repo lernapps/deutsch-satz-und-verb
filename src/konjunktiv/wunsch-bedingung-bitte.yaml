@@ -1,21 +1,91 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wunsch, Bedingung, Bitte
-description: "Den Konjunktiv II für Wünsche, gedachte Bedingungen und höfliche Bitten verwenden."
-competencies: [konjunktiv-zwei]
-scope: >-
-  Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit
+description: Den Konjunktiv II für Wünsche, gedachte Bedingungen und höfliche Bitten verwenden.
+competencies:
+  - konjunktiv-zwei
+scope: "Die Seite zeigt drei Verwendungen des Konjunktiv II: den Wunsch („Hätte ich doch Zeit!“, „Wenn ich nur Zeit
   hätte!“), die gedachte (irreale) Bedingung mit „wenn“ („Wenn ich Zeit hätte, käme ich.“) und die höfliche Bitte
   („Könntest du mir helfen?“). Bei der irrealen Bedingung stehen beide Verben im Konjunktiv II oder mit „würde“.
   Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II: „Wenn ich geübt hätte, hätte ich
-  gewonnen.“ Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten.
+  gewonnen.“ Typischer Fehler: im „wenn“-Satz den Indikativ lassen oder „wäre“ für eine Redewiedergabe halten."
 blocks:
+  - type: text
+    text: |
+      Du kannst den Konjunktiv II bilden. Jetzt benutzt du ihn. Mit ihm bittest du höflich, wünschst dir etwas
+      oder sagst, was wäre, wenn.
   - type: section
     id: einstieg
-    title: Nur gedacht
+    title: Zwei Bitten am Fenster
+    blocks:
+      - type: example
+        title: Am Fenster (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              1. „**Mach** das Fenster zu!“
+
+              2. „**Könntest** du das Fenster zumachen?“
+      - type: single-choice
+        id: fenster-bitte
+        text: Warum klingt die zweite Fassung freundlicher?
+        options:
+          - text: Sie spricht die Person mit „du“ an, die erste tut das nicht.
+            correct: false
+            info: Auch „Mach das Fenster zu!“ ist an „du“ gerichtet.
+          - text: Sie fragt nur vorsichtig und lässt ein Nein offen.
+            correct: true
+            info: Mit „könntest“ wird aus der Aufforderung eine Frage.
+          - text: Sie tut so, als ob das Fenster nur in der Vorstellung offen wäre.
+            correct: false
+            info: Das Fenster ist offen. Gefragt wird, ob du hilfst.
+        explanation: Der Konjunktiv II macht aus etwas Festem etwas Mögliches.
+  - type: section
+    id: erklaerung
+    title: Drei Aufgaben für den Konjunktiv II
     blocks:
       - type: text
-        text: |
-          „Hätte ich doch einen Hund!“ Niemand hat hier einen Hund. Probier zuerst: Wozu dient das markierte Verb?
+        text: >
+          Die höfliche **Bitte** ist eine von drei Aufgaben. In allen dreien ist etwas **nicht wirklich** oder noch
+
+          offen: Beim **Wunsch** („Hätte ich doch Zeit!“) hast du keine, bei der **gedachten Bedingung** („Wenn ich
+
+          Zeit hätte, käme ich.“) kommst du nicht, und bei der Bitte ist offen, ob die andere Person zustimmt.
+
+
+          Die gedachte Bedingung hat zwei Teile, den „wenn“-Satz und den Hauptsatz, und in beiden steht der
+
+          Konjunktiv II oder „würde“. Steht der „wenn“-Satz vorn, folgt das Verb des Hauptsatzes sofort. Für
+
+          **Vergangenes** nimmst du „hätte“ oder „wäre“ und das Partizip II: „Wenn Ben **geübt hätte**, **hätte** er
+
+          **gewonnen**“ heißt: Er hat nicht geübt. Beim Wunsch ohne „wenn“ steht das Verb vorn: „**Wäre** doch
+
+          Freitag!“
+
+
+          **Merke: „Wenn ich Zeit habe, komme ich“ ist möglich, „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe
+          keine.**
+  - type: section
+    id: uebung
+    title: Wünschen, bitten, begründen
+    blocks:
+      - type: multiple-choice
+        id: wirklich-oder-nicht
+        text: „Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt.
+        options:
+          - text: Lina hat nicht genug geschlafen.
+            correct: true
+            info: "„hätte … geschlafen“ zeigt: Es war nicht so."
+          - text: Lina hat lange geschlafen.
+            correct: false
+            info: Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?
+          - text: Lina ist jetzt nicht so wach, wie sie sein könnte.
+            correct: true
+            info: Auch „wäre … wacher“ ist nur gedacht.
+          - text: Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat.
+            correct: false
+            info: Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung.
+        explanation: Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist.
       - type: vue-component
         id: gebrauch-einstieg
         component: Einordnen
@@ -23,90 +93,108 @@ blocks:
           art: gebrauch-start
           runde: 1
           frage: Wozu steht das markierte Verb hier?
-          kategorien: [Wunsch, Bedingung (nur gedacht), höfliche Bitte]
-          saetze: { data: konjunktiv-einordnen }
-          texte: { data: meldungen }
+          kategorien:
+            - Wunsch
+            - Bedingung (nur gedacht)
+            - höfliche Bitte
+          saetze:
+            data: konjunktiv-einordnen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "höfliche Bitte", seed: 1 }
+            - answer: höfliche Bitte
+              seed: 1
           rejected:
-            - { answer: "Wunsch", seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Drei Aufgaben für den Konjunktiv II
-    blocks:
-      - type: table
-        caption: Wofür steht der Konjunktiv II?
-        header: [Aufgabe, Beispiel, So wäre es wirklich]
-        rows:
-          - [Wunsch, Hätte ich doch Zeit!, Ich habe keine.]
-          - [Bedingung, "Wenn ich Zeit hätte, käme ich.", "Ich habe keine, ich komme nicht."]
-          - [Bitte, Könntest du mir helfen?, "(Höflicher als „Kannst du mir helfen?“)"]
-      - type: text
-        text: |
-          Die **gedachte Bedingung** hat zwei Teile: den „wenn“-Satz und den Hauptsatz. In beiden steht der Konjunktiv II
-          (oder „würde“). Das Verb des „wenn“-Satzes steht am Ende, danach folgt sofort das Verb des Hauptsatzes:
-          „**Wenn** ich Zeit **hätte**, **käme** ich.“
-
-          Denkst du an **Vergangenes**, nimmst du „**hätte**“ oder „**wäre**“ und das Partizip II: „Wenn Ben **geübt
-          hätte**, **hätte** er **gewonnen**.“ Das heißt: Er hat nicht geübt. „Wenn Ida früher **gekommen wäre**, …“
-          heißt: Ida kam nicht früher.
-
-          Beim **Wunsch** ohne „wenn“ steht das Verb vorn: „**Wäre** doch Freitag!“
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Der Konjunktiv II sagt: Es ist **nicht wirklich**, oder du fragst vorsichtig. „Wenn ich Zeit habe, komme
-              ich“ ist möglich. „Wenn ich Zeit hätte, käme ich“ heißt: Ich habe keine.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer: Wunsch
+              seed: 1
       - type: vue-component
         id: wunsch-bauen
         component: Umbau
         props:
           art: wunsch
           runde: 2
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [4, 0, 3, 6], seed: 2 }
+            - answer:
+                - 4
+                - 0
+                - 3
+                - 6
+              seed: 2
           rejected:
-            - { answer: [6, 4, 0, 3], seed: 2 }
+            - answer:
+                - 6
+                - 4
+                - 0
+                - 3
+              seed: 2
       - type: vue-component
         id: bitte-bauen
         component: Umbau
         props:
           art: bitte
           runde: 4
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [5, 3, 4, 1, 6], seed: 4 }
+            - answer:
+                - 5
+                - 3
+                - 4
+                - 1
+                - 6
+              seed: 4
           rejected:
-            - { answer: [6, 5, 3, 4, 1], seed: 4 }
+            - answer:
+                - 6
+                - 5
+                - 3
+                - 4
+                - 1
+              seed: 4
       - type: vue-component
         id: bedingung-bauen
         component: Umbau
         props:
           art: bedingung
           runde: 3
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [6, 1, 9, 0, 4, 2, 7, 10, 8], seed: 3 }
+            - answer:
+                - 6
+                - 1
+                - 9
+                - 0
+                - 4
+                - 2
+                - 7
+                - 10
+                - 8
+              seed: 3
           rejected:
-            - { answer: [8, 6, 1, 9, 0, 4, 2, 7, 10], seed: 3 }
+            - answer:
+                - 8
+                - 6
+                - 1
+                - 9
+                - 0
+                - 4
+                - 2
+                - 7
+                - 10
+              seed: 3
       - type: vue-component
         id: wuerde-felder
         component: SatzKarten
@@ -115,41 +203,41 @@ blocks:
           modus: felder
           variante: fest
           art: wuerde
-          feste: { data: konjunktiv-felder }
-          texte: { data: meldungen }
+          feste:
+            data: konjunktiv-felder
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 2, 2, 2, 3], seed: 5 }
+            - answer:
+                - 1
+                - 2
+                - 2
+                - 2
+                - 3
+              seed: 5
           rejected:
-            - { answer: [1, 0, 2, 2, 3], seed: 5 }
-      - type: multiple-choice
-        id: wirklich-oder-nicht
-        text: "„Wenn Lina mehr geschlafen hätte, wäre sie jetzt wacher.“ Was folgt aus dem Satz? Kreuze alles an, was stimmt."
-        options:
-          - text: Lina hat nicht genug geschlafen.
-            correct: true
-            info: "„hätte … geschlafen“ zeigt: Es war nicht so."
-          - text: Lina hat lange geschlafen.
-            correct: false
-            info: "Der Konjunktiv II dreht die Wirklichkeit um. Was ist in Wahrheit passiert?"
-          - text: Lina ist jetzt nicht so wach, wie sie sein könnte.
-            correct: true
-            info: "Auch „wäre … wacher“ ist nur gedacht."
-          - text: Jemand gibt weiter, was Lina über ihren Schlaf gesagt hat.
-            correct: false
-            info: "Hier gibt niemand eine Rede wieder. Es ist eine gedachte Bedingung."
-        explanation: "Eine gedachte Bedingung sagt, was in Wirklichkeit nicht so war oder nicht so ist."
+            - answer:
+                - 1
+                - 0
+                - 2
+                - 2
+                - 3
+              seed: 5
       - type: single-choice
-        id: bitte-wirkung
-        text: "„Würden Sie das Fenster schließen?“ Was ändert sich für die angesprochene Person, verglichen mit „Schließen Sie das Fenster!“?"
+        id: grenzfall-vergangen
+        text: "Welcher Satz mit „wärst“ denkt sich eine Bedingung für etwas, das schon vorbei ist?"
         options:
-          - text: Sie wird gefragt und nicht herumkommandiert. Das klingt, als dürfte sie auch Nein sagen.
+          - text: "Wärst du doch endlich da!"
+            correct: false
+            info: "Was zeigt „doch“ zusammen mit dem Ausruf?"
+          - text: "Wenn du da gewesen wärst, hätte ich dich gesehen."
             correct: true
-            info: "Der Konjunktiv II macht aus der Aufforderung eine vorsichtige Frage."
-          - text: Sie soll sich das Schließen nur vorstellen, das Fenster kann offen bleiben.
+            info: "„gewesen wärst“ blickt zurück."
+          - text: "Wärst du bitte so nett, mir die Tür aufzuhalten?"
             correct: false
-            info: "Der Konjunktiv II steht nicht nur für Gedachtes. Überleg, welche der drei Aufgaben hier passt."
-          - text: Sie erfährt, dass eine andere Person um das Schließen gebeten hat.
+            info: "Hier soll jetzt jemand etwas tun."
+          - text: "Wenn du jetzt da wärst, würde ich mich freuen."
             correct: false
-            info: "Hier wird keine fremde Rede weitergegeben. Die Person wird direkt angesprochen."
-        explanation: "Höflichkeit entsteht, weil die Bitte offenlässt, ob sie erfüllt wird."
+            info: "Gedacht ja, aber wann gilt „jetzt“?"
+        explanation: "Gedachtes über Vergangenes steht mit „hätte“ oder „wäre“ und dem Partizip II."

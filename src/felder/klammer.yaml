@@ -1,26 +1,112 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Satzklammer
-description: "Das gebeugte Verb und die anderen Verbteile finden und sie in die linke und rechte Klammer legen."
-competencies: [feldermodell]
-scope: >-
-  Die Seite zeigt, wie die Teile des Prädikats eine Klammer bilden: Im Aussagesatz steht das gebeugte Verb an zweiter
-  Stelle, in der linken Klammer. Die anderen Verbteile (Partizip II, Infinitiv, abgetrennter Verbzusatz wie „an“ in
-  „ruft … an“) stehen am Satzende, in der rechten Klammer. Ist kein zweiter Verbteil da, bleibt die rechte Klammer
-  leer. In der Entscheidungsfrage steht das gebeugte Verb vorn, auch dort in der linken Klammer. Probe: Streich alles
-  außer den Verbteilen; was übrig bleibt, ist die Klammer. Beispiel: „Emma hat im Bett ein Buch gelesen.“
-  Klammer „hat … gelesen“. Typischer Fehler: nur das gebeugte Verb als Prädikat zu zählen und das Partizip ins
-  Mittelfeld zu legen.
+description: Das gebeugte Verb und die anderen Verbteile finden und sie in die linke und rechte Klammer legen.
+competencies:
+  - feldermodell
+scope: "Die Seite zeigt, wie die Teile des Prädikats eine Klammer bilden: Im Aussagesatz steht das gebeugte Verb an
+  zweiter Stelle, in der linken Klammer. Die anderen Verbteile (Partizip II, Infinitiv, abgetrennter Verbzusatz wie
+  „an“ in „ruft … an“) stehen am Satzende, in der rechten Klammer. Ist kein zweiter Verbteil da, bleibt die rechte
+  Klammer leer. In der Entscheidungsfrage steht das gebeugte Verb vorn, auch dort in der linken Klammer. Probe:
+  Streich alles außer den Verbteilen; was übrig bleibt, ist die Klammer. Beispiel: „Emma hat im Bett ein Buch
+  gelesen.“ Klammer „hat … gelesen“. Typischer Fehler: nur das gebeugte Verb als Prädikat zu zählen und das Partizip
+  ins Mittelfeld zu legen."
 blocks:
+  - type: text
+    text: |
+      Du unterscheidest Haupt- und Nebensatz am Platz des Verbs. Jetzt schaust du genauer hin: Wo stehen **alle**
+      Teile eines Verbs? Das hilft dir zum Beispiel, wenn du von einer Nachricht nur den Anfang siehst und schon
+      antworten willst.
   - type: section
     id: einstieg
-    title: Zwei Stellen für das Verb
+    title: Die halbe Nachricht
+    blocks:
+      - type: example
+        title: Auf Idas Sperrbildschirm (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „Herr Wolf: Ich **sage** für das Spiel am Samstag nach dem …“
+      - type: single-choice
+        id: halbe-nachricht
+        text: Ida will schon antworten. Warum weiß sie noch nicht, ob sie am Samstag spielt?
+        options:
+          - text: Weil „sage“ noch nicht gebeugt ist und erst am Ende eine Person bekommt.
+            correct: false
+            info: „sage“ passt schon zu „ich“. Es ist gebeugt und steht an seinem Platz.
+          - text: Weil am Ende noch ein Teil des Verbs fehlt, etwa „ab“ oder „zu“.
+            correct: true
+            info: Erst dieser Teil sagt, ob abgesagt oder zugesagt wird.
+          - text: Weil der Samstag erst am Satzende einer bestimmten Woche zugeordnet wird.
+            correct: false
+            info: Welcher Samstag gemeint ist, ändert nichts daran, ob gespielt wird.
+        explanation: Das Verb ist hier auf zwei Stellen verteilt. Sein zweiter Teil kommt erst ganz am Ende.
+  - type: section
+    id: erklaerung
+    title: Zwei Stellen für ein Prädikat
     blocks:
       - type: text
-        text: |
-          Das **Prädikat** sagt, was jemand tut oder was passiert. Dazu gehören alle Verbteile im Satz. Nach dieser
-          Seite findest du sie und weißt, wo sie stehen: in der **linken** und der **rechten Klammer**. Die anderen
-          Felder kommen auf der nächsten Seite. Probier zuerst: Welche Karten gehören in welche Klammer? Auch in einer
-          Frage steht das gebeugte Verb in der linken Klammer.
+        text: >
+          Herr Wolf kann „Ich **sage** für das Spiel am Samstag **ab**“ schreiben oder „… **zu**“. „sage“ allein
+          heißt
+
+          noch nicht viel. Alles, was zum Verb gehört, ist zusammen das **Prädikat**: Es sagt, was jemand tut oder
+          was
+
+          passiert. In einem Aussagesatz (er endet mit einem Punkt) verteilt es sich auf zwei feste Stellen. Das
+
+          **gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem **Satzglied** (den Wörtern, die beim Umstellen zusammenbleiben, zum Beispiel „am Abend“).
+
+          Diese Stelle heißt **linke Klammer**. Der Rest des Prädikats steht am Satzende, in der **rechten
+          Klammer**.
+      - type: definition
+        term: Satzklammer
+        explanation: Die linke und die rechte feste Stelle im Satz. Im Hauptsatz stehen dort die Teile des Prädikats.
+      - type: text
+        text: >
+          Rechts kann ein abgetrennter Teil eines trennbaren Verbs stehen („Ich **rufe** dich **an**“), ein
+
+          **Infinitiv**, also die Grundform („Jonas **will** eine Suppe **kochen**“), oder ein **Partizip II**
+
+          („Emma **hat** ein Buch **gelesen**“). Hat der Satz nur ein Verbwort, bleibt die rechte Klammer leer:
+          „Sofia
+
+          **tanzt** im Garten.“ In der Frage ohne Fragewort rutscht das gebeugte Verb ganz nach vorn: „**Hat** Emma
+          ein
+
+          Buch **gelesen**?“
+
+
+          Nicht alles, was nach Verbteil aussieht, gehört dazu. In „Ben **wartet** auf den Bus“ steht „auf“ vor
+          seinem
+
+          Nomen: Es ist eine **Präposition** (ein Verhältniswort). In „Ben **steht** um sieben **auf**“ steht „auf“
+
+          allein am Ende und gehört zu „aufstehen“. Und in „Das Tanzen **macht** Sofia Freude“ ist „Tanzen“ ein
+          Nomen.
+
+
+          **Merke: Streichst du alles außer den Verbteilen, bleibt die Klammer übrig, und oft gehört mehr dazu als
+          das
+
+          gebeugte Verb.**
+  - type: section
+    id: uebung
+    title: Die Klammer finden und begründen
+    blocks:
+      - type: single-choice
+        id: nur-gebeugt
+        text: "Mira sagt: „Das Prädikat in ‚Tom gibt beim Lauf nicht auf‘ ist nur ‚gibt‘.“ Was hält dagegen?"
+        options:
+          - text: „beim“ gehört zum Verb, denn ohne „beim“ fehlt die Angabe.
+            correct: false
+            info: „beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen.
+          - text: „nicht“ gehört zum Verb, denn es ändert, was Tom tut.
+            correct: false
+            info: „nicht“ verneint den Satz. Ein Teil des Verbs ist es nicht.
+          - text: „auf“ gehört zum Verb, denn gemeint ist „aufgeben“.
+            correct: true
+            info: „auf“ steht allein am Satzende, in der rechten Klammer.
+        explanation: Zum Prädikat gehören alle Teile des Verbs, auch der abgetrennte.
       - type: vue-component
         id: klammer-einstieg
         component: SatzKarten
@@ -28,111 +114,65 @@ blocks:
           runde: 1
           modus: felder
           variante: klammer
-          saetze: { data: saetze }
-          texte: { data: meldungen }
+          saetze:
+            data: saetze
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, -1, -1, -1, 3], seed: 1 }
+            - answer:
+                - 1
+                - -1
+                - -1
+                - -1
+                - 3
+              seed: 1
           rejected:
-            - { answer: [3, -1, -1, -1, 1], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Die Klammer
-    blocks:
-      - type: text
-        text: |
-          Das Prädikat besteht manchmal aus zwei Teilen. Im Aussagesatz (er endet mit einem Punkt) steht das
-          **gebeugte Verb** (es richtet sich nach dem Subjekt) an zweiter Stelle. Davor steht genau ein Satzglied, das
-          auch aus mehreren Wörtern bestehen kann. Die Stelle des gebeugten Verbs ist die **linke Klammer**. Der zweite Teil steht am Satzende: die
-          **rechte Klammer**. (Manchmal folgt danach noch etwas. Das lernst du auf der nächsten Seite.) Zusammen halten sie den Satz wie zwei Klammern.
-      - type: table
-        caption: Die Klammer in vier Sätzen
-        header: [Satz, linke Klammer, rechte Klammer]
-        rows:
-          - [Emma **hat** im Bett ein Buch **gelesen**., hat, gelesen]
-          - [Lina **ruft** nach der Schule ihren Opa **an**., ruft, an]
-          - [Jonas **will** am Abend eine Suppe **kochen**., will, kochen]
-          - [Sofia **tanzt** heute im Garten., tanzt, (bleibt leer)]
-      - type: definition
-        term: Satzklammer
-        explanation: Im Hauptsatz sind das die linke und die rechte Stelle, an denen die Teile des Prädikats stehen.
-      - type: text
-        text: |
-          **Klammerprobe:** Streich alles außer den Verbteilen. Aus „Emma hat im Bett ein Buch gelesen“ bleibt
-          „hat … gelesen“. Was übrig bleibt, ist die Klammer. In der **Frage** ohne Fragewort rutscht das gebeugte
-          Verb an den Anfang, in die linke Klammer: „**Hat** Emma im Bett ein Buch **gelesen**?“
-
-          **Gegenbeispiele:** Nicht alles, was wie ein Verbteil aussieht, gehört in die Klammer.
-
-          - „Ben **wartet** auf den Bus.“ Hier ist „auf“ eine **Präposition** (ein Verhältniswort): Es steht vor seinem
-            Nomen. Anders in „Ben **steht** um sieben **auf**.“: Dort steht „auf“ allein am Satzende. Es ist der
-            abgetrennte Teil von „aufstehen“ (**Verbzusatz**).
-          - „Das Tanzen **macht** Sofia Freude.“ „Tanzen“ ist hier ein Nomen (mit „das“, großgeschrieben), kein
-            Verbteil.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das **Partizip II** („gelesen“), der **Infinitiv** (die Grundform, „kochen“) und der abgetrennte Teil eines trennbaren
-              Verbs („an“ bei „anrufen“) gehören zum Prädikat. Wer nur das gebeugte Verb als Prädikat zählt, legt sie fälschlich ins Mittelfeld.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: single-choice
-        id: nur-gebeugt
-        text: "Tom gibt am Samstag beim Lauf nicht auf. Was ist das ganze Prädikat?"
-        options:
-          - text: gibt
-            correct: false
-            info: "Am Satzende steht noch ein Wort, das zum Verb gehört. Welches Verb ist gemeint?"
-          - text: gibt … auf
-            correct: true
-            info: "Das Verb heißt „aufgeben“."
-          - text: gibt … beim … auf
-            correct: false
-            info: "„beim“ gehört zu „beim Lauf“. „Lauf“ ist ein Nomen."
-        explanation: "„auf“ steht in der rechten Klammer und gehört zum Prädikat."
+            - answer:
+                - 3
+                - -1
+                - -1
+                - -1
+                - 1
+              seed: 1
       - type: matching
         id: verbteil-art
-        text: "Was steht in der rechten Klammer? Ordne jedem Satz die Art des Verbteils zu."
+        text: Was steht in der rechten Klammer? Ordne jedem Satz die Art des Verbteils zu.
         pairs:
-          - { left: Mia steht heute früh auf., right: abgetrennter Teil eines trennbaren Verbs }
-          - { left: Ben soll am Abend leise spielen., right: Infinitiv }
-          - { left: Tom ist gestern spät gekommen., right: Partizip II }
+          - left: Mia steht heute früh auf.
+            right: abgetrennter Teil eines trennbaren Verbs
+          - left: Ben soll am Abend leise spielen.
+            right: Infinitiv
+          - left: Tom ist gestern spät gekommen.
+            right: Partizip II
         explanation: In der rechten Klammer kann ein Verbzusatz, ein Infinitiv oder ein Partizip II stehen.
       - type: single-choice
         id: weg-warten
         text: "Streich alles außer der Klammer: „Der Hund hat den ganzen Tag an der Tür gewartet.“ Was bleibt?"
         options:
-          - text: hat an … gewartet
-            correct: false
-            info: "„an“ gehört hier zu „an der Tür“, einer Ortsangabe. Es ist kein Verbteil."
-          - text: hat
-            correct: false
-            info: "Am Satzende steht noch ein Verbteil. Das Partizip gehört zum Prädikat."
           - text: hat … gewartet
             correct: true
-            info: "Beide sind Verbteile."
+            info: Beide sind Verbteile.
+          - text: hat an … gewartet
+            correct: false
+            info: „an“ gehört hier zu „an der Tür“, einer Ortsangabe. Es ist kein Verbteil.
+          - text: hat
+            correct: false
+            info: Am Satzende steht noch ein Verbteil. Das Partizip gehört zum Prädikat.
         explanation: Die Klammer besteht nur aus den Teilen des Prädikats.
       - type: single-choice
         id: weg-besetzt
-        text: "In welchem Satz steht auch in der rechten Klammer ein Wort?"
+        text: In welchem Satz steht auch in der rechten Klammer ein Wort?
         options:
+          - text: Der Zug hält heute an der Ampel.
+            correct: false
+            info: „an“ gehört zu „an der Ampel“. Das Verb heißt hier nur „halten“.
           - text: Der Zug hält die Fahrgäste lange auf.
             correct: true
-            info: "„auf“ gehört zum Verb „aufhalten“."
-          - text: Der Zug hält an der Ampel.
+            info: „auf“ gehört zum Verb „aufhalten“.
+          - text: Tom denkt seit Wochen an die Ferien.
             correct: false
-            info: "„an“ gehört zu „an der Ampel“. Das Verb heißt hier nur „halten“."
-          - text: Tom denkt oft an die Ferien.
-            correct: false
-            info: "„an“ gehört zu „an die Ferien“. Am Satzende steht ein Nomen, kein Verbteil."
+            info: „an“ gehört zu „an die Ferien“. Am Satzende steht ein Nomen, kein Verbteil.
         explanation: Ein abgetrennter Verbzusatz steht in der rechten Klammer. Eine Präposition bleibt bei ihrem Nomen.
       - type: single-choice
         id: weg-leer
@@ -141,40 +181,47 @@ blocks:
           - text: stört … Lernen
             correct: false
             info: "„Lernen“ ist hier ein Nomen: „beim Lernen“."
-          - text: stört
-            correct: true
-            info: "Es gibt nur einen Verbteil. Die rechte Klammer bleibt leer."
           - text: stört … beim
             correct: false
-            info: "„beim“ gehört zu „beim Lernen“."
-        explanation: Nicht jeder Satz füllt beide Klammern.
-      - type: single-choice
-        id: warten-aufs-ende
-        text: "Du hörst nur den Anfang: „Die Trainerin stellt am Montag nach dem Training die neue Spielerin …“ Warum weißt du noch nicht, was passiert?"
-        options:
-          - text: Der zweite Verbteil fehlt noch. Erst er sagt, ob sie vorgestellt, eingestellt oder umgestellt wird.
+            info: „beim“ gehört zu „beim Lernen“.
+          - text: stört
             correct: true
-            info: "Bei trennbaren Verben entscheidet der Teil in der rechten Klammer über den Sinn."
-          - text: „stellt“ ist das ganze Prädikat. Es fehlt nur noch die Angabe, wohin die Spielerin gestellt wird.
-            correct: false
-            info: "Ein Verbteil in der rechten Klammer kann noch kommen. Was würde er am Sinn ändern?"
-          - text: Die Zeitform ist noch offen. Erst am Satzende wird „stellt“ richtig gebeugt.
-            correct: false
-            info: "„stellt“ ist schon gebeugt und steht an seinem Platz."
-        explanation: Die Klammer spannt den Satz auf. Wer liest oder zuhört, wartet auf ihren zweiten Teil.
+            info: Es gibt nur einen Verbteil. Die rechte Klammer bleibt leer.
+        explanation: Nicht jeder Satz füllt beide Klammern.
       - type: text
-        text: |
+        text: >
           Jetzt wird es schwerer: Die Sätze sind in einzelne Wörter zerlegt. Manche Wörter sehen nur wie Verbteile
           aus.
       - type: vue-component
         id: klammer-ueben
         component: Finden
         props:
-          saetze: { data: felder-finden }
+          saetze:
+            data: felder-finden
           art: praedikat
-          texte: { data: meldungen }
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [0, 1], seed: 1 }
+            - answer:
+                - 0
+                - 1
+              seed: 1
+      - type: single-choice
+        id: grenzfall-vor
+        text: "„Der Trainer stellt die Mannschaft am Freitag vor dem Spiel auf.“ Was steht in der rechten Klammer?"
+        options:
+          - text: "„vor … auf“, denn beide Wörter stehen ohne Verb da und gehören zu „stellt“."
+            correct: false
+            info: "Lies „vor dem Spiel“ zusammen: Was sagen diese drei Wörter?"
+          - text: "Nur „auf“, denn „vor dem Spiel“ sagt, wann das geschieht."
+            correct: true
+            info: "Das Verb heißt „aufstellen“."
+          - text: "Nichts, denn im Aussagesatz steht das ganze Verb an zweiter Stelle."
+            correct: false
+            info: "Streich alles außer den Verbteilen und lies, ob „stellt“ allein hier reicht."
+        explanation: "Nicht jedes kleine Wort am Ende einer Gruppe ist ein Verbteil. Entscheidend ist, zu welchem Verb es gehört."

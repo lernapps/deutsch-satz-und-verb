@@ -1,170 +1,269 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Subjekt und Objekt umformen
-description: "Aus einem Subjekt- oder Objektsatz ein Satzglied machen und umgekehrt."
-competencies: [subjektsatz-und-objektsatz]
-scope: >-
-  Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass Mia
-  gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied braucht
-  den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim Ersatz nicht anpassen.
+description: Aus einem Subjekt- oder Objektsatz ein Satzglied machen und umgekehrt.
+competencies:
+  - subjektsatz-und-objektsatz
+scope: "Die Seite zeigt, wie aus einem Subjekt- oder Objektsatz ein Satzglied mit Nomen wird und umgekehrt: „Dass
+  Mia gewinnt, freut alle.“ und „Mias Sieg freut alle.“ Im Gliedsatz steht das gebeugte Verb am Ende; das Satzglied
+  braucht den passenden Fall. Einleitungswörter: dass, ob, wer, wem, was, wann, wie. Typischer Fehler: den Fall beim
+  Ersatz nicht anpassen."
 blocks:
+  - type: text
+    text: |
+      Du erkennst Subjekt- und Objektsätze. Jetzt tauschst du sie gegen ein Satzglied und zurück. Aushänge klingen
+      oft amtlich, und wer sie in normale Sätze übersetzt, merkt, was darin nicht gesagt wird.
   - type: section
     id: einstieg
-    title: Vom Satzglied zum Gliedsatz
+    title: Der Zettel an der Bücherei
+    blocks:
+      - type: example
+        title: Aushang (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „**Die Abgabe der Bücher** am Freitag ist Pflicht.“
+      - type: single-choice
+        id: abgabe-wer
+        text: Was erfährst du aus diesem Satz **nicht**?
+        options:
+          - text: Wer die Bücher abgibt.
+            correct: true
+            info: Im Nomen „Abgabe“ kommt niemand vor, der etwas tut.
+          - text: Was abgegeben wird.
+            correct: false
+            info: „der Bücher“ sagt es.
+          - text: An welchem Tag abgegeben wird.
+            correct: false
+            info: „am Freitag“ sagt es.
+        explanation: „Dass ihr die Bücher am Freitag abgebt, ist Pflicht“ nennt die Handelnden. Das Nomen lässt sie weg.
+  - type: section
+    id: erklaerung
+    title: Nomen oder ganzer Satz
     blocks:
       - type: text
-        text: |
-          Ein Nomen kann oft einen ganzen Gliedsatz ersetzen. Probier es aus: Bau um.
+        text: >
+          Im Aushang steckt ein Verb in einem Nomen: „abgeben“ in „Abgabe“. Deshalb kann man beides ineinander
+
+          umbauen. **Vom Satzglied zum Gliedsatz** machst du aus dem Nomen wieder ein gebeugtes Verb, stellst es ans
+
+          Ende und wählst ein Einleitungswort: „dass“, „ob“, „wer“, „wem“, „was“, „wann“ oder „wie“. Aus „Ich sehe
+
+          **den Fehler**“ wird „Ich sehe, **was falsch ist**“. **Zurück** wird aus dem Verb oder Adjektiv ein Nomen:
+
+          „Dass Jonas **ankommt**, freut uns“ wird zu „**Jonas’ Ankunft** freut uns“. Die Rolle bleibt dabei gleich.
+
+
+          Das neue Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort“ (Wen
+          oder
+
+          was?), „Ich helfe **deinem** Freund“ (Wem?). Ein „weil“-Satz, der einen Grund nennt, lässt sich dagegen nicht in ein Objekt umbauen.
+
+
+          **Merke: Beim Tauschen bleibt die Frage gleich, der Gliedsatz braucht ein Verb am Ende und das Satzglied
+          den
+
+          richtigen Fall.**
+  - type: section
+    id: uebung
+    title: Tauschen und prüfen
+    blocks:
+      - type: single-choice
+        id: umform-wirkung-so
+        text: "In einem Brief steht: „Der Vermieter erwartet die Zahlung der Miete.“ Was ändert sich mit „Der Vermieter erwartet, dass du die Miete zahlst.“?"
+        options:
+          - text: Die zweite Fassung nennt den Grund, warum man Miete zahlen muss.
+            correct: false
+            info: Ein Grund wird in keiner Fassung genannt.
+          - text: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
+            correct: true
+            info: "Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar."
+          - text: Die zweite Fassung klingt amtlicher und lässt offen, wer zahlt.
+            correct: false
+            info: Beide sagen, dass gezahlt wird.
+        explanation: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.
       - type: vue-component
         id: so-einstieg
         component: Umbau
         props:
           runde: 1
           art: so-einstieg
-          saetze: { data: gliedsaetze-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: gliedsaetze-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 7, 3, 6, 2], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 7
+                - 3
+                - 6
+                - 2
+              seed: 1
           rejected:
-            - { answer: [2, 0, 1, 7, 3, 6], seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Beide Richtungen
-    blocks:
-      - type: text
-        text: |
-          **Vom Gliedsatz zum Satzglied:** Such das Verb oder Adjektiv im Gliedsatz und mach daraus ein **Nomen**.
-          „Dass Jonas **ankommt**, freut uns.“ → „**Jonas’ Ankunft** freut uns.“ Die Rolle bleibt: Subjekt.
-
-          **Vom Satzglied zum Gliedsatz:** Aus dem Nomen wird wieder ein gebeugtes Verb, das am Ende steht. Du
-          brauchst ein **Einleitungswort**: „dass“, „ob“ (ja oder nein ist offen), „wer“ (eine Person, die handelt),
-          „wem“ (eine Person, der etwas gilt), „was“ (eine Sache), „wann“ (ein Zeitpunkt) oder „wie“ (Art oder Maß:
-          „wie groß“, „wie schnell“).
-
-          Beispiel: „Ich sehe **den Fehler**.“ → „Ich sehe, **was falsch ist**.“
-
-          Gegenbeispiel: „Ich sehe den Fehler, **weil ich suche**.“ Dieser Gliedsatz nennt einen Grund. Er lässt sich nicht
-          in ein Objekt umbauen.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das Satzglied braucht den **Fall**, den die Stelle verlangt: „Ich erwarte **deine** Antwort.“ (Wen oder
-              was?), „Ich helfe **deinem** Freund.“ (Wem?)
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+            - answer:
+                - 2
+                - 0
+                - 1
+                - 7
+                - 3
+                - 6
+              seed: 1
       - type: vue-component
         id: so-glied-ueben
         component: Umbau
         props:
           runde: 2
           art: so-glied
-          saetze: { data: gliedsaetze-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: gliedsaetze-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [4, 5, 3, 0], seed: 1 }
+            - answer:
+                - 4
+                - 5
+                - 3
+                - 0
+              seed: 1
           rejected:
-            - { answer: [0, 4, 5, 3], seed: 1 }
+            - answer:
+                - 0
+                - 4
+                - 5
+                - 3
+              seed: 1
       - type: vue-component
         id: so-satz-ueben
         component: Umbau
         props:
           runde: 3
           art: so-satz
-          saetze: { data: gliedsaetze-umbau }
-          texte: { data: meldungen }
+          saetze:
+            data: gliedsaetze-umbau
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 6, 0, 5, 2, 7], seed: 1 }
+            - answer:
+                - 1
+                - 6
+                - 0
+                - 5
+                - 2
+                - 7
+              seed: 1
           rejected:
-            - { answer: [7, 1, 6, 0, 5, 2], seed: 1 }
+            - answer:
+                - 7
+                - 1
+                - 6
+                - 0
+                - 5
+                - 2
+              seed: 1
       - type: single-choice
         id: wie-was
-        text: "Welcher Satz sagt dasselbe wie „Die Tiefe des Sees erstaunt Ben.“?"
+        text: Welcher Satz sagt dasselbe wie „Die Tiefe des Sees erstaunt Ben.“?
         options:
           - text: Was im See tief ist, erstaunt Ben.
             correct: false
-            info: "„was“ fragt nach einer Sache. Geht es um eine Sache im See?"
-          - text: Wie tief der See ist, erstaunt Ben.
-            correct: true
-            info: "„wie“ fragt nach dem Maß."
+            info: „was“ fragt nach einer Sache. Geht es um eine Sache im See?
           - text: Ob der See tief ist, erstaunt Ben.
             correct: false
-            info: "„ob“ lässt Ja oder Nein offen. Ist hier offen, ob der See tief ist?"
+            info: „ob“ lässt Ja oder Nein offen. Ist hier offen, ob der See tief ist?
+          - text: Wie tief der See ist, erstaunt Ben.
+            correct: true
+            info: „wie“ fragt nach dem Maß.
         explanation: Das Einleitungswort muss zu dem passen, was das Nomen nennt.
       - type: single-choice
         id: fall-pruefen
-        text: "„Wir danken, wem wir das Fest verdanken.“ Welcher Satz mit Satzglied ist richtig?"
+        text: „Ich gratuliere, wem das gelungen ist.“ Welcher Satz mit Satzglied ist richtig?
         options:
-          - text: Wir danken den Veranstalter des Festes.
+          - text: Ich gratuliere dem Gewinner.
+            correct: true
+            info: "„gratulieren“ verlangt den Dativ: Wem gratulierst du?"
+          - text: Ich gratuliere den Gewinner.
             correct: false
-            info: "Sprich die Frage zu „danken“ und achte auf den Artikel."
-          - text: Wir danken der Veranstalter des Festes.
+            info: Sprich die Frage zu „gratulieren“ und achte auf den Artikel.
+          - text: Ich gratuliere der Gewinner.
             correct: false
             info: "Sieh dir den Artikel an: Wer handelt in diesem Satz schon?"
-          - text: Wir danken dem Veranstalter des Festes.
-            correct: true
-            info: "„danken“ verlangt den Dativ: Wem danken wir?"
         explanation: Das Satzglied braucht den Fall, den das Verb verlangt.
-      - type: single-choice
-        id: umform-wirkung-so
-        text: "In einem Vertrag steht: „Die Zahlung der Miete erfolgt monatlich.“ Was ändert sich mit „Du zahlst jeden Monat die Miete.“?"
-        options:
-          - text: Die zweite Fassung sagt, wer zahlt, und klingt wie gesprochen.
-            correct: true
-            info: "Aus dem Nomen wird ein Verb mit Subjekt: Die handelnde Person wird sichtbar."
-          - text: Die zweite Fassung nennt den Grund, warum man Miete zahlen muss.
-            correct: false
-            info: "Ein Grund wird in keiner Fassung genannt."
-          - text: Die zweite Fassung klingt amtlicher und lässt offen, wer zahlt.
-            correct: false
-            info: "Beide sagen, dass gezahlt wird."
-        explanation: Mit Nomen klingt ein Satz amtlich, mit Verb und Subjekt wird klar, wer handelt.
       - type: vue-component
         id: ersatzprobe-gemischt
         component: SatzKarten
         props:
           runde: 5
           modus: gliedsatz
-          proben: { data: gliedsaetze-ersatz }
-          texte: { data: gliedsaetze-texte }
+          proben:
+            data: gliedsaetze-ersatz
+          texte:
+            data: gliedsaetze-texte
         examples:
           accepted:
-            - { answer: [1], seed: 1 }
+            - answer:
+                - 1
+              seed: 1
           rejected:
-            - { answer: [2], seed: 1 }
+            - answer:
+                - 2
+              seed: 1
+      - type: single-choice
+        id: grenzfall-fall
+        text: "„Was du vorschlägst, gefällt mir.“ und „Was du vorschlägst, mache ich.“ Welches Paar ersetzt beide Gliedsätze richtig?"
+        options:
+          - text: "„Dein Vorschlag gefällt mir.“ und „Dein Vorschlag setze ich um.“"
+            correct: false
+            info: "Frag im zweiten Satz „Wen oder was setze ich um?“."
+          - text: "„Deinen Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“"
+            correct: false
+            info: "Frag im ersten Satz „Wer oder was gefällt mir?“."
+          - text: "„Dein Vorschlag gefällt mir.“ und „Deinen Vorschlag setze ich um.“"
+            correct: true
+            info: "Oben Subjekt, unten Akkusativobjekt."
+        explanation: "Derselbe Gliedsatz kann verschiedene Rollen haben. Das Satzglied zeigt die Rolle am Fall."
       - type: open-task
-        id: eigener-gliedsatz
-        task: "Schreib einen eigenen Satz mit einem Adverbialsatz (Grund, Zeit, Bedingung, Einräumung oder Zweck) und einen mit einem Subjekt- oder Objektsatz. Schreib zu jedem die Frage, die der Gliedsatz beantwortet. Bau dann einen der beiden so um, dass an der Stelle des Gliedsatzes ein Satzglied steht."
+        id: aushang-fuer-lea
+        task: >-
+          An der Turnhalle hängt dieser Aushang (ausgedacht):
+
+
+          „**Bei Regen** findet der Sporttag in der Halle statt. **Wegen Bauarbeiten** ist der Eingang am Hof
+          gesperrt.
+
+          **Nach dem Ende der Wettkämpfe** gibt es die Siegerehrung. **Trotz des Ferienbeginns** müssen alle da sein. **Die Teilnahme aller Klassen** ist Pflicht.“
+
+
+          Deine neue Mitschülerin Lea versteht das Amtsdeutsch nicht. Schreib ihr eine Nachricht, in der jede der fünf fetten Angaben ein Gliedsatz ist. Schreib dazu, was er jeweils bedeutet. Sag ihr auch, welche der fünf Sachen
+
+          noch nicht sicher passiert, und warum.
         points:
-          - {
-              text: "Die Frage passt zur Bedeutung oder Rolle des Gliedsatzes.",
-              source: /gliedsaetze/adverbialsaetze/#erklaerung,
-            }
-          - {
-              text: "Der Subjektsatz antwortet auf „Wer oder was?“, der Objektsatz auf „Wen oder was?“ oder „Wem?“.",
-              source: /gliedsaetze/subjekt-objektsatz/#erklaerung,
-            }
-          - { text: "Im Gliedsatz steht das gebeugte Verb am Ende.", source: /gliedsaetze/adverbiale-umformen/#merke }
-          - {
-              text: "Das neue Satzglied antwortet auf dieselbe Frage.",
-              source: /gliedsaetze/adverbiale-umformen/#erklaerung,
-            }
-          - { text: "Zwischen Gliedsatz und Hauptsatz steht ein Komma.", kind: form }
-        solution: "Zum Beispiel: „Weil der Schnee so tief ist, gehen wir zu Fuß.“ (Warum?) und „Ich hoffe, dass du kommst.“ (Wen oder was?) Umbau: „Wegen des tiefen Schnees gehen wir zu Fuß.“"
+          - text: "Aus „Bei Regen“ wird zum Beispiel „Wenn es regnet“: eine Bedingung. Nur hier ist offen, ob es passiert."
+            source: /gliedsaetze/adverbialsaetze/#erklaerung
+          - text: "Aus „Wegen Bauarbeiten“ wird zum Beispiel „Weil gebaut wird“: ein Grund."
+            source: /gliedsaetze/adverbiale-umformen/#erklaerung
+          - text: "Aus „Nach dem Ende der Wettkämpfe“ wird zum Beispiel „Wenn/Nachdem die Wettkämpfe zu Ende sind“: eine Zeit."
+            source: /gliedsaetze/adverbialsaetze/#erklaerung
+          - text: "Aus „Trotz des Ferienbeginns“ wird zum Beispiel „Obwohl die Ferien beginnen“: eine Einräumung."
+            source: /gliedsaetze/adverbiale-umformen/#erklaerung
+          - text: "Aus „Die Teilnahme aller Klassen“ wird zum Beispiel „Dass alle Klassen teilnehmen“: ein Subjektsatz. In allen Gliedsätzen steht das gebeugte Verb am Ende."
+            source: /gliedsaetze/subjekt-objektsatz/#erklaerung
+        solution: >-
+          „Hallo Lea! Wenn es regnet, ist der Sporttag in der Halle (Bedingung: Ob es regnet, weiß noch keiner).
+          Weil
+
+          gerade gebaut wird, kannst du nicht über den Hof rein (Grund). Nachdem die Wettkämpfe zu Ende sind, werden
+          die
+
+          Sieger geehrt (Zeit). Obwohl die Ferien beginnen, müssen alle da sein (Einräumung). Dass alle Klassen teilnehmen, ist Pflicht (Subjektsatz).“
   - type: section
     id: rueckblick
     title: Rückblick
     blocks:
       - type: text
-        text: |
-          Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du kannst ihn gegen ein Satzglied
-          tauschen. Im nächsten Kapitel werden Sätze noch kürzer: mit Infinitiv- und Partizipgruppen.
+        text: >
+          Du erkennst jetzt, was ein Gliedsatz bedeutet und welche Rolle er hat, und du kannst ihn gegen ein
+          Satzglied tauschen. Im nächsten Kapitel werden Sätze noch kürzer: mit Infinitiv- und Partizipgruppen.

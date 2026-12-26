@@ -2,13 +2,18 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Pronomen erkennen und Konjunktionen unterscheiden."
 recap: [deutsch/pronomen, deutsch/konjunktionen]
+recapTitles:
+  deutsch/pronomen: "Pronomen"
+  deutsch/konjunktionen: "Konjunktionen"
 scope: >-
-  Die Wiederholungsseite frischt auf: Pronomen stehen für ein Nomen oder begleiten es (er, sie, sein, dieser, der als
-  Relativpronomen). Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze, unterordnende
-  (weil, obwohl, damit) leiten einen Nebensatz mit dem gebeugten Verb am Ende ein.
+  Die Wiederholungsseite frischt auf: Pronomen stehen für ein Nomen oder begleiten es (er, sie, sein, dieser, der
+  als Relativpronomen). Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze,
+  unterordnende (weil, obwohl, damit) leiten einen Nebensatz mit dem gebeugten Verb am Ende ein.
 blocks:
   - type: text
     text: |
+      Damit jemand deine Nachricht versteht, ohne nachzufragen, müssen die Sätze zusammenhängen. Darum geht es hier.
+
       In diesem Kapitel brauchst du zwei Dinge aus „Wortarten“.
 
       **Ich kann Personal-, Possessiv-, Demonstrativ- und Relativpronomen unterscheiden.** Ein **Pronomen** steht für

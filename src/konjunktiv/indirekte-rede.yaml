@@ -1,135 +1,101 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Indirekte Rede
-description: "Wörtliche Rede mit dem Konjunktiv I wiedergeben."
-competencies: [indirekte-rede]
-scope: >-
-  Die Seite zeigt, wie man eine Aussage wiedergibt, ohne sie wörtlich zu zitieren: Begleitsatz, Komma, dann das
-  Pronomen anpassen und das Verb in den Konjunktiv I setzen: Infinitivstamm und Endung (er komme, er habe, sie
+description: Wörtliche Rede mit dem Konjunktiv I wiedergeben.
+competencies:
+  - indirekte-rede
+scope: "Die Seite zeigt, wie man eine Aussage wiedergibt, ohne sie wörtlich zu zitieren: Begleitsatz, Komma, dann
+  das Pronomen anpassen und das Verb in den Konjunktiv I setzen: Infinitivstamm und Endung (er komme, er habe, sie
   könne, er sei). Nur Aussagesätze, ohne „dass“; Fragen und Aufforderungen kommen nicht vor. Beispiel: „Ich komme“,
   sagt Tom. – Tom sagt, er komme. Typischer Fehler: den Indikativ stehen lassen oder „wäre“ nehmen, obwohl die
-  Konjunktiv-I-Form eindeutig ist.
+  Konjunktiv-I-Form eindeutig ist."
 blocks:
+  - type: text
+    text: |
+      Mit dem Konjunktiv II sprichst du über Gedachtes. Mit dem **Konjunktiv I** gibst du weiter, was jemand
+      gesagt hat. So denkt niemand, du behauptest es selbst.
   - type: section
     id: einstieg
-    title: Wer sagt das?
+    title: Ist Tom wirklich krank?
     blocks:
-      - type: text
-        text: |
-          Tom sagt: „Ich bin krank.“ Du erzählst es weiter, ohne Anführungszeichen. Probier zuerst, den Satz zu
-          bauen: Welche Karten passen?
-      - type: vue-component
-        id: rede-einstieg
-        component: Umbau
-        props:
-          art: rede-start
-          runde: 1
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [1, 0, 5, 8, 7, 6], seed: 1 }
-          rejected:
-            - { answer: [6, 1, 0, 5, 8, 7], seed: 1 }
+      - type: example
+        title: Weitererzählt (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              1. „Tom ist krank.“
+
+              2. „Tom sagt, er **sei** krank.“
+      - type: single-choice
+        id: wer-behauptet
+        text: Du hast Tom nicht gesehen. Welcher Satz passt dazu?
+        options:
+          - text: Satz 1, denn er ist kürzer und deshalb weniger verbindlich.
+            correct: false
+            info: "Kurz oder lang: Satz 1 behauptet die Sache selbst."
+          - text: Beide gleich, denn in beiden steht „krank“.
+            correct: false
+            info: Schau, wer in Satz 1 für die Aussage einsteht.
+          - text: Satz 2, denn er zeigt, dass die Aussage von Tom stammt.
+            correct: true
+            info: „sagt“ und „sei“ lassen offen, ob es stimmt.
+        explanation: "Der Konjunktiv I heißt: Das hat jemand gesagt. Ob es stimmt, behauptest du nicht."
   - type: section
     id: erklaerung
     title: Der Konjunktiv I
     blocks:
-      - type: definition
-        term: Indirekte Rede
-        explanation: Du gibst wieder, was jemand gesagt hat, ohne Anführungszeichen. Die Person passt du an, und das Verb steht im Konjunktiv I.
+      - type: text
+        text: >
+          Satz 2 ist **indirekte Rede**: Er gibt Toms Worte wieder, ohne Anführungszeichen. Dabei passt du die
+          Person
+
+          an („ich“ wird „er“ oder „sie“) und setzt das Verb in den **Konjunktiv I**. Vor der wiedergegebenen Rede
+
+          steht ein Komma.
       - type: definition
         term: Konjunktiv I
-        explanation: Eine Verbform für die Wiedergabe fremder Rede. Man nimmt den Stamm des Infinitivs und hängt an -e, -est, -e, -en, -et, -en. „sein“ ist besonders (ich sei, er sei, sie seien).
+        explanation:
+          Eine Verbform für die Wiedergabe fremder Rede. Man nimmt den Stamm des Infinitivs und hängt -e, -est,
+          -e, -en, -et, -en an. „sein“ ist besonders (ich sei, er sei, sie seien).
       - type: table
         caption: Indikativ und Konjunktiv I in der 3. Person Einzahl
-        header: [Infinitiv, Indikativ, Konjunktiv I]
+        header:
+          - Infinitiv
+          - Indikativ
+          - Konjunktiv I
         rows:
-          - [kommen, er kommt, er komme]
-          - [haben, er hat, er habe]
-          - [fahren, er fährt, er fahre]
-          - [können, er kann, er könne]
-          - [wissen, er weiß, er wisse]
-          - [sein, er ist, er sei]
+          - - kommen
+            - er kommt
+            - er komme
+          - - haben
+            - er hat
+            - er habe
+          - - fahren
+            - er fährt
+            - er fahre
+          - - können
+            - er kann
+            - er könne
+          - - wissen
+            - er weiß
+            - er wisse
+          - - sein
+            - er ist
+            - er sei
       - type: text
-        text: |
-          Der Konjunktiv I nimmt den Stamm vom Infinitiv, deshalb „er **fahre**“, nicht „er fähre“. So wird aus
-          „Ich komme“, sagt Tom: **Tom sagt, er komme.** Vor der wiedergegebenen Rede steht ein Komma.
+        text: >
+          Der Stamm kommt vom Infinitiv, deshalb „er **fahre**“, nicht „er fähre“. Manchmal sieht der Konjunktiv I
 
-          Der Konjunktiv I zeigt: **Das hat jemand gesagt.** Ob es stimmt, behauptet der Sprecher nicht.
+          aus wie der Indikativ („sie haben“, „ich komme“). Dann braucht es eine **Ersatzform**, den Konjunktiv II
+          („sie
 
-          Manchmal sieht der Konjunktiv I genauso aus wie der Indikativ, zum Beispiel „sie haben“ oder „ich komme“.
-          Dann brauchst du eine **Ersatzform**: den Konjunktiv II („sie hätten“, „ich käme“). Sieht auch der wie das
-          Präteritum aus („sie spielten“), nimmst du „würde“ und den Infinitiv („sie würden spielen“).
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Aus „ich“ wird „er“ oder „sie“. Der Stamm kommt vom Infinitiv: „er sehe“, „er gebe“, nicht „er siehe“ oder
-              „er gibe“.
+          hätten“, „ich käme“). Sieht auch der wie das Präteritum aus, nimmst du „würde“ mit dem Infinitiv.
+
+
+          **Merke: In der indirekten Rede zeigt das Verb, dass die Worte von jemand anderem stammen.**
   - type: section
     id: uebung
-    title: Übung
+    title: Weitergeben und begründen
     blocks:
-      - type: vue-component
-        id: k1-probe
-        component: WortProbe
-        props:
-          probe: konjunktiv
-          art: k1
-          runde: 2
-          formen: { data: konjunktiv-formen }
-          texte: { data: konjunktiv-texte }
-        examples:
-          accepted:
-            - { answer: { ergebnis: "sie müssen", schluss: "gleich", ersatz: "sie müssten" }, seed: 2 }
-          rejected:
-            - { answer: { ergebnis: "sie müssen", schluss: "eindeutig" }, seed: 2 }
-      - type: vue-component
-        id: rede-neu
-        component: Umbau
-        props:
-          runde: 9
-          art: neu-rede
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [2, 7, 6, 1, 0, 8], seed: 1 }
-          rejected:
-            - { answer: [8, 2, 7, 6, 1, 0], seed: 1 }
-      - type: vue-component
-        id: rede-bauen
-        component: Umbau
-        props:
-          art: rede
-          runde: 3
-          saetze: { data: konjunktiv-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [4, 7, 2, 0, 3, 5], seed: 3 }
-          rejected:
-            - { answer: [5, 4, 7, 2, 0, 3], seed: 3 }
-      - type: vue-component
-        id: k1-eigen
-        component: WortProbe
-        props:
-          probe: konjunktiv
-          art: k1
-          runde: 5
-          eingabe: true
-          formen: { data: konjunktiv-formen }
-          texte: { data: konjunktiv-texte }
-        examples:
-          accepted:
-            - { answer: { ergebnis: "er gebe", schluss: "eindeutig" }, seed: 5 }
-          rejected:
-            - { answer: { ergebnis: "er gebe", schluss: "gleich" }, seed: 5 }
       - type: single-choice
         id: rede-abstand
         text: "In einem Bericht steht: „Die Trainerin sagt, das Team sei bereit.“ Warum steht „sei“ und nicht „ist“?"
@@ -139,8 +105,155 @@ blocks:
             info: "Der Konjunktiv I hält Abstand: Es ist ihre Aussage."
           - text: Der Bericht will damit sagen, dass das Team in Wahrheit noch nicht bereit ist.
             correct: false
-            info: "Der Konjunktiv I sagt nichts darüber, ob die Aussage falsch ist."
-          - text: "„sei“ ist die Vergangenheit von „ist“ und zeigt, dass das Gespräch schon vorbei ist."
+            info: Der Konjunktiv I sagt nichts darüber, ob die Aussage falsch ist.
+          - text: „sei“ ist die Vergangenheit von „ist“ und zeigt, dass das Gespräch schon vorbei ist.
             correct: false
-            info: "Die Vergangenheit von „ist“ heißt „war“."
-        explanation: "Der Konjunktiv I zeigt, wessen Aussage es ist."
+            info: Die Vergangenheit von „ist“ heißt „war“.
+        explanation: Der Konjunktiv I zeigt, wessen Aussage es ist.
+      - type: vue-component
+        id: rede-einstieg
+        component: Umbau
+        props:
+          art: rede-start
+          runde: 1
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 1
+                - 0
+                - 5
+                - 8
+                - 7
+                - 6
+              seed: 1
+          rejected:
+            - answer:
+                - 6
+                - 1
+                - 0
+                - 5
+                - 8
+                - 7
+              seed: 1
+      - type: vue-component
+        id: k1-probe
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k1
+          runde: 2
+          formen:
+            data: konjunktiv-formen
+          texte:
+            data: konjunktiv-texte
+        examples:
+          accepted:
+            - answer:
+                ergebnis: sie müssen
+                schluss: gleich
+                ersatz: sie müssten
+              seed: 2
+          rejected:
+            - answer:
+                ergebnis: sie müssen
+                schluss: eindeutig
+              seed: 2
+      - type: vue-component
+        id: rede-neu
+        component: Umbau
+        props:
+          runde: 9
+          art: neu-rede
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+                - 7
+                - 6
+                - 1
+                - 0
+                - 8
+              seed: 1
+          rejected:
+            - answer:
+                - 8
+                - 2
+                - 7
+                - 6
+                - 1
+                - 0
+              seed: 1
+      - type: vue-component
+        id: rede-bauen
+        component: Umbau
+        props:
+          art: rede
+          runde: 3
+          saetze:
+            data: konjunktiv-umbau
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 4
+                - 7
+                - 2
+                - 0
+                - 3
+                - 5
+              seed: 3
+          rejected:
+            - answer:
+                - 5
+                - 4
+                - 7
+                - 2
+                - 0
+                - 3
+              seed: 3
+      - type: vue-component
+        id: k1-eigen
+        component: WortProbe
+        props:
+          probe: konjunktiv
+          art: k1
+          runde: 5
+          eingabe: true
+          formen:
+            data: konjunktiv-formen
+          texte:
+            data: konjunktiv-texte
+        examples:
+          accepted:
+            - answer:
+                ergebnis: er gebe
+                schluss: eindeutig
+              seed: 5
+          rejected:
+            - answer:
+                ergebnis: er gebe
+                schluss: gleich
+              seed: 5
+      - type: single-choice
+        id: grenzfall-koennen
+        text: "Nora sagt: „Ich kann nicht kommen.“ Welche Wiedergabe ist richtig gebildet und behauptet nichts selbst?"
+        options:
+          - text: "Nora sagt, sie könne nicht kommen."
+            correct: true
+            info: "Konjunktiv I von „können“, und „ich“ wird „sie“."
+          - text: "Nora sagt, sie kann nicht kommen."
+            correct: false
+            info: "Sieht man am Verb, dass du nur weitergibst?"
+          - text: "Nora sagt, ich könne nicht kommen."
+            correct: false
+            info: "Wer ist „ich“, wenn du den Satz sagst?"
+        explanation: "Ist die Form des Konjunktiv I eindeutig, nimmst du sie, und du passt das Pronomen an."

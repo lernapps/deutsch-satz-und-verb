@@ -1,106 +1,150 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Adverbialsätze
 description: "Adverbialsätze nach ihrer Bedeutung unterscheiden: Zeit, Grund, Bedingung, Einräumung, Zweck und Gegensatz."
-competencies: [adverbialsaetze]
-scope: >-
-  Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt. Sechs
-  Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn), Grund, kausal
-  (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung, konzessiv (Trotz
-  welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit), Gegensatz, adversativ (während). „wenn“ kann Zeit oder Bedingung sein:
-  Ersatzprobe mit „falls“. „während“ kann Zeit oder Gegensatz sein. „da“ nennt als Konjunktion einen Grund. Typischer Fehler: jedes „wenn“ für eine Bedingung halten.
+competencies:
+  - adverbialsaetze
+scope: "Die Seite zeigt den Adverbialsatz: ein Nebensatz, der die Aufgabe einer adverbialen Bestimmung übernimmt.
+  Sechs Bedeutungen mit Frage und Konjunktion: Zeit, temporal (Wann? als, nachdem, bevor, bis, seit, wenn, während, sobald), Grund,
+  kausal (Warum? weil, da), Bedingung, konditional (Unter welcher Bedingung? wenn, falls, sofern), Einräumung,
+  konzessiv (Trotz welcher Umstände? obwohl, obgleich, auch wenn), Zweck, final (Wozu? damit), Gegensatz, adversativ
+  (während). „wenn“ kann Zeit oder Bedingung sein: Ersatzprobe mit „falls“. „während“ kann Zeit oder Gegensatz sein.
+  „da“ nennt als Konjunktion einen Grund. Typischer Fehler: jedes „wenn“ für eine Bedingung halten."
 blocks:
+  - type: text
+    text: |
+      Ein ganzer Nebensatz ist eine Karte, das weißt du. Jetzt fragst du, was diese Karte sagt. Das brauchst du,
+      wenn dir jemand etwas „wenn …“ verspricht und du wissen willst, ob du dich darauf verlassen kannst.
   - type: section
     id: einstieg
-    title: Was sagt der Nebensatz?
+    title: Zweimal „wenn“
+    blocks:
+      - type: example
+        title: Zwei Nachrichten von Jonas an Emma (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              1. „**Wenn** das Training vorbei ist, rufe ich dich an.“
+
+              2. „**Wenn** ich Zeit habe, rufe ich dich an.“
+      - type: single-choice
+        id: zweimal-wenn
+        text: Bei welcher Nachricht kann Emma sicher mit einem Anruf rechnen?
+        options:
+          - text: Bei der zweiten, denn wer „ich“ sagt, verspricht den Anruf fest.
+            correct: false
+            info: „ich“ steht in beiden Nachrichten. Schau darauf, was jeweils eintreten muss.
+          - text: Bei beiden gleich, denn beide beginnen mit demselben Wort.
+            correct: false
+            info: Dasselbe Wort kann Verschiedenes heißen. Ob Jonas Zeit hat, ist offen.
+          - text: Bei der ersten, denn das Training geht sicher zu Ende.
+            correct: true
+            info: Der Nebensatz nennt nur den Zeitpunkt.
+        explanation: Einmal sagt „wenn“, **wann** angerufen wird, einmal, **unter welcher Bedingung**.
+  - type: section
+    id: erklaerung
+    title: Was ein Adverbialsatz sagt
     blocks:
       - type: text
-        text: |
-          Manche Nebensätze sagen dir, **wann**, **warum** oder **unter welcher Bedingung** etwas geschieht. Probier es
-          zuerst aus: Was sagt der markierte Nebensatz? Die Wörter in Klammern heißen so: **temporal** (Zeit),
-          **kausal** (Grund), **konditional** (Bedingung), **konzessiv** (Einräumung: etwas geschieht trotz eines
-          Gegengrunds) und **final** (Zweck: wozu jemand etwas tut).
+        text: >
+          Jonas’ erster Nebensatz beantwortet die Frage „**Wann** rufe ich an?“, der zweite „**Unter welcher
+
+          Bedingung**?“. So ein Nebensatz tut, was sonst eine adverbiale Bestimmung tut, etwa „nach dem Training“.
+          Er
+
+          ist ein **Gliedsatz**, weil er an der Stelle eines Satzglieds steht, genauer ein **Adverbialsatz**. Was er
+
+          bedeutet, findest du heraus, indem du mit dem Hauptsatz nach ihm fragst.
+      - type: definition
+        term: Gliedsatz
+        explanation: Ein Nebensatz, der an der Stelle eines Satzglieds steht.
+      - type: table
+        caption: Welche Frage beantwortet der Nebensatz?
+        header:
+          - Bedeutung und Frage
+          - Konjunktionen
+        rows:
+          - - "Zeit (temporal): Wann? Seit wann? Bis wann?"
+            - als, nachdem, bevor, bis, seit, wenn
+          - - "Grund (kausal): Warum?"
+            - weil, da
+          - - "Bedingung (konditional): Unter welcher Bedingung?"
+            - wenn, falls, sofern
+          - - "Einräumung (konzessiv): Trotz welcher Umstände?"
+            - obwohl, obgleich, auch wenn
+          - - "Zweck (final): Wozu? Mit welchem Ziel?"
+            - damit
+          - - "Gegensatz (adversativ): Was ist im Vergleich anders?"
+            - während
+      - type: text
+        text: >
+          Die Konjunktion allein reicht nicht immer. Bei „wenn“ hilft die **Ersatzprobe** mit „falls“: „Falls ich
+          Zeit
+
+          habe“ geht, „falls das Training vorbei ist“ klingt seltsam, weil es sicher vorbeigeht. „während“ kann eine
+
+          Zeit nennen („**Während** du schläfst, schneit es“) oder zwei Dinge vergleichen („**Während** ich Tee mag,
+
+          trinkt mein Vater Kaffee“). Und „da“ meint als Konjunktion keinen Ort, sondern einen Grund.
+          Fehlt das Einleitungswort ganz, verrät dir die Lage, welche Frage passt.
+
+
+          **Merke: Frag mit dem Hauptsatz nach dem Nebensatz, dann erst benenn die Bedeutung.**
+  - type: section
+    id: uebung
+    title: Fragen, prüfen, begründen
+    blocks:
+      - type: single-choice
+        id: wenn-probe
+        text: In welchem Satz nennt „wenn“ einen Zeitpunkt und keine Bedingung?
+        options:
+          - text: Wenn die Glocke läutet, ist die Pause zu Ende.
+            correct: true
+            info: "Die Glocke läutet sicher: Gefragt wird „Wann?“."
+          - text: Wenn das Wetter mitspielt, essen wir draußen.
+            correct: false
+            info: Ob das Wetter mitspielt, ist offen. „falls“ passt.
+          - text: Wenn du willst, leihe ich dir das Buch.
+            correct: false
+            info: Ob die Person will, ist offen. „falls“ passt.
+        explanation: Bei Zeit ist sicher, dass es passiert. Bei Bedingung ist es offen.
+      - type: single-choice
+        id: frage-waehlen
+        text: Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“
+        options:
+          - text: Trotz welcher Umstände läuft Tom nach Hause?
+            correct: false
+            info: "Dann würde der fehlende Bus gegen das Laufen sprechen. Tut er das?"
+          - text: Warum läuft Tom nach Hause?
+            correct: true
+            info: Als Konjunktion nennt „da“ einen Grund.
+          - text: Wozu läuft Tom nach Hause?
+            correct: false
+            info: Fragt der Satz nach einem Ziel, das Tom erreichen will? Der Bus ist kein Ziel des Laufens.
+        explanation: Die Frage zeigt die Bedeutung des Gliedsatzes.
       - type: vue-component
         id: bedeutung-einstieg
         component: Einordnen
         props:
           runde: 1
           art: bedeutung-einstieg
-          saetze: { data: gliedsaetze-einordnen }
+          saetze:
+            data: gliedsaetze-einordnen
           frage: Was sagt der markierte Nebensatz?
-          kategorien: [Zeit (temporal), Grund (kausal), Bedingung (konditional), Einräumung (konzessiv), Zweck (final)]
-          texte: { data: meldungen }
+          kategorien:
+            - Zeit (temporal)
+            - Grund (kausal)
+            - Bedingung (konditional)
+            - Einräumung (konzessiv)
+            - Zweck (final)
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "Einräumung (konzessiv)", seed: 1 }
+            - answer: Einräumung (konzessiv)
+              seed: 1
           rejected:
-            - { answer: "Zeit (temporal)", seed: 1 }
-  - type: section
-    id: erklaerung
-    title: Der Adverbialsatz
-    blocks:
-      - type: text
-        text: |
-          Ein **Gliedsatz** ist ein Nebensatz, der an der Stelle eines Satzglieds steht. Ein **Adverbialsatz** ist ein
-          Gliedsatz, der wie eine adverbiale Bestimmung arbeitet. Du fragst nach ihm mit dem Hauptsatz:
-          „**Warum** bleibt Ben zu Hause?“ – „**Weil er Husten hat.**“
-      - type: table
-        caption: Sechs Bedeutungen
-        header: [Bedeutung und Frage, Konjunktionen]
-        rows:
-          - ["Zeit (temporal): Wann? Seit wann? Bis wann?", "als, nachdem, bevor, bis, seit, wenn"]
-          - ["Grund (kausal): Warum?", "weil, da"]
-          - ["Bedingung (konditional): Unter welcher Bedingung?", "wenn, falls, sofern"]
-          - ["Einräumung (konzessiv): Trotz welcher Umstände?", "obwohl, obgleich, auch wenn"]
-          - ["Zweck (final): Wozu? Mit welchem Ziel?", damit]
-          - ["Gegensatz (adversativ): Was ist im Vergleich anders?", während]
-      - type: text
-        text: |
-          **Vorsicht bei „wenn“.** Es kann eine Bedingung oder einen Zeitpunkt nennen.
-
-          Beispiel Bedingung: „**Wenn** du Zeit hast, komm vorbei.“ Du weißt nicht, ob die Person Zeit hat. Die
-          **Ersatzprobe** mit „falls“ geht: „**Falls** du Zeit hast …“
-
-          Gegenbeispiel Zeit: „**Wenn** der Winter kommt, ziehen wir die dicken Jacken an.“ Der Winter kommt sicher.
-          „Falls der Winter kommt“ klingt seltsam. Gefragt wird: **Wann?**
-
-          **Vorsicht bei „während“.** Es kann eine Zeit oder einen Gegensatz nennen. Zeit: „**Während** du schläfst,
-          schneit es.“ (Wann?) Gegensatz: „**Während** ich Tee mag, trinkt mein Vater Kaffee.“ Hier passiert nichts
-          „in der Zeit“, zwei Dinge werden verglichen.
-
-          „**da**“ nennt als Konjunktion einen Grund, ähnlich wie „weil“: „**Da** es dunkel wird, gehen wir.“ Es meint
-          dann keinen Ort.
-
-          „**Auch wenn**“ und „**selbst wenn**“ räumen etwas ein: Trotz dieses Umstands passiert etwas anderes als
-          erwartet.
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Schau nicht nur auf die Konjunktion. Stell die Frage, die der Nebensatz beantwortet. „wenn“ ist **nicht
-              immer** eine Bedingung.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: single-choice
-        id: frage-waehlen
-        text: "Mit welcher Frage fragst du nach dem Nebensatz? „Da kein Bus mehr fährt, läuft Tom nach Hause.“"
-        options:
-          - text: Wo läuft Tom nach Hause?
-            correct: false
-            info: "Lies den ganzen Nebensatz: Er hat ein eigenes Verb. Nennt er einen Ort?"
-          - text: Warum läuft Tom nach Hause?
-            correct: true
-            info: "Als Konjunktion nennt „da“ einen Grund."
-          - text: Wozu läuft Tom nach Hause?
-            correct: false
-            info: "Fragt der Satz nach einem Ziel, das Tom erreichen will? Der Bus ist kein Ziel des Laufens."
-        explanation: Die Frage zeigt die Bedeutung des Gliedsatzes.
+            - answer: Zeit (temporal)
+              seed: 1
       - type: vue-component
         id: adverbialsatz-finden
         component: Finden
@@ -108,73 +152,92 @@ blocks:
           runde: 1
           art: adv
           keine: true
-          saetze: { data: gliedsaetze-finden }
-          texte: { data: meldungen }
+          saetze:
+            data: gliedsaetze-finden
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 3, 4, 5, 6, 7], seed: 1 }
+            - answer:
+                - 2
+                - 3
+                - 4
+                - 5
+                - 6
+                - 7
+              seed: 1
           rejected:
-            - { answer: [0, 2, 3, 4, 5, 6, 7], seed: 1 }
+            - answer:
+                - 0
+                - 2
+                - 3
+                - 4
+                - 5
+                - 6
+                - 7
+              seed: 1
       - type: vue-component
         id: bedeutung-ueben
         component: Einordnen
         props:
           runde: 2
           art: bedeutung
-          saetze: { data: gliedsaetze-einordnen }
-          frage: Was sagt der markierte Nebensatz?
-          kategorien: [Zeit (temporal), Grund (kausal), Bedingung (konditional), Einräumung (konzessiv), Zweck (final)]
-          texte: { data: meldungen }
+          saetze:
+            data: gliedsaetze-einordnen
+          frage: Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen?
+          kategorien:
+            - Zeit (temporal)
+            - Grund (kausal)
+            - Bedingung (konditional)
+            - Einräumung (konzessiv)
+            - Zweck (final)
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "Zweck (final)", seed: 1 }
+            - answer: Zweck (final)
+              seed: 1
           rejected:
-            - { answer: "Zeit (temporal)", seed: 1 }
-      - type: single-choice
-        id: wenn-probe
-        text: "In welchem Satz nennt „wenn“ einen Zeitpunkt und keine Bedingung?"
-        options:
-          - text: Wenn das Wetter mitspielt, essen wir draußen.
-            correct: false
-            info: "Ob das Wetter mitspielt, ist offen. „falls“ passt."
-          - text: Wenn die Glocke läutet, ist die Pause zu Ende.
-            correct: true
-            info: "Die Glocke läutet sicher: Gefragt wird „Wann?“."
-          - text: Wenn du willst, leihe ich dir das Buch.
-            correct: false
-            info: "Ob die Person will, ist offen. „falls“ passt."
-        explanation: Bei Zeit ist sicher, dass es passiert. Bei Bedingung ist es offen.
+            - answer: Zeit (temporal)
+              seed: 1
       - type: vue-component
         id: wenn-ueben
         component: Einordnen
         props:
           runde: 3
           art: wenn
-          saetze: { data: gliedsaetze-einordnen }
+          saetze:
+            data: gliedsaetze-einordnen
           frage: Was sagt der Nebensatz mit „wenn“?
-          kategorien: [Zeit (temporal), Bedingung (konditional), Einräumung (konzessiv)]
-          texte: { data: meldungen }
+          kategorien:
+            - Zeit (temporal)
+            - Bedingung (konditional)
+            - Einräumung (konzessiv)
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "Zeit (temporal)", seed: 1 }
+            - answer: Zeit (temporal)
+              seed: 1
           rejected:
-            - { answer: "Bedingung (konditional)", seed: 1 }
+            - answer: Bedingung (konditional)
+              seed: 1
       - type: multiple-choice
         id: gruende-finden
-        text: "In welchen Sätzen nennt der Nebensatz einen Grund?"
+        text: In welchen Sätzen nennt der Nebensatz einen Grund?
         options:
           - text: Da die Suppe heiß ist, puste ich.
             correct: true
-            info: "Frag „Warum puste ich?“."
+            info: Frag „Warum puste ich?“.
           - text: Während die Suppe kocht, decke ich den Tisch.
             correct: false
-            info: "Frag „Wann decke ich den Tisch?“."
+            info: Frag „Wann decke ich den Tisch?“.
           - text: Ich puste, damit die Suppe kühler wird.
             correct: false
             info: "Frag „Wozu puste ich?“: Hier steht ein Ziel."
           - text: Ich esse langsam, weil die Suppe heiß ist.
             correct: true
-            info: "Frag „Warum esse ich langsam?“."
+            info: Frag „Warum esse ich langsam?“.
         explanation: Entscheidend ist die Frage, die der Nebensatz beantwortet.
       - type: vue-component
         id: adverbialsatz-felder
@@ -184,47 +247,64 @@ blocks:
           modus: felder
           variante: fest
           art: adv
-          feste: { data: gliedsaetze-felder }
-          texte: { data: meldungen }
+          feste:
+            data: gliedsaetze-felder
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+                - 3
+              seed: 1
           rejected:
-            - { answer: [0, 1, 0, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 0
+                - 2
+                - 3
+              seed: 1
       - type: vue-component
         id: bedeutung-schwer
         component: Einordnen
         props:
           runde: 4
           art: bedeutung-schwer
-          saetze: { data: gliedsaetze-einordnen }
-          frage: Was sagt der markierte Nebensatz?
+          saetze:
+            data: gliedsaetze-einordnen
+          frage: Das Einleitungswort fehlt. Was muss der markierte Nebensatz hier sagen?
           kategorien:
-            [
-              Zeit (temporal),
-              Grund (kausal),
-              Bedingung (konditional),
-              Einräumung (konzessiv),
-              Zweck (final),
-              Gegensatz (adversativ),
-            ]
-          texte: { data: meldungen }
+            - Zeit (temporal)
+            - Grund (kausal)
+            - Bedingung (konditional)
+            - Einräumung (konzessiv)
+            - Zweck (final)
+            - Gegensatz (adversativ)
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "Einräumung (konzessiv)", seed: 1 }
+            - answer: Einräumung (konzessiv)
+              seed: 1
           rejected:
-            - { answer: "Zeit (temporal)", seed: 1 }
+            - answer: Zeit (temporal)
+              seed: 1
       - type: single-choice
         id: adv-wirkung
-        text: "„Mia übt Geige, obwohl ihr Arm wehtut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“ steht?"
+        text: „Mia übt Geige, obwohl ihr Arm wehtut.“ Was ändert sich für die Leserin, wenn dort „weil“ statt „obwohl“
+          steht?
         options:
-          - text: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
-            correct: true
-            info: "„weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben."
           - text: Sie erfährt, dass der Arm erst vom Üben wehtut und Mia danach aufhören will.
             correct: false
-            info: "Ein Zeitpunkt wird mit „weil“ nicht genannt."
+            info: Ein Zeitpunkt wird mit „weil“ nicht genannt.
           - text: Sie erfährt, dass Mia nur dann Geige übt, wenn ihr vorher der Arm wehtut.
             correct: false
-            info: "Eine Bedingung wäre „wenn“ oder „falls“."
+            info: Eine Bedingung wäre „wenn“ oder „falls“.
+          - text: Sie erfährt, dass der schmerzende Arm der Grund fürs Üben ist, was seltsam klingt.
+            correct: true
+            info: „weil“ macht den Umstand zum Grund, „obwohl“ stellt ihn gegen das Üben.
         explanation: Die Konjunktion sagt, wie der Umstand zum Üben steht.

@@ -43,16 +43,28 @@ Die Übungen je Seite stehen mit ihren ids in den Seitendateien `src/<kapitel>/<
 - Kapitelordner: `felder`, `gliedsaetze`, `gruppen`, `zusammenhang`, `passiv`, `konjunktiv` (`src/app.yaml`, `chapters`).
 - Jedes Kapitel: `chapter.yaml` mit `pages` (zuerst `wiederholung`) und `selfAssessment`.
 - `wiederholung`: `recap` (Baustein der Karte), kurzer Text, ein bis drei Auswahlfragen.
-- Jede Seite: `title`, `description`, `competencies`, `scope`, Abschnitte `einstieg` (Aufgabe am Werkzeug vor der
-  Erklärung), `erklaerung` (Regel, Beispiel, Gegenbeispiel), `merke` (typischer Fehler), `uebung`.
-- Steigerung in `uebung`: erkennen (Auswahl, Finden, Einordnen), dann bauen oder selbst schreiben, dann gemischt. Jedes
-  Kapitel hat eigene Steigerung bis zu einer Runde, die mischt: `felder/nebensatz#alles-gemischt`,
+- Jede Seite (außer Wiederholung): `title`, `description`, `competencies`, `scope`, dann
+  1. ein Textblock ohne Abschnitt: Anschluss an die vorige Seite und ein Satz Wozu an einer Lage aus dem Leben;
+  2. Abschnitt `einstieg` (Fund): ausgedachtes Material als `example` und eine Auswahlfrage, an der man etwas bemerkt;
+  3. Abschnitt `erklaerung`: Fließtext, der genau diesen Fund erklärt, ein fett gesetzter **Merke:**-Satz,
+     Definitionskarte nur für ein neues Fachwort, Tabelle nur, wenn sie selbst die Erklärung ist. Keine Merke-Box
+     und keine zweite Box mit demselben Inhalt;
+  4. Abschnitt `uebung`: zuerst eine Frage zum Begründen, dann die Werkzeuge von leicht nach schwer.
+- Kategorien zum Zuordnen liegen auf einer Ebene. „Vermutung“ gehört deshalb nicht zu den Modalbedeutungen, sondern
+  zu „Wie sicher?“.
+- Kapitelende (letzte Seite): eine `open-task`, Abschnitt `rueckblick`. Die Aufgabe hat eine Lage mit Adressat und
+  abgedrucktem Material, verlangt Urteil oder Unterscheiden, ihre 3 bis 4 Punkte nennen den Inhalt an diesem
+  Material (mit `source`), die Musterlösung erfüllt genau diese Punkte.
+- Die Einstiegs-Datensätze (`art` `einstieg` oder mit `-einstieg`, `einstieg-`, `-start`) sind die leichte erste
+  Runde in `uebung`.
+- Steigerung: jedes Kapitel bis zu einer gemischten Runde: `felder/nebensatz#alles-gemischt`,
   `gliedsaetze/satzglied-umformen#ersatzprobe-gemischt`, `gruppen/partizipgruppen#alles-umbauen`,
   `zusammenhang/klarer-bezug#misch-text`, `passiv/gebrauch#alles-gemischt`, `konjunktiv/rede-anpassen#alles-gemischt-k6`.
-- Kapitelende (letzte Seite): Mischrunde, eine `open-task` mit Checkliste und Musterlösung, Abschnitt `rueckblick`.
-- Die Einstiegsaufgabe hat eigene Datensätze (`art` `einstieg` oder mit `-einstieg`, `einstieg-` oder `-start`; in `felder-umbau.yaml` die ganze
-  Datei), damit die Übung danach keine schon gesehenen Sätze zeigt. Ausnahmen: die Einstiege in `felder/klammer` und
-  `felder/nebensatz` ziehen aus `saetze.yaml`.
+- Einfachauswahl: die richtige Option nicht allein die längste, ihre Stelle wechselt (`Antworten.test.ts`).
+
+- Die letzte geschlossene Übung jeder Seite ist die schwerste: ein Grenzfall oder eine Begründung.
+- Einordnen zu Bedeutung (außer der ersten, leichten Runde) und Modalverben: Das Einleitungswort oder Modalverb fehlt (`___`), der Zusammenhang im Satz davor entscheidet eindeutig.
+- Ein Konjunktiv II steht erst ab der Seite, die ihn einführt (`konjunktiv/konjunktiv-bilden`).
 
 ## Terminology
 

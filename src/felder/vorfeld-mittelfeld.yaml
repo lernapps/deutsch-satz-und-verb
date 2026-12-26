@@ -1,127 +1,197 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vorfeld, Mittelfeld, Nachfeld
 description: "Jede Karte hat ihr Feld: eine ins Vorfeld, die anderen ins Mittelfeld. Was tun, wenn ein Feld leer bleibt?"
-competencies: [feldermodell]
-scope: >-
-  Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den
+competencies:
+  - feldermodell
+scope: "Die Seite zeigt die fünf Felder: Vorfeld (vor der linken Klammer), linke Klammer, Mittelfeld (zwischen den
   Klammern), rechte Klammer, Nachfeld (hinter der rechten Klammer). Vor der linken Klammer hat im Aussagesatz genau
-  eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. Im Nachfeld steht zum Beispiel ein Vergleich mit „als“ oder „wie“ („Ben ist schneller gerannt als ich.“); er kann auch im Mittelfeld stehen. In der Frage
-  ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz nur einen Verbteil, bleibt die rechte
-  Klammer leer. Beispiel: „Heute | will | Jonas in der Küche eine Suppe | kochen.“ Was vorn steht, wird
-  betont oder knüpft an den Satz davor an. Typischer Fehler: zwei Karten ins
-  Vorfeld legen.
+  eine Karte Platz; die Umstellprobe zeigt es: Jede Karte außer den Verbteilen kann allein davor stehen. Im Nachfeld
+  steht zum Beispiel ein Vergleich mit „als“ oder „wie“ („Ben ist schneller gerannt als ich.“); er kann auch im
+  Mittelfeld stehen. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer. Hat der Satz
+  nur einen Verbteil, bleibt die rechte Klammer leer. Beispiel: „Heute | will | Jonas in der Küche eine Suppe |
+  kochen.“ Was vorn steht, wird betont oder knüpft an den Satz davor an. Typischer Fehler: zwei Karten ins Vorfeld
+  legen."
 blocks:
+  - type: text
+    text: |
+      Die Klammer kennst du. Jetzt geht es um den Platz davor. Er entscheidet, was bei deinem Gegenüber zuerst
+      ankommt, zum Beispiel wenn du im Gruppenchat auf eine Frage antwortest.
   - type: section
     id: einstieg
-    title: Was passt vor das gebeugte Verb?
+    title: Drei Antworten an den Trainer
     blocks:
-      - type: text
-        text: |
-          Du kennst die Klammer. Jetzt geht es um den Platz davor. Dieser Satz ist falsch gebaut. Repariere ihn.
-          Es gibt mehr als eine richtige Lösung.
-      - type: vue-component
-        id: vorfeld-einstieg
-        component: Umbau
-        props:
-          saetze: { data: felder-umbau }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: [4, 3, 2, 1, 0], seed: 1 }
-          rejected:
-            - { answer: [0, 4, 3, 2, 1], seed: 1 }
+      - type: example
+        title: "Frage: „Wann kannst du am Freitag?“ (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              A: „Ich **kann** am Freitag erst um fünf.“
+              B: „Erst um fünf **kann** ich am Freitag.“
+              C: „Am Freitag ich **kann** erst um fünf.“
+      - type: single-choice
+        id: drei-antworten
+        text: Antwort C ist falsch gebaut, die anderen beiden sind richtig. Was haben die richtigen gemeinsam?
+        options:
+          - text: Vor „kann“ steht genau ein Satzglied.
+            correct: true
+            info: „Ich“ oder „Erst um fünf“, aber nie zwei auf einmal.
+          - text: Am Satzanfang steht immer die Person, die etwas tut.
+            correct: false
+            info: In Antwort B steht „ich“ erst hinter „kann“.
+          - text: Die Uhrzeit steht immer ganz am Ende des Satzes.
+            correct: false
+            info: In Antwort B steht „Erst um fünf“ ganz vorn.
+        explanation: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz. Welches, darfst du wählen.
   - type: section
     id: erklaerung
-    title: Die fünf Felder
+    title: Die Klammer teilt den Satz in Felder
     blocks:
       - type: text
         text: |
-          Die Klammer teilt den Satz in Felder. Vor der linken Klammer liegt das **Vorfeld**, zwischen den Klammern
-          das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Ins Vorfeld passt genau **eine** Karte,
-          ins Mittelfeld passen mehrere. Welche Karte vorn steht, darfst du wählen. Stellst du die Karten um und
-          prüfst, was zusammen vor das gebeugte Verb wandert, machst du die **Umstellprobe**. Das gebeugte Verb bleibt
-          dabei an seinem Platz wie ein **Pfosten**.
-          Bei einer Frage mit Fragewort („Wann kommt Ben?“) steht das Fragewort im Vorfeld.
-      - type: table
-        caption: Derselbe Satz mit zwei verschiedenen Karten im Vorfeld
-        header: [Vorfeld, links, Mittelfeld, rechts]
-        rows:
-          - [Heute, will, Jonas in der Küche eine Suppe, kochen]
-          - [Eine Suppe, will, Jonas heute in der Küche, kochen]
-      - type: text
-        text: |
-          Das **Nachfeld** ist meist leer. Dort steht zum Beispiel ein Vergleich mit „als“ oder „wie“, der hinter den
-          zweiten Verbteil rückt.
-      - type: table
-        caption: Ein Vergleich im Nachfeld und einer im Mittelfeld
-        header: [Feld, Satz 1, Satz 2]
-        rows:
-          - [Vorfeld, Ben, Ben]
-          - [linke Klammer, ist, ist]
-          - [Mittelfeld, schneller, schneller als ich]
-          - [rechte Klammer, gerannt, gerannt]
-          - [Nachfeld, als ich, "–"]
-      - type: text
-        text: |
-          Beide Sätze sind richtig. Entscheidend ist, wo der Vergleich im Satz steht: vor oder hinter dem zweiten
-          Verbteil.
+          Die linke Klammer ist fest, deshalb ergeben sich rundherum **Felder**. Vor ihr liegt das **Vorfeld**,
+          zwischen den Klammern das **Mittelfeld**, hinter der rechten Klammer das **Nachfeld**. Die Stücke, die man
+          als Ganzes verschieben kann, legst du als **Karten** hinein. Ins Vorfeld passt genau eine Karte, ins
+          Mittelfeld passen mehrere. Deshalb ist Antwort C falsch: „Am Freitag“ und „ich“ stehen beide vorn.
       - type: definition
         term: Feldermodell
         explanation: Das Modell, das einen Satz in Vorfeld, linke Klammer, Mittelfeld, rechte Klammer und Nachfeld teilt.
       - type: text
-        text: |
-          Manche Felder bleiben leer. In der **Frage** ohne Fragewort und meist in der **Aufforderung** steht vorn
-          keine Karte: „| Will | Jonas heute eine Suppe | kochen?“ und „| Koch | heute eine Suppe | !“.
+        text: >
+          Was zusammen eine Karte ist, zeigt die **Umstellprobe**: Stell den Satz um und schau, welche Wörter
 
-          Was bringt die Wahl? Was im Vorfeld steht, fällt auf. „**Heute** kocht Jonas“ betont den Tag. Oft greift
-          das Vorfeld auch auf, was gerade gesagt wurde: „Ich suche meinen Schlüssel. **Den** habe ich gestern noch
-          gehabt.“
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              „Heute die Ente will …“ geht nicht: Vor dem gebeugten Verb hat nur **eine** Karte Platz.
+          miteinander vor das gebeugte Verb wandern. Das Verb bleibt dabei an seinem Platz wie ein **Pfosten**. Bei
+
+          „Wann kommt Ben?“ steht das Fragewort im Vorfeld. In der Frage ohne Fragewort und meist in der Aufforderung bleibt das Vorfeld leer: „Kommst du?“, „Koch heute eine Suppe!“
+      - type: table
+        caption: Derselbe Satz mit zwei verschiedenen Karten im Vorfeld
+        header:
+          - Vorfeld
+          - links
+          - Mittelfeld
+          - rechts
+        rows:
+          - - Heute
+            - will
+            - Jonas in der Küche eine Suppe
+            - kochen
+          - - Eine Suppe
+            - will
+            - Jonas heute in der Küche
+            - kochen
+      - type: text
+        text: >
+          Das Nachfeld ist meist leer. Manchmal rückt ein Vergleich mit „als“ oder „wie“ dorthin: „Ben ist schneller
+
+          gerannt **als ich**.“ Richtig ist auch „Ben ist schneller **als ich** gerannt“, dann steht der Vergleich
+          im
+
+          Mittelfeld.
+
+
+          **Merke: Ins Vorfeld kommt genau eine Karte, und was dort steht, fällt auf oder knüpft an den Satz davor
+          an.**
   - type: section
     id: uebung
-    title: Übung
+    title: Felder belegen und begründen
     blocks:
+      - type: single-choice
+        id: vorfeld-wirkung
+        text:
+          "Mia sagt: „Diesen Film will ich nie wieder sehen.“ Was hebt sie damit hervor, anders als bei „Ich will diesen
+          Film nie wieder sehen“?"
+        options:
+          - text: Sie hebt hervor, wer den Film nicht sehen will.
+            correct: false
+            info: Dafür stünde „Ich“ im Vorfeld. Hier steht es im Mittelfeld.
+          - text: Sie hebt hervor, dass es um genau diesen Film geht.
+            correct: true
+            info: „Diesen Film“ steht im Vorfeld und fällt dadurch auf.
+          - text: Sie macht aus der Aussage eine Frage.
+            correct: false
+            info: "Es bleibt eine Aussage: Das gebeugte Verb steht an zweiter Stelle."
+        explanation: Die Umstellung ändert nicht, was passiert. Sie ändert, was auffällt.
+      - type: vue-component
+        id: vorfeld-einstieg
+        component: Umbau
+        props:
+          saetze:
+            data: felder-umbau
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 4
+                - 3
+                - 2
+                - 1
+                - 0
+              seed: 1
+          rejected:
+            - answer:
+                - 0
+                - 4
+                - 3
+                - 2
+                - 1
+              seed: 1
       - type: matching
         id: felder-zuordnen
-        text: "„Heute hat Ben die Aufgabe schneller gelöst als gestern.“ Ordne zu."
+        text: „Heute hat Ben die Aufgabe schneller gelöst als gestern.“ Ordne zu.
         pairs:
-          - { left: Heute, right: Vorfeld }
-          - { left: hat, right: linke Klammer }
-          - { left: Ben die Aufgabe schneller, right: Mittelfeld }
-          - { left: gelöst, right: rechte Klammer }
-          - { left: als gestern, right: Nachfeld }
+          - left: Heute
+            right: Vorfeld
+          - left: hat
+            right: linke Klammer
+          - left: Ben die Aufgabe schneller
+            right: Mittelfeld
+          - left: gelöst
+            right: rechte Klammer
+          - left: als gestern
+            right: Nachfeld
         explanation: Die Klammer „hat … gelöst“ teilt den Satz. Was hinter ihr steht, ist das Nachfeld.
       - type: text
-        text: Mach jetzt die Umstellprobe.
+        text: |
+          Mach jetzt die Umstellprobe.
       - type: vue-component
         id: umstellprobe-ueben
         component: SatzKarten
         props:
           runde: 3
           modus: umstellen
-          plaene: [proben]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - proben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [2, 1, 0, 3], seed: 1 }
+            - answer:
+                - 2
+                - 1
+                - 0
+                - 3
+              seed: 1
           rejected:
-            - { answer: [2, 0, 1, 3], seed: 1 }
+            - answer:
+                - 2
+                - 0
+                - 1
+                - 3
+              seed: 1
       - type: vue-component
         id: alle-ueben
         component: SatzKarten
@@ -129,13 +199,29 @@ blocks:
           runde: 4
           modus: felder
           variante: alle
-          saetze: { data: saetze }
-          texte: { data: meldungen }
+          saetze:
+            data: saetze
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 2, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+                - 2
+                - 3
+              seed: 1
           rejected:
-            - { answer: [0, 1, 0, 2, 2, 3], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 0
+                - 2
+                - 2
+                - 3
+              seed: 1
       - type: vue-component
         id: leer-ueben
         component: SatzKarten
@@ -143,13 +229,23 @@ blocks:
           runde: 5
           modus: felder
           variante: leer
-          saetze: { data: saetze }
-          texte: { data: meldungen }
+          saetze:
+            data: saetze
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [1, 2, 2], seed: 1 }
+            - answer:
+                - 1
+                - 2
+                - 2
+              seed: 1
           rejected:
-            - { answer: [1, 0, 2], seed: 1 }
+            - answer:
+                - 1
+                - 0
+                - 2
+              seed: 1
       - type: vue-component
         id: nachfeld-ueben
         component: SatzKarten
@@ -157,38 +253,54 @@ blocks:
           modus: felder
           variante: fest
           art: nachfeld
-          feste: { data: felder }
-          texte: { data: meldungen }
+          feste:
+            data: felder
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [0, 1, 2, 2, 3, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 2
+                - 2
+                - 3
+                - 4
+              seed: 1
           rejected:
-            - { answer: [0, 1, 0, 2, 3, 4], seed: 1 }
+            - answer:
+                - 0
+                - 1
+                - 0
+                - 2
+                - 3
+                - 4
+              seed: 1
       - type: single-choice
         id: vorfeld-zwei
-        text: "„Die Freundin meiner Schwester hat gestern angerufen.“ Was steht im Vorfeld?"
+        text: „Die Freundin meiner Schwester hat gestern angerufen.“ Was steht im Vorfeld?
         options:
-          - text: Die
+          - text: Die Freundin meiner Schwester hat
             correct: false
-            info: "Das Vorfeld ist kein Platz für nur ein Wort. Frag: Was wandert beim Umstellen zusammen?"
+            info: "„hat“ ist das gebeugte Verb. Es steht in der linken Klammer, nicht im Vorfeld."
           - text: Die Freundin
             correct: false
             info: "Stell um: „Gestern hat … angerufen.“ Was muss dann zusammenbleiben?"
           - text: Die Freundin meiner Schwester
             correct: true
-            info: "Alle vier Wörter wandern zusammen. Sie sind eine Karte."
+            info: Alle vier Wörter wandern zusammen. Sie sind eine Karte.
         explanation: Vor der linken Klammer steht genau eine Karte. Sie kann aus vielen Wörtern bestehen.
       - type: single-choice
-        id: vorfeld-wirkung
-        text: "Mia sagt: „Diesen Film will ich nie wieder sehen.“ Was hebt sie damit hervor, anders als bei „Ich will diesen Film nie wieder sehen“?"
+        id: grenzfall-vorfeld
+        text: "Welcher Satz hat zu viel im Vorfeld?"
         options:
-          - text: Sie hebt hervor, wer den Film nicht sehen will.
-            correct: false
-            info: "Dafür stünde „Ich“ im Vorfeld. Hier steht es im Mittelfeld."
-          - text: Sie hebt hervor, dass es um genau diesen Film geht.
+          - text: "Nach dem Essen Tom spült das Geschirr."
             correct: true
-            info: "„Diesen Film“ steht im Vorfeld und fällt dadurch auf."
-          - text: Sie macht aus der Aussage eine Frage.
+            info: "„Nach dem Essen“ und „Tom“ sind zwei Karten."
+          - text: "Der kleine Hund von nebenan bellt laut."
             correct: false
-            info: "Es bleibt eine Aussage: Das gebeugte Verb steht an zweiter Stelle."
-        explanation: Die Umstellung ändert nicht, was passiert. Sie ändert, was auffällt.
+            info: "Lässt sich „von nebenan“ allein nach vorn stellen und der Rest bleibt, wo er ist? Es ist eine Karte."
+          - text: "Am Morgen nach dem großen Fest schlafen alle lang."
+            correct: false
+            info: "Frag „Wann?“: Die ganze lange Gruppe antwortet."
+        explanation: "Nicht die Länge zählt, sondern ob es eine Karte ist. Die Umstellprobe zeigt es."
