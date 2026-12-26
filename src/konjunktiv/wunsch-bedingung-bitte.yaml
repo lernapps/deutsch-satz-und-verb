@@ -29,9 +29,9 @@ blocks:
         id: fenster-bitte
         text: Warum klingt die zweite Fassung freundlicher?
         options:
-          - text: Sie ist länger, und längere Sätze sind immer höflicher.
+          - text: Sie spricht die Person mit „du“ an, die erste tut das nicht.
             correct: false
-            info: Auch „Mach sofort das Fenster zu!“ ist länger und nicht freundlicher.
+            info: Auch „Mach das Fenster zu!“ ist an „du“ gerichtet.
           - text: Sie fragt nur vorsichtig und lässt ein Nein offen.
             correct: true
             info: Mit „könntest“ wird aus der Aufforderung eine Frage.

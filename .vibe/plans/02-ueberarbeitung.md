@@ -142,10 +142,10 @@ page, which a link. -->
 - [x] Kapitel 5 und 6 umbauen, Wiederholungen mit Wozu-Satz
 - [x] Test gegen längste und immer gleich stehende richtige Option
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).

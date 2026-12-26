@@ -182,15 +182,15 @@ blocks:
         explanation: Das Einleitungswort muss zu dem passen, was das Nomen nennt.
       - type: single-choice
         id: fall-pruefen
-        text: „Wir danken, wem wir das Fest verdanken.“ Welcher Satz mit Satzglied ist richtig?
+        text: „Ich gratuliere, wem das gelungen ist.“ Welcher Satz mit Satzglied ist richtig?
         options:
-          - text: Wir danken dem Veranstalter des Festes.
+          - text: Ich gratuliere dem Gewinner.
             correct: true
-            info: "„danken“ verlangt den Dativ: Wem danken wir?"
-          - text: Wir danken den Veranstalter des Festes.
+            info: "„gratulieren“ verlangt den Dativ: Wem gratulierst du?"
+          - text: Ich gratuliere den Gewinner.
             correct: false
-            info: Sprich die Frage zu „danken“ und achte auf den Artikel.
-          - text: Wir danken der Veranstalter des Festes.
+            info: Sprich die Frage zu „gratulieren“ und achte auf den Artikel.
+          - text: Ich gratuliere der Gewinner.
             correct: false
             info: "Sieh dir den Artikel an: Wer handelt in diesem Satz schon?"
         explanation: Das Satzglied braucht den Fall, den das Verb verlangt.

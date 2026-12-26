@@ -2,6 +2,9 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Subjekt und Prädikat bestimmen, Perfekt und Plusquamperfekt bilden."
 recap: [deutsch/subjekt-und-praedikat, deutsch/tempus-perfekt-plusquamperfekt]
+recapTitles:
+  deutsch/subjekt-und-praedikat: "Subjekt und Prädikat"
+  deutsch/tempus-perfekt-plusquamperfekt: "Perfekt und Plusquamperfekt"
 scope: >-
   Die Wiederholungsseite frischt auf: Das Subjekt antwortet auf „Wer oder was?“, das Prädikat sind die Verbteile.
   Perfekt und Plusquamperfekt bildet man mit einer Form von „haben“ oder „sein“ und dem Partizip II. Beispiel: „Emma

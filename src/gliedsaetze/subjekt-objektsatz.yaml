@@ -64,8 +64,8 @@ blocks:
           - - Ich höre, **dass Tom pfeift**.
             - Ich höre **Toms Pfeifen**.
             - Wen oder was?
-          - - Ich danke, **wem ich das verdanke**.
-            - Ich danke **meiner Tante**.
+          - - Ich helfe, **wem ich kann**.
+            - Ich helfe **meinen Freunden**.
             - Wem?
       - type: text
         text: |

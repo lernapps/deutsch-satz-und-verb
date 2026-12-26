@@ -229,16 +229,16 @@ blocks:
 
           mit dem du um ein Foto der Kletterwand bittest.
         points:
-          - text: "C braucht den Konjunktiv I: „sie sei stolz“. „sei“ sieht anders aus als „ist“."
-            source: /konjunktiv/indirekte-rede/#erklaerung
-          - text:
-              "B braucht den Konjunktiv II: „die Kinder hätten gewartet“, denn „die Kinder haben“ ist im Konjunktiv I gleich
-              dem Indikativ."
-            source: /konjunktiv/rede-anpassen/#erklaerung
           - text:
               "A wird zu „sie würden am nächsten Tag eröffnen“: „wir“ wird „sie“, „morgen“ wird „am nächsten Tag“ (oder „am Dienstag“), und „sie
               eröffnen“ und „sie eröffneten“ sehen wie Indikativ aus."
             source: /konjunktiv/rede-anpassen/#erklaerung
+          - text:
+              "B braucht den Konjunktiv II: „die Kinder hätten gewartet“, denn „die Kinder haben“ ist im Konjunktiv I gleich
+              dem Indikativ."
+            source: /konjunktiv/rede-anpassen/#erklaerung
+          - text: "C braucht den Konjunktiv I: „sie sei stolz“. „sei“ sieht anders aus als „ist“."
+            source: /konjunktiv/indirekte-rede/#erklaerung
           - text: Meine Bitte steht im Konjunktiv II, zum Beispiel mit „könnten“ oder „würden“.
             source: /konjunktiv/wunsch-bedingung-bitte/#erklaerung
         solution: |-

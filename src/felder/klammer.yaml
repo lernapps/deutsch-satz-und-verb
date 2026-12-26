@@ -54,14 +54,13 @@ blocks:
 
           passiert. In einem Aussagesatz (er endet mit einem Punkt) verteilt es sich auf zwei feste Stellen. Das
 
-          **gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem
-          Satzglied.
+          **gebeugte Verb**, das sich nach dem Subjekt richtet, steht an zweiter Stelle, hinter genau einem **Satzglied** (den Wörtern, die beim Umstellen zusammenbleiben, zum Beispiel „am Abend“).
 
           Diese Stelle heißt **linke Klammer**. Der Rest des Prädikats steht am Satzende, in der **rechten
           Klammer**.
       - type: definition
         term: Satzklammer
-        explanation: Die linke und die rechte Stelle im Satz, an denen vor allem die Teile des Prädikats stehen.
+        explanation: Die linke und die rechte feste Stelle im Satz. Im Hauptsatz stehen dort die Teile des Prädikats.
       - type: text
         text: >
           Rechts kann ein abgetrennter Teil eines trennbaren Verbs stehen („Ich **rufe** dich **an**“), ein

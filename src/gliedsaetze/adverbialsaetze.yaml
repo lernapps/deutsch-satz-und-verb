@@ -54,6 +54,9 @@ blocks:
           ist ein **Gliedsatz**, weil er an der Stelle eines Satzglieds steht, genauer ein **Adverbialsatz**. Was er
 
           bedeutet, findest du heraus, indem du mit dem Hauptsatz nach ihm fragst.
+      - type: definition
+        term: Gliedsatz
+        explanation: Ein Nebensatz, der an der Stelle eines Satzglieds steht.
       - type: table
         caption: Welche Frage beantwortet der Nebensatz?
         header:

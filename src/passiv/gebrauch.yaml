@@ -204,7 +204,7 @@ blocks:
 
           Welcher Satz braucht Aktiv, wo passt Passiv? Schreib den Brief neu und begründe.
         points:
-          - text: "Satz 1 steht im Aktiv und nennt uns: Bei einer Entschuldigung muss Herr Brandt wissen, wer es war."
+          - text: "Satz 1 steht im Aktiv und nennt uns, und ich entschuldige mich: Bei einer Entschuldigung muss Herr Brandt wissen, wer es war."
             source: /passiv/gebrauch/#erklaerung
           - text: "Bei den Scherben habe ich meine Wahl begründet: Passiv passt, weil vor allem zählt, dass sie weg sind. Aktiv geht, wenn ich sage, warum das Wer wichtig ist."
             source: /passiv/gebrauch/#erklaerung

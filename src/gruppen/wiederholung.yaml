@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Satzreihe und Satzgefüge unterscheiden."
 recap: deutsch/satzreihe-und-satzgefuege
+recapTitles:
+  deutsch/satzreihe-und-satzgefuege: "Satzreihe und Satzgefüge"
 scope: >-
   Die Wiederholungsseite frischt auf: Eine Satzreihe verbindet Hauptsätze, ein Satzgefüge verbindet Hauptsatz und
   Nebensatz. Beispiele: „Ich lese, und Tom malt.“ (Satzreihe), „Ich lese, während Tom malt.“ (Satzgefüge).

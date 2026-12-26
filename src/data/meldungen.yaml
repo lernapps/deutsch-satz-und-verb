@@ -708,17 +708,26 @@
 - { id: "ein.k.Ich bin fast sicher", text: "„Fast sicher“ heißt: Alles spricht dafür." }
 - { id: "ein.k.Ich halte es für möglich", text: "„Möglich“ heißt: Es kann so sein oder auch nicht." }
 - { id: "ein.k.Ich habe es nur gehört", text: "„Nur gehört“ heißt: Jemand anderes hat es erzählt." }
-- { id: "ein.k.Man weiß nicht, wer handelt", text: "Frag dich: Könnte überhaupt jemand gesehen haben, wer es war?" }
-- { id: "ein.k.Es ist nicht wichtig, wer handelt", text: "Frag dich: Geht es nur um die Sache, egal wer sie macht?" }
+- {
+    id: "ein.k.Man weiß nicht, wer handelt",
+    text: "Zu deiner Wahl „Frag dich“: Könnte überhaupt jemand gesehen haben, wer es war?",
+  }
+- {
+    id: "ein.k.Es ist nicht wichtig, wer handelt",
+    text: "Zu deiner Wahl „Frag dich“: Geht es nur um die Sache, egal wer sie macht?",
+  }
 - {
     id: "ein.k.Jemand will nicht sagen, wer handelt",
     text: "Frag dich: Weiß die Person es und hat einen Grund, niemanden zu nennen?",
   }
-- { id: "ein.k.Präsens", text: "Präsens: „wird“ oder „werden“ und kein „worden“." }
-- { id: "ein.k.Präteritum", text: "Präteritum: „wurde“ oder „wurden“ und kein „worden“." }
-- { id: "ein.k.Perfekt", text: "Perfekt: „ist“ oder „sind“ mit „worden“." }
-- { id: "ein.k.Plusquamperfekt", text: "Plusquamperfekt: „war“ oder „waren“ mit „worden“." }
-- { id: "ein.k.gebeugtes Verb", text: "Ein gebeugtes Verb passt zur Person: Ändert sich seine Endung mit dem Subjekt?" }
+- { id: "ein.k.Präsens", text: "Zu deiner Wahl „Präsens“: „wird“ oder „werden“ und kein „worden“." }
+- { id: "ein.k.Präteritum", text: "Zu deiner Wahl „Präteritum“: „wurde“ oder „wurden“ und kein „worden“." }
+- { id: "ein.k.Perfekt", text: "Zu deiner Wahl „Perfekt“: „ist“ oder „sind“ mit „worden“." }
+- { id: "ein.k.Plusquamperfekt", text: "Zu deiner Wahl „Plusquamperfekt“: „war“ oder „waren“ mit „worden“." }
+- {
+    id: "ein.k.gebeugtes Verb",
+    text: "Zu deiner Wahl „Ein gebeugtes Verb passt zur Person“: Ändert sich seine Endung mit dem Subjekt?",
+  }
 - { id: "ein.k.Partizip I", text: "Ein Partizip I ist der Infinitiv mit „d“, zum Beispiel „lachend“." }
 - { id: "ein.k.Partizip II", text: "Ein Partizip II ist die Form wie nach „habe“ oder „bin“." }
 - { id: "ein.k.Infinitiv mit „zu“", text: "Such das „zu“ vor oder in der Grundform." }
@@ -729,11 +738,14 @@
     text: "Eine Infinitivgruppe hat eine Grundform, meist mit „zu“, und kein gebeugtes Verb.",
   }
 - { id: "ein.k.Partizipgruppe", text: "Eine Partizipgruppe hat ein Partizip und kein gebeugtes Verb." }
-- { id: "ein.k.Zeit (temporal)", text: "Zeit: Frag „Wann?“." }
-- { id: "ein.k.Grund (kausal)", text: "Grund: Frag „Warum?“." }
-- { id: "ein.k.Bedingung (konditional)", text: "Bedingung: Frag „In welchem Fall?“." }
-- { id: "ein.k.Zweck (final)", text: "Zweck: Frag „Wozu?“, will jemand etwas erreichen?" }
-- { id: "ein.k.Gegensatz (adversativ)", text: "Gegensatz: Werden zwei Dinge nebeneinander verglichen?" }
+- { id: "ein.k.Zeit (temporal)", text: "Zu deiner Wahl „Zeit“: Frag „Wann?“." }
+- { id: "ein.k.Grund (kausal)", text: "Zu deiner Wahl „Grund“: Frag „Warum?“." }
+- { id: "ein.k.Bedingung (konditional)", text: "Zu deiner Wahl „Bedingung“: Frag „In welchem Fall?“." }
+- { id: "ein.k.Zweck (final)", text: "Zu deiner Wahl „Zweck“: Frag „Wozu?“, will jemand etwas erreichen?" }
+- {
+    id: "ein.k.Gegensatz (adversativ)",
+    text: "Zu deiner Wahl „Gegensatz“: Werden zwei Dinge nebeneinander verglichen?",
+  }
 - {
     id: "ein.k.Teil des Prädikats",
     text: "Ein Teil des Prädikats gehört zu einem anderen Verb davor und bildet mit ihm eine Einheit.",
@@ -741,10 +753,16 @@
 - { id: "ein.k.ja, mit „um … zu“", text: "„um … zu“ passt nur, wenn jemand einen Zweck verfolgt." }
 - { id: "ein.k.ja, mit „ohne … zu“", text: "„ohne … zu“ passt nur, wenn etwas nicht geschieht." }
 - { id: "ein.k.ja, nur mit „zu“", text: "Nur „zu“ passt, wenn kein Zweck und kein „nicht“ mitklingt." }
-- { id: "ein.k.nein, verschiedene Subjekte", text: "Vergleich die Subjekte beider Teilsätze: Sind es wirklich zwei?" }
-- { id: "ein.k.Einräumung (konzessiv)", text: "Einräumung: Geschieht etwas, obwohl etwas dagegen spricht?" }
-- { id: "ein.k.Subjektsatz", text: "Subjektsatz: Frag „Wer oder was?“." }
-- { id: "ein.k.Objektsatz", text: "Objektsatz: Frag „Wen oder was?“ oder „Wem?“." }
+- {
+    id: "ein.k.nein, verschiedene Subjekte",
+    text: "Zu deiner Wahl „Vergleich die Subjekte beider Teilsätze“: Sind es wirklich zwei?",
+  }
+- {
+    id: "ein.k.Einräumung (konzessiv)",
+    text: "Zu deiner Wahl „Einräumung“: Geschieht etwas, obwohl etwas dagegen spricht?",
+  }
+- { id: "ein.k.Subjektsatz", text: "Zu deiner Wahl „Subjektsatz“: Frag „Wer oder was?“." }
+- { id: "ein.k.Objektsatz", text: "Zu deiner Wahl „Objektsatz“: Frag „Wen oder was?“ oder „Wem?“." }
 - {
     id: "ein.k.Adverbialsatz",
     text: "Adverbialsatz: Frag „Wann?“, „Warum?“, „Wozu?“, „Unter welcher Bedingung?“ oder „Trotz welcher Umstände?“.",

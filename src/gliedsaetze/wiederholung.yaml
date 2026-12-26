@@ -2,6 +2,10 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: adverbiale Bestimmungen, Objekte und Satzgefüge erkennen."
 recap: [deutsch/adverbiale, deutsch/objekte, deutsch/satzreihe-und-satzgefuege]
+recapTitles:
+  deutsch/adverbiale: "Adverbiale Bestimmungen"
+  deutsch/objekte: "Objekte"
+  deutsch/satzreihe-und-satzgefuege: "Satzreihe und Satzgefüge"
 scope: >-
   Die Wiederholungsseite frischt auf: Adverbiale Bestimmungen geben Zeit, Ort, Art und Weise oder Grund an (Frage:
   Wann? Wo? Wie? Warum?). Objekte erfragt man mit „Wen oder was?“ (Akkusativ), „Wem?“ (Dativ) oder „Wessen?“

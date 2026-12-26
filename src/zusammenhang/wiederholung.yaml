@@ -2,6 +2,9 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Pronomen erkennen und Konjunktionen unterscheiden."
 recap: [deutsch/pronomen, deutsch/konjunktionen]
+recapTitles:
+  deutsch/pronomen: "Pronomen"
+  deutsch/konjunktionen: "Konjunktionen"
 scope: >-
   Die Wiederholungsseite frischt auf: Pronomen stehen für ein Nomen oder begleiten es (er, sie, sein, dieser, der
   als Relativpronomen). Nebenordnende Konjunktionen (und, oder, aber, denn, sondern) verbinden Hauptsätze,
